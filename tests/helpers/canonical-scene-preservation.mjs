@@ -836,3 +836,142 @@ export const day18AddedIds = Object.freeze([
 export const day18PriorSplitOverrides = Object.freeze({
   's38-active': [['s38-active',1,'s38-s33-c90-echo-dispatch'],['s38-active-tail',3,'s38-c90']],
 });
+
+// R02.6: independent EP10 fragment and redirect inventory.
+export const finaleSplits = Object.freeze({
+  "s41-intro": [
+    [
+      "s41-intro",
+      5,
+      "s41-c90"
+    ],
+    [
+      "s41-intro-tail",
+      1,
+      "s41-career-dispatch"
+    ]
+  ],
+  "s43-intro": [
+    [
+      "s43-intro",
+      2,
+      "s43-c90"
+    ],
+    [
+      "s43-intro-tail",
+      2,
+      null
+    ]
+  ],
+  "s44-intro": [
+    [
+      "s44-intro",
+      3,
+      "s44-c90"
+    ],
+    [
+      "s44-intro-tail",
+      2,
+      null
+    ]
+  ],
+  "s45-intro": [
+    [
+      "s45-intro",
+      2,
+      "s45-c90"
+    ],
+    [
+      "s45-intro-tail",
+      1,
+      null
+    ]
+  ],
+  "s46-intro": [
+    [
+      "s46-intro",
+      2,
+      "s46-c90"
+    ],
+    [
+      "s46-intro-tail",
+      1,
+      null
+    ]
+  ],
+  "s47-intro": [
+    [
+      "s47-intro",
+      2,
+      "s47-c90"
+    ],
+    [
+      "s47-intro-tail",
+      1,
+      null
+    ]
+  ],
+  "s48-intro": [
+    [
+      "s48-intro",
+      2,
+      "s48-c90"
+    ],
+    [
+      "s48-intro-tail",
+      1,
+      null
+    ]
+  ],
+  "s42-damir": [
+    [
+      "s42-damir",
+      2,
+      "s42-c90"
+    ],
+    [
+      "s42-damir-tail",
+      3,
+      "s42-c1-choice"
+    ]
+  ]
+});
+export const finaleRedirects = Object.freeze({
+  "s42-eric": "s42-c90",
+  "s42-nick": "s42-c90"
+});
+export const finaleAddedIds = Object.freeze([
+  "s41-intro-tail",
+  "s43-intro-tail",
+  "s44-intro-tail",
+  "s45-intro-tail",
+  "s46-intro-tail",
+  "s47-intro-tail",
+  "s48-intro-tail",
+  "s42-damir-tail",
+  "s41-c90",
+  "s41-c90-answer-a",
+  "s41-c90-answer-b",
+  "s42-c90",
+  "s42-c90-answer-a",
+  "s42-c90-answer-b",
+  "s43-c90",
+  "s43-c90-answer-a",
+  "s43-c90-answer-b",
+  "s44-c90",
+  "s44-c90-answer-a",
+  "s44-c90-answer-b",
+  "s45-c90",
+  "s45-c90-answer-a",
+  "s45-c90-answer-b",
+  "s46-c90",
+  "s46-c90-answer-a",
+  "s46-c90-answer-b",
+  "s47-c90",
+  "s47-c90-answer-a",
+  "s47-c90-answer-b",
+  "s48-c90",
+  "s48-c90-answer-a",
+  "s48-c90-answer-b",
+  "s42-c90-resume"
+]);

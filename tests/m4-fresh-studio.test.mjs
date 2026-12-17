@@ -4,7 +4,7 @@ import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { assertCanonicalSplit, s24s25Splits, s24s25AddedIds, s58s26s27Splits, s58s26s27AddedIds, day14Splits, day14AddedIds, day15Splits, day15Redirects, day15AddedIds, day18Splits, day18Redirects, day18AddedIds, day18PriorSplitOverrides } from './helpers/canonical-scene-preservation.mjs';
+import { assertCanonicalSplit, s24s25Splits, s24s25AddedIds, s58s26s27Splits, s58s26s27AddedIds, day14Splits, day14AddedIds, day15Splits, day15Redirects, day15AddedIds, day18Splits, day18Redirects, day18AddedIds, day18PriorSplitOverrides, finaleSplits, finaleRedirects, finaleAddedIds } from './helpers/canonical-scene-preservation.mjs';
 
 const repoRoot = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const original = join(repoRoot, 'game');
@@ -43,7 +43,7 @@ test('fresh Studio game is independently owned and consumes native presentation'
   for (const beat of baselineBeats) {
     assert.deepEqual(byBeatId.get(beat.id), beat, 'canonical beat lost or changed: ' + beat.id);
   }
-  const allSplits = { ...s24s25Splits, ...s58s26s27Splits, ...day14Splits, ...day15Splits, ...day18Splits, ...day18PriorSplitOverrides };
+  const allSplits = { ...s24s25Splits, ...s58s26s27Splits, ...day14Splits, ...day15Splits, ...day18Splits, ...day18PriorSplitOverrides, ...finaleSplits };
   const splitFragments = new Set(Object.keys(allSplits));
   for (const id of splitFragments) assert.ok(canonicalIds.has(id), 'unknown original split scene: ' + id);
   assert.equal(s24s25AddedIds.length, 40);
@@ -52,7 +52,8 @@ test('fresh Studio game is independently owned and consumes native presentation'
   assert.equal(day14AddedIds.length, 36);
   assert.equal(day15AddedIds.length, 57);
   assert.equal(day18AddedIds.length, 50);
-  const allAddedIds = [...s24s25AddedIds, ...s58s26s27AddedIds, ...day14AddedIds, ...day15AddedIds, ...day18AddedIds];
+  assert.equal(finaleAddedIds.length, 33);
+  const allAddedIds = [...s24s25AddedIds, ...s58s26s27AddedIds, ...day14AddedIds, ...day15AddedIds, ...day18AddedIds, ...finaleAddedIds];
   assert.equal(new Set(allAddedIds).size, allAddedIds.length);
   for (const id of allAddedIds) {
     assert.ok(!canonicalIds.has(id), 'new pacing ID conflicts with canonical scene: ' + id);
@@ -123,6 +124,7 @@ test('fresh Studio game is independently owned and consumes native presentation'
       's26-callback-alice-self': 's26-c91',
       ...day15Redirects,
       ...day18Redirects,
+      ...finaleRedirects,
     };
     assert.equal(current.nextSceneId,
       redirectedTransitions[originalScene.id] ?? originalScene.nextSceneId,
