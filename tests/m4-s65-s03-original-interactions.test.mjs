@@ -96,8 +96,14 @@ test('S65/S03 choices are playable for all combinations without disrupting canon
         }
         if(b.id==='s65-c90-choice'){
           const before=JSON.parse(JSON.stringify(state));
-          choose(b.id,s65first==='a'?'b':'a');send('narrative:back');
-          assert.deepEqual(state,before);
+          const alternative=s65first==='a'?'b':'a';
+          choose(b.id,alternative);
+          assert.equal(state.narrative.sceneId,'s65-c90-answer-'+alternative);
+          assert.equal(state.narrative.flags['s65-extra-c90-'+alternative],true);
+          send('narrative:back');
+          // Compare the entire persisted state in the same representation.
+          // Native runtime dictionaries intentionally have null prototypes.
+          assert.deepEqual(JSON.parse(JSON.stringify(state)),before);
         }
         const before=JSON.stringify(state);
         if(b.type==='dialogue')send('narrative:next:'+b.id);
