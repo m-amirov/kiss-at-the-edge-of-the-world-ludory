@@ -36,12 +36,12 @@ test('all 96 original authored choice positions are pinned from the original rea
   const ids = new Set(graphData.scenes.map(scene => scene.id));
   const restored = inventory.choicePositions.filter(item => ids.has(item.existingLudorySceneId));
   const missing = inventory.choicePositions.filter(item => !ids.has(item.existingLudorySceneId));
-  assert.ok(restored.length >= 26, 'Previously restored authored choices regressed');
-  // Runtime paragraph-level insertions are NOT currently implemented. This
-  // inventory deliberately does not treat scene-boundary choice nodes as parity.
+  assert.ok(restored.length >= 56, 'Previously restored authored choices regressed');
+  // S24/S25 placement is tested independently by native branch replay.
+  // All other restored nodes remain boundary-only; existence alone is not parity.
   console.info('ORIGINAL_PACING_PARITY_PENDING: source-defined=' +
     inventory.choicePositions.length + '; playable-nodes=' + restored.length +
-    '; missing-nodes=' + missing.length + '; restored-at-scene-boundaries=' + restored.length);
+    '; missing-nodes=' + missing.length + '; source-paragraph-candidates=4; restored-at-scene-boundaries=' + (restored.length - 4));
 });
 
 test('pinned early placements explicitly record the original S10/S11 timing', () => {

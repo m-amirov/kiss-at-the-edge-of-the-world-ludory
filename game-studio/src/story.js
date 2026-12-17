@@ -1,3 +1,4 @@
+import { restoreS24S25Pacing } from './s24-s25-pacing.js';
 import { originalS01ExtraScenes, originalS02ExtraScenes, originalS41EchoScenes, originalS65AndS03ExtraScenes, originalS04AndS05ExtraScenes, originalS06AndS07ExtraScenes, originalS08S66S09ExtraScenes, originalS10AndS11ExtraScenes, originalS12AndS13ExtraScenes, originalS14AndS15ExtraScenes, originalS16S17AndS22EchoScenes, originalS18ToS61ExtraScenes, originalS22AndS23ExtraScenes } from './extra-choice-scenes.js';
 // Source: kiss-at-the-edge-of-the-world@1e775f1, canonical S01–S66, episodes 3–9 through S60, and EP10 S41–S48.
 // Narrative end markers are not release acceptance. EN falls back to RU pending verified localization.
@@ -2696,6 +2697,7 @@ export const graphData = { schemaVersion: 1, id: 'kiss-s01-m2', startSceneId: 's
   ...originalS18ToS61ExtraScenes({ t, beats }),
   ...originalS22AndS23ExtraScenes({ t, beats }),
 ] };
+graphData.scenes = restoreS24S25Pacing(graphData.scenes, { t, beats });
 export const labels = { intent: {}, tone: {}, recipient: {}, journal: {} };
 export const relationFacts = [];
 // Optional native M4 visual layer; graphData and narrative state remain unchanged.

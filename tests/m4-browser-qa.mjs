@@ -112,6 +112,7 @@ async function advanceToBeat(page, targetBeatId, choiceOverrides = new Map()) {
     's20-c90-choice', 's20-c91-choice', 's21-c90-choice', 's21-c91-choice',
     's61-c90-choice', 's61-c91-choice',
     's22-c90-choice', 's22-c91-choice', 's23-c90-choice', 's23-c91-choice',
+    's24-c90-choice', 's24-c91-choice', 's25-c90-choice', 's25-c91-choice',
   ];
   const settings = {
     targetBeatId,
@@ -867,7 +868,8 @@ async function main() {
       // Real player controls are mandatory: render both source answers at
       // each of the newly restored S22/S23 choices, in narrative order.
       for (const beatId of ['s22-c90-choice', 's22-c91-choice',
-        's23-c90-choice', 's23-c91-choice']) {
+        's23-c90-choice', 's23-c91-choice', 's24-c90-choice', 's24-c91-choice',
+        's25-c90-choice', 's25-c91-choice']) {
         if (beatId === 's23-c90-choice') {
           await advanceToBeat(desktop.page, 's23-intro-01');
           await assertPilotCue(desktop.page, 's23-intro-01',
