@@ -474,6 +474,8 @@ test('64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve canonical
       d.advance('s18-kiss'); d.advance('s18-common');
       d.choose('s18-payoff-dispatch-choice','k'); d.advance('s18-k');
       d.choose('s18-followup-choice', 'postcards'); d.advance('s18-postcards');
+      d.advance('s18-c90'); d.choose('s18-c90-choice', 'a'); d.advance('s18-c90-answer-a');
+      d.advance('s18-c91'); d.choose('s18-c91-choice', 'b'); d.advance('s18-c91-answer-b');
       d.advance('s22-intro');
       assert.equal(d.state.narrative.sceneId, 's22-s17-c90-echo-dispatch');
       const checkpointS22 = JSON.parse(JSON.stringify(d.state));

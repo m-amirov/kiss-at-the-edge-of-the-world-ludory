@@ -125,8 +125,12 @@ test('source-verbatim S18/S19/S20/S21/S61 choices and original art, without econ
       }
       for (const suffix of ['prompt', 'choice', 'answer-a-01', 'answer-b-01']) {
         const beatId = stem + '-' + suffix;
-        assert.equal(presentationData.beats[beatId]?.[0]?.cg?.mediaId, mediaId,
-          beatId + ': admitted original media lost');
+        const variant = presentationData.beats[beatId]?.[0];
+        const kind = ['S18', 'S61'].includes(sourceId) ? 'background' : 'cg';
+        assert.equal(presentationData.media[mediaId].kind, kind, beatId + ': source media kind');
+        assert.equal(kind === 'background' ? variant?.background : variant?.cg?.mediaId,
+          mediaId, beatId + ': admitted original media lost');
+        if (kind === 'background') assert.equal(variant.cg, undefined, beatId + ': background must not be a CG');
       }
     }
   }

@@ -3496,73 +3496,49 @@ export const presentationData = {
     "s18-c90-prompt": [
       {
         "id": "source-original-s18-c90-art",
-        "cg": {
-          "mediaId": "s18-hofn-harbour",
-          "mode": "replace-stage"
-        }
+        "background": "s18-hofn-harbour"
       }
     ],
     "s18-c90-choice": [
       {
         "id": "source-original-s18-c90-art",
-        "cg": {
-          "mediaId": "s18-hofn-harbour",
-          "mode": "replace-stage"
-        }
+        "background": "s18-hofn-harbour"
       }
     ],
     "s18-c90-answer-a-01": [
       {
         "id": "source-original-s18-c90-art",
-        "cg": {
-          "mediaId": "s18-hofn-harbour",
-          "mode": "replace-stage"
-        }
+        "background": "s18-hofn-harbour"
       }
     ],
     "s18-c90-answer-b-01": [
       {
         "id": "source-original-s18-c90-art",
-        "cg": {
-          "mediaId": "s18-hofn-harbour",
-          "mode": "replace-stage"
-        }
+        "background": "s18-hofn-harbour"
       }
     ],
     "s18-c91-prompt": [
       {
         "id": "source-original-s18-c91-art",
-        "cg": {
-          "mediaId": "s18-hofn-harbour",
-          "mode": "replace-stage"
-        }
+        "background": "s18-hofn-harbour"
       }
     ],
     "s18-c91-choice": [
       {
         "id": "source-original-s18-c91-art",
-        "cg": {
-          "mediaId": "s18-hofn-harbour",
-          "mode": "replace-stage"
-        }
+        "background": "s18-hofn-harbour"
       }
     ],
     "s18-c91-answer-a-01": [
       {
         "id": "source-original-s18-c91-art",
-        "cg": {
-          "mediaId": "s18-hofn-harbour",
-          "mode": "replace-stage"
-        }
+        "background": "s18-hofn-harbour"
       }
     ],
     "s18-c91-answer-b-01": [
       {
         "id": "source-original-s18-c91-art",
-        "cg": {
-          "mediaId": "s18-hofn-harbour",
-          "mode": "replace-stage"
-        }
+        "background": "s18-hofn-harbour"
       }
     ],
     "s19-c90-prompt": [
@@ -3784,73 +3760,49 @@ export const presentationData = {
     "s61-c90-prompt": [
       {
         "id": "source-original-s61-c90-art",
-        "cg": {
-          "mediaId": "s61-hofn-streets",
-          "mode": "replace-stage"
-        }
+        "background": "s61-hofn-streets"
       }
     ],
     "s61-c90-choice": [
       {
         "id": "source-original-s61-c90-art",
-        "cg": {
-          "mediaId": "s61-hofn-streets",
-          "mode": "replace-stage"
-        }
+        "background": "s61-hofn-streets"
       }
     ],
     "s61-c90-answer-a-01": [
       {
         "id": "source-original-s61-c90-art",
-        "cg": {
-          "mediaId": "s61-hofn-streets",
-          "mode": "replace-stage"
-        }
+        "background": "s61-hofn-streets"
       }
     ],
     "s61-c90-answer-b-01": [
       {
         "id": "source-original-s61-c90-art",
-        "cg": {
-          "mediaId": "s61-hofn-streets",
-          "mode": "replace-stage"
-        }
+        "background": "s61-hofn-streets"
       }
     ],
     "s61-c91-prompt": [
       {
         "id": "source-original-s61-c91-art",
-        "cg": {
-          "mediaId": "s61-hofn-streets",
-          "mode": "replace-stage"
-        }
+        "background": "s61-hofn-streets"
       }
     ],
     "s61-c91-choice": [
       {
         "id": "source-original-s61-c91-art",
-        "cg": {
-          "mediaId": "s61-hofn-streets",
-          "mode": "replace-stage"
-        }
+        "background": "s61-hofn-streets"
       }
     ],
     "s61-c91-answer-a-01": [
       {
         "id": "source-original-s61-c91-art",
-        "cg": {
-          "mediaId": "s61-hofn-streets",
-          "mode": "replace-stage"
-        }
+        "background": "s61-hofn-streets"
       }
     ],
     "s61-c91-answer-b-01": [
       {
         "id": "source-original-s61-c91-art",
-        "cg": {
-          "mediaId": "s61-hofn-streets",
-          "mode": "replace-stage"
-        }
+        "background": "s61-hofn-streets"
       }
     ]
   }
