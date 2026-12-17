@@ -1,3 +1,4 @@
+import { restoreDay15Pacing } from './day15-pacing.js';
 import { restoreDay14Pacing } from './day14-pacing.js';
 import { restoreS58S26S27Pacing } from './s58-s26-s27-pacing.js';
 import { restoreS24S25Pacing } from './s24-s25-pacing.js';
@@ -2702,6 +2703,7 @@ export const graphData = { schemaVersion: 1, id: 'kiss-s01-m2', startSceneId: 's
 graphData.scenes = restoreS24S25Pacing(graphData.scenes, { t, beats });
 graphData.scenes = restoreS58S26S27Pacing(graphData.scenes, { t, beats });
 graphData.scenes = restoreDay14Pacing(graphData.scenes, { t, beats });
+graphData.scenes = restoreDay15Pacing(graphData.scenes, { t, beats });
 export const labels = { intent: {}, tone: {}, recipient: {}, journal: {} };
 export const relationFacts = [];
 // Optional native M4 visual layer; graphData and narrative state remain unchanged.

@@ -435,3 +435,218 @@ export const day14AddedIds = Object.freeze([
   "s62-c90-answer-a",
   "s62-c90-answer-b"
 ]);
+
+// R02.4: independent exact split, redirect and added-ID inventory.
+export const day15Splits = Object.freeze({
+  "s32-intro": [
+    [
+      "s32-intro",
+      7,
+      "s32-c90"
+    ],
+    [
+      "s32-intro-tail",
+      5,
+      null
+    ]
+  ],
+  "s33-intro": [
+    [
+      "s33-intro",
+      5,
+      "s33-c90"
+    ],
+    [
+      "s33-intro-tail",
+      4,
+      null
+    ]
+  ],
+  "s34-intro": [
+    [
+      "s34-intro",
+      6,
+      "s34-c90"
+    ],
+    [
+      "s34-intro-tail",
+      4,
+      null
+    ]
+  ],
+  "s35-intro": [
+    [
+      "s35-intro",
+      2,
+      "s35-c90"
+    ],
+    [
+      "s35-intro-tail",
+      2,
+      null
+    ]
+  ],
+  "s63-intro": [
+    [
+      "s63-intro",
+      2,
+      "s63-c90"
+    ],
+    [
+      "s63-intro-tail",
+      1,
+      null
+    ]
+  ],
+  "s50-common": [
+    [
+      "s50-common",
+      1,
+      "s50-after-common"
+    ],
+    [
+      "s50-common-tail",
+      1,
+      null
+    ]
+  ],
+  "s53-common": [
+    [
+      "s53-common",
+      1,
+      "s53-after-common"
+    ],
+    [
+      "s53-common-tail",
+      1,
+      null
+    ]
+  ],
+  "s56-common": [
+    [
+      "s56-common",
+      1,
+      "s56-after-common"
+    ],
+    [
+      "s56-common-tail",
+      1,
+      null
+    ]
+  ],
+  "s37-active": [
+    [
+      "s37-active",
+      1,
+      "s37-s32-c90-echo-dispatch"
+    ],
+    [
+      "s37-active-tail",
+      2,
+      "s37-c1"
+    ]
+  ],
+  "s38-active": [
+    [
+      "s38-active",
+      1,
+      "s38-s33-c90-echo-dispatch"
+    ],
+    [
+      "s38-active-tail",
+      3,
+      "s38-c1"
+    ]
+  ],
+  "s39-active": [
+    [
+      "s39-active",
+      1,
+      "s39-s34-c90-echo-dispatch"
+    ],
+    [
+      "s39-active-tail",
+      2,
+      "s39-c1"
+    ]
+  ],
+  "s40-intro": [
+    [
+      "s40-intro",
+      1,
+      "s40-s35-c90-echo-dispatch"
+    ],
+    [
+      "s40-intro-tail",
+      2,
+      null
+    ]
+  ]
+});
+export const day15Redirects = Object.freeze({
+  "s50-active": "s50-c90",
+  "s53-active": "s53-c90",
+  "s56-active": "s56-c90",
+  "s37-paused": "s37-s32-c90-echo-dispatch",
+  "s38-paused": "s38-s33-c90-echo-dispatch",
+  "s39-paused": "s39-s34-c90-echo-dispatch"
+});
+export const day15AddedIds = Object.freeze([
+  "s32-intro-tail",
+  "s33-intro-tail",
+  "s34-intro-tail",
+  "s35-intro-tail",
+  "s63-intro-tail",
+  "s50-common-tail",
+  "s53-common-tail",
+  "s56-common-tail",
+  "s37-active-tail",
+  "s38-active-tail",
+  "s39-active-tail",
+  "s40-intro-tail",
+  "s32-c90",
+  "s32-c90-answer-a",
+  "s32-c90-answer-b",
+  "s50-c90",
+  "s50-c90-answer-a",
+  "s50-c90-answer-b",
+  "s33-c90",
+  "s33-c90-answer-a",
+  "s33-c90-answer-b",
+  "s53-c90",
+  "s53-c90-answer-a",
+  "s53-c90-answer-b",
+  "s34-c90",
+  "s34-c90-answer-a",
+  "s34-c90-answer-b",
+  "s56-c90",
+  "s56-c90-answer-a",
+  "s56-c90-answer-b",
+  "s35-c90",
+  "s35-c90-answer-a",
+  "s35-c90-answer-b",
+  "s63-c90",
+  "s63-c90-answer-a",
+  "s63-c90-answer-b",
+  "s50-after-common",
+  "s50-c90-resume",
+  "s53-after-common",
+  "s53-c90-resume",
+  "s56-after-common",
+  "s56-c90-resume",
+  "s37-s32-c90-echo-dispatch",
+  "s37-s32-c90-echo-a",
+  "s37-s32-c90-echo-b",
+  "s37-s32-c90-echo-resume",
+  "s38-s33-c90-echo-dispatch",
+  "s38-s33-c90-echo-a",
+  "s38-s33-c90-echo-b",
+  "s38-s33-c90-echo-resume",
+  "s39-s34-c90-echo-dispatch",
+  "s39-s34-c90-echo-a",
+  "s39-s34-c90-echo-b",
+  "s39-s34-c90-echo-resume",
+  "s40-s35-c90-echo-dispatch",
+  "s40-s35-c90-echo-a",
+  "s40-s35-c90-echo-b"
+]);
