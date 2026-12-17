@@ -4,7 +4,7 @@ import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { assertCanonicalSplit, s24s25Splits, s24s25AddedIds, s58s26s27Splits, s58s26s27AddedIds } from './helpers/canonical-scene-preservation.mjs';
+import { assertCanonicalSplit, s24s25Splits, s24s25AddedIds, s58s26s27Splits, s58s26s27AddedIds, day14Splits, day14AddedIds } from './helpers/canonical-scene-preservation.mjs';
 
 const repoRoot = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const original = join(repoRoot, 'game');
@@ -43,13 +43,14 @@ test('fresh Studio game is independently owned and consumes native presentation'
   for (const beat of baselineBeats) {
     assert.deepEqual(byBeatId.get(beat.id), beat, 'canonical beat lost or changed: ' + beat.id);
   }
-  const allSplits = { ...s24s25Splits, ...s58s26s27Splits };
+  const allSplits = { ...s24s25Splits, ...s58s26s27Splits, ...day14Splits };
   const splitFragments = new Set(Object.keys(allSplits));
   for (const id of splitFragments) assert.ok(canonicalIds.has(id), 'unknown original split scene: ' + id);
   assert.equal(s24s25AddedIds.length, 40);
   assert.equal(new Set(s24s25AddedIds).size, 40);
   assert.equal(s58s26s27AddedIds.length, 38);
-  const allAddedIds = [...s24s25AddedIds, ...s58s26s27AddedIds];
+  assert.equal(day14AddedIds.length, 36);
+  const allAddedIds = [...s24s25AddedIds, ...s58s26s27AddedIds, ...day14AddedIds];
   assert.equal(new Set(allAddedIds).size, allAddedIds.length);
   for (const id of allAddedIds) {
     assert.ok(!canonicalIds.has(id), 'new pacing ID conflicts with canonical scene: ' + id);

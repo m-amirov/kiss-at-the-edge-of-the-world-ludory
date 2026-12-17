@@ -285,3 +285,153 @@ export const s58s26s27AddedIds = Object.freeze([
   "s27-s26-c90-echo-a",
   "s27-s26-c90-echo-b"
 ]);
+
+// R02.3: nine unconditional intro splits; independent exact inventory.
+export const day14Splits = Object.freeze({
+  "s59-intro": [
+    [
+      "s59-intro",
+      4,
+      "s59-c90"
+    ],
+    [
+      "s59-intro-tail",
+      4,
+      null
+    ]
+  ],
+  "s28-intro": [
+    [
+      "s28-intro",
+      7,
+      "s28-c90"
+    ],
+    [
+      "s28-intro-tail",
+      5,
+      null
+    ]
+  ],
+  "s49-intro": [
+    [
+      "s49-intro",
+      5,
+      "s49-c90"
+    ],
+    [
+      "s49-intro-tail",
+      3,
+      null
+    ]
+  ],
+  "s29-intro": [
+    [
+      "s29-intro",
+      4,
+      "s29-c90"
+    ],
+    [
+      "s29-intro-tail",
+      3,
+      null
+    ]
+  ],
+  "s52-intro": [
+    [
+      "s52-intro",
+      6,
+      "s52-c90"
+    ],
+    [
+      "s52-intro-tail",
+      3,
+      null
+    ]
+  ],
+  "s30-intro": [
+    [
+      "s30-intro",
+      6,
+      "s30-c90"
+    ],
+    [
+      "s30-intro-tail",
+      3,
+      null
+    ]
+  ],
+  "s55-intro": [
+    [
+      "s55-intro",
+      5,
+      "s55-c90"
+    ],
+    [
+      "s55-intro-tail",
+      4,
+      null
+    ]
+  ],
+  "s31-intro": [
+    [
+      "s31-intro",
+      5,
+      "s31-c90"
+    ],
+    [
+      "s31-intro-tail",
+      3,
+      null
+    ]
+  ],
+  "s62-intro": [
+    [
+      "s62-intro",
+      3,
+      "s62-c90"
+    ],
+    [
+      "s62-intro-tail",
+      1,
+      null
+    ]
+  ]
+});
+export const day14AddedIds = Object.freeze([
+  "s59-intro-tail",
+  "s59-c90",
+  "s59-c90-answer-a",
+  "s59-c90-answer-b",
+  "s28-intro-tail",
+  "s28-c90",
+  "s28-c90-answer-a",
+  "s28-c90-answer-b",
+  "s49-intro-tail",
+  "s49-c90",
+  "s49-c90-answer-a",
+  "s49-c90-answer-b",
+  "s29-intro-tail",
+  "s29-c90",
+  "s29-c90-answer-a",
+  "s29-c90-answer-b",
+  "s52-intro-tail",
+  "s52-c90",
+  "s52-c90-answer-a",
+  "s52-c90-answer-b",
+  "s30-intro-tail",
+  "s30-c90",
+  "s30-c90-answer-a",
+  "s30-c90-answer-b",
+  "s55-intro-tail",
+  "s55-c90",
+  "s55-c90-answer-a",
+  "s55-c90-answer-b",
+  "s31-intro-tail",
+  "s31-c90",
+  "s31-c90-answer-a",
+  "s31-c90-answer-b",
+  "s62-intro-tail",
+  "s62-c90",
+  "s62-c90-answer-a",
+  "s62-c90-answer-b"
+]);

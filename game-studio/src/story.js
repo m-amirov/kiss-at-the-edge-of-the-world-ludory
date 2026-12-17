@@ -1,3 +1,4 @@
+import { restoreDay14Pacing } from './day14-pacing.js';
 import { restoreS58S26S27Pacing } from './s58-s26-s27-pacing.js';
 import { restoreS24S25Pacing } from './s24-s25-pacing.js';
 import { originalS01ExtraScenes, originalS02ExtraScenes, originalS41EchoScenes, originalS65AndS03ExtraScenes, originalS04AndS05ExtraScenes, originalS06AndS07ExtraScenes, originalS08S66S09ExtraScenes, originalS10AndS11ExtraScenes, originalS12AndS13ExtraScenes, originalS14AndS15ExtraScenes, originalS16S17AndS22EchoScenes, originalS18ToS61ExtraScenes, originalS22AndS23ExtraScenes } from './extra-choice-scenes.js';
@@ -2700,6 +2701,7 @@ export const graphData = { schemaVersion: 1, id: 'kiss-s01-m2', startSceneId: 's
 ] };
 graphData.scenes = restoreS24S25Pacing(graphData.scenes, { t, beats });
 graphData.scenes = restoreS58S26S27Pacing(graphData.scenes, { t, beats });
+graphData.scenes = restoreDay14Pacing(graphData.scenes, { t, beats });
 export const labels = { intent: {}, tone: {}, recipient: {}, journal: {} };
 export const relationFacts = [];
 // Optional native M4 visual layer; graphData and narrative state remain unchanged.
