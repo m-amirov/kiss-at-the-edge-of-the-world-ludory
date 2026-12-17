@@ -4,6 +4,7 @@ import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { assertCanonicalSplit, s24s25Splits, s24s25AddedIds } from './helpers/canonical-scene-preservation.mjs';
 
 const repoRoot = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const original = join(repoRoot, 'game');
@@ -33,9 +34,31 @@ test('fresh Studio game is independently owned and consumes native presentation'
   const { graphData: baseline } = await import('../game/src/story.js');
   const { graphData: restored } = await import('../game-studio/src/story.js');
   const revised = new Map(restored.scenes.map(scene => [scene.id, scene]));
+  assert.equal(revised.size, restored.scenes.length, 'duplicate scene IDs');
+  const canonicalIds = new Set(baseline.scenes.map(scene => scene.id));
+  const baselineBeats = baseline.scenes.flatMap(scene => scene.beats);
+  const allBeats = restored.scenes.flatMap(scene => scene.beats);
+  const byBeatId = new Map(allBeats.map(beat => [beat.id, beat]));
+  assert.equal(byBeatId.size, allBeats.length, 'duplicate beat IDs');
+  for (const beat of baselineBeats) {
+    assert.deepEqual(byBeatId.get(beat.id), beat, 'canonical beat lost or changed: ' + beat.id);
+  }
+  const splitFragments = new Set(Object.keys(s24s25Splits));
+  for (const id of splitFragments) assert.ok(canonicalIds.has(id), 'unknown original split scene: ' + id);
+  assert.equal(s24s25AddedIds.length, 40);
+  assert.equal(new Set(s24s25AddedIds).size, 40);
+  for (const id of s24s25AddedIds) {
+    assert.ok(!canonicalIds.has(id), 'new pacing ID conflicts with canonical scene: ' + id);
+    assert.ok(revised.has(id), 'missing approved pacing scene: ' + id);
+  }
   for (const originalScene of baseline.scenes) {
     const current = revised.get(originalScene.id);
     assert.ok(current, `missing original scene: ${originalScene.id}`);
+    const split = s24s25Splits[originalScene.id];
+    if (split) {
+      assertCanonicalSplit(originalScene, revised, split);
+      continue;
+    }
     assert.deepEqual(current.beats, originalScene.beats, `canonical beat changed: ${originalScene.id}`);
     const redirectedTransitions = {
       's01-common': 's01-c90',
@@ -86,12 +109,14 @@ test('fresh Studio game is independently owned and consumes native presentation'
       's23-stop-group': 's23-c90',
       's23-stop-notes': 's23-c90',
       's60-common': 's41-c90-echo-route',
+      's24-evening-nick': 's24-c90',
+      's24-evening-damir': 's24-c90',
     };
     assert.equal(current.nextSceneId,
       redirectedTransitions[originalScene.id] ?? originalScene.nextSceneId,
       `unexpected canonical transition: ${originalScene.id}`);
   }
-  assert.equal(revised.size, baseline.scenes.length + 171, 'expected only documented original authored choices and delayed echoes');
+  assert.equal(revised.size, baseline.scenes.length + 171 + s24s25AddedIds.length, 'expected only documented original authored choices, delayed echoes and pacing fragments');
   for (const file of ['src/presentation.js', 'visuals/presentation.json', 'visuals/source-map.json', 'narrative-assets.json']) {
     assert.equal(ownership.files[file], undefined, `visual migration must not alter a managed component: ${file}`);
   }
