@@ -237,59 +237,78 @@ test('64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve canonical
   d.advance('s07-c91'); d.choose('s07-c91-choice', 'a'); d.advance('s07-c91-answer-a');
   d.choose('s08-s07-c90-echo-dispatch', 'a'); d.advance('s08-s07-c90-echo-a');
   assert.equal(d.state.narrative.sceneId, 's08-intro');
-  const saved = JSON.parse(JSON.stringify(d.state));
+  // Reuse only snapshots produced by real native actions. Fork a fresh
+  // deserialized state for each distinct prefix; every full combination
+  // still exercises its own last choice and verifies native flags/arrival.
+  d.advance('s08-intro');
+  d.choose('s08-weather-dispatch', 'other');
+  d.advance('s08-common');
+  d.choose('s08-damir-care-choice', 'warm');
+  d.advance('s08-warm');
+  assert.equal(d.state.narrative.sceneId, 's08-c90');
+  const saved = JSON.stringify(d.state);
   let checkpointS10 = null;
+  let pathsS10 = 0;
 
-  for (const a of ['a', 'b']) for (const b of ['a', 'b'])
-    for (const c of ['a', 'b']) for (const e of ['a', 'b'])
-      for (const f of ['a', 'b']) for (const g of ['a', 'b']) {
-        const route = makeDriver(graph, catalog, JSON.parse(JSON.stringify(saved)));
-        route.advance('s08-intro');
-        route.choose('s08-weather-dispatch', 'other');
-        route.advance('s08-common');
-        route.choose('s08-damir-care-choice', 'warm');
-        route.advance('s08-warm');
-        route.advance('s08-c90');
-        route.choose('s08-c90-choice', a);
-        route.advance('s08-c90-answer-' + a);
-        route.advance('s08-c91');
-        route.choose('s08-c91-choice', b);
-        route.advance('s08-c91-answer-' + b);
+  for (const a of ['a', 'b']) for (const b of ['a', 'b']) {
+    const prefix = makeDriver(graph, catalog, JSON.parse(saved));
+    prefix.advance('s08-c90');
+    prefix.choose('s08-c90-choice', a);
+    prefix.advance('s08-c90-answer-' + a);
+    prefix.advance('s08-c91');
+    prefix.choose('s08-c91-choice', b);
+    prefix.advance('s08-c91-answer-' + b);
 
-        route.advance('s66-intro'); route.choose('s66-damir-dispatch', 'warm');
-        route.advance('s66-damir-warm'); route.advance('s66-common-a');
-        route.choose('s66-career-dispatch', 'people');
-        route.advance('s66-career-people'); route.advance('s66-common-b');
-        route.advance('s66-c90');
-        route.choose('s66-c90-choice', c);
-        route.advance('s66-c90-answer-' + c);
-        route.advance('s66-c91');
-        route.choose('s66-c91-choice', e);
-        route.advance('s66-c91-answer-' + e);
+    prefix.advance('s66-intro'); prefix.choose('s66-damir-dispatch', 'warm');
+    prefix.advance('s66-damir-warm'); prefix.advance('s66-common-a');
+    prefix.choose('s66-career-dispatch', 'people');
+    prefix.advance('s66-career-people'); prefix.advance('s66-common-b');
+    assert.equal(prefix.state.narrative.sceneId, 's66-c90');
+    const savedS66 = JSON.stringify(prefix.state);
 
-        route.advance('s09-intro'); route.choose('s09-voice-choice', 'eric');
-        route.advance('s09-eric'); route.advance('s09-common-a');
-        route.choose('s09-career-dispatch', 'people');
-        route.advance('s09-career-people'); route.advance('s09-common-b');
+    for (const c of ['a', 'b']) for (const e of ['a', 'b']) {
+      const middle = makeDriver(graph, catalog, JSON.parse(savedS66));
+      middle.advance('s66-c90');
+      middle.choose('s66-c90-choice', c);
+      middle.advance('s66-c90-answer-' + c);
+      middle.advance('s66-c91');
+      middle.choose('s66-c91-choice', e);
+      middle.advance('s66-c91-answer-' + e);
+
+      middle.advance('s09-intro'); middle.choose('s09-voice-choice', 'eric');
+      middle.advance('s09-eric'); middle.advance('s09-common-a');
+      middle.choose('s09-career-dispatch', 'people');
+      middle.advance('s09-career-people'); middle.advance('s09-common-b');
+      assert.equal(middle.state.narrative.sceneId, 's09-c90');
+      const savedS09 = JSON.stringify(middle.state);
+
+      for (const f of ['a', 'b']) {
+        const route = makeDriver(graph, catalog, JSON.parse(savedS09));
         route.advance('s09-c90');
         route.choose('s09-c90-choice', f);
         route.advance('s09-c90-answer-' + f);
-        const checkpoint = JSON.parse(JSON.stringify(route.state));
-        const resumed = makeDriver(graph, catalog, checkpoint);
-        resumed.advance('s09-c91');
-        resumed.choose('s09-c91-choice', g);
-        resumed.advance('s09-c91-answer-' + g);
-        assert.equal(resumed.state.narrative.sceneId, 's10-intro',
-          [a,b,c,e,f,g].join('') + ': narrative lost at S10');
-        assert.equal(resumed.state.narrative.flags['damir-care-warm'], true);
-        assert.equal(resumed.state.narrative.flags['skogafoss-voice-eric'], true);
-        assert.equal(resumed.state.narrative.flags['weather-choice-nick'], true);
-        assert.equal(resumed.state.narrative.flags['s07-extra-c90-a'], true);
-        assert.equal(resumed.state.narrative.routeLock, null);
-        if ([a, b, c, e, f, g].every(value => value === 'a')) {
-          checkpointS10 = JSON.parse(JSON.stringify(resumed.state));
+        const checkpoint = JSON.stringify(route.state);
+        for (const g of ['a', 'b']) {
+          const resumed = makeDriver(graph, catalog, JSON.parse(checkpoint));
+          resumed.advance('s09-c91');
+          resumed.choose('s09-c91-choice', g);
+          resumed.advance('s09-c91-answer-' + g);
+          assert.equal(resumed.state.narrative.sceneId, 's10-intro',
+            [a,b,c,e,f,g].join('') + ': narrative lost at S10');
+          assert.equal(resumed.state.narrative.flags['damir-care-warm'], true);
+          assert.equal(resumed.state.narrative.flags['skogafoss-voice-eric'], true);
+          assert.equal(resumed.state.narrative.flags['weather-choice-nick'], true);
+          assert.equal(resumed.state.narrative.flags['s07-extra-c90-a'], true);
+          assert.equal(resumed.state.narrative.routeLock, null);
+          pathsS10++;
+          if ([a, b, c, e, f, g].every(value => value === 'a')) {
+            checkpointS10 = JSON.parse(JSON.stringify(resumed.state));
+          }
         }
       }
+    }
+  }
+  assert.equal(pathsS10, 64, 'Native S08/S66/S09 permutation coverage changed');
   assert.ok(checkpointS10, 'Native S10 entry save missing after 64 original permutations');
   let checkpointS12 = null;
   for (const a of ['a', 'b']) for (const b of ['a', 'b'])
