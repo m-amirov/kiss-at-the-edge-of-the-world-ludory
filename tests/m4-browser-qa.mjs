@@ -116,6 +116,7 @@ async function advanceToBeat(page, targetBeatId, choiceOverrides = new Map()) {
     's58-c90-choice', 's58-c91-choice', 's26-c90-choice', 's26-c91-choice', 's27-c90-choice',
     's59-c90-choice', 's28-c90-choice', 's49-c90-choice', 's29-c90-choice', 's52-c90-choice', 's30-c90-choice', 's55-c90-choice', 's31-c90-choice', 's62-c90-choice',
     's32-c90-choice', 's50-c90-choice', 's33-c90-choice', 's53-c90-choice', 's34-c90-choice', 's56-c90-choice', 's35-c90-choice', 's63-c90-choice',
+    's36-c90-choice', 's37-c90-choice', 's51-c90-choice', 's38-c90-choice', 's54-c90-choice', 's39-c90-choice', 's57-c90-choice', 's40-c90-choice', 's64-c90-choice', 's60-c90-choice',
   ];
   const settings = {
     targetBeatId,
@@ -908,7 +909,7 @@ async function main() {
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s26-eric.png'), fullPage: true });
       await captureMobileViewports(desktop.page, 'mobile-s26-choice-eric', 's26-choice-eric-01', 'visual-s26-eric-choice-1', 'mobile S26 Eric route', 's26-eric-choice');
       await desktop.page.setViewportSize({ width: 1440, height: 900 });
-      for (const beatId of ['s26-c91-choice', 's27-s26-c90-echo-a-01', 's27-c90-choice', 's59-c90-choice', 's28-c90-choice', 's49-c90-choice', 's32-c90-choice', 's50-c90-choice', 's37-s32-c90-echo-a-01']) {
+      for (const beatId of ['s26-c91-choice', 's27-s26-c90-echo-a-01', 's27-c90-choice', 's59-c90-choice', 's28-c90-choice', 's49-c90-choice', 's32-c90-choice', 's50-c90-choice', 's36-c90-choice', 's37-s32-c90-echo-a-01', 's37-c90-choice', 's51-c90-choice', 's60-c90-choice']) {
         await advanceToBeat(desktop.page, beatId);
         if (beatId.endsWith('-choice')) {
           const options = desktop.page.locator('button[data-action^="narrative:choose:' + beatId + ':"]');
