@@ -975,3 +975,67 @@ export const finaleAddedIds = Object.freeze([
   "s48-c90-answer-b",
   "s42-c90-resume"
 ]);
+
+// R02.7.1a: relocate existing S65/S03 interactions, preserving original beats.
+export const s65s03CorrectionSplits = Object.freeze({
+  "s65-guesthouse": [
+    [
+      "s65-guesthouse",
+      35,
+      "s65-c90"
+    ],
+    [
+      "s65-guesthouse-middle",
+      35,
+      "s65-c91"
+    ],
+    [
+      "s65-guesthouse-tail",
+      36,
+      "s03-editorial"
+    ]
+  ],
+  "s03-editorial": [
+    [
+      "s03-editorial",
+      1,
+      "s03-s65-c90-echo-route"
+    ],
+    [
+      "s03-editorial-tail",
+      16,
+      null
+    ]
+  ],
+  "s03-coffee": [
+    [
+      "s03-coffee",
+      11,
+      "s03-c90"
+    ],
+    [
+      "s03-coffee-tail",
+      4,
+      null
+    ]
+  ],
+  "s03-waterfront": [
+    [
+      "s03-waterfront",
+      22,
+      "s03-c91"
+    ],
+    [
+      "s03-waterfront-tail",
+      29,
+      null
+    ]
+  ]
+});
+export const s65s03CorrectionAddedIds = Object.freeze([
+  "s65-guesthouse-middle",
+  "s65-guesthouse-tail",
+  "s03-editorial-tail",
+  "s03-coffee-tail",
+  "s03-waterfront-tail"
+]);

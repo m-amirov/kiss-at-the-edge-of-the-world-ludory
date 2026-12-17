@@ -38,11 +38,11 @@ test('all 96 original authored choice positions are pinned from the original rea
   const missing = inventory.choicePositions.filter(item => !ids.has(item.existingLudorySceneId));
   assert.equal(restored.length, 96, 'All original authored choices must be present');
   assert.equal(missing.length, 0);
-  // R02.1–R02.6 positions are covered by independent native branch replay.
-  // The earlier 52 restored nodes remain boundary-only; existence is not parity.
+  // R02.1–R02.7.1a positions are covered by independent native branch replay.
+  // The remaining 48 earlier restored nodes remain boundary-only; existence is not parity.
   console.info('ORIGINAL_PACING_PARITY_PENDING: source-defined=' +
     inventory.choicePositions.length + '; playable-nodes=' + restored.length +
-    '; missing-nodes=' + missing.length + '; source-paragraph-candidates=44; restored-at-scene-boundaries=' + (restored.length - 44));
+    '; missing-nodes=' + missing.length + '; source-paragraph-candidates=48; restored-at-scene-boundaries=' + (restored.length - 48));
 });
 
 test('pinned early placements explicitly record the original S10/S11 timing', () => {

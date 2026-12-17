@@ -61,10 +61,10 @@ test('S02 café and S03 guesthouse/CG continue across their authored contiguous 
   for (const beatId of [...beats('s02-road').slice(31), ...['s02-people', 's02-place', 's02-own-choice'].flatMap(beats)]) {
     assert.equal(manifest.beats[beatId]?.[0].background, 'roadside-cafe', beatId);
   }
-  for (const beatId of [...beats('s03-editorial'), ...['s03-career-people', 's03-career-place', 's03-career-own'].flatMap(beats)]) {
+  for (const beatId of [...beats('s03-editorial'), ...beats('s03-editorial-tail'), ...['s03-career-people', 's03-career-place', 's03-career-own'].flatMap(beats)]) {
     assert.equal(manifest.beats[beatId]?.[0].background, 'guesthouse-morning', beatId);
   }
-  for (const beatId of [...beats('s03-coffee'), ...['s03-seat-damir', 's03-seat-other'].flatMap(beats)]) {
+  for (const beatId of [...beats('s03-coffee'), ...beats('s03-coffee-tail'), ...['s03-seat-damir', 's03-seat-other'].flatMap(beats)]) {
     assert.deepEqual(manifest.beats[beatId]?.[0].cg, { mediaId: 'damir-coffee-cg', mode: 'replace-stage' }, beatId);
   }
   assert.equal(manifest.beats['s02-road-01'][0].background, 's01-road-trip-van-interior', 'original car art must load');

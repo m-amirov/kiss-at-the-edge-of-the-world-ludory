@@ -771,9 +771,20 @@ async function main() {
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s02-cafe.png'), fullPage: true });
       await advanceToBeat(desktop.page, 's02-road-33');
       await assertPilotCue(desktop.page, 's02-road-33', 'roadside-cafe-continuation', 'S02 café continuity', 'roadside-cafe');
+      for (const beatId of ['s65-c90-choice','s65-c91-choice']) {
+        await advanceToBeat(desktop.page, beatId);
+        await assertViewport(desktop.page, beatId);
+        const options = desktop.page.locator('button[data-action^="narrative:choose:' + beatId + ':"]');
+        assert.equal(await options.count(), 2);
+        for (const option of await options.all()) assert.ok(await option.isEnabled());
+        await desktop.page.screenshot({path:join(evidenceDir,'desktop-'+beatId+'.png'),fullPage:true});
+      }
       await advanceToBeat(desktop.page, 's03-editorial-01');
       await assertPilotCue(desktop.page, 's03-editorial-01', 'editor-call', 'S03 editorial call', 'guesthouse-morning');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s03-editorial.png'), fullPage: true });
+      await advanceToBeat(desktop.page, 's03-s65-c90-echo-a-01');
+      await assertViewport(desktop.page, 'S03 delayed S65 response');
+      await desktop.page.screenshot({path:join(evidenceDir,'desktop-s03-s65-echo.png'),fullPage:true});
       await advanceToBeat(desktop.page, 's03-editorial-02');
       await assertPilotCue(desktop.page, 's03-editorial-02', 'guesthouse-morning-continuation', 'S03 morning continuity', 'guesthouse-morning');
       await advanceToBeat(desktop.page, 's03-coffee-01');
@@ -781,6 +792,14 @@ async function main() {
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s03-coffee.png'), fullPage: true });
       await advanceToBeat(desktop.page, 's03-coffee-02');
       await assertPilotCue(desktop.page, 's03-coffee-02', 'damir-coffee-continuation', 'S03 coffee continuity', 'damir-coffee-cg');
+      for (const beatId of ['s03-c90-choice','s03-c91-choice']) {
+        await advanceToBeat(desktop.page, beatId);
+        await assertViewport(desktop.page, beatId);
+        const options=desktop.page.locator('button[data-action^="narrative:choose:'+beatId+':"]');
+        assert.equal(await options.count(),2);
+        for (const option of await options.all()) assert.ok(await option.isEnabled());
+        await desktop.page.screenshot({path:join(evidenceDir,'desktop-'+beatId+'.png'),fullPage:true});
+      }
       await advanceToBeat(desktop.page, 's07-common-a-01');
       await assertPilotCue(desktop.page, 's07-common-a-01', 'visual-s07-kitchen-pasta-1', 'S07 kitchen pasta', 's07-kitchen-pasta');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s07-kitchen-pasta.png'), fullPage: true });
