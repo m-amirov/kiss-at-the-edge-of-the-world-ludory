@@ -36,12 +36,12 @@ test('all 96 original authored choice positions are pinned from the original rea
   const ids = new Set(graphData.scenes.map(scene => scene.id));
   const restored = inventory.choicePositions.filter(item => ids.has(item.existingLudorySceneId));
   const missing = inventory.choicePositions.filter(item => !ids.has(item.existingLudorySceneId));
-  assert.ok(restored.length >= 56, 'Previously restored authored choices regressed');
-  // S24/S25 placement is tested independently by native branch replay.
+  assert.ok(restored.length >= 61, 'Previously restored authored choices regressed');
+  // S24/S25 and S58/S26/S27 placement is tested independently by native branch replay.
   // All other restored nodes remain boundary-only; existence alone is not parity.
   console.info('ORIGINAL_PACING_PARITY_PENDING: source-defined=' +
     inventory.choicePositions.length + '; playable-nodes=' + restored.length +
-    '; missing-nodes=' + missing.length + '; source-paragraph-candidates=4; restored-at-scene-boundaries=' + (restored.length - 4));
+    '; missing-nodes=' + missing.length + '; source-paragraph-candidates=9; restored-at-scene-boundaries=' + (restored.length - 9));
 });
 
 test('pinned early placements explicitly record the original S10/S11 timing', () => {

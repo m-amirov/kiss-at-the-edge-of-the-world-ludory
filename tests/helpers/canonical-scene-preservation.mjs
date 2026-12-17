@@ -94,3 +94,194 @@ export const s24s25AddedIds = Object.freeze([
   's25-choice-scheduled-after-two', 's25-choice-wait-after-two',
   's25-after-common-b-one',
 ]);
+
+// R02.2: independent exact fragment contract, same strict assertion as R02.1.
+export const s58s26s27Splits = Object.freeze({
+  "s58-choice-eric": [
+    [
+      "s58-choice-eric",
+      2,
+      "s58-c90"
+    ],
+    [
+      "s58-choice-eric-tail",
+      5,
+      "s58-common-a"
+    ]
+  ],
+  "s58-choice-nick": [
+    [
+      "s58-choice-nick",
+      2,
+      "s58-c90"
+    ],
+    [
+      "s58-choice-nick-tail",
+      5,
+      "s58-common-a"
+    ]
+  ],
+  "s58-choice-damir": [
+    [
+      "s58-choice-damir",
+      2,
+      "s58-c90"
+    ],
+    [
+      "s58-choice-damir-tail",
+      6,
+      "s58-common-a"
+    ]
+  ],
+  "s58-common-b": [
+    [
+      "s58-common-b",
+      1,
+      "s58-after-common-one"
+    ],
+    [
+      "s58-common-b-after-one",
+      1,
+      "s58-after-common-two"
+    ],
+    [
+      "s58-common-b-after-two",
+      5,
+      "s58-after-common-seven"
+    ],
+    [
+      "s58-common-b-after-seven",
+      5,
+      "s26-intro"
+    ]
+  ],
+  "s26-intro": [
+    [
+      "s26-intro",
+      3,
+      "s26-c90"
+    ],
+    [
+      "s26-route-decision",
+      1,
+      null
+    ]
+  ],
+  "s26-choice-eric": [
+    [
+      "s26-choice-eric",
+      4,
+      "s26-c91"
+    ],
+    [
+      "s26-choice-eric-tail",
+      2,
+      "s26-eric-evening-dispatch"
+    ]
+  ],
+  "s26-choice-nick": [
+    [
+      "s26-choice-nick",
+      4,
+      "s26-c91"
+    ],
+    [
+      "s26-choice-nick-tail",
+      2,
+      "s26-nick-evening-dispatch"
+    ]
+  ],
+  "s26-choice-damir": [
+    [
+      "s26-choice-damir",
+      4,
+      "s26-c91"
+    ],
+    [
+      "s26-choice-damir-tail",
+      1,
+      "s26-damir-evening-dispatch"
+    ]
+  ],
+  "s26-callback-alice-eric": [
+    [
+      "s26-callback-alice-eric",
+      1,
+      "s26-c91"
+    ],
+    [
+      "s26-callback-alice-eric-tail",
+      2,
+      "s26-common-alice"
+    ]
+  ],
+  "s26-callback-alice-nick": [
+    [
+      "s26-callback-alice-nick",
+      1,
+      "s26-c91"
+    ],
+    [
+      "s26-callback-alice-nick-tail",
+      2,
+      "s26-common-alice"
+    ]
+  ],
+  "s27-intro": [
+    [
+      "s27-intro",
+      1,
+      "s27-s26-c90-echo-dispatch"
+    ],
+    [
+      "s27-intro-after-one",
+      5,
+      "s27-c90"
+    ],
+    [
+      "s27-intro-after-six",
+      5,
+      null
+    ]
+  ]
+});
+export const s58s26s27AddedIds = Object.freeze([
+  "s58-choice-eric-tail",
+  "s58-choice-nick-tail",
+  "s58-choice-damir-tail",
+  "s58-common-b-after-one",
+  "s58-common-b-after-two",
+  "s58-common-b-after-seven",
+  "s26-route-decision",
+  "s26-choice-eric-tail",
+  "s26-choice-nick-tail",
+  "s26-choice-damir-tail",
+  "s26-callback-alice-eric-tail",
+  "s26-callback-alice-nick-tail",
+  "s27-intro-after-one",
+  "s27-intro-after-six",
+  "s58-c90",
+  "s58-c90-answer-a",
+  "s58-c90-answer-b",
+  "s58-c91",
+  "s58-c91-answer-a",
+  "s58-c91-answer-b",
+  "s26-c90",
+  "s26-c90-answer-a",
+  "s26-c90-answer-b",
+  "s26-c91",
+  "s26-c91-answer-a",
+  "s26-c91-answer-b",
+  "s27-c90",
+  "s27-c90-answer-a",
+  "s27-c90-answer-b",
+  "s58-c90-resume",
+  "s58-c91-resume",
+  "s58-after-common-one",
+  "s58-after-common-two",
+  "s58-after-common-seven",
+  "s26-c91-resume",
+  "s27-s26-c90-echo-dispatch",
+  "s27-s26-c90-echo-a",
+  "s27-s26-c90-echo-b"
+]);

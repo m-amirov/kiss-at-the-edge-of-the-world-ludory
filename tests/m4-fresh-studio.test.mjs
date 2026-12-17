@@ -4,7 +4,7 @@ import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { assertCanonicalSplit, s24s25Splits, s24s25AddedIds } from './helpers/canonical-scene-preservation.mjs';
+import { assertCanonicalSplit, s24s25Splits, s24s25AddedIds, s58s26s27Splits, s58s26s27AddedIds } from './helpers/canonical-scene-preservation.mjs';
 
 const repoRoot = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const original = join(repoRoot, 'game');
@@ -43,18 +43,22 @@ test('fresh Studio game is independently owned and consumes native presentation'
   for (const beat of baselineBeats) {
     assert.deepEqual(byBeatId.get(beat.id), beat, 'canonical beat lost or changed: ' + beat.id);
   }
-  const splitFragments = new Set(Object.keys(s24s25Splits));
+  const allSplits = { ...s24s25Splits, ...s58s26s27Splits };
+  const splitFragments = new Set(Object.keys(allSplits));
   for (const id of splitFragments) assert.ok(canonicalIds.has(id), 'unknown original split scene: ' + id);
   assert.equal(s24s25AddedIds.length, 40);
   assert.equal(new Set(s24s25AddedIds).size, 40);
-  for (const id of s24s25AddedIds) {
+  assert.equal(s58s26s27AddedIds.length, 38);
+  const allAddedIds = [...s24s25AddedIds, ...s58s26s27AddedIds];
+  assert.equal(new Set(allAddedIds).size, allAddedIds.length);
+  for (const id of allAddedIds) {
     assert.ok(!canonicalIds.has(id), 'new pacing ID conflicts with canonical scene: ' + id);
     assert.ok(revised.has(id), 'missing approved pacing scene: ' + id);
   }
   for (const originalScene of baseline.scenes) {
     const current = revised.get(originalScene.id);
     assert.ok(current, `missing original scene: ${originalScene.id}`);
-    const split = s24s25Splits[originalScene.id];
+    const split = allSplits[originalScene.id];
     if (split) {
       assertCanonicalSplit(originalScene, revised, split);
       continue;
@@ -111,12 +115,15 @@ test('fresh Studio game is independently owned and consumes native presentation'
       's60-common': 's41-c90-echo-route',
       's24-evening-nick': 's24-c90',
       's24-evening-damir': 's24-c90',
+      's58-choice-alone': 's58-c90',
+      's26-callback-alice-damir': 's26-c91',
+      's26-callback-alice-self': 's26-c91',
     };
     assert.equal(current.nextSceneId,
       redirectedTransitions[originalScene.id] ?? originalScene.nextSceneId,
       `unexpected canonical transition: ${originalScene.id}`);
   }
-  assert.equal(revised.size, baseline.scenes.length + 171 + s24s25AddedIds.length, 'expected only documented original authored choices, delayed echoes and pacing fragments');
+  assert.equal(revised.size, baseline.scenes.length + 171 + allAddedIds.length, 'expected only documented original authored choices, delayed echoes and pacing fragments');
   for (const file of ['src/presentation.js', 'visuals/presentation.json', 'visuals/source-map.json', 'narrative-assets.json']) {
     assert.equal(ownership.files[file], undefined, `visual migration must not alter a managed component: ${file}`);
   }

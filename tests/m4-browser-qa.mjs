@@ -113,6 +113,7 @@ async function advanceToBeat(page, targetBeatId, choiceOverrides = new Map()) {
     's61-c90-choice', 's61-c91-choice',
     's22-c90-choice', 's22-c91-choice', 's23-c90-choice', 's23-c91-choice',
     's24-c90-choice', 's24-c91-choice', 's25-c90-choice', 's25-c91-choice',
+    's58-c90-choice', 's58-c91-choice', 's26-c90-choice', 's26-c91-choice', 's27-c90-choice',
   ];
   const settings = {
     targetBeatId,
@@ -869,7 +870,7 @@ async function main() {
       // each of the newly restored S22/S23 choices, in narrative order.
       for (const beatId of ['s22-c90-choice', 's22-c91-choice',
         's23-c90-choice', 's23-c91-choice', 's24-c90-choice', 's24-c91-choice',
-        's25-c90-choice', 's25-c91-choice']) {
+        's25-c90-choice', 's25-c91-choice', 's58-c90-choice', 's58-c91-choice']) {
         if (beatId === 's23-c90-choice') {
           await advanceToBeat(desktop.page, 's23-intro-01');
           await assertPilotCue(desktop.page, 's23-intro-01',
@@ -892,11 +893,31 @@ async function main() {
       await assertPilotCue(desktop.page, 's26-intro-01', 'visual-s26-eastfjords-guesthouse-courtyard-1', 'S26 guesthouse courtyard', 's26-eastfjords-guesthouse-courtyard');
       await advanceToBeat(desktop.page, 's26-intro-03');
       await assertPilotCue(desktop.page, 's26-intro-03', 'visual-s26-eastfjords-courtyard-group-1', 'S26 courtyard group', 's26-eastfjords-courtyard-group');
+      await advanceToBeat(desktop.page, 's26-c90-choice');
+      const beforeLock = desktop.page.locator('button[data-action^="narrative:choose:s26-c90-choice:"]');
+      assert.equal(await beforeLock.count(), 2);
+      for (const choice of await beforeLock.all()) {
+        assert.equal(await choice.isVisible(), true);
+        assert.equal(await choice.isEnabled(), true);
+      }
+      await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s26-c90-before-lock.png'), fullPage: true });
       await advanceToBeat(desktop.page, 's26-choice-eric-01');
       await assertPilotCue(desktop.page, 's26-choice-eric-01', 'visual-s26-eric-choice-1', 'S26 Eric route', 's26-eric-choice');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s26-eric.png'), fullPage: true });
       await captureMobileViewports(desktop.page, 'mobile-s26-choice-eric', 's26-choice-eric-01', 'visual-s26-eric-choice-1', 'mobile S26 Eric route', 's26-eric-choice');
       await desktop.page.setViewportSize({ width: 1440, height: 900 });
+      for (const beatId of ['s26-c91-choice', 's27-s26-c90-echo-a-01', 's27-c90-choice']) {
+        await advanceToBeat(desktop.page, beatId);
+        if (beatId.endsWith('-choice')) {
+          const options = desktop.page.locator('button[data-action^="narrative:choose:' + beatId + ':"]');
+          assert.equal(await options.count(), 2, beatId);
+          for (const option of await options.all()) {
+            assert.equal(await option.isVisible(), true, beatId);
+            assert.equal(await option.isEnabled(), true, beatId);
+          }
+        }
+        await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-' + beatId + '.png'), fullPage: true });
+      }
       await advanceToBeat(desktop.page, 's48-common-01');
       await assertPilotCue(desktop.page, 's48-common-01', 'visual-s48-guesthouse-exit-group-1', 'S48 departure morning', 's48-guesthouse-exit-group');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s48-departure.png'), fullPage: true });

@@ -37,10 +37,10 @@ test('original interactive choices have an explicit, non-regressing restoration 
     's16-c90', 's16-c91', 's17-c90', 's17-c91',
     's18-c90', 's18-c91', 's19-c90', 's19-c91',
     's20-c90', 's20-c91', 's21-c90', 's21-c91', 's61-c90', 's61-c91',
-    's22-c90', 's22-c91', 's23-c90', 's23-c91', 's24-c90', 's24-c91', 's25-c90', 's25-c91']) {
+    's22-c90', 's22-c91', 's23-c90', 's23-c91', 's24-c90', 's24-c91', 's25-c90', 's25-c91', 's58-c90', 's58-c91', 's26-c90', 's26-c91', 's27-c90']) {
     assert.ok(graphScenes.has(id), `previously restored authored choice ${id} missing`);
   }
-  assert.ok(missingExtraChoices.length <= 40, 'previously restored extra choice was removed');
+  assert.ok(missingExtraChoices.length <= 35, 'previously restored extra choice was removed');
   for (const source of expectedExtraChoices.filter(x => graphScenes.has(x.ludorySceneId))) {
     const scene = graphData.scenes.find(scene => scene.id === source.ludorySceneId);
     assert.equal(scene.beats.at(-1)?.type, 'choice', `${source.originalId} silently lost its choice beat`);
