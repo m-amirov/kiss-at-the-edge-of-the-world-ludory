@@ -1,0 +1,7 @@
+# R02.1 follow-up — canonical graph guard (2026-12-17)
+
+Baseline `da661dfad341bd9c523dd530d76113977991f4da`: M4 [50015705568](https://github.com/m-amirov/kiss-at-the-edge-of-the-world-ludory/actions/runs/50015705568) 86 PASS / 1 FAIL / 1 SKIP; M3 [50015705564](https://github.com/m-amirov/kiss-at-the-edge-of-the-world-ludory/actions/runs/50015705564) shards 1, 2, 4 SUCCESS, shard 3 FAILURE. Both failures are the same `m4-fresh-studio.test.mjs` assumption that original beats must remain in a single scene node (first mismatch s24-evening-eric). The new native S24/S25 placement and JSON resume test passed in M4, as did source-prose verification; Chromium was skipped because of the static failure.
+
+Preserve the original global beat identity, uniqueness, order and exact content. Explicitly document the 13 approved split scenes with expected fragment lengths, IDs and outgoing transitions; all non-split scenes retain the existing exact comparison. Assert the 40 new pacing-scene IDs and total graph count. Add negative regression fixtures for missing/reordered/modified fragments, mutated choice guard/effect/target, bypass and duplicate beats, and truncated split contract. Do not edit game runtime, authored prose, art, or existing native placement test. R02.2 remains deferred until the corrected exact-head CI is green.
+
+No merge or release; old-save migration and remaining fidelity gates remain unresolved.

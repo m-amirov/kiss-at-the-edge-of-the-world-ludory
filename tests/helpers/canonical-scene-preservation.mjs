@@ -1,0 +1,1065 @@
+import assert from 'node:assert/strict';
+
+// Independent, explicit contract for the R02.1 paragraph-boundary splits.
+// Each entry describes [scene ID, original beat count, exact nextSceneId].
+// null means the original terminal choice remains the final beat, with no
+// nextSceneId. Unlisted scenes must still match their original node verbatim.
+export const s24s25Splits = Object.freeze({
+  's24-evening-eric': [
+    ['s24-evening-eric', 3, 's24-c90'],
+    ['s24-evening-eric-tail', 1, 's24-contact-dispatch'],
+  ],
+  's24-evening-alice': [
+    ['s24-evening-alice', 3, 's24-c90'],
+    ['s24-evening-alice-tail', 1, 's24-contact-dispatch'],
+  ],
+  's24-common-a': [
+    ['s24-common-a', 5, 's24-after-common-five'],
+    ['s24-common-a-tail', 3, 's24-after-common-eight'],
+    ['s24-c1-decision', 1, null],
+  ],
+  's24-choice-limited': [
+    ['s24-choice-limited', 1, 's24-choice-limited-after-one'],
+    ['s24-choice-limited-tail', 4, 's24-common-b'],
+  ],
+  's24-choice-no-review': [
+    ['s24-choice-no-review', 1, 's24-choice-no-review-after-one'],
+    ['s24-choice-no-review-tail', 3, 's24-common-b'],
+  ],
+  's25-evening-eric': [
+    ['s25-evening-eric', 2, 's25-c90'],
+    ['s25-evening-eric-tail', 1, 's25-contact-dispatch'],
+  ],
+  's25-evening-nick': [
+    ['s25-evening-nick', 2, 's25-c90'],
+    ['s25-evening-nick-tail', 3, 's25-contact-dispatch'],
+  ],
+  's25-evening-damir': [
+    ['s25-evening-damir', 2, 's25-c90'],
+    ['s25-evening-damir-tail', 2, 's25-contact-dispatch'],
+  ],
+  's25-evening-alice': [
+    ['s25-evening-alice', 2, 's25-c90'],
+    ['s25-evening-alice-tail', 1, 's25-contact-dispatch'],
+  ],
+  's25-common-a': [
+    ['s25-common-a', 4, 's25-after-common-four'],
+    ['s25-common-a-tail', 2, 's25-after-common-six'],
+    ['s25-c1-decision', 1, null],
+  ],
+  's25-choice-scheduled': [
+    ['s25-choice-scheduled', 2, 's25-choice-scheduled-after-two'],
+    ['s25-choice-scheduled-tail', 1, 's25-common-b'],
+  ],
+  's25-choice-wait': [
+    ['s25-choice-wait', 2, 's25-choice-wait-after-two'],
+    ['s25-choice-wait-tail', 1, 's25-common-b'],
+  ],
+  's25-common-b': [
+    ['s25-common-b', 1, 's25-after-common-b-one'],
+    ['s25-common-b-tail', 4, 's25-eric-dispatch'],
+  ],
+});
+
+// Compare each original beat object, in order, within its exact approved
+// fragment; includes canonical choice labels, target, effects and conditions.
+// No prefix matching, blanket S24/S25 exclusion or unordered set substitution.
+export function assertCanonicalSplit(original, revised, segments) {
+  assert.equal(segments[0][0], original.id, 'split must retain original scene ID');
+  let offset = 0;
+  for (const [id, count, next] of segments) {
+    const node = revised.get(id);
+    assert.ok(node, 'missing approved canonical fragment: ' + id);
+    assert.ok(Number.isInteger(count) && count > 0 && offset + count <= original.beats.length,
+      'invalid canonical fragment size: ' + id);
+    assert.deepEqual(node.beats, original.beats.slice(offset, offset + count),
+      'canonical fragment changed: ' + id);
+    assert.equal(node.nextSceneId, next ?? undefined, 'unexpected fragment transition: ' + id);
+    offset += count;
+  }
+  assert.equal(offset, original.beats.length, 'canonical split omitted original beats: ' + original.id);
+}
+
+// Exactly 40 new scenes in R02.1: approved continuation fragments,
+// four authored prompts with two answer nodes each, four guarded resume
+// nodes and nine conditional gates. Keep this inventory independent of
+// the production transformation.
+export const s24s25AddedIds = Object.freeze([
+  ...Object.values(s24s25Splits).flatMap(segments => segments.slice(1).map(s => s[0])),
+  ...['s24-c90','s24-c91','s25-c90','s25-c91'].flatMap(id =>
+    [id, id + '-answer-a', id + '-answer-b', id + '-resume']),
+  's24-after-common-five', 's24-after-common-eight',
+  's24-choice-limited-after-one', 's24-choice-no-review-after-one',
+  's25-after-common-four', 's25-after-common-six',
+  's25-choice-scheduled-after-two', 's25-choice-wait-after-two',
+  's25-after-common-b-one',
+]);
+
+// R02.2: independent exact fragment contract, same strict assertion as R02.1.
+export const s58s26s27Splits = Object.freeze({
+  "s58-choice-eric": [
+    [
+      "s58-choice-eric",
+      2,
+      "s58-c90"
+    ],
+    [
+      "s58-choice-eric-tail",
+      5,
+      "s58-common-a"
+    ]
+  ],
+  "s58-choice-nick": [
+    [
+      "s58-choice-nick",
+      2,
+      "s58-c90"
+    ],
+    [
+      "s58-choice-nick-tail",
+      5,
+      "s58-common-a"
+    ]
+  ],
+  "s58-choice-damir": [
+    [
+      "s58-choice-damir",
+      2,
+      "s58-c90"
+    ],
+    [
+      "s58-choice-damir-tail",
+      6,
+      "s58-common-a"
+    ]
+  ],
+  "s58-common-b": [
+    [
+      "s58-common-b",
+      1,
+      "s58-after-common-one"
+    ],
+    [
+      "s58-common-b-after-one",
+      1,
+      "s58-after-common-two"
+    ],
+    [
+      "s58-common-b-after-two",
+      5,
+      "s58-after-common-seven"
+    ],
+    [
+      "s58-common-b-after-seven",
+      5,
+      "s26-intro"
+    ]
+  ],
+  "s26-intro": [
+    [
+      "s26-intro",
+      3,
+      "s26-c90"
+    ],
+    [
+      "s26-route-decision",
+      1,
+      null
+    ]
+  ],
+  "s26-choice-eric": [
+    [
+      "s26-choice-eric",
+      4,
+      "s26-c91"
+    ],
+    [
+      "s26-choice-eric-tail",
+      2,
+      "s26-eric-evening-dispatch"
+    ]
+  ],
+  "s26-choice-nick": [
+    [
+      "s26-choice-nick",
+      4,
+      "s26-c91"
+    ],
+    [
+      "s26-choice-nick-tail",
+      2,
+      "s26-nick-evening-dispatch"
+    ]
+  ],
+  "s26-choice-damir": [
+    [
+      "s26-choice-damir",
+      4,
+      "s26-c91"
+    ],
+    [
+      "s26-choice-damir-tail",
+      1,
+      "s26-damir-evening-dispatch"
+    ]
+  ],
+  "s26-callback-alice-eric": [
+    [
+      "s26-callback-alice-eric",
+      1,
+      "s26-c91"
+    ],
+    [
+      "s26-callback-alice-eric-tail",
+      2,
+      "s26-common-alice"
+    ]
+  ],
+  "s26-callback-alice-nick": [
+    [
+      "s26-callback-alice-nick",
+      1,
+      "s26-c91"
+    ],
+    [
+      "s26-callback-alice-nick-tail",
+      2,
+      "s26-common-alice"
+    ]
+  ],
+  "s27-intro": [
+    [
+      "s27-intro",
+      1,
+      "s27-s26-c90-echo-dispatch"
+    ],
+    [
+      "s27-intro-after-one",
+      5,
+      "s27-c90"
+    ],
+    [
+      "s27-intro-after-six",
+      5,
+      null
+    ]
+  ]
+});
+export const s58s26s27AddedIds = Object.freeze([
+  "s58-choice-eric-tail",
+  "s58-choice-nick-tail",
+  "s58-choice-damir-tail",
+  "s58-common-b-after-one",
+  "s58-common-b-after-two",
+  "s58-common-b-after-seven",
+  "s26-route-decision",
+  "s26-choice-eric-tail",
+  "s26-choice-nick-tail",
+  "s26-choice-damir-tail",
+  "s26-callback-alice-eric-tail",
+  "s26-callback-alice-nick-tail",
+  "s27-intro-after-one",
+  "s27-intro-after-six",
+  "s58-c90",
+  "s58-c90-answer-a",
+  "s58-c90-answer-b",
+  "s58-c91",
+  "s58-c91-answer-a",
+  "s58-c91-answer-b",
+  "s26-c90",
+  "s26-c90-answer-a",
+  "s26-c90-answer-b",
+  "s26-c91",
+  "s26-c91-answer-a",
+  "s26-c91-answer-b",
+  "s27-c90",
+  "s27-c90-answer-a",
+  "s27-c90-answer-b",
+  "s58-c90-resume",
+  "s58-c91-resume",
+  "s58-after-common-one",
+  "s58-after-common-two",
+  "s58-after-common-seven",
+  "s26-c91-resume",
+  "s27-s26-c90-echo-dispatch",
+  "s27-s26-c90-echo-a",
+  "s27-s26-c90-echo-b"
+]);
+
+// R02.3: nine unconditional intro splits; independent exact inventory.
+export const day14Splits = Object.freeze({
+  "s59-intro": [
+    [
+      "s59-intro",
+      4,
+      "s59-c90"
+    ],
+    [
+      "s59-intro-tail",
+      4,
+      null
+    ]
+  ],
+  "s28-intro": [
+    [
+      "s28-intro",
+      7,
+      "s28-c90"
+    ],
+    [
+      "s28-intro-tail",
+      5,
+      null
+    ]
+  ],
+  "s49-intro": [
+    [
+      "s49-intro",
+      5,
+      "s49-c90"
+    ],
+    [
+      "s49-intro-tail",
+      3,
+      null
+    ]
+  ],
+  "s29-intro": [
+    [
+      "s29-intro",
+      4,
+      "s29-c90"
+    ],
+    [
+      "s29-intro-tail",
+      3,
+      null
+    ]
+  ],
+  "s52-intro": [
+    [
+      "s52-intro",
+      6,
+      "s52-c90"
+    ],
+    [
+      "s52-intro-tail",
+      3,
+      null
+    ]
+  ],
+  "s30-intro": [
+    [
+      "s30-intro",
+      6,
+      "s30-c90"
+    ],
+    [
+      "s30-intro-tail",
+      3,
+      null
+    ]
+  ],
+  "s55-intro": [
+    [
+      "s55-intro",
+      5,
+      "s55-c90"
+    ],
+    [
+      "s55-intro-tail",
+      4,
+      null
+    ]
+  ],
+  "s31-intro": [
+    [
+      "s31-intro",
+      5,
+      "s31-c90"
+    ],
+    [
+      "s31-intro-tail",
+      3,
+      null
+    ]
+  ],
+  "s62-intro": [
+    [
+      "s62-intro",
+      3,
+      "s62-c90"
+    ],
+    [
+      "s62-intro-tail",
+      1,
+      null
+    ]
+  ]
+});
+export const day14AddedIds = Object.freeze([
+  "s59-intro-tail",
+  "s59-c90",
+  "s59-c90-answer-a",
+  "s59-c90-answer-b",
+  "s28-intro-tail",
+  "s28-c90",
+  "s28-c90-answer-a",
+  "s28-c90-answer-b",
+  "s49-intro-tail",
+  "s49-c90",
+  "s49-c90-answer-a",
+  "s49-c90-answer-b",
+  "s29-intro-tail",
+  "s29-c90",
+  "s29-c90-answer-a",
+  "s29-c90-answer-b",
+  "s52-intro-tail",
+  "s52-c90",
+  "s52-c90-answer-a",
+  "s52-c90-answer-b",
+  "s30-intro-tail",
+  "s30-c90",
+  "s30-c90-answer-a",
+  "s30-c90-answer-b",
+  "s55-intro-tail",
+  "s55-c90",
+  "s55-c90-answer-a",
+  "s55-c90-answer-b",
+  "s31-intro-tail",
+  "s31-c90",
+  "s31-c90-answer-a",
+  "s31-c90-answer-b",
+  "s62-intro-tail",
+  "s62-c90",
+  "s62-c90-answer-a",
+  "s62-c90-answer-b"
+]);
+
+// R02.4: independent exact split, redirect and added-ID inventory.
+export const day15Splits = Object.freeze({
+  "s32-intro": [
+    [
+      "s32-intro",
+      7,
+      "s32-c90"
+    ],
+    [
+      "s32-intro-tail",
+      5,
+      null
+    ]
+  ],
+  "s33-intro": [
+    [
+      "s33-intro",
+      5,
+      "s33-c90"
+    ],
+    [
+      "s33-intro-tail",
+      4,
+      null
+    ]
+  ],
+  "s34-intro": [
+    [
+      "s34-intro",
+      6,
+      "s34-c90"
+    ],
+    [
+      "s34-intro-tail",
+      4,
+      null
+    ]
+  ],
+  "s35-intro": [
+    [
+      "s35-intro",
+      2,
+      "s35-c90"
+    ],
+    [
+      "s35-intro-tail",
+      2,
+      null
+    ]
+  ],
+  "s63-intro": [
+    [
+      "s63-intro",
+      2,
+      "s63-c90"
+    ],
+    [
+      "s63-intro-tail",
+      1,
+      null
+    ]
+  ],
+  "s50-common": [
+    [
+      "s50-common",
+      1,
+      "s50-after-common"
+    ],
+    [
+      "s50-common-tail",
+      1,
+      null
+    ]
+  ],
+  "s53-common": [
+    [
+      "s53-common",
+      1,
+      "s53-after-common"
+    ],
+    [
+      "s53-common-tail",
+      1,
+      null
+    ]
+  ],
+  "s56-common": [
+    [
+      "s56-common",
+      1,
+      "s56-after-common"
+    ],
+    [
+      "s56-common-tail",
+      1,
+      null
+    ]
+  ],
+  "s37-active": [
+    [
+      "s37-active",
+      1,
+      "s37-s32-c90-echo-dispatch"
+    ],
+    [
+      "s37-active-tail",
+      2,
+      "s37-c1"
+    ]
+  ],
+  "s38-active": [
+    [
+      "s38-active",
+      1,
+      "s38-s33-c90-echo-dispatch"
+    ],
+    [
+      "s38-active-tail",
+      3,
+      "s38-c1"
+    ]
+  ],
+  "s39-active": [
+    [
+      "s39-active",
+      1,
+      "s39-s34-c90-echo-dispatch"
+    ],
+    [
+      "s39-active-tail",
+      2,
+      "s39-c1"
+    ]
+  ],
+  "s40-intro": [
+    [
+      "s40-intro",
+      1,
+      "s40-s35-c90-echo-dispatch"
+    ],
+    [
+      "s40-intro-tail",
+      2,
+      null
+    ]
+  ]
+});
+export const day15Redirects = Object.freeze({
+  "s50-active": "s50-c90",
+  "s53-active": "s53-c90",
+  "s56-active": "s56-c90",
+  "s37-paused": "s37-s32-c90-echo-dispatch",
+  "s38-paused": "s38-s33-c90-echo-dispatch",
+  "s39-paused": "s39-s34-c90-echo-dispatch"
+});
+export const day15AddedIds = Object.freeze([
+  "s32-intro-tail",
+  "s33-intro-tail",
+  "s34-intro-tail",
+  "s35-intro-tail",
+  "s63-intro-tail",
+  "s50-common-tail",
+  "s53-common-tail",
+  "s56-common-tail",
+  "s37-active-tail",
+  "s38-active-tail",
+  "s39-active-tail",
+  "s40-intro-tail",
+  "s32-c90",
+  "s32-c90-answer-a",
+  "s32-c90-answer-b",
+  "s50-c90",
+  "s50-c90-answer-a",
+  "s50-c90-answer-b",
+  "s33-c90",
+  "s33-c90-answer-a",
+  "s33-c90-answer-b",
+  "s53-c90",
+  "s53-c90-answer-a",
+  "s53-c90-answer-b",
+  "s34-c90",
+  "s34-c90-answer-a",
+  "s34-c90-answer-b",
+  "s56-c90",
+  "s56-c90-answer-a",
+  "s56-c90-answer-b",
+  "s35-c90",
+  "s35-c90-answer-a",
+  "s35-c90-answer-b",
+  "s63-c90",
+  "s63-c90-answer-a",
+  "s63-c90-answer-b",
+  "s50-after-common",
+  "s50-c90-resume",
+  "s53-after-common",
+  "s53-c90-resume",
+  "s56-after-common",
+  "s56-c90-resume",
+  "s37-s32-c90-echo-dispatch",
+  "s37-s32-c90-echo-a",
+  "s37-s32-c90-echo-b",
+  "s37-s32-c90-echo-resume",
+  "s38-s33-c90-echo-dispatch",
+  "s38-s33-c90-echo-a",
+  "s38-s33-c90-echo-b",
+  "s38-s33-c90-echo-resume",
+  "s39-s34-c90-echo-dispatch",
+  "s39-s34-c90-echo-a",
+  "s39-s34-c90-echo-b",
+  "s39-s34-c90-echo-resume",
+  "s40-s35-c90-echo-dispatch",
+  "s40-s35-c90-echo-a",
+  "s40-s35-c90-echo-b"
+]);
+
+// R02.5: explicit new fragments and the single updated day-15 continuation.
+export const day18Splits = Object.freeze({
+  "s36-intro": [
+    [
+      "s36-intro",
+      3,
+      "s36-c90"
+    ],
+    [
+      "s36-intro-tail",
+      2,
+      null
+    ]
+  ],
+  "s51-intro": [
+    [
+      "s51-intro",
+      3,
+      "s51-c90"
+    ],
+    [
+      "s51-intro-tail",
+      2,
+      null
+    ]
+  ],
+  "s54-intro": [
+    [
+      "s54-intro",
+      4,
+      "s54-c90"
+    ],
+    [
+      "s54-intro-tail",
+      2,
+      null
+    ]
+  ],
+  "s57-intro": [
+    [
+      "s57-intro",
+      3,
+      "s57-c90"
+    ],
+    [
+      "s57-intro-tail",
+      2,
+      null
+    ]
+  ],
+  "s64-intro": [
+    [
+      "s64-intro",
+      3,
+      "s64-c90"
+    ],
+    [
+      "s64-intro-tail",
+      1,
+      null
+    ]
+  ],
+  "s60-intro": [
+    [
+      "s60-intro",
+      2,
+      "s60-c90"
+    ],
+    [
+      "s60-intro-tail",
+      1,
+      null
+    ]
+  ],
+  "s37-c1-a": [
+    [
+      "s37-c1-a",
+      1,
+      "s37-c1-a-after-one"
+    ],
+    [
+      "s37-c1-a-tail",
+      1,
+      "s37-common"
+    ]
+  ],
+  "s37-c1-b": [
+    [
+      "s37-c1-b",
+      1,
+      "s37-c1-b-after-one"
+    ],
+    [
+      "s37-c1-b-tail",
+      1,
+      "s37-common"
+    ]
+  ],
+  "s39-c1-a": [
+    [
+      "s39-c1-a",
+      1,
+      "s39-c1-a-after-one"
+    ],
+    [
+      "s39-c1-a-tail",
+      1,
+      "s39-common"
+    ]
+  ],
+  "s39-c1-b": [
+    [
+      "s39-c1-b",
+      1,
+      "s39-c1-b-after-one"
+    ],
+    [
+      "s39-c1-b-tail",
+      1,
+      "s39-common"
+    ]
+  ]
+});
+export const day18Redirects = Object.freeze({
+  "s37-common": "s37-after-common",
+  "s39-common": "s39-after-common",
+  "s38-common": "s38-after-common",
+  "s40-c1-a": "s40-c90",
+  "s40-c1-b": "s40-c90"
+});
+export const day18AddedIds = Object.freeze([
+  "s36-intro-tail",
+  "s51-intro-tail",
+  "s54-intro-tail",
+  "s57-intro-tail",
+  "s64-intro-tail",
+  "s60-intro-tail",
+  "s37-c1-a-tail",
+  "s37-c1-b-tail",
+  "s39-c1-a-tail",
+  "s39-c1-b-tail",
+  "s36-c90",
+  "s36-c90-answer-a",
+  "s36-c90-answer-b",
+  "s37-c90",
+  "s37-c90-answer-a",
+  "s37-c90-answer-b",
+  "s51-c90",
+  "s51-c90-answer-a",
+  "s51-c90-answer-b",
+  "s38-c90",
+  "s38-c90-answer-a",
+  "s38-c90-answer-b",
+  "s54-c90",
+  "s54-c90-answer-a",
+  "s54-c90-answer-b",
+  "s39-c90",
+  "s39-c90-answer-a",
+  "s39-c90-answer-b",
+  "s57-c90",
+  "s57-c90-answer-a",
+  "s57-c90-answer-b",
+  "s40-c90",
+  "s40-c90-answer-a",
+  "s40-c90-answer-b",
+  "s64-c90",
+  "s64-c90-answer-a",
+  "s64-c90-answer-b",
+  "s60-c90",
+  "s60-c90-answer-a",
+  "s60-c90-answer-b",
+  "s37-c1-a-after-one",
+  "s37-c1-b-after-one",
+  "s37-after-common",
+  "s37-c90-resume",
+  "s39-c1-a-after-one",
+  "s39-c1-b-after-one",
+  "s39-after-common",
+  "s39-c90-resume",
+  "s38-after-common",
+  "s38-c90-resume"
+]);
+export const day18PriorSplitOverrides = Object.freeze({
+  's38-active': [['s38-active',1,'s38-s33-c90-echo-dispatch'],['s38-active-tail',3,'s38-c90']],
+});
+
+// R02.6: independent EP10 fragment and redirect inventory.
+export const finaleSplits = Object.freeze({
+  "s41-intro": [
+    [
+      "s41-intro",
+      5,
+      "s41-c90"
+    ],
+    [
+      "s41-intro-tail",
+      1,
+      "s41-career-dispatch"
+    ]
+  ],
+  "s43-intro": [
+    [
+      "s43-intro",
+      2,
+      "s43-c90"
+    ],
+    [
+      "s43-intro-tail",
+      2,
+      null
+    ]
+  ],
+  "s44-intro": [
+    [
+      "s44-intro",
+      3,
+      "s44-c90"
+    ],
+    [
+      "s44-intro-tail",
+      2,
+      null
+    ]
+  ],
+  "s45-intro": [
+    [
+      "s45-intro",
+      2,
+      "s45-c90"
+    ],
+    [
+      "s45-intro-tail",
+      1,
+      null
+    ]
+  ],
+  "s46-intro": [
+    [
+      "s46-intro",
+      2,
+      "s46-c90"
+    ],
+    [
+      "s46-intro-tail",
+      1,
+      null
+    ]
+  ],
+  "s47-intro": [
+    [
+      "s47-intro",
+      2,
+      "s47-c90"
+    ],
+    [
+      "s47-intro-tail",
+      1,
+      null
+    ]
+  ],
+  "s48-intro": [
+    [
+      "s48-intro",
+      2,
+      "s48-c90"
+    ],
+    [
+      "s48-intro-tail",
+      1,
+      null
+    ]
+  ],
+  "s42-damir": [
+    [
+      "s42-damir",
+      2,
+      "s42-c90"
+    ],
+    [
+      "s42-damir-tail",
+      3,
+      "s42-c1-choice"
+    ]
+  ]
+});
+export const finaleRedirects = Object.freeze({
+  "s42-eric": "s42-c90",
+  "s42-nick": "s42-c90"
+});
+export const finaleAddedIds = Object.freeze([
+  "s41-intro-tail",
+  "s43-intro-tail",
+  "s44-intro-tail",
+  "s45-intro-tail",
+  "s46-intro-tail",
+  "s47-intro-tail",
+  "s48-intro-tail",
+  "s42-damir-tail",
+  "s41-c90",
+  "s41-c90-answer-a",
+  "s41-c90-answer-b",
+  "s42-c90",
+  "s42-c90-answer-a",
+  "s42-c90-answer-b",
+  "s43-c90",
+  "s43-c90-answer-a",
+  "s43-c90-answer-b",
+  "s44-c90",
+  "s44-c90-answer-a",
+  "s44-c90-answer-b",
+  "s45-c90",
+  "s45-c90-answer-a",
+  "s45-c90-answer-b",
+  "s46-c90",
+  "s46-c90-answer-a",
+  "s46-c90-answer-b",
+  "s47-c90",
+  "s47-c90-answer-a",
+  "s47-c90-answer-b",
+  "s48-c90",
+  "s48-c90-answer-a",
+  "s48-c90-answer-b",
+  "s42-c90-resume"
+]);
+
+// R02.7.1a: relocate existing S65/S03 interactions, preserving original beats.
+export const s65s03CorrectionSplits = Object.freeze({
+  "s65-guesthouse": [
+    [
+      "s65-guesthouse",
+      35,
+      "s65-c90"
+    ],
+    [
+      "s65-guesthouse-middle",
+      35,
+      "s65-c91"
+    ],
+    [
+      "s65-guesthouse-tail",
+      36,
+      "s03-editorial"
+    ]
+  ],
+  "s03-editorial": [
+    [
+      "s03-editorial",
+      1,
+      "s03-s65-c90-echo-route"
+    ],
+    [
+      "s03-editorial-tail",
+      16,
+      null
+    ]
+  ],
+  "s03-coffee": [
+    [
+      "s03-coffee",
+      11,
+      "s03-c90"
+    ],
+    [
+      "s03-coffee-tail",
+      4,
+      null
+    ]
+  ],
+  "s03-waterfront": [
+    [
+      "s03-waterfront",
+      22,
+      "s03-c91"
+    ],
+    [
+      "s03-waterfront-tail",
+      29,
+      null
+    ]
+  ]
+});
+export const s65s03CorrectionAddedIds = Object.freeze([
+  "s65-guesthouse-middle",
+  "s65-guesthouse-tail",
+  "s03-editorial-tail",
+  "s03-coffee-tail",
+  "s03-waterfront-tail"
+]);
+
+// R02.7.1b: the four early choices and two first-paragraph echoes.
+export const s01s02CorrectionSplits = Object.freeze({
+  's01-airport': [
+    ['s01-airport', 16, 's01-c90'],
+    ['s01-airport-middle', 16, 's01-c91'],
+    ['s01-airport-tail', 8, null],
+  ],
+  's02-road': [
+    ['s02-road', 1, 's02-c90-echo'],
+    ['s02-road-after-echo', 20, 's02-c90'],
+    ['s02-road-middle', 22, 's02-c91'],
+    ['s02-road-tail', 20, null],
+  ],
+  's41-intro': [
+    ['s41-intro', 1, 's41-c90-echo-route'],
+    ['s41-intro-after-echo', 4, 's41-c90'],
+    ['s41-intro-tail', 1, 's41-career-dispatch'],
+  ],
+});
+export const s01s02CorrectionAddedIds = Object.freeze([
+  's01-airport-middle', 's01-airport-tail', 's02-road-after-echo',
+  's02-road-middle', 's02-road-tail', 's41-intro-after-echo',
+]);
