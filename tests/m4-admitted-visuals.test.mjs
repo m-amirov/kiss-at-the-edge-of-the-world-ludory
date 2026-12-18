@@ -58,7 +58,7 @@ test('S02 café and S03 guesthouse/CG continue across their authored contiguous 
   const manifest = read(join(studio, 'visuals/presentation.json'));
   const map = read(join(studio, 'visuals/source-map.json'));
   const beats = scene => graphData.scenes.find(entry => entry.id === scene).beats.map(beat => beat.id);
-  for (const beatId of [...beats('s02-road').slice(31), ...['s02-people', 's02-place', 's02-own-choice'].flatMap(beats)]) {
+  for (const beatId of [...['s02-road','s02-road-after-echo','s02-road-middle','s02-road-tail'].flatMap(beats).slice(31), ...['s02-people', 's02-place', 's02-own-choice'].flatMap(beats)]) {
     assert.equal(manifest.beats[beatId]?.[0].background, 'roadside-cafe', beatId);
   }
   for (const beatId of [...beats('s03-editorial'), ...beats('s03-editorial-tail'), ...['s03-career-people', 's03-career-place', 's03-career-own'].flatMap(beats)]) {

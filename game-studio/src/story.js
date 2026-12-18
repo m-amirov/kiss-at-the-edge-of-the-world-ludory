@@ -1,3 +1,4 @@
+import { correctS01S02Pacing } from './correct-s01-s02-pacing.js';
 import { correctS65S03Pacing } from './correct-s65-s03-pacing.js';
 import { restoreFinalePacing } from './finale-pacing.js';
 import { restoreDay18Pacing } from './day18-pacing.js';
@@ -2710,6 +2711,7 @@ graphData.scenes = restoreDay15Pacing(graphData.scenes, { t, beats });
 graphData.scenes = restoreDay18Pacing(graphData.scenes, { t, beats });
 graphData.scenes = restoreFinalePacing(graphData.scenes, { t, beats });
 graphData.scenes = correctS65S03Pacing(graphData.scenes);
+graphData.scenes = correctS01S02Pacing(graphData.scenes);
 export const labels = { intent: {}, tone: {}, recipient: {}, journal: {} };
 export const relationFacts = [];
 // Optional native M4 visual layer; graphData and narrative state remain unchanged.

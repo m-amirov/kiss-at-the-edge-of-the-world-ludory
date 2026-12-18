@@ -96,15 +96,19 @@ test('original S06/S07 options, dialogue, S08 echo and visual sources are intact
 
 function reachS06(graph, catalog) {
   const d = makeDriver(graph, catalog, { narrative: createNarrativeState(graph) });
-  d.advance('s01-airport'); d.choose('s01-seat-choice', 'front-eric');
-  d.advance('s01-eric'); d.advance('s01-common');
+  d.advance('s01-airport');
   d.advance('s01-c90'); d.choose('s01-c90-choice', 'a'); d.advance('s01-c90-answer-a');
+  d.advance('s01-airport-middle');
   d.advance('s01-c91'); d.choose('s01-c91-choice', 'b'); d.advance('s01-c91-answer-b');
-  d.choose('s02-c90-echo-route', 'a'); d.advance('s02-c90-echo-a');
-  d.advance('s02-road'); d.choose('s02-career-choice', 'people');
-  d.advance('s02-people'); d.advance('s02-common');
+  d.advance('s01-airport-tail'); d.choose('s01-seat-choice', 'front-eric');
+  d.advance('s01-eric'); d.advance('s01-common');
+  d.advance('s02-road'); d.choose('s02-c90-echo-route', 'a'); d.advance('s02-c90-echo-a');
+  d.advance('s02-road-after-echo');
   d.advance('s02-c90'); d.choose('s02-c90-choice', 'a'); d.advance('s02-c90-answer-a');
+  d.advance('s02-road-middle');
   d.advance('s02-c91'); d.choose('s02-c91-choice', 'a'); d.advance('s02-c91-answer-a');
+  d.advance('s02-road-tail'); d.choose('s02-career-choice', 'people');
+  d.advance('s02-people'); d.advance('s02-common');
   d.advance('s65-guesthouse');
   d.advance('s65-c90'); d.choose('s65-c90-choice', 'b'); d.advance('s65-c90-answer-b');
   d.advance('s65-guesthouse-middle');

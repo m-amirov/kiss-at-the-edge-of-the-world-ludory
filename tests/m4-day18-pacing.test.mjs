@@ -105,7 +105,7 @@ test('native day-18 pacing preserves active, paused, early-close and late-close 
       run.send('narrative:back');assert.deepEqual(JSON.parse(JSON.stringify(run.state)),before);
       run.send('narrative:choose:s36-c90-choice:'+code);
       run=driver(JSON.parse(JSON.stringify(run.state)));
-      walk(run,r=>r.state.sceneId==='s41-c90-echo-route',ov,observe);
+      walk(run,r=>r.state.sceneId==='s41-intro',ov,observe);
       assert.deepEqual(seen,expected);assert.equal(run.state.routeLock,route);
       assert.equal(heard.length,1);
       assert.match(heard[0],new RegExp('^'+(p&&status!=='c'?p[1]+'-'+p[0]:'s40-s35')+'-c90-echo-'));

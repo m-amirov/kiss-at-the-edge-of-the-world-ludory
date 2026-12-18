@@ -74,10 +74,15 @@ function walk(run, stop, overrides = {}, onStep = () => {}) {
 
 
 test('native finale placement preserves all seven endings, pauses, early and late closure',()=>{
-  const initial=driver();walk(initial,(_,b)=>b.id==='s26-route-choice');
-  const checkpoint=JSON.parse(JSON.stringify(initial.state)),outcomes=new Set(),endings=new Set();
+  const checkpoints={};
+  for(const code of ['a','b']){
+    const initial=driver();walk(initial,(_,b)=>b.id==='s26-route-choice',{'s02-c90-choice':code});
+    checkpoints[code]=JSON.parse(JSON.stringify(initial.state));
+  }
+  const outcomes=new Set(),endings=new Set(),echoOutcomes=new Set();
   for(const route of ['eric','nick','damir','alice']){
-    const p=paths[route],prefix=driver(checkpoint);
+    const echoCode=['eric','nick'].includes(route)?'a':'b';
+    const p=paths[route],prefix=driver(checkpoints[echoCode]);
     walk(prefix,r=>r.state.sceneId===(p?.[0]??'s35')+'-intro',{'s26-route-choice':route});
     const shared=JSON.parse(JSON.stringify(prefix.state));
     for(const [status,late,last,code] of p
@@ -85,7 +90,7 @@ test('native finale placement preserves all seven endings, pauses, early and lat
       : [['a',false,'a','a'],['a',false,'a','b']]){
       const pre=driver(shared),ov={};
       if(p){ov[p[0]+'-c1-choice']=status;ov[p[1]+'-c1-choice']=late?'b':'a';}
-      walk(pre,r=>r.state.sceneId==='s41-c90-echo-route',ov);
+      walk(pre,r=>r.state.sceneId==='s41-intro',ov);
       let run=driver(JSON.parse(JSON.stringify(pre.state)));
       const romantic=Boolean(p&&status!=='c'&&!late);
       const finale=romantic&&last==='a'?p[2]:'s47';
@@ -93,10 +98,15 @@ test('native finale placement preserves all seven endings, pauses, early and lat
       if(romantic)ov['s42-c1-choice']=last;
       ov[finale+'-c1-choice']=code;
       for(const id of expected)ov[id+'-c90-choice']=code;
-      const counts={},seen=[];
+      const counts={},seen=[],heard=[];
       const observe=(r,b)=>{
         const id=b.id.split('-')[0];
         if(canonical.has(b.id))counts[id]=(counts[id]??0)+1;
+        if(/^s41-c90-echo-[ab]-01$/.test(b.id)){
+          assert.equal(counts.s41,1,b.id);
+          assert.equal(b.id,'s41-c90-echo-'+echoCode+'-01');
+          heard.push(b.id);echoOutcomes.add(echoCode);
+        }
         if(b.id===id+'-c90-prompt'&&Object.hasOwn(positions,id)){
           assert.equal(counts[id],positions[id],b.id);seen.push(id);assert.equal(r.state.routeLock,route);
         }
@@ -108,7 +118,7 @@ test('native finale placement preserves all seven endings, pauses, early and lat
       run.send('narrative:choose:s41-c90-choice:'+code);
       run=driver(JSON.parse(JSON.stringify(run.state)));
       walk(run,(_,b)=>b.type==='ending',ov,observe);
-      assert.deepEqual(seen,expected);assert.equal(run.state.routeLock,route);
+      assert.deepEqual(seen,expected);assert.deepEqual(heard,['s41-c90-echo-'+echoCode+'-01']);assert.equal(run.state.routeLock,route);
       const endingId=finale==='s47'?'alice':route+'-'+code;
       assert.equal(beat(run).endingId,endingId);
       endings.add(endingId);
@@ -120,6 +130,6 @@ test('native finale placement preserves all seven endings, pauses, early and lat
       else assert.equal(run.state.flags['s42-decision-continue'],undefined);
     }
   }
-  assert.equal(outcomes.size,16);
+  assert.equal(outcomes.size,16);assert.equal(echoOutcomes.size,2);
   assert.deepEqual([...endings].sort(),['alice','damir-a','damir-b','eric-a','eric-b','nick-a','nick-b']);
 });

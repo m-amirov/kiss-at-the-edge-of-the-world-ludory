@@ -64,15 +64,19 @@ test('S65/S03 choices are playable for all combinations without disrupting canon
         }
       };
       const choose = (beat, option) => send('narrative:choose:' + beat + ':' + option);
-      advance('s01-airport'); choose('s01-seat-choice', 'front-eric');
-      advance('s01-eric'); advance('s01-common');
+      advance('s01-airport');
       advance('s01-c90'); choose('s01-c90-choice', 'a'); advance('s01-c90-answer-a');
+      advance('s01-airport-middle');
       advance('s01-c91'); choose('s01-c91-choice', 'a'); advance('s01-c91-answer-a');
-      choose('s02-c90-echo-route', 'a'); advance('s02-c90-echo-a');
-      advance('s02-road'); choose('s02-career-choice', 'people');
-      advance('s02-people'); advance('s02-common');
+      advance('s01-airport-tail'); choose('s01-seat-choice', 'front-eric');
+      advance('s01-eric'); advance('s01-common');
+      advance('s02-road'); choose('s02-c90-echo-route', 'a'); advance('s02-c90-echo-a');
+      advance('s02-road-after-echo');
       advance('s02-c90'); choose('s02-c90-choice', 'a'); advance('s02-c90-answer-a');
+      advance('s02-road-middle');
       advance('s02-c91'); choose('s02-c91-choice', 'a'); advance('s02-c91-answer-a');
+      advance('s02-road-tail'); choose('s02-career-choice', 'people');
+      advance('s02-people'); advance('s02-common');
       // Observe actual visited source paragraphs; generated prompts, responses
       // and the delayed echo never increment the canonical paragraph count.
       const sourceIds = new Set(canonicalGraph.scenes.flatMap(n=>n.beats.filter(b=>b.type==='dialogue').map(b=>b.id)));

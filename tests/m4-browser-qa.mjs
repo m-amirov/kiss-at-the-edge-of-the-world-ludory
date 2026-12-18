@@ -77,17 +77,7 @@ async function waitForReaderStepChange(page, previous) {
 }
 
 async function advanceToSeatChoice(page) {
-  const seat = page.locator('button[data-action="narrative:choose:s01-seat-choice:front-eric"]');
-  for (let index = 0; index < 100; index++) {
-    if (await seat.count()) return;
-    const panel = page.locator('.ludory-narrative__panel');
-    const before = await panel.getAttribute('data-beat-id');
-    const next = page.locator('button[data-action^="narrative:next:"]');
-    assert.equal(await next.count(), 1, `Unexpected interaction before seat choice: ${before}`);
-    await next.evaluate(button => button.click()); // Hidden native action: route setup only.
-    await waitForBeatChange(page, before);
-  }
-  assert.fail('S01 seat choice was not reached within 100 beats');
+  await advanceToBeat(page, 's01-seat-choice');
 }
 
 // Follow the actual authored graph. A target-specific override is required for
@@ -755,6 +745,11 @@ async function main() {
     const desktop = await createPage(browser, 'desktop-1440x900', { width: 1440, height: 900 });
     try {
       await verifyStageNavigation(desktop.page, 'desktop');
+      for (const beatId of ['s01-c90-choice','s01-c91-choice']) {
+        await advanceToBeat(desktop.page, beatId);
+        await assertPilotCue(desktop.page, beatId, 'source-art-continuity', beatId, 's01-airport-arrivals');
+        await desktop.page.screenshot({path:join(evidenceDir,'desktop-'+beatId+'.png'),fullPage:true});
+      }
       await advanceToSeatChoice(desktop.page);
       await desktop.page.locator('button[data-action="narrative:choose:s01-seat-choice:back-damir"]').click();
       await desktop.page.waitForFunction(() => document.querySelector('.ludory-narrative__panel')?.dataset.sceneId === 's01-damir');
@@ -766,11 +761,18 @@ async function main() {
       await advanceToBeat(desktop.page, 's02-road-01');
       await assertPilotCue(desktop.page, 's02-road-01', 'road-opening', 'S02 road opening', 's01-road-trip-van-interior');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s02-road.png'), fullPage: true });
+      await advanceToBeat(desktop.page, 's02-c90-echo-a-01');
+      await assertPilotCue(desktop.page, 's02-c90-echo-a-01', 'source-art-continuity', 'S02 delayed S01 response', 's01-road-trip-van-interior');
+      await advanceToBeat(desktop.page, 's02-c90-choice');
+      await assertPilotCue(desktop.page, 's02-c90-choice', 'original-s02-road-continuity', 'S02 early choice in van', 's01-road-trip-van-interior');
       await advanceToBeat(desktop.page, 's02-road-32');
       await assertPilotCue(desktop.page, 's02-road-32', 'roadside-cafe', 'S02 roadside cafe', 'roadside-cafe');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s02-cafe.png'), fullPage: true });
       await advanceToBeat(desktop.page, 's02-road-33');
       await assertPilotCue(desktop.page, 's02-road-33', 'roadside-cafe-continuation', 'S02 café continuity', 'roadside-cafe');
+      await advanceToBeat(desktop.page, 's02-c91-choice');
+      await assertPilotCue(desktop.page, 's02-c91-choice', 'original-s02-cafe-continuity', 'S02 second choice at cafe', 'roadside-cafe');
+      await desktop.page.screenshot({path:join(evidenceDir,'desktop-s02-c91-choice.png'),fullPage:true});
       for (const beatId of ['s65-c90-choice','s65-c91-choice']) {
         await advanceToBeat(desktop.page, beatId);
         await assertViewport(desktop.page, beatId);

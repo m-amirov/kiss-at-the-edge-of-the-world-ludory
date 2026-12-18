@@ -2530,13 +2530,13 @@ export const presentationData = {
     "s01-c90-choice": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "background": "s01-airport-arrivals"
       }
     ],
     "s01-c91-choice": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "background": "s01-airport-arrivals"
       }
     ],
     "s02-c90-echo-route": [
@@ -2548,25 +2548,25 @@ export const presentationData = {
     "s01-c90-answer-a-01": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "background": "s01-airport-arrivals"
       }
     ],
     "s01-c90-answer-b-01": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "background": "s01-airport-arrivals"
       }
     ],
     "s01-c91-answer-a-01": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "background": "s01-airport-arrivals"
       }
     ],
     "s01-c91-answer-b-01": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "background": "s01-airport-arrivals"
       }
     ],
     "s02-c90-echo-a-01": [
@@ -2583,20 +2583,20 @@ export const presentationData = {
     ],
     "s02-c90-choice": [
       {
-        "id": "original-s02-cafe-continuity",
-        "background": "roadside-cafe"
+        "id": "original-s02-road-continuity",
+        "background": "s01-road-trip-van-interior"
       }
     ],
     "s02-c90-answer-a-01": [
       {
-        "id": "original-s02-cafe-continuity",
-        "background": "roadside-cafe"
+        "id": "original-s02-road-continuity",
+        "background": "s01-road-trip-van-interior"
       }
     ],
     "s02-c90-answer-b-01": [
       {
-        "id": "original-s02-cafe-continuity",
-        "background": "roadside-cafe"
+        "id": "original-s02-road-continuity",
+        "background": "s01-road-trip-van-interior"
       }
     ],
     "s02-c91-choice": [
@@ -2620,19 +2620,19 @@ export const presentationData = {
     "s01-c90-prompt": [
       {
         "id": "original-prompt-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "background": "s01-airport-arrivals"
       }
     ],
     "s01-c91-prompt": [
       {
         "id": "original-prompt-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "background": "s01-airport-arrivals"
       }
     ],
     "s02-c90-prompt": [
       {
         "id": "original-prompt-art-continuity",
-        "background": "roadside-cafe"
+        "background": "s01-road-trip-van-interior"
       }
     ],
     "s02-c91-prompt": [

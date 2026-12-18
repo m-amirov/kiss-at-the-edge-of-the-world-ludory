@@ -1039,3 +1039,27 @@ export const s65s03CorrectionAddedIds = Object.freeze([
   "s03-coffee-tail",
   "s03-waterfront-tail"
 ]);
+
+// R02.7.1b: the four early choices and two first-paragraph echoes.
+export const s01s02CorrectionSplits = Object.freeze({
+  's01-airport': [
+    ['s01-airport', 16, 's01-c90'],
+    ['s01-airport-middle', 16, 's01-c91'],
+    ['s01-airport-tail', 8, null],
+  ],
+  's02-road': [
+    ['s02-road', 1, 's02-c90-echo'],
+    ['s02-road-after-echo', 20, 's02-c90'],
+    ['s02-road-middle', 22, 's02-c91'],
+    ['s02-road-tail', 20, null],
+  ],
+  's41-intro': [
+    ['s41-intro', 1, 's41-c90-echo-route'],
+    ['s41-intro-after-echo', 4, 's41-c90'],
+    ['s41-intro-tail', 1, 's41-career-dispatch'],
+  ],
+});
+export const s01s02CorrectionAddedIds = Object.freeze([
+  's01-airport-middle', 's01-airport-tail', 's02-road-after-echo',
+  's02-road-middle', 's02-road-tail', 's41-intro-after-echo',
+]);
