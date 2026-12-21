@@ -4,7 +4,7 @@ import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { assertCanonicalSplit, s24s25Splits, s24s25AddedIds, s58s26s27Splits, s58s26s27AddedIds, day14Splits, day14AddedIds, day15Splits, day15Redirects, day15AddedIds, day18Splits, day18Redirects, day18AddedIds, day18PriorSplitOverrides, finaleSplits, finaleRedirects, finaleAddedIds, s65s03CorrectionSplits, s65s03CorrectionAddedIds, s01s02CorrectionSplits, s01s02CorrectionAddedIds, s05CorrectionSplits, s05CorrectionAddedIds, s04CorrectionSplits, s04CorrectionAddedIds, s06CorrectionSplits, s06CorrectionAddedIds, s07CorrectionSplits, s07CorrectionAddedIds, s08CorrectionSplits, s08CorrectionAddedIds, s66s09s10CorrectionSplits, s66s09s10CorrectionAddedIds, s11CorrectionSplits, s11CorrectionAddedIds } from './helpers/canonical-scene-preservation.mjs';
+import { assertCanonicalSplit, s24s25Splits, s24s25AddedIds, s58s26s27Splits, s58s26s27AddedIds, day14Splits, day14AddedIds, day15Splits, day15Redirects, day15AddedIds, day18Splits, day18Redirects, day18AddedIds, day18PriorSplitOverrides, finaleSplits, finaleRedirects, finaleAddedIds, s65s03CorrectionSplits, s65s03CorrectionAddedIds, s01s02CorrectionSplits, s01s02CorrectionAddedIds, s05CorrectionSplits, s05CorrectionAddedIds, s04CorrectionSplits, s04CorrectionAddedIds, s06CorrectionSplits, s06CorrectionAddedIds, s07CorrectionSplits, s07CorrectionAddedIds, s08CorrectionSplits, s08CorrectionAddedIds, s66s09s10CorrectionSplits, s66s09s10CorrectionAddedIds, s11CorrectionSplits, s11CorrectionAddedIds, s12CorrectionSplits, s12CorrectionAddedIds } from './helpers/canonical-scene-preservation.mjs';
 
 const repoRoot = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const original = join(repoRoot, 'game');
@@ -43,7 +43,7 @@ test('fresh Studio game is independently owned and consumes native presentation'
   for (const beat of baselineBeats) {
     assert.deepEqual(byBeatId.get(beat.id), beat, 'canonical beat lost or changed: ' + beat.id);
   }
-  const allSplits = { ...s24s25Splits, ...s58s26s27Splits, ...day14Splits, ...day15Splits, ...day18Splits, ...day18PriorSplitOverrides, ...finaleSplits, ...s65s03CorrectionSplits, ...s01s02CorrectionSplits, ...s05CorrectionSplits, ...s04CorrectionSplits, ...s06CorrectionSplits, ...s07CorrectionSplits, ...s08CorrectionSplits, ...s66s09s10CorrectionSplits, ...s11CorrectionSplits };
+  const allSplits = { ...s24s25Splits, ...s58s26s27Splits, ...day14Splits, ...day15Splits, ...day18Splits, ...day18PriorSplitOverrides, ...finaleSplits, ...s65s03CorrectionSplits, ...s01s02CorrectionSplits, ...s05CorrectionSplits, ...s04CorrectionSplits, ...s06CorrectionSplits, ...s07CorrectionSplits, ...s08CorrectionSplits, ...s66s09s10CorrectionSplits, ...s11CorrectionSplits, ...s12CorrectionSplits };
   const splitFragments = new Set(Object.keys(allSplits));
   for (const id of splitFragments) assert.ok(canonicalIds.has(id), 'unknown original split scene: ' + id);
   assert.equal(s24s25AddedIds.length, 40);
@@ -55,7 +55,7 @@ test('fresh Studio game is independently owned and consumes native presentation'
   assert.equal(finaleAddedIds.length, 33);
   assert.equal(s65s03CorrectionAddedIds.length, 5);
   assert.equal(s01s02CorrectionAddedIds.length, 6);
-  const allAddedIds = [...s24s25AddedIds, ...s58s26s27AddedIds, ...day14AddedIds, ...day15AddedIds, ...day18AddedIds, ...finaleAddedIds, ...s65s03CorrectionAddedIds, ...s01s02CorrectionAddedIds, ...s05CorrectionAddedIds, ...s04CorrectionAddedIds, ...s06CorrectionAddedIds, ...s07CorrectionAddedIds, ...s08CorrectionAddedIds, ...s66s09s10CorrectionAddedIds, ...s11CorrectionAddedIds];
+  const allAddedIds = [...s24s25AddedIds, ...s58s26s27AddedIds, ...day14AddedIds, ...day15AddedIds, ...day18AddedIds, ...finaleAddedIds, ...s65s03CorrectionAddedIds, ...s01s02CorrectionAddedIds, ...s05CorrectionAddedIds, ...s04CorrectionAddedIds, ...s06CorrectionAddedIds, ...s07CorrectionAddedIds, ...s08CorrectionAddedIds, ...s66s09s10CorrectionAddedIds, ...s11CorrectionAddedIds, ...s12CorrectionAddedIds];
   assert.equal(new Set(allAddedIds).size, allAddedIds.length);
   for (const id of allAddedIds) {
     assert.ok(!canonicalIds.has(id), 'new pacing ID conflicts with canonical scene: ' + id);
@@ -73,8 +73,6 @@ test('fresh Studio game is independently owned and consumes native presentation'
     const redirectedTransitions = {
       's01-common': 's02-road',
       's02-common': 's65-guesthouse',
-      's12-return-chocolate': 's12-c90',
-      's12-return-alone': 's12-c90',
       's13-return-chocolate': 's13-c90',
       's13-return-alone': 's13-c90',
       's14-gesture-walk': 's14-c90',

@@ -410,15 +410,21 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
       run.advance('s12-care-warm'); run.advance('s12-common-a');
       run.choose('s12-voice-dispatch', 'other');
       run.advance('s12-voice-other'); run.advance('s12-common-b');
-      run.choose('s12-past-choice', 'listen');
+      run.choose('s12-pacing-at-7-choice','warm');
+      run.advance('s12-common-8'); run.choose('s12-pacing-at-8-choice','warm');
+      run.advance('s12-c90'); run.choose('s12-c90-choice',a); run.advance('s12-c90-answer-'+a);
+      run.choose('s12-c90-resume-choice','warm'); run.advance('s12-common-b-tail');
+      run.choose('s12-past-choice','listen');
       run.advance('s12-past-listen'); run.advance('s12-common-c');
-      run.choose('s12-draft-choice', 'damir');
-      run.advance('s12-draft-damir'); run.advance('s12-common-d');
-      run.choose('s12-return-choice', 'chocolate'); run.advance('s12-return-chocolate');
-      run.advance('s12-c90'); run.choose('s12-c90-choice', a);
-      run.advance('s12-c90-answer-' + a);
-      run.advance('s12-c91'); run.choose('s12-c91-choice', b);
-      run.advance('s12-c91-answer-' + b);
+      run.choose('s12-draft-choice','damir');
+      for(const n of [1,2,3,4]) {
+        run.advance(n===1?'s12-draft-damir':'s12-draft-damir-after-'+(n-1));
+        run.choose('s12-draft-damir-pacing-'+n+'-choice','warm-listen');
+      }
+      run.advance('s12-c91'); run.choose('s12-c91-choice',b); run.advance('s12-c91-answer-'+b);
+      run.choose('s12-c91-resume-choice','damir-warm-listen'); run.advance('s12-draft-damir-after-4');
+      run.advance('s12-common-d'); run.choose('s12-return-choice','chocolate');
+      run.advance('s12-return-chocolate');
       const snapshot = JSON.parse(JSON.stringify(run.state));
       const resumed = makeDriver(graph, catalog, snapshot);
       resumed.advance('s13-intro'); resumed.choose('s13-voice-dispatch', 'eric');
@@ -624,7 +630,7 @@ test('S12/S13 original prompts, responses and source art remain exact', () => {
         const answerId = id + '-answer-' + option.code.toLowerCase();
         assert.equal(sourceText(answerId), option.text);
         assert.equal(scene(answerId).nextSceneId,
-          index === 0 ? sceneId.toLowerCase() + '-c91' : continuation);
+          sceneId==='S12' ? id+'-resume' : (index===0 ? sceneId.toLowerCase()+'-c91' : continuation));
       }
       const [kind, artId] = media[index];
       for (const beatId of [id + '-prompt', id + '-choice',
@@ -636,7 +642,7 @@ test('S12/S13 original prompts, responses and source art remain exact', () => {
     }
   }
   for (const [sceneId, next] of Object.entries({
-    's12-return-chocolate': 's12-c90', 's12-return-alone': 's12-c90',
+    's12-return-chocolate': 's13-intro', 's12-return-alone': 's13-intro',
     's13-return-chocolate': 's13-c90', 's13-return-alone': 's13-c90'
   })) {
     assert.equal(scene(sceneId).nextSceneId, next);

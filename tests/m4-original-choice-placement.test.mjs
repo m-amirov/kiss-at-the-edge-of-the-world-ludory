@@ -39,10 +39,10 @@ test('all 96 original authored choice positions are pinned from the original rea
   assert.equal(restored.length, 96, 'All original authored choices must be present');
   assert.equal(missing.length, 0);
   // R02.1–R02.7.1b positions are covered by independent native branch replay.
-  // S04/S05/S06/S07/S08/S66/S09/S10/S11 have eighteen replayed positions; 26 earlier nodes remain boundary-only.
+  // S04/S05/S06/S07/S08/S66/S09/S10/S11/S12 have twenty replayed positions; 24 earlier nodes remain boundary-only.
   console.info('ORIGINAL_PACING_PARITY_PENDING: source-defined=' +
     inventory.choicePositions.length + '; playable-nodes=' + restored.length +
-    '; missing-nodes=' + missing.length + '; source-paragraph-candidates=70; restored-at-scene-boundaries=' + (restored.length - 70));
+    '; missing-nodes=' + missing.length + '; source-paragraph-candidates=72; restored-at-scene-boundaries=' + (restored.length - 72));
 });
 
 test('pinned early placements explicitly record the original S10/S11 timing', () => {

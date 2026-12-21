@@ -1159,3 +1159,23 @@ export const s11CorrectionAddedIds=Object.freeze([
     ['window','pacing','after-window',...(x==='leave-water'?[]:['tail'])].map(suffix=>'s11-'+x+'-'+suffix)),
   's11-c90-resume','s11-c91-resume',
 ]);
+
+const s12DraftFragments=(draft,tailLength)=>{
+  const id='s12-draft-'+draft;
+  return [
+    ...[1,2,3,4].map(n=>[n===1?id:id+'-after-'+(n-1),1,id+'-pacing-'+n]),
+    ...(tailLength?[[id+'-after-4',tailLength,'s12-common-d']]:[]),
+  ];
+};
+export const s12CorrectionSplits=Object.freeze({
+  's12-common-b': [['s12-common-b',7,'s12-pacing-at-7'],
+    ['s12-common-8',1,'s12-pacing-at-8'],['s12-common-b-tail',1,null]],
+  's12-draft-damir': s12DraftFragments('damir',4),
+  's12-draft-private': s12DraftFragments('private',0),
+});
+export const s12CorrectionAddedIds=Object.freeze([
+  's12-common-8','s12-common-b-tail','s12-pacing-at-7','s12-pacing-at-8','s12-c90-resume','s12-c91-resume',
+  ...['damir','private'].flatMap(draft=>[1,2,3,4].flatMap(n=>[
+    's12-draft-'+draft+'-pacing-'+n,...(draft==='damir'||n<4?['s12-draft-'+draft+'-after-'+n]:[]),
+  ])),
+]);
