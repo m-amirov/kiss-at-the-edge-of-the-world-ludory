@@ -1204,3 +1204,9 @@ export const s15CorrectionAddedIds=Object.freeze([
   's15-common-middle','s15-common-21-23','s15-common-tail','s15-pacing-at-3',
   's15-pacing-at-20','s15-pacing-at-23','s15-c90-resume','s15-c91-resume',
 ]);
+
+export const s16CorrectionSplits=Object.freeze({
+  's16-intro': [['s16-intro',11,'s16-c90'],['s16-intro-tail',7,null]],
+  's16-tea': [['s16-tea',5,'s16-c91'],['s16-tea-tail',4,'s16-common']],
+});
+export const s16CorrectionAddedIds=Object.freeze(['s16-intro-tail','s16-tea-tail','s16-c91-resume']);

@@ -506,9 +506,10 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
     for (const c of ['a','b']) for (const e of ['a','b']) {
       const d = makeDriver(graph, catalog, JSON.parse(JSON.stringify(checkpointS16)));
       d.advance('s16-intro');
-      d.choose('s16-care-choice', 'a'); d.advance('s16-tea'); d.advance('s16-common');
-      d.advance('s16-c90'); d.choose('s16-c90-choice', a); d.advance('s16-c90-answer-' + a);
-      d.advance('s16-c91'); d.choose('s16-c91-choice', b); d.advance('s16-c91-answer-' + b);
+      d.advance('s16-c90'); d.choose('s16-c90-choice',a); d.advance('s16-c90-answer-'+a);
+      d.advance('s16-intro-tail'); d.choose('s16-care-choice','a'); d.advance('s16-tea');
+      d.advance('s16-c91'); d.choose('s16-c91-choice',b); d.advance('s16-c91-answer-'+b);
+      d.choose('s16-c91-resume-choice','tea'); d.advance('s16-tea-tail'); d.advance('s16-common');
       d.advance('s17-intro');
       d.choose('s17-n-dispatch', 'a'); d.advance('s17-n-a');
       d.advance('s17-common-a');
@@ -713,7 +714,7 @@ test('S16/S17 original choices and S22 delayed echo keep canonical scene and ima
         const responseId = id + '-answer-' + option.code.toLowerCase();
         assert.equal(sourceText(responseId), option.text, responseId);
         assert.equal(scene(responseId).nextSceneId,
-          i === 0 ? sourceId.toLowerCase() + '-c91' : successors);
+          sourceId==='S16' ? (i===0?'s16-intro-tail':'s16-c91-resume') : (i===0?'s17-c91':successors));
       }
       if (sourceId === 'S17' && i === 0) {
         for (const opt of scene(id).beats[1].choices) {
@@ -728,7 +729,7 @@ test('S16/S17 original choices and S22 delayed echo keep canonical scene and ima
       }
     }
   }
-  assert.equal(scene('s16-common').nextSceneId,'s16-c90');
+  assert.equal(scene('s16-common').nextSceneId,'s17-intro');
   for (const suffix of ['a','b','c','d']) {
     assert.equal(scene('s17-group-' + suffix).nextSceneId,'s17-c90');
   }
