@@ -32,3 +32,9 @@ Chromium QA** step actually successful. A skipped job or older successful
 run does not count. Removing the label on a draft restores quick mode;
 once labeled, amendments trigger full again. Package, rights and platform
 acceptance remain separate gates.
+
+Full-run time budgets: M3 gets 90 minutes per shard after run 50871425672
+exhausted the 60-minute cap on shards 2 and 4. M4 full gets 90 minutes after
+run 50882879526 exhausted 40 minutes while still visiting late routes. The
+M4 draft bound stays 40 minutes; M3 draft stays at 12. Test commands,
+assertions and all aggregate requirements are unchanged.

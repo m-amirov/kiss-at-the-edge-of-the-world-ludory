@@ -17,7 +17,8 @@ jobs:
   chromium:
     name: actual Chromium
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    # Keep the draft limit; full routes were still progressing at 40 minutes.
+    timeout-minutes: ${{ github.event.pull_request.draft == true && !contains(github.event.pull_request.labels.*.name, 'full-ci') && 40 || 90 }}
     steps:
       - uses: actions/checkout@v4
         with:
