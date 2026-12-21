@@ -1190,3 +1190,8 @@ export const s13CorrectionAddedIds=Object.freeze([
   's13-intro-tail','s13-common-a-tail','s13-pacing-39','s13-c91-resume',
   's13-work-editor-tail','s13-work-editor-pacing','s13-work-shared-tail','s13-work-shared-pacing',
 ]);
+
+export const s14CorrectionSplits=Object.freeze({
+  's14-common-a': [['s14-common-a',6,'s14-c90'],['s14-common-middle',17,'s14-c91'],['s14-common-tail',4,null]],
+});
+export const s14CorrectionAddedIds=Object.freeze(['s14-common-middle','s14-common-tail']);

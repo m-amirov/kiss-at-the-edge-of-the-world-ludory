@@ -462,14 +462,14 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
       d.advance('s14-intro');
       d.choose('s14-tone-dispatch', 'playful'); d.advance('s14-tone-playful');
       d.advance('s14-common-a');
+      d.advance('s14-c90'); d.choose('s14-c90-choice', a);
+      d.advance('s14-c90-answer-' + a); d.advance('s14-common-middle');
+      d.advance('s14-c91'); d.choose('s14-c91-choice', b);
+      d.advance('s14-c91-answer-' + b); d.advance('s14-common-tail');
       d.choose('s14-pace-choice', 'slow'); d.advance('s14-pace-slow');
       d.advance('s14-common-b');
       d.choose('s14-gesture-choice', walk ? 'walk' : 'photo');
       d.advance(walk ? 's14-gesture-walk' : 's14-gesture-photo');
-      d.advance('s14-c90'); d.choose('s14-c90-choice', a);
-      d.advance('s14-c90-answer-' + a);
-      d.advance('s14-c91'); d.choose('s14-c91-choice', b);
-      d.advance('s14-c91-answer-' + b);
       d.advance('s15-intro');
       d.choose('s15-voice-dispatch', 'eric'); d.advance('s15-other-voice');
       d.advance('s15-common-a');
@@ -674,7 +674,7 @@ test('S14/S15 original questions, responses and admitted original art remain exa
         const answer = name + '-answer-' + option.code.toLowerCase();
         assert.equal(sourceText(answer), option.text);
         assert.equal(scene(answer).nextSceneId,
-          i === 0 ? sourceId.toLowerCase() + '-c91' : next);
+          sourceId==='S14' ? (i===0?'s14-common-middle':'s14-common-tail') : (i===0?'s15-c91':next));
       }
       const [kind, media] = illustrations[i];
       for (const beat of [name + '-prompt', name + '-choice',
@@ -686,12 +686,12 @@ test('S14/S15 original questions, responses and admitted original art remain exa
     }
   }
   for (const [id, next] of Object.entries({
-    's14-gesture-walk': 's14-c90', 's14-gesture-photo': 's14-c90',
+    's14-gesture-walk': 's15-intro', 's14-gesture-photo': 's15-intro',
     's15-evening-walk': 's15-c90', 's15-evening-photo': 's15-c90',
   })) assert.equal(scene(id).nextSceneId, next);
   assert.equal(scene('s15-common-a').beats.at(-1).choices.length, 3,
     'S15 original consent/privacy branching lost');
-  assert.equal(scene('s14-common-a').beats.at(-1).choices.length, 2);
+  assert.equal(scene('s14-common-tail').beats.at(-1).choices.length, 2);
 });
 
 test('S16/S17 original choices and S22 delayed echo keep canonical scene and image data', () => {
