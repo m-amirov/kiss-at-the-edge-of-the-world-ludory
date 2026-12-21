@@ -1063,3 +1063,10 @@ export const s01s02CorrectionAddedIds = Object.freeze([
   's01-airport-middle', 's01-airport-tail', 's02-road-after-echo',
   's02-road-middle', 's02-road-tail', 's41-intro-after-echo',
 ]);
+
+// S05 only: positions 31/63, with the original weather choice retained.
+export const s05CorrectionSplits = Object.freeze({
+  's05-intro': [['s05-intro', 31, 's05-c90'], ['s05-weather', 1, null]],
+  's05-common': [['s05-common', 28, 's05-c91'], ['s05-common-tail', 32, 's06-intro']],
+});
+export const s05CorrectionAddedIds = Object.freeze(['s05-weather', 's05-common-tail']);

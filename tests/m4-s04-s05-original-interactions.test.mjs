@@ -15,10 +15,11 @@ test('all four S04/S05 C90/C91 decisions use exact source prose and native media
   assert.doesNotThrow(() => defineNarrativeCatalog(catalogData));
   assert.equal(scene('s04-after-message').nextSceneId, 's04-c90');
   assert.equal(scene('s04-after-silence').nextSceneId, 's04-c90');
-  assert.equal(scene('s05-common').nextSceneId, 's05-c90');
+  assert.equal(scene('s05-intro').nextSceneId, 's05-c90');
+  assert.equal(scene('s05-common').nextSceneId, 's05-c91');
   assert.equal(scene('s04-intro').beats.at(-1).choices.length, 3,
     'original consent choice must not change');
-  assert.equal(scene('s05-intro').beats.at(-1).choices.length, 3,
+  assert.equal(scene('s05-weather').beats.at(-1).choices.length, 3,
     'original weather choice must not change');
   for (const [sourceId, background] of [
     ['S04', 's04-thingvellir-trail'],
@@ -113,13 +114,15 @@ test('all 16 restored S04/S05 option permutations retain canon and arrive at S06
       run.advance('s04-c91'); run.choose('s04-c91-choice', b);
       run.advance('s04-c91-answer-' + b);
       run.advance('s05-intro');
+      run.advance('s05-c90'); run.choose('s05-c90-choice', c);
+      run.advance('s05-c90-answer-' + c);
+      run.advance('s05-weather');
       const weather = c === 'a' && e === 'a' ? 'erik' : 'nick';
       run.choose('s05-weather-choice', weather);
       run.advance('s05-' + weather); run.advance('s05-common');
-      run.advance('s05-c90'); run.choose('s05-c90-choice', c);
-      run.advance('s05-c90-answer-' + c);
       run.advance('s05-c91'); run.choose('s05-c91-choice', e);
       run.advance('s05-c91-answer-' + e);
+      run.advance('s05-common-tail');
       assert.equal(run.state.narrative.sceneId, 's06-intro');
       assert.equal(run.state.narrative.routeLock, null);
       assert.equal(run.state.narrative.flags['consent-camera-accepted'], true);

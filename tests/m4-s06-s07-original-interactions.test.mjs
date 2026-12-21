@@ -128,10 +128,12 @@ function reachS06(graph, catalog) {
   d.choose('s04-s03-dispatch', 'message'); d.advance('s04-after-message');
   d.advance('s04-c90'); d.choose('s04-c90-choice', 'b'); d.advance('s04-c90-answer-b');
   d.advance('s04-c91'); d.choose('s04-c91-choice', 'b'); d.advance('s04-c91-answer-b');
-  d.advance('s05-intro'); d.choose('s05-weather-choice', 'nick');
-  d.advance('s05-nick'); d.advance('s05-common');
+  d.advance('s05-intro');
   d.advance('s05-c90'); d.choose('s05-c90-choice', 'a'); d.advance('s05-c90-answer-a');
+  d.advance('s05-weather'); d.choose('s05-weather-choice', 'nick');
+  d.advance('s05-nick'); d.advance('s05-common');
   d.advance('s05-c91'); d.choose('s05-c91-choice', 'b'); d.advance('s05-c91-answer-b');
+  d.advance('s05-common-tail');
   assert.equal(d.state.narrative.sceneId, 's06-intro');
   return JSON.parse(JSON.stringify(d.state));
 }
