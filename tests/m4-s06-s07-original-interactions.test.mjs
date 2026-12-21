@@ -427,16 +427,18 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
       run.advance('s12-return-chocolate');
       const snapshot = JSON.parse(JSON.stringify(run.state));
       const resumed = makeDriver(graph, catalog, snapshot);
-      resumed.advance('s13-intro'); resumed.choose('s13-voice-dispatch', 'eric');
+      resumed.advance('s13-intro');
+      resumed.advance('s13-c90'); resumed.choose('s13-c90-choice',c);
+      resumed.advance('s13-c90-answer-'+c);
+      resumed.advance('s13-intro-tail'); resumed.choose('s13-voice-dispatch','eric');
       resumed.advance('s13-voice-eric'); resumed.advance('s13-common-a');
-      resumed.choose('s13-work-choice', 'editor');
-      resumed.advance('s13-work-editor'); resumed.advance('s13-common-b');
-      resumed.choose('s13-return-dispatch', 'chocolate');
-      resumed.advance('s13-return-chocolate');
-      resumed.advance('s13-c90'); resumed.choose('s13-c90-choice', c);
-      resumed.advance('s13-c90-answer-' + c);
-      resumed.advance('s13-c91'); resumed.choose('s13-c91-choice', e);
-      resumed.advance('s13-c91-answer-' + e);
+      resumed.choose('s13-pacing-39-choice','eric');
+      resumed.advance('s13-c91'); resumed.choose('s13-c91-choice',e); resumed.advance('s13-c91-answer-'+e);
+      resumed.choose('s13-c91-resume-choice','eric'); resumed.advance('s13-common-a-tail');
+      resumed.choose('s13-work-choice','editor');
+      resumed.advance('s13-work-editor'); resumed.choose('s13-work-editor-pacing-choice','eric');
+      resumed.advance('s13-work-editor-tail'); resumed.advance('s13-common-b');
+      resumed.choose('s13-return-dispatch','chocolate'); resumed.advance('s13-return-chocolate');
       assert.equal(resumed.state.narrative.sceneId, 's14-intro',
         [a,b,c,e].join('') + ': original S12/S13 response lost the S14 transition');
       for (const flag of ['damir-past-listen', 'draft-shared-damir',
@@ -609,12 +611,12 @@ test('S12/S13 original prompts, responses and source art remain exact', () => {
   assert.doesNotThrow(() => defineNarrativeGraph(graphData));
   assert.doesNotThrow(() => defineNarrativeCatalog(catalogData));
   const expected = [
-    ['S12', 's13-intro', [
+    ['S12', [
       ['cg', 's12-vik-cafe-damir'], ['background', 's12-vik-street-day']]],
-    ['S13', 's14-intro', [
+    ['S13', [
       ['background', 's13-skaftafell-visitor-parking'], ['cg', 's13-skaftafell-travelers']]],
   ];
-  for (const [sceneId, continuation, media] of expected) {
+  for (const [sceneId, media] of expected) {
     const original = interactionBeats[sceneId];
     assert.equal(original.length, 2);
     for (let index = 0; index < 2; index++) {
@@ -630,7 +632,7 @@ test('S12/S13 original prompts, responses and source art remain exact', () => {
         const answerId = id + '-answer-' + option.code.toLowerCase();
         assert.equal(sourceText(answerId), option.text);
         assert.equal(scene(answerId).nextSceneId,
-          sceneId==='S12' ? id+'-resume' : (index===0 ? sceneId.toLowerCase()+'-c91' : continuation));
+          sceneId==='S13' && index===0 ? 's13-intro-tail' : id+'-resume');
       }
       const [kind, artId] = media[index];
       for (const beatId of [id + '-prompt', id + '-choice',
@@ -643,12 +645,12 @@ test('S12/S13 original prompts, responses and source art remain exact', () => {
   }
   for (const [sceneId, next] of Object.entries({
     's12-return-chocolate': 's13-intro', 's12-return-alone': 's13-intro',
-    's13-return-chocolate': 's13-c90', 's13-return-alone': 's13-c90'
+    's13-return-chocolate': 's14-intro', 's13-return-alone': 's14-intro'
   })) {
     assert.equal(scene(sceneId).nextSceneId, next);
   }
   assert.equal(scene('s12-common-d').beats.at(-1).choices.length, 2);
-  assert.equal(scene('s13-common-a').beats.at(-1).choices.length, 2);
+  assert.equal(scene('s13-common-a-tail').beats.at(-1).choices.length, 2);
 });
 
 test('S14/S15 original questions, responses and admitted original art remain exact', () => {

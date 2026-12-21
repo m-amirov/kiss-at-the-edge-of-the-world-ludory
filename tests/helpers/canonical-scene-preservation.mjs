@@ -1179,3 +1179,14 @@ export const s12CorrectionAddedIds=Object.freeze([
     's12-draft-'+draft+'-pacing-'+n,...(draft==='damir'||n<4?['s12-draft-'+draft+'-after-'+n]:[]),
   ])),
 ]);
+
+export const s13CorrectionSplits=Object.freeze({
+  's13-intro': [['s13-intro',19,'s13-c90'],['s13-intro-tail',10,null]],
+  's13-common-a': [['s13-common-a',5,'s13-pacing-39'],['s13-common-a-tail',2,null]],
+  's13-work-editor': [['s13-work-editor',1,'s13-work-editor-pacing'],['s13-work-editor-tail',11,'s13-common-b']],
+  's13-work-shared': [['s13-work-shared',1,'s13-work-shared-pacing'],['s13-work-shared-tail',10,'s13-common-b']],
+});
+export const s13CorrectionAddedIds=Object.freeze([
+  's13-intro-tail','s13-common-a-tail','s13-pacing-39','s13-c91-resume',
+  's13-work-editor-tail','s13-work-editor-pacing','s13-work-shared-tail','s13-work-shared-pacing',
+]);
