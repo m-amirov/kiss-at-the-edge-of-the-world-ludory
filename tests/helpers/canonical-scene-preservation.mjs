@@ -1143,3 +1143,19 @@ export const s66s09s10CorrectionSplits=Object.freeze({
 export const s66s09s10CorrectionAddedIds=Object.freeze([
   's66-intro-middle','s66-intro-tail','s09-intro-middle','s09-intro-tail','s10-intro-middle','s10-intro-tail',
 ]);
+
+export const s11CorrectionSplits=Object.freeze({
+  's11-common-a': [['s11-common-a',6,'s11-common-a-pacing'],
+    ['s11-common-a-window',1,'s11-common-a-after-window'],['s11-common-a-tail',7,null]],
+  's11-safe-point': [['s11-safe-point',5,'s11-safe-point-pacing'],
+    ['s11-safe-point-window',1,'s11-safe-point-after-window'],['s11-safe-point-tail',5,'s11-common-b']],
+  's11-leave-water': [['s11-leave-water',5,'s11-leave-water-pacing'],
+    ['s11-leave-water-window',1,'s11-leave-water-after-window']],
+  's11-check-rules': [['s11-check-rules',5,'s11-check-rules-pacing'],
+    ['s11-check-rules-window',1,'s11-check-rules-after-window'],['s11-check-rules-tail',2,'s11-common-b']],
+});
+export const s11CorrectionAddedIds=Object.freeze([
+  ...['common-a','safe-point','leave-water','check-rules'].flatMap(x=>
+    ['window','pacing','after-window',...(x==='leave-water'?[]:['tail'])].map(suffix=>'s11-'+x+'-'+suffix)),
+  's11-c90-resume','s11-c91-resume',
+]);

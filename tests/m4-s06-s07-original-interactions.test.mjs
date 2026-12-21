@@ -366,25 +366,28 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
       route.advance('s11-intro');
       route.choose('s11-consent-dispatch', 'accepted');
       route.advance('s11-camera-accepted');
-      route.advance('s11-common-a');
-      // Exercise all three canonical water-safety outcomes without changing
-      // their flags or original consent semantics.
-      const safety = (a === 'a' && b === 'a') ? 'a' :
-        (c === 'b' && e === 'b') ? 'b' : 'c';
-      route.choose('s11-safety-choice', safety);
-      const safetyNode = {
-        a: 's11-safe-point', b: 's11-leave-water', c: 's11-check-rules',
-      }[safety];
-      route.advance(safetyNode);
-      route.advance('s11-common-b');
+      route.advance('s11-common-a'); route.choose('s11-common-a-pacing-choice','standard');
       route.advance('s11-c90');
       route.choose('s11-c90-choice', c);
       route.advance('s11-c90-answer-' + c);
+      route.choose('s11-c90-resume-choice','standard');
+      route.advance('s11-common-a-window'); route.choose('s11-common-a-after-window-choice','standard');
+      route.advance('s11-common-a-tail');
+      const safety=(a==='a'&&b==='a')?'a':(c==='b'&&e==='b')?'b':'c';
+      const safetyNode={a:'safe-point',b:'leave-water',c:'check-rules'}[safety];
+      route.choose('s11-safety-choice',safety);
+      route.advance('s11-'+safetyNode);
+      route.choose('s11-'+safetyNode+'-pacing-choice','standard');
       const save = JSON.parse(JSON.stringify(route.state));
       const resumed = makeDriver(graph, catalog, save);
       resumed.advance('s11-c91');
       resumed.choose('s11-c91-choice', e);
       resumed.advance('s11-c91-answer-' + e);
+      resumed.choose('s11-c91-resume-choice',safetyNode+'-standard');
+      resumed.advance('s11-'+safetyNode+'-window');
+      resumed.choose('s11-'+safetyNode+'-after-window-choice','standard');
+      if(safety!=='b') resumed.advance('s11-'+safetyNode+'-tail');
+      resumed.advance('s11-common-b');
       assert.equal(resumed.state.narrative.sceneId, 's12-intro',
         [a,b,c,e].join('') + ': S11 choice lost its canonical S12 continuation');
       assert.equal(resumed.state.narrative.flags['consent-camera-accepted'], true);
@@ -557,8 +560,8 @@ test('S10/S11 extra choices exactly match authored source and preserve safety co
   assert.doesNotThrow(() => defineNarrativeGraph(graphData));
   assert.doesNotThrow(() => defineNarrativeCatalog(catalogData));
   assert.equal(scene('s10-common').nextSceneId, 's11-intro');
-  assert.equal(scene('s11-common-b').nextSceneId, 's11-c90');
-  assert.equal(scene('s11-common-a').beats.at(-1).choices.length, 3,
+  assert.equal(scene('s11-common-b').nextSceneId, 's12-intro');
+  assert.equal(scene('s11-common-a-tail').beats.at(-1).choices.length, 3,
     'Existing canonical water safety choices were reduced or replaced');
   for (const sourceId of ['S10', 'S11']) {
     for (let index = 0; index < 2; index++) {
@@ -572,7 +575,7 @@ test('S10/S11 extra choices exactly match authored source and preserve safety co
       assert.ok(sceneNode.beats[1].choices.every(choice => !choice.effects?.length),
         id + ': author reflective choice must not invent route/economy state');
       const next = sourceId==='S10' ? (index===0?'s10-intro-middle':'s10-intro-tail') :
-        (index===0?'s11-c91':'s12-intro');
+        id+'-resume';
       for (const option of original.options) {
         const answerId = id + '-answer-' + option.code.toLowerCase();
         assert.equal(sourceText(answerId), option.text, 'Original prose changed: ' + answerId);
