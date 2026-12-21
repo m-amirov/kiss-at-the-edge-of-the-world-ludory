@@ -819,13 +819,14 @@ async function main() {
       await advanceToBeat(desktop.page, 's07-common-a-01');
       await assertPilotCue(desktop.page, 's07-common-a-01', 'visual-s07-kitchen-pasta-1', 'S07 kitchen pasta', 's07-kitchen-pasta');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s07-kitchen-pasta.png'), fullPage: true });
+      await advanceToBeat(desktop.page, 's07-c90-prompt');
+      await assertPilotCue(desktop.page, 's07-c90-prompt', 'source-restored-s07-c90',
+        'S07 restored kitchen-pasta choice', 's07-kitchen-pasta');
       await advanceToBeat(desktop.page, 's07-common-a-43');
       await assertPilotCue(desktop.page, 's07-common-a-43', 'visual-s07-kitchen-cards-1', 'S07 kitchen cards', 's07-kitchen-cards');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s07-kitchen-cards.png'), fullPage: true });
       await captureMobileViewports(desktop.page, 'mobile-s07-kitchen-cards', 's07-common-a-43', 'visual-s07-kitchen-cards-1', 'mobile S07 kitchen cards', 's07-kitchen-cards');
-      await advanceToBeat(desktop.page, 's07-c90-prompt');
-      await assertPilotCue(desktop.page, 's07-c90-prompt', 'source-restored-s07-c90',
-        'S07 restored kitchen-pasta choice', 's07-kitchen-pasta');
+      await advanceToBeat(desktop.page, 's08-intro-01');
       await advanceToBeat(desktop.page, 's08-s07-c90-echo-a-01');
       await assertPilotCue(desktop.page, 's08-s07-c90-echo-a-01', 'source-restored-s08-echo',
         'S07 decision recalled at S08', 's08-guesthouse-strap');

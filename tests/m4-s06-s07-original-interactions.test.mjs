@@ -41,8 +41,8 @@ test('original S06/S07 options, dialogue, S08 echo and visual sources are intact
   const exits = {
     's06-favorite-place': 's07-intro',
     's06-music': 's07-intro',
-    's07-eric-favorite': 's08-s07-c90-echo-route',
-    's07-eric-music': 's08-s07-c90-echo-route',
+    's07-eric-favorite': 's08-intro',
+    's07-eric-music': 's08-intro',
   };
   for (const [id, next] of Object.entries(exits)) {
     assert.equal(scene(id).nextSceneId, next, 'canonical routing to original choice lost: ' + id);
@@ -83,7 +83,7 @@ test('original S06/S07 options, dialogue, S08 echo and visual sources are intact
   assert.equal(sourceText('s08-s07-c90-echo-a'), echo[1]);
   assert.equal(sourceText('s08-s07-c90-echo-b'), echo[2]);
   for (const code of ['a', 'b']) {
-    assert.equal(scene('s08-s07-c90-echo-' + code).nextSceneId, 's08-intro');
+    assert.equal(scene('s08-s07-c90-echo-' + code).nextSceneId, 's08-weather');
     assert.equal(presentationData.beats['s08-s07-c90-echo-' + code + '-01']?.[0]?.cg?.mediaId,
       's08-guesthouse-strap');
   }
@@ -91,7 +91,7 @@ test('original S06/S07 options, dialogue, S08 echo and visual sources are intact
   assert.equal(dispatch.choices[0].when.flag, 's07-extra-c90-a');
   assert.equal(dispatch.choices[1].when.flag, 's07-extra-c90-b');
   assert.equal(dispatch.choices[2].id, 'legacy', 'earlier saves need a safe unselected route');
-  assert.equal(dispatch.choices[2].targetSceneId, 's08-intro');
+  assert.equal(dispatch.choices[2].targetSceneId, 's08-weather');
 });
 
 function reachS06(graph, catalog) {
@@ -200,9 +200,10 @@ test('[full] 16 S06/S07 answer permutations preserve native route effects and S0
       const serialized = JSON.parse(JSON.stringify(d.state));
       const restored = makeDriver(graph, catalog, serialized);
       traverseS07Rest(restored,e,a === 'a' ? 'favorite' : 'music');
+      restored.advance('s08-intro');
       restored.choose('s08-s07-c90-echo-dispatch', c);
       restored.advance('s08-s07-c90-echo-' + c);
-      assert.equal(restored.state.narrative.sceneId, 's08-intro');
+      assert.equal(restored.state.narrative.sceneId, 's08-weather');
       assert.equal(restored.state.narrative.flags['s07-extra-c90-' + c], true);
       assert.notEqual(restored.state.narrative.flags['s07-extra-c90-' + (c === 'a' ? 'b' : 'a')], true);
       assert.equal(restored.state.narrative.flags['eric-map-' + route], true);
@@ -231,7 +232,8 @@ test('S08/S66/S09 source decisions, original answers and native visuals survive 
         const code = option.code.toLowerCase();
         const answer = scene(name + '-answer-' + code);
         assert.equal(sourceText(answer.id), option.text, answer.id + ' author prose');
-        assert.equal(answer.nextSceneId, index === 0 ? sourceId.toLowerCase() + '-c91' : continuation);
+        assert.equal(answer.nextSceneId, sourceId==='S08' ? name+'-resume' :
+          (index === 0 ? sourceId.toLowerCase() + '-c91' : continuation));
         assert.ok(!node.beats[1].choices.some(c => c.effects?.length),
           name + ' must not introduce monetization or relationship mutations');
       }
@@ -245,15 +247,15 @@ test('S08/S66/S09 source decisions, original answers and native visuals survive 
     }
   }
   for (const [id, expected] of Object.entries({
-    's08-warm': 's08-c90',
-    's08-neutral': 's08-c90',
-    's08-personal': 's08-c90',
+    's08-warm': 's66-intro',
+    's08-neutral': 's66-intro',
+    's08-personal': 's66-intro',
     's66-common-b': 's66-c90',
     's09-common-b': 's09-c90',
   })) {
     assert.equal(scene(id).nextSceneId, expected, id + ': compatibility bridge lost');
   }
-  assert.equal(scene('s08-common').beats.at(-1).choices.length, 3);
+  assert.equal(scene('s08-common-tail').beats.at(-1).choices.length, 3);
   assert.equal(scene('s09-intro').beats.at(-1).choices.length, 3);
 });
 
@@ -264,16 +266,15 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
   traverseS06(d, 'a', 'a', 'favorite-place');
   traverseS07First(d,'a');
   traverseS07Rest(d,'a','favorite');
+  d.advance('s08-intro');
   d.choose('s08-s07-c90-echo-dispatch', 'a'); d.advance('s08-s07-c90-echo-a');
-  assert.equal(d.state.narrative.sceneId, 's08-intro');
+  assert.equal(d.state.narrative.sceneId, 's08-weather');
   // Reuse only snapshots produced by real native actions. Fork a fresh
   // deserialized state for each distinct prefix; every full combination
   // still exercises its own last choice and verifies native flags/arrival.
-  d.advance('s08-intro');
   d.choose('s08-weather-dispatch', 'other');
-  d.advance('s08-common');
-  d.choose('s08-damir-care-choice', 'warm');
-  d.advance('s08-warm');
+  d.advance('s08-common'); d.choose('s08-pacing-at-28-choice','other');
+  d.advance('s08-common-29-30'); d.choose('s08-pacing-at-30-choice','other');
   assert.equal(d.state.narrative.sceneId, 's08-c90');
   const saved = JSON.stringify(d.state);
   let checkpointS10 = null;
@@ -283,10 +284,14 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
     const prefix = makeDriver(graph, catalog, JSON.parse(saved));
     prefix.advance('s08-c90');
     prefix.choose('s08-c90-choice', a);
-    prefix.advance('s08-c90-answer-' + a);
+    prefix.advance('s08-c90-answer-' + a); prefix.choose('s08-c90-resume-choice','other');
+    prefix.advance('s08-common-middle'); prefix.choose('s08-pacing-at-60-choice','other');
+    prefix.advance('s08-common-61-62'); prefix.choose('s08-pacing-at-62-choice','other');
     prefix.advance('s08-c91');
     prefix.choose('s08-c91-choice', b);
-    prefix.advance('s08-c91-answer-' + b);
+    prefix.advance('s08-c91-answer-' + b); prefix.choose('s08-c91-resume-choice','other');
+    prefix.advance('s08-common-tail'); prefix.choose('s08-damir-care-choice','warm');
+    prefix.advance('s08-warm');
 
     prefix.advance('s66-intro'); prefix.choose('s66-damir-dispatch', 'warm');
     prefix.advance('s66-damir-warm'); prefix.advance('s66-common-a');

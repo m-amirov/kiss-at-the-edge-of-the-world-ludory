@@ -1119,3 +1119,18 @@ export const s07CorrectionAddedIds = Object.freeze([
   ...[32,33,36,37,70,71,74,75].flatMap(n=>['s07-common-after-'+n,'s07-pacing-at-'+n]),
   's07-c90-resume','s07-c91-resume',
 ]);
+
+export const s08CorrectionSplits = Object.freeze({
+  's08-intro': [['s08-intro',1,'s08-s07-c90-echo-route'],['s08-weather',1,null]],
+  's08-common': [
+    ['s08-common',28,'s08-pacing-at-28'],
+    ['s08-common-29-30',2,'s08-pacing-at-30'],
+    ['s08-common-middle',30,'s08-pacing-at-60'],
+    ['s08-common-61-62',2,'s08-pacing-at-62'],
+    ['s08-common-tail',29,null],
+  ],
+});
+export const s08CorrectionAddedIds=Object.freeze([
+  's08-weather','s08-common-29-30','s08-common-middle','s08-common-61-62','s08-common-tail',
+  's08-pacing-at-28','s08-pacing-at-30','s08-pacing-at-60','s08-pacing-at-62','s08-c90-resume','s08-c91-resume',
+]);
