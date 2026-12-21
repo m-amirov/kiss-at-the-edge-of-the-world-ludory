@@ -41,8 +41,8 @@ test('original S06/S07 options, dialogue, S08 echo and visual sources are intact
   const exits = {
     's06-favorite-place': 's07-intro',
     's06-music': 's07-intro',
-    's07-eric-favorite': 's07-c90',
-    's07-eric-music': 's07-c90',
+    's07-eric-favorite': 's08-s07-c90-echo-route',
+    's07-eric-music': 's08-s07-c90-echo-route',
   };
   for (const [id, next] of Object.entries(exits)) {
     assert.equal(scene(id).nextSceneId, next, 'canonical routing to original choice lost: ' + id);
@@ -162,6 +162,31 @@ function traverseS06(d, a, b, route) {
   assert.equal(d.state.narrative.sceneId, 's07-intro');
 }
 
+
+function traverseS07First(d, c) {
+  d.advance('s07-intro'); d.choose('s07-weather-dispatch', 'nick');
+  d.advance('s07-weather-nick'); d.choose('s07-seat-dispatch', 'other');
+  d.advance('s07-common-a'); d.choose('s07-pacing-at-32-choice','weather');
+  d.advance('s07-common-after-32'); d.choose('s07-pacing-at-33-choice','weather');
+  d.advance('s07-c90'); d.choose('s07-c90-choice',c); d.advance('s07-c90-answer-'+c);
+}
+function traverseS07Rest(d, e, map) {
+  d.choose('s07-c90-resume-choice','weather');
+  for(const n of [33,36,37,70]) {
+    d.advance('s07-common-after-'+n);
+    d.choose('s07-pacing-at-'+({33:36,36:37,37:70,70:71}[n])+'-choice','weather');
+  }
+  d.advance('s07-c91'); d.choose('s07-c91-choice',e); d.advance('s07-c91-answer-'+e);
+  d.choose('s07-c91-resume-choice','weather');
+  d.advance('s07-common-after-71'); d.choose('s07-pacing-at-74-choice','weather');
+  d.advance('s07-common-after-74'); d.choose('s07-pacing-at-75-choice','weather');
+  d.advance('s07-common-after-75'); d.choose('s07-consent-dispatch','accepted');
+  d.advance('s07-camera-accepted'); d.advance('s07-common-b');
+  d.choose('s07-archive-choice','nick'); d.advance('s07-archive-nick');
+  d.advance('s07-common-c'); d.choose('s07-s06-dispatch',map);
+  d.advance('s07-eric-'+map);
+}
+
 test('[full] 16 S06/S07 answer permutations preserve native route effects and S08 callback', () => {
   const graph = defineNarrativeGraph(graphData);
   const catalog = defineNarrativeCatalog(catalogData);
@@ -171,19 +196,10 @@ test('[full] 16 S06/S07 answer permutations preserve native route effects and S0
       const d = makeDriver(graph, catalog, JSON.parse(JSON.stringify(saved)));
       const route = a === 'a' ? 'favorite-place' : 'music';
       traverseS06(d, a, b, route);
-      d.advance('s07-intro'); d.choose('s07-weather-dispatch', 'nick');
-      d.advance('s07-weather-nick'); d.choose('s07-seat-dispatch', 'other');
-      d.advance('s07-common-a'); d.choose('s07-consent-dispatch', 'accepted');
-      d.advance('s07-camera-accepted'); d.advance('s07-common-b');
-      d.choose('s07-archive-choice', 'nick'); d.advance('s07-archive-nick');
-      d.advance('s07-common-c');
-      d.choose('s07-s06-dispatch', a === 'a' ? 'favorite' : 'music');
-      d.advance(a === 'a' ? 's07-eric-favorite' : 's07-eric-music');
-      d.advance('s07-c90'); d.choose('s07-c90-choice', c); d.advance('s07-c90-answer-' + c);
+      traverseS07First(d,c);
       const serialized = JSON.parse(JSON.stringify(d.state));
       const restored = makeDriver(graph, catalog, serialized);
-      restored.advance('s07-c91');
-      restored.choose('s07-c91-choice', e); restored.advance('s07-c91-answer-' + e);
+      traverseS07Rest(restored,e,a === 'a' ? 'favorite' : 'music');
       restored.choose('s08-s07-c90-echo-dispatch', c);
       restored.advance('s08-s07-c90-echo-' + c);
       assert.equal(restored.state.narrative.sceneId, 's08-intro');
@@ -246,15 +262,8 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
   const catalog = defineNarrativeCatalog(catalogData);
   const d = makeDriver(graph, catalog, reachS06(graph, catalog));
   traverseS06(d, 'a', 'a', 'favorite-place');
-  d.advance('s07-intro'); d.choose('s07-weather-dispatch', 'nick');
-  d.advance('s07-weather-nick'); d.choose('s07-seat-dispatch', 'other');
-  d.advance('s07-common-a'); d.choose('s07-consent-dispatch', 'accepted');
-  d.advance('s07-camera-accepted'); d.advance('s07-common-b');
-  d.choose('s07-archive-choice', 'nick'); d.advance('s07-archive-nick');
-  d.advance('s07-common-c'); d.choose('s07-s06-dispatch', 'favorite');
-  d.advance('s07-eric-favorite');
-  d.advance('s07-c90'); d.choose('s07-c90-choice', 'a'); d.advance('s07-c90-answer-a');
-  d.advance('s07-c91'); d.choose('s07-c91-choice', 'a'); d.advance('s07-c91-answer-a');
+  traverseS07First(d,'a');
+  traverseS07Rest(d,'a','favorite');
   d.choose('s08-s07-c90-echo-dispatch', 'a'); d.advance('s08-s07-c90-echo-a');
   assert.equal(d.state.narrative.sceneId, 's08-intro');
   // Reuse only snapshots produced by real native actions. Fork a fresh

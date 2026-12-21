@@ -1101,3 +1101,21 @@ export const s06CorrectionAddedIds = Object.freeze([
   's06-pacing-enter-90','s06-pacing-after-20','s06-pacing-resume-90',
   's06-pacing-enter-91','s06-pacing-after-52','s06-pacing-resume-91',
 ]);
+
+export const s07CorrectionSplits = Object.freeze({
+  's07-common-a': [
+    ['s07-common-a', 32, 's07-pacing-at-32'],
+    ['s07-common-after-32', 1, 's07-pacing-at-33'],
+    ['s07-common-after-33', 3, 's07-pacing-at-36'],
+    ['s07-common-after-36', 1, 's07-pacing-at-37'],
+    ['s07-common-after-37', 33, 's07-pacing-at-70'],
+    ['s07-common-after-70', 1, 's07-pacing-at-71'],
+    ['s07-common-after-71', 3, 's07-pacing-at-74'],
+    ['s07-common-after-74', 1, 's07-pacing-at-75'],
+    ['s07-common-after-75', 20, null],
+  ],
+});
+export const s07CorrectionAddedIds = Object.freeze([
+  ...[32,33,36,37,70,71,74,75].flatMap(n=>['s07-common-after-'+n,'s07-pacing-at-'+n]),
+  's07-c90-resume','s07-c91-resume',
+]);

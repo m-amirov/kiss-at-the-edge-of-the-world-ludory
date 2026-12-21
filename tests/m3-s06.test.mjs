@@ -3,6 +3,7 @@ import test from 'node:test';
 import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { basename } from 'node:path';
 import { graphData, catalogData } from '../game/src/story.js';
 import {
   defineNarrativeGraph, defineNarrativeCatalog, createNarrativeState, createNarrativeRuntimeUpdate,
@@ -193,7 +194,7 @@ test('first game stays fully free while Ludory Economy E5 remains separately opt
   const gameRoot = fileURLToPath(new URL('../game/', import.meta.url));
   assert.equal(existsSync(new URL('config/economy.json', new URL('../game/', import.meta.url))), false);
   assert.equal(existsSync(new URL('config/premium.json', new URL('../game/', import.meta.url))), false);
-  assert.ok(gameRoot.endsWith('/game/'));
+  assert.equal(basename(gameRoot), 'game');
   assert.equal(catalogData.interactions.length, 0);
   for (const storyScene of graphData.scenes) {
     for (const beat of storyScene.beats.filter((b) => b.type === 'choice')) {

@@ -1,3 +1,4 @@
+import { correctS07Pacing } from './correct-s07-pacing.js';
 import { correctS06Pacing } from './correct-s06-pacing.js';
 import { correctS04Pacing } from './correct-s04-pacing.js';
 import { correctS05Pacing } from './correct-s05-pacing.js';
@@ -2718,6 +2719,7 @@ graphData.scenes = correctS01S02Pacing(graphData.scenes);
 graphData.scenes = correctS04Pacing(graphData.scenes, t);
 graphData.scenes = correctS05Pacing(graphData.scenes);
 graphData.scenes = correctS06Pacing(graphData.scenes, t);
+graphData.scenes = correctS07Pacing(graphData.scenes, t);
 export const labels = { intent: {}, tone: {}, recipient: {}, journal: {} };
 export const relationFacts = [];
 // Optional native M4 visual layer; graphData and narrative state remain unchanged.
