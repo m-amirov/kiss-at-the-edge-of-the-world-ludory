@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
+import { selectFullShard } from '../tools/ci-full-shard.mjs';
 
 const read = file => readFileSync(new URL('../' + file, import.meta.url), 'utf8');
 const m3 = read('.github/workflows/m3-narrative-qa.yml');
@@ -16,7 +17,12 @@ test('both workflows reopen their exact-head full gates on ready or explicit ful
 });
 
 test('full narrative suite runs once and Chromium has independent full and draft evidence', () => {
-  assert.match(m3, /--test-shard="\$SHARD\/4" tests\/\*\.test\.mjs/);
+  const matrix = m3.match(/shard: \[([^\]]+)\]/)?.[1]?.split(', ');
+  assert.deepEqual(matrix, ['1', '2', '3', '4', 'finale']);
+  assert.match(m3, /run: node tools\/ci-full-shard\.mjs "\$SHARD"/);
+  assert.match(m3, /needs: narrative-shard/);
+  assert.match(m3, /SHARD_RESULT: \$\{\{ needs\.narrative-shard\.result \}\}/);
+  assert.match(m3, /test "\$SHARD_RESULT" = success/);
   assert.match(m3, /node tools\/ci-draft-tests\.mjs/);
   assert.doesNotMatch(m4, /--test-shard|static-shard:/);
   assert.match(m4, /qa:m4:browser -- --smoke/);
@@ -41,4 +47,17 @@ test('draft excludes only explicit full matrices, not focused regressions', asyn
   assert.equal(skip.test('[full] multi-chapter matrix'), true);
   assert.equal(skip.test('S06 times both extra choices for every original weather'), false);
   assert.equal(skip.test('original choices preserve full authored text'), false);
+});
+
+test('full CI assigns every test file exactly once and fails closed if finale is missing', () => {
+  const files = readdirSync(new URL('../tests/', import.meta.url), { withFileTypes: true })
+    .filter(entry => entry.isFile() && entry.name.endsWith('.test.mjs'))
+    .map(entry => 'tests/' + entry.name);
+  const sets = ['1', '2', '3', '4', 'finale'].map(shard => selectFullShard(files, shard));
+  assert.ok(sets.every(set => set.length));
+  assert.deepEqual(sets.flat().sort(), [...files].sort());
+  assert.deepEqual(sets[4], ['tests/m4-finale-pacing.test.mjs']);
+  assert.throws(() => selectFullShard(files.filter(file => file !== sets[4][0]), '1'), /missing finale/);
+  assert.throws(() => selectFullShard([...files, files[0]], '2'), /duplicate files/);
+  assert.throws(() => selectFullShard(files, '5'), /Invalid full CI shard/);
 });
