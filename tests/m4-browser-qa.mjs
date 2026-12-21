@@ -684,7 +684,11 @@ async function captureSourceArtEvidence() {
 
 async function main() {
   await mkdir(evidenceDir, { recursive: true });
-  await captureSourceArtEvidence();
+  const args = process.argv.slice(2);
+  assert.ok(args.length === 0 || (args.length === 1 && args[0] === '--smoke'),
+    'Usage: m4-browser-qa.mjs [--smoke]');
+  const smoke = args[0] === '--smoke';
+  if (!smoke) await captureSourceArtEvidence();
   await new Promise((fulfill, reject) => server.listen(0, '127.0.0.1', error => error ? reject(error) : fulfill()));
   let browser;
   try {
@@ -724,6 +728,16 @@ async function main() {
       assert.equal(await mobile.page.locator('.ludory-narrative__panel').getAttribute('data-beat-id'), savedBeat);
       await assertViewport(mobile.page, 'mobile-restored');
       await mobile.page.screenshot({ path: join(evidenceDir, 'mobile-restored-nick.png'), fullPage: true });
+      if (smoke) {
+        assert.deepEqual(mobile.errors, [], 'mobile draft smoke JS errors');
+        const preview = await createPage(browser, 'desktop-smoke-1440x900', { width: 1440, height: 900 });
+        try {
+          await verifyStageNavigation(preview.page, 'desktop draft smoke');
+          assert.deepEqual(preview.errors, [], 'desktop draft smoke JS errors');
+        } finally { await preview.context.close(); }
+        console.log('M4_BROWSER_SMOKE_PASS: mobile/desktop, early choices, Back and Save/Reload; not full QA');
+        return;
+      }
       await advanceToBeat(mobile.page, 's02-road-32');
       await assertPilotCue(mobile.page, 's02-road-32', 'roadside-cafe', 'mobile S02 café', 'roadside-cafe');
       await mobile.page.screenshot({ path: join(evidenceDir, 'mobile-s02-cafe.png'), fullPage: true });

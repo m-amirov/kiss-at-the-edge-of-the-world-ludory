@@ -1,0 +1,26 @@
+# Draft and release CI
+
+| Request | M3 narrative | M4 Chromium |
+| --- | --- | --- |
+| Draft PR, no full-ci label | Fixed graph/provenance contracts plus changed tests and test files named for changed scenes | Real desktop/mobile startup, early choice, Back, save/reload; presentation proof |
+| Ready PR, or draft PR with full-ci label | All tests/*.test.mjs once across four shards | Full existing real-game browser suite; presentation proof |
+| Existing visual-migration push | Full suite | Full suite |
+
+For a draft synchronize event, the target test list uses the event's previous
+head, so a multi-commit push includes every changed test. When there is no
+previous-head field, compare the tip with its parent. Changed code under
+game-studio/src can also select tests by scene ID. The draft lane is a smoke
+gate, not a proof of coverage; add a focused regression test with every fix.
+
+The M4 static test selection was a subset of the M3 full suite. It now runs
+once in M3; full acceptance still requires both jobs independently. M4 retains
+its native generated-presentation check and full Chromium suite. Non-draft
+status never selects a smoke-only run.
+
+Before any merge or release, keep PR #9 draft and apply the full-ci label.
+Verify **both** successful full runs for the exact final head: M3 narrative
+aggregate with all four shards, and M4 browser aggregate with its **Full
+Chromium QA** step actually successful. A skipped job or older successful
+run does not count. Removing the label on a draft restores quick mode;
+once labeled, amendments trigger full again. Package, rights and platform
+acceptance remain separate gates.
