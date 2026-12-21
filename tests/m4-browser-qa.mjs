@@ -902,6 +902,7 @@ async function main() {
       await assertPilotCue(desktop.page, 's18-c91-prompt', 'source-original-s18-c91-art',
         'Original S18 Eric walking choice', 's18-hofn-harbour');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s18-restored-choices.png'), fullPage: true });
+      await advanceToBeat(desktop.page, 's22-intro-01');
       await advanceToBeat(desktop.page, 's22-s17-c90-echo-a-01');
       assert.equal(await desktop.page.locator('.ludory-narrative__panel').getAttribute('data-beat-id'),
         's22-s17-c90-echo-a-01', 'Original S17 choice A must echo at S22 before weather repair');

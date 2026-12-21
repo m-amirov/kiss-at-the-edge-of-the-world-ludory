@@ -10,16 +10,16 @@ import {
 const graph = defineNarrativeGraph(graphData);
 const catalog = defineNarrativeCatalog(catalogData);
 const scenes = new Map(graphData.scenes.map(scene => [scene.id, scene]));
-const following = { S22: 's23-intro', S23: 's23-followup-dispatch' };
+const sourceIds=['S22','S23'];
 const bridge = {
-  's22-stop-group': 's22-c90',
-  's22-stop-notes': 's22-c90',
-  's23-stop-group': 's23-c90',
-  's23-stop-notes': 's23-c90',
+  's22-stop-group': 's23-intro',
+  's22-stop-notes': 's23-intro',
+  's23-stop-group': 's23-followup-dispatch',
+  's23-stop-notes': 's23-followup-dispatch',
 };
 
 test('original S22/S23 questions, answers, and all canonical branch guards are preserved', () => {
-  for (const [id, destination] of Object.entries(following)) {
+  for (const id of sourceIds) {
     const choices = interactionBeats[id];
     assert.equal(choices?.length, 2);
     for (let i = 0; i < 2; i++) {
@@ -37,7 +37,7 @@ test('original S22/S23 questions, answers, and all canonical branch guards are p
         assert.equal(response.beats.filter(beat => beat.type === 'dialogue')
           .map(beat => beat.text.ru).join('\n\n'), option.text, answerId);
         assert.equal(response.nextSceneId,
-          i === 0 ? id.toLowerCase() + '-c91' : destination);
+          stem+'-resume');
       }
       for (const option of node.beats[1].choices) {
         assert.equal(option.effects, undefined, 'Free reflective decision was changed: ' + stem);
@@ -60,11 +60,11 @@ test('original S22/S23 questions, answers, and all canonical branch guards are p
   }
   const nChoices = sceneId => scenes.get(sceneId).beats
     .filter(beat => beat.type === 'choice').at(-1).choices.length;
-  assert.equal(nChoices('s22-common-a'), 2);
+  assert.equal(nChoices('s22-common-a-tail'), 2);
   assert.equal(nChoices('s22-common-b'), 2);
   assert.equal(nChoices('s23-evening-dispatch'), 4);
   assert.equal(nChoices('s23-contact-dispatch'), 4);
-  assert.equal(nChoices('s23-common-a'), 2);
+  assert.equal(nChoices('s23-common-a-tail'), 2);
   assert.equal(nChoices('s23-followup-dispatch'), 3);
 });
 

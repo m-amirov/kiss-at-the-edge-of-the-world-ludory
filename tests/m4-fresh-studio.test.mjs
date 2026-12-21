@@ -4,7 +4,7 @@ import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { assertCanonicalSplit, s24s25Splits, s24s25AddedIds, s58s26s27Splits, s58s26s27AddedIds, day14Splits, day14AddedIds, day15Splits, day15Redirects, day15AddedIds, day18Splits, day18Redirects, day18AddedIds, day18PriorSplitOverrides, finaleSplits, finaleRedirects, finaleAddedIds, s65s03CorrectionSplits, s65s03CorrectionAddedIds, s01s02CorrectionSplits, s01s02CorrectionAddedIds, s05CorrectionSplits, s05CorrectionAddedIds, s04CorrectionSplits, s04CorrectionAddedIds, s06CorrectionSplits, s06CorrectionAddedIds, s07CorrectionSplits, s07CorrectionAddedIds, s08CorrectionSplits, s08CorrectionAddedIds, s66s09s10CorrectionSplits, s66s09s10CorrectionAddedIds, s11CorrectionSplits, s11CorrectionAddedIds, s12CorrectionSplits, s12CorrectionAddedIds, s13CorrectionSplits, s13CorrectionAddedIds, s14CorrectionSplits, s14CorrectionAddedIds, s15CorrectionSplits, s15CorrectionAddedIds, s16CorrectionSplits, s16CorrectionAddedIds, s17CorrectionSplits, s17CorrectionAddedIds, s18s20CorrectionSplits, s18s20CorrectionAddedIds, s19s21s61CorrectionSplits, s19s21s61CorrectionAddedIds } from './helpers/canonical-scene-preservation.mjs';
+import { assertCanonicalSplit, s24s25Splits, s24s25AddedIds, s58s26s27Splits, s58s26s27AddedIds, day14Splits, day14AddedIds, day15Splits, day15Redirects, day15AddedIds, day18Splits, day18Redirects, day18AddedIds, day18PriorSplitOverrides, finaleSplits, finaleRedirects, finaleAddedIds, s65s03CorrectionSplits, s65s03CorrectionAddedIds, s01s02CorrectionSplits, s01s02CorrectionAddedIds, s05CorrectionSplits, s05CorrectionAddedIds, s04CorrectionSplits, s04CorrectionAddedIds, s06CorrectionSplits, s06CorrectionAddedIds, s07CorrectionSplits, s07CorrectionAddedIds, s08CorrectionSplits, s08CorrectionAddedIds, s66s09s10CorrectionSplits, s66s09s10CorrectionAddedIds, s11CorrectionSplits, s11CorrectionAddedIds, s12CorrectionSplits, s12CorrectionAddedIds, s13CorrectionSplits, s13CorrectionAddedIds, s14CorrectionSplits, s14CorrectionAddedIds, s15CorrectionSplits, s15CorrectionAddedIds, s16CorrectionSplits, s16CorrectionAddedIds, s17CorrectionSplits, s17CorrectionAddedIds, s18s20CorrectionSplits, s18s20CorrectionAddedIds, s19s21s61CorrectionSplits, s19s21s61CorrectionAddedIds, s22s23CorrectionSplits, s22s23CorrectionAddedIds } from './helpers/canonical-scene-preservation.mjs';
 
 const repoRoot = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const original = join(repoRoot, 'game');
@@ -43,7 +43,7 @@ test('fresh Studio game is independently owned and consumes native presentation'
   for (const beat of baselineBeats) {
     assert.deepEqual(byBeatId.get(beat.id), beat, 'canonical beat lost or changed: ' + beat.id);
   }
-  const allSplits = { ...s24s25Splits, ...s58s26s27Splits, ...day14Splits, ...day15Splits, ...day18Splits, ...day18PriorSplitOverrides, ...finaleSplits, ...s65s03CorrectionSplits, ...s01s02CorrectionSplits, ...s05CorrectionSplits, ...s04CorrectionSplits, ...s06CorrectionSplits, ...s07CorrectionSplits, ...s08CorrectionSplits, ...s66s09s10CorrectionSplits, ...s11CorrectionSplits, ...s12CorrectionSplits, ...s13CorrectionSplits, ...s14CorrectionSplits, ...s15CorrectionSplits, ...s16CorrectionSplits, ...s17CorrectionSplits, ...s18s20CorrectionSplits, ...s19s21s61CorrectionSplits };
+  const allSplits = { ...s24s25Splits, ...s58s26s27Splits, ...day14Splits, ...day15Splits, ...day18Splits, ...day18PriorSplitOverrides, ...finaleSplits, ...s65s03CorrectionSplits, ...s01s02CorrectionSplits, ...s05CorrectionSplits, ...s04CorrectionSplits, ...s06CorrectionSplits, ...s07CorrectionSplits, ...s08CorrectionSplits, ...s66s09s10CorrectionSplits, ...s11CorrectionSplits, ...s12CorrectionSplits, ...s13CorrectionSplits, ...s14CorrectionSplits, ...s15CorrectionSplits, ...s16CorrectionSplits, ...s17CorrectionSplits, ...s18s20CorrectionSplits, ...s19s21s61CorrectionSplits, ...s22s23CorrectionSplits };
   const splitFragments = new Set(Object.keys(allSplits));
   for (const id of splitFragments) assert.ok(canonicalIds.has(id), 'unknown original split scene: ' + id);
   assert.equal(s24s25AddedIds.length, 40);
@@ -55,7 +55,7 @@ test('fresh Studio game is independently owned and consumes native presentation'
   assert.equal(finaleAddedIds.length, 33);
   assert.equal(s65s03CorrectionAddedIds.length, 5);
   assert.equal(s01s02CorrectionAddedIds.length, 6);
-  const allAddedIds = [...s24s25AddedIds, ...s58s26s27AddedIds, ...day14AddedIds, ...day15AddedIds, ...day18AddedIds, ...finaleAddedIds, ...s65s03CorrectionAddedIds, ...s01s02CorrectionAddedIds, ...s05CorrectionAddedIds, ...s04CorrectionAddedIds, ...s06CorrectionAddedIds, ...s07CorrectionAddedIds, ...s08CorrectionAddedIds, ...s66s09s10CorrectionAddedIds, ...s11CorrectionAddedIds, ...s12CorrectionAddedIds, ...s13CorrectionAddedIds, ...s14CorrectionAddedIds, ...s15CorrectionAddedIds, ...s16CorrectionAddedIds, ...s17CorrectionAddedIds, ...s18s20CorrectionAddedIds, ...s19s21s61CorrectionAddedIds];
+  const allAddedIds = [...s24s25AddedIds, ...s58s26s27AddedIds, ...day14AddedIds, ...day15AddedIds, ...day18AddedIds, ...finaleAddedIds, ...s65s03CorrectionAddedIds, ...s01s02CorrectionAddedIds, ...s05CorrectionAddedIds, ...s04CorrectionAddedIds, ...s06CorrectionAddedIds, ...s07CorrectionAddedIds, ...s08CorrectionAddedIds, ...s66s09s10CorrectionAddedIds, ...s11CorrectionAddedIds, ...s12CorrectionAddedIds, ...s13CorrectionAddedIds, ...s14CorrectionAddedIds, ...s15CorrectionAddedIds, ...s16CorrectionAddedIds, ...s17CorrectionAddedIds, ...s18s20CorrectionAddedIds, ...s19s21s61CorrectionAddedIds, ...s22s23CorrectionAddedIds];
   assert.equal(new Set(allAddedIds).size, allAddedIds.length);
   for (const id of allAddedIds) {
     assert.ok(!canonicalIds.has(id), 'new pacing ID conflicts with canonical scene: ' + id);
@@ -77,11 +77,6 @@ test('fresh Studio game is independently owned and consumes native presentation'
       's16-room': 's16-c91',
       's17-n-a': 's17-c91',
       's17-common-a': 's17-pacing-common',
-      's22-intro': 's22-s17-c90-echo-dispatch',
-      's22-stop-group': 's22-c90',
-      's22-stop-notes': 's22-c90',
-      's23-stop-group': 's23-c90',
-      's23-stop-notes': 's23-c90',
       's60-common': 's41-intro',
       's24-evening-nick': 's24-c90',
       's24-evening-damir': 's24-c90',

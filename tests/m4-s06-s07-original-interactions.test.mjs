@@ -542,16 +542,18 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
       d.advance('s18-intro');
       d.advance('s18-c90'); d.choose('s18-c90-choice', 'a'); d.advance('s18-c90-answer-a'); d.advance('s18-intro-middle');
       d.advance('s18-c91'); d.choose('s18-c91-choice', 'b'); d.advance('s18-c91-answer-b');
-      d.advance('s22-intro');
       d.advance('s18-intro-tail'); d.choose('s18-contact-choice', 'kiss');
       d.advance('s18-kiss'); d.advance('s18-common');
       d.choose('s18-payoff-dispatch-choice','k'); d.advance('s18-k');
       d.choose('s18-followup-choice', 'postcards'); d.advance('s18-postcards');
+      d.advance('s22-intro');
       assert.equal(d.state.narrative.sceneId, 's22-s17-c90-echo-dispatch');
       const checkpointS22 = JSON.parse(JSON.stringify(d.state));
       d.choose('s22-s17-c90-echo-dispatch-choice',c);
       assert.equal(sourceText('s22-s17-c90-echo-' + c), sourceEcho[c === 'a' ? 1 : 2]);
       d.advance('s22-s17-c90-echo-' + c);
+      assert.equal(d.state.narrative.sceneId, 's22-intro-tail');
+      d.advance('s22-intro-tail');
       assert.equal(d.state.narrative.sceneId, 's22-weather-dispatch');
       assert.equal(d.state.narrative.flags['s17-evening-eric'], true);
 
@@ -738,12 +740,12 @@ test('S16/S17 original choices and S22 delayed echo keep canonical scene and ima
   assert.equal(scene('s22-s17-c90-echo-dispatch').beats[0].choices.length,3);
   const fallback = scene('s22-s17-c90-echo-dispatch').beats[0].choices
     .find(choice => choice.id === 'legacy');
-  assert.equal(fallback.targetSceneId, 's22-weather-dispatch');
+  assert.equal(fallback.targetSceneId, 's22-intro-tail');
   assert.deepEqual(fallback.when, { not: { any: [
     { flag: 's17-extra-c90-a' }, { flag: 's17-extra-c90-b' },
   ] } });
-  assert.equal(scene('s22-s17-c90-echo-a').nextSceneId,'s22-weather-dispatch');
-  assert.equal(scene('s22-s17-c90-echo-b').nextSceneId,'s22-weather-dispatch');
+  assert.equal(scene('s22-s17-c90-echo-a').nextSceneId,'s22-intro-tail');
+  assert.equal(scene('s22-s17-c90-echo-b').nextSceneId,'s22-intro-tail');
   for (const suffix of ['a','b']) {
     assert.equal(sourceText('s22-s17-c90-echo-'+suffix),
       interactionEchoes.S22[0][suffix === 'a' ? 1 : 2]);

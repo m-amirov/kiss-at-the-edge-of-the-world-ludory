@@ -1247,3 +1247,25 @@ export const s19s21s61CorrectionAddedIds=Object.freeze([
   ...Object.keys(s19s21s61CorrectionSplits).map(x=>x+'-tail'),
   's19-c91-resume','s21-c91-resume','s61-c91-resume',
 ]);
+
+export const s22s23CorrectionSplits=Object.freeze({
+  's22-intro': [['s22-intro',1,'s22-s17-c90-echo-dispatch'],['s22-intro-tail',11,'s22-weather-dispatch']],
+  's22-common-a': [['s22-common-a',13,'s22-at-13'],['s22-common-14',1,'s22-at-14'],['s22-common-a-tail',8,null]],
+  ...Object.fromEntries([['nick',2],['erik',2],['damir',1]].map(([key,rest])=>{
+    const id='s22-weather-'+key;
+    return [id,[[id,3,'s22-c90'],[id+'-tail',rest,'s22-common-a']]];
+  })),
+  ...Object.fromEntries([['eric',1],['nick',2],['damir',2],['alice',2]].map(([key,rest])=>{
+    const id='s23-evening-'+key;
+    return [id,[[id,2,'s23-c90'],[id+'-tail',rest,'s23-contact-dispatch']]];
+  })),
+  's23-common-a': [['s23-common-a',8,'s23-at-8'],['s23-common-after-8',2,'s23-at-10'],
+    ['s23-common-after-10',1,'s23-at-11'],['s23-common-a-tail',1,null]],
+  's23-choice-read': [['s23-choice-read',1,'s23-choice-read-pacing'],['s23-choice-read-tail',4,'s23-common-b']],
+  's23-choice-trial': [['s23-choice-trial',1,'s23-choice-trial-pacing'],['s23-choice-trial-tail',3,'s23-common-b']],
+});
+export const s22s23CorrectionAddedIds=Object.freeze([
+  ...Object.values(s22s23CorrectionSplits).flatMap(fragments=>fragments.slice(1).map(([id])=>id)),
+  's22-at-13','s22-at-14','s22-c90-resume','s22-c91-resume',
+  's23-at-8','s23-at-10','s23-at-11','s23-choice-read-pacing','s23-choice-trial-pacing','s23-c90-resume','s23-c91-resume',
+]);
