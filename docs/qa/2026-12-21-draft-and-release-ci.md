@@ -3,7 +3,7 @@
 | Request | M3 narrative | M4 Chromium |
 | --- | --- | --- |
 | Draft PR, no full-ci label | Fixed graph/provenance contracts plus changed tests and test files named for changed scenes | Real desktop/mobile startup, early choice, Back, save/reload; presentation proof |
-| Ready PR, or draft PR with full-ci label | All tests/*.test.mjs once across four shards | Full existing real-game browser suite; presentation proof |
+| Ready PR, or draft PR with full-ci label | All tests/*.test.mjs once across four general shards and the dedicated finale shard | Full existing real-game browser suite; presentation proof |
 | Existing visual-migration push | Full suite | Full suite |
 
 For a draft synchronize event, the target test list uses the event's previous
@@ -27,7 +27,7 @@ status never selects a smoke-only run.
 
 Before any merge or release, keep PR #9 draft and apply the full-ci label.
 Verify **both** successful full runs for the exact final head: M3 narrative
-aggregate with all four shards, and M4 browser aggregate with its **Full
+aggregate with all five shards, and M4 browser aggregate with its **Full
 Chromium QA** step actually successful. A skipped job or older successful
 run does not count. Removing the label on a draft restores quick mode;
 once labeled, amendments trigger full again. Package, rights and platform
@@ -38,3 +38,9 @@ exhausted the 60-minute cap on shards 2 and 4. M4 full gets 90 minutes after
 run 50882879526 exhausted 40 minutes while still visiting late routes. The
 M4 draft bound stays 40 minutes; M3 draft stays at 12. Test commands,
 assertions and all aggregate requirements are unchanged.
+
+Run 50882879550 passed general shards 1, 2 and 3. Shard 4 timed out
+after 90 minutes; its finale test had already passed after 57 minutes.
+Move that whole file to a dedicated required job without changing its
+assertions or excluding it from the aggregate. The other files keep a
+fixed four-way round-robin assignment.

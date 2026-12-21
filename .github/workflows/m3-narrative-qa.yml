@@ -43,7 +43,7 @@ jobs:
           node tools/ci-draft-tests.mjs
 
   narrative-shard:
-    name: narrative shard ${{ matrix.shard }}/4
+    name: narrative shard ${{ matrix.shard }}
     if: github.event.pull_request.draft != true || contains(github.event.pull_request.labels.*.name, 'full-ci')
     runs-on: ubuntu-latest
     # Full route matrices exhausted the former 60-minute job limit.
@@ -51,7 +51,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4]
+        shard: [1, 2, 3, 4, finale]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -69,7 +69,23 @@ jobs:
       - name: Canonical narrative suite shard
         env:
           SHARD: ${{ matrix.shard }}
-        run: node --test --test-concurrency=2 --test-shard="$SHARD/4" tests/*.test.mjs
+          LC_ALL: C
+        run: |
+          set -euo pipefail
+          finale=tests/m4-finale-pacing.test.mjs
+          [[ -f "$finale" ]]
+          if [[ "$SHARD" == finale ]]; then
+            node --test "$finale"
+            exit
+          fi
+          [[ "$SHARD" =~ ^[1-4]$ ]]
+          files=(tests/*.test.mjs)
+          selected=()
+          for ((i=SHARD-1; i<${#files[@]}; i+=4)); do
+            [[ "${files[i]}" == "$finale" ]] || selected+=("${files[i]}")
+          done
+          ((${#selected[@]} > 0))
+          node --test --test-concurrency=2 "${selected[@]}"
 
   narrative:
     name: narrative
@@ -77,7 +93,7 @@ jobs:
     needs: narrative-shard
     if: always() && (github.event.pull_request.draft != true || contains(github.event.pull_request.labels.*.name, 'full-ci'))
     steps:
-      - name: Require all four full shards to succeed
+      - name: Require all full shards to succeed
         env:
           SHARD_RESULT: ${{ needs.narrative-shard.result }}
         run: |
