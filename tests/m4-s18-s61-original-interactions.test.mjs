@@ -26,12 +26,12 @@ const followups = {
   S61: 's22-intro',
 };
 const bridges = {
-  's18-postcards': 's18-c90',
-  's18-song': 's18-c90',
+  's18-postcards': 's22-intro',
+  's18-song': 's22-intro',
   's19-camera-free': 's19-c90',
   's19-breakfast': 's19-c90',
-  's20-breakfast': 's20-c90',
-  's20-waterfront': 's20-c90',
+  's20-breakfast': 's22-intro',
+  's20-waterfront': 's22-intro',
   's21-friend': 's21-c90',
   's21-bookstore': 's21-c90',
   's61-friend': 's61-c90',
@@ -120,8 +120,10 @@ test('source-verbatim S18/S19/S20/S21/S61 choices and original art, without econ
         assert.ok(answer, 'Missing original response scene ' + id);
         assert.equal(answer.beats.filter(beat => beat.type === 'dialogue')
           .map(beat => beat.text.ru).join('\n\n'), option.text);
-        assert.equal(answer.nextSceneId, i === 0
-          ? sourceId.toLowerCase() + '-c91' : followups[sourceId]);
+        const opening=sourceId==='S18'||sourceId==='S20';
+        assert.equal(answer.nextSceneId, opening
+          ? sourceId.toLowerCase()+(i===0?'-intro-middle':'-intro-tail')
+          : (i===0?sourceId.toLowerCase()+'-c91':followups[sourceId]));
       }
       for (const suffix of ['prompt', 'choice', 'answer-a-01', 'answer-b-01']) {
         const beatId = stem + '-' + suffix;
