@@ -1195,3 +1195,12 @@ export const s14CorrectionSplits=Object.freeze({
   's14-common-a': [['s14-common-a',6,'s14-c90'],['s14-common-middle',17,'s14-c91'],['s14-common-tail',4,null]],
 });
 export const s14CorrectionAddedIds=Object.freeze(['s14-common-middle','s14-common-tail']);
+
+export const s15CorrectionSplits=Object.freeze({
+  's15-common-a': [['s15-common-a',3,'s15-pacing-at-3'],['s15-common-middle',17,'s15-pacing-at-20'],
+    ['s15-common-21-23',3,'s15-pacing-at-23'],['s15-common-tail',7,null]],
+});
+export const s15CorrectionAddedIds=Object.freeze([
+  's15-common-middle','s15-common-21-23','s15-common-tail','s15-pacing-at-3',
+  's15-pacing-at-20','s15-pacing-at-23','s15-c90-resume','s15-c91-resume',
+]);

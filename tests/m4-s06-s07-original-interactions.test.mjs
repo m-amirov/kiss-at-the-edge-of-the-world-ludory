@@ -473,17 +473,19 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
       d.advance('s15-intro');
       d.choose('s15-voice-dispatch', 'eric'); d.advance('s15-other-voice');
       d.advance('s15-common-a');
-      d.choose('s15-privacy-choice', policy);
-      d.advance({ a:'s15-privacy', b:'s15-observed', c:'s15-shared-file' }[policy]);
-      d.advance('s15-common-b');
-      d.choose('s15-gesture-dispatch', walk ? 'walk' : 'photo');
-      d.advance(walk ? 's15-evening-walk' : 's15-evening-photo');
-      d.advance('s15-c90'); d.choose('s15-c90-choice', c);
-      d.advance('s15-c90-answer-' + c);
+      d.choose('s15-pacing-at-3-choice','other');
+      d.advance('s15-c90'); d.choose('s15-c90-choice',c); d.advance('s15-c90-answer-'+c);
+      d.choose('s15-c90-resume-choice','other');
+      d.advance('s15-common-middle'); d.choose('s15-pacing-at-20-choice','other');
+      d.advance('s15-common-21-23'); d.choose('s15-pacing-at-23-choice','other');
       const saved = JSON.parse(JSON.stringify(d.state));
-      const restored = makeDriver(graph, catalog, saved);
-      restored.advance('s15-c91'); restored.choose('s15-c91-choice', e);
-      restored.advance('s15-c91-answer-' + e);
+      const restored = makeDriver(graph,catalog,saved);
+      restored.advance('s15-c91'); restored.choose('s15-c91-choice',e); restored.advance('s15-c91-answer-'+e);
+      restored.choose('s15-c91-resume-choice','other'); restored.advance('s15-common-tail');
+      restored.choose('s15-privacy-choice',policy);
+      restored.advance({a:'s15-privacy',b:'s15-observed',c:'s15-shared-file'}[policy]);
+      restored.advance('s15-common-b'); restored.choose('s15-gesture-dispatch',walk?'walk':'photo');
+      restored.advance(walk?'s15-evening-walk':'s15-evening-photo');
       assert.equal(restored.state.narrative.sceneId, 's16-intro', 
         [a,b,c,e,policy].join('') + ': original S14/S15 did not converge on S16');
       assert.equal(restored.state.narrative.flags['eric-pace-slow'], true);
@@ -674,7 +676,7 @@ test('S14/S15 original questions, responses and admitted original art remain exa
         const answer = name + '-answer-' + option.code.toLowerCase();
         assert.equal(sourceText(answer), option.text);
         assert.equal(scene(answer).nextSceneId,
-          sourceId==='S14' ? (i===0?'s14-common-middle':'s14-common-tail') : (i===0?'s15-c91':next));
+          sourceId==='S14' ? (i===0?'s14-common-middle':'s14-common-tail') : name+'-resume');
       }
       const [kind, media] = illustrations[i];
       for (const beat of [name + '-prompt', name + '-choice',
@@ -687,9 +689,9 @@ test('S14/S15 original questions, responses and admitted original art remain exa
   }
   for (const [id, next] of Object.entries({
     's14-gesture-walk': 's15-intro', 's14-gesture-photo': 's15-intro',
-    's15-evening-walk': 's15-c90', 's15-evening-photo': 's15-c90',
+    's15-evening-walk': 's16-intro', 's15-evening-photo': 's16-intro',
   })) assert.equal(scene(id).nextSceneId, next);
-  assert.equal(scene('s15-common-a').beats.at(-1).choices.length, 3,
+  assert.equal(scene('s15-common-tail').beats.at(-1).choices.length, 3,
     'S15 original consent/privacy branching lost');
   assert.equal(scene('s14-common-tail').beats.at(-1).choices.length, 2);
 });
