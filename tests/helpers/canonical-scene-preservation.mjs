@@ -1086,3 +1086,18 @@ export const s04CorrectionAddedIds = Object.freeze([
   's04-pacing-enter-90','s04-pacing-after-24','s04-pacing-resume-90',
   's04-pacing-enter-91','s04-pacing-after-67','s04-pacing-resume-91',
 ]);
+
+export const s06CorrectionSplits = Object.freeze({
+  's06-common-b': [
+    ['s06-common-b', 18, 's06-pacing-enter-90'],
+    ['s06-common-19-20', 2, 's06-pacing-after-20'],
+    ['s06-common-middle', 30, 's06-pacing-enter-91'],
+    ['s06-common-51-52', 2, 's06-pacing-after-52'],
+    ['s06-common-tail', 32, null],
+  ],
+});
+export const s06CorrectionAddedIds = Object.freeze([
+  's06-common-19-20','s06-common-middle','s06-common-51-52','s06-common-tail',
+  's06-pacing-enter-90','s06-pacing-after-20','s06-pacing-resume-90',
+  's06-pacing-enter-91','s06-pacing-after-52','s06-pacing-resume-91',
+]);

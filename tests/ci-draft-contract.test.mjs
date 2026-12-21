@@ -34,3 +34,11 @@ test('draft selection stays narrow and only uses tracked available tests', async
     'game-studio/src/correct-s05-pacing.js', 'docs/notes.md']);
   assert.deepEqual(selected, files.slice(0,7).sort());
 });
+
+test('draft excludes only explicit full matrices, not focused regressions', async () => {
+  const { draftSkipPattern } = await import('../tools/ci-draft-tests.mjs');
+  const skip = new RegExp(draftSkipPattern);
+  assert.equal(skip.test('[full] multi-chapter matrix'), true);
+  assert.equal(skip.test('S06 times both extra choices for every original weather'), false);
+  assert.equal(skip.test('original choices preserve full authored text'), false);
+});

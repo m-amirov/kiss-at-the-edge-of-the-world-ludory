@@ -39,8 +39,8 @@ test('original S06/S07 options, dialogue, S08 echo and visual sources are intact
   assert.doesNotThrow(() => defineNarrativeGraph(graphData));
   assert.doesNotThrow(() => defineNarrativeCatalog(catalogData));
   const exits = {
-    's06-favorite-place': 's06-c90',
-    's06-music': 's06-c90',
+    's06-favorite-place': 's07-intro',
+    's06-music': 's07-intro',
     's07-eric-favorite': 's07-c90',
     's07-eric-music': 's07-c90',
   };
@@ -145,22 +145,32 @@ function reachS06(graph, catalog) {
   return JSON.parse(JSON.stringify(d.state));
 }
 
-test('16 S06/S07 answer permutations preserve native route effects and S08 callback', () => {
+
+function traverseS06(d, a, b, route) {
+  d.advance('s06-intro'); d.choose('s06-weather-dispatch', 'other');
+  d.advance('s06-weather-other'); d.advance('s06-common-a');
+  d.choose('s06-seat-dispatch', 'eric'); d.advance('s06-seat-eric');
+  d.advance('s06-common-b'); d.choose('s06-pacing-enter-90-choice', 'other');
+  d.advance('s06-common-19-20'); d.choose('s06-pacing-after-20-choice', 'other');
+  d.advance('s06-c90'); d.choose('s06-c90-choice', a); d.advance('s06-c90-answer-' + a);
+  d.choose('s06-pacing-resume-90-choice', 'other');
+  d.advance('s06-common-middle'); d.choose('s06-pacing-enter-91-choice', 'other');
+  d.advance('s06-common-51-52'); d.choose('s06-pacing-after-52-choice', 'other');
+  d.advance('s06-c91'); d.choose('s06-c91-choice', b); d.advance('s06-c91-answer-' + b);
+  d.choose('s06-pacing-resume-91-choice', 'other');
+  d.advance('s06-common-tail'); d.choose('s06-eric-choice', route); d.advance('s06-' + route);
+  assert.equal(d.state.narrative.sceneId, 's07-intro');
+}
+
+test('[full] 16 S06/S07 answer permutations preserve native route effects and S08 callback', () => {
   const graph = defineNarrativeGraph(graphData);
   const catalog = defineNarrativeCatalog(catalogData);
   const saved = reachS06(graph, catalog);
   for (const a of ['a', 'b']) for (const b of ['a', 'b'])
     for (const c of ['a', 'b']) for (const e of ['a', 'b']) {
       const d = makeDriver(graph, catalog, JSON.parse(JSON.stringify(saved)));
-      d.advance('s06-intro'); d.choose('s06-weather-dispatch', 'other');
-      d.advance('s06-weather-other'); d.advance('s06-common-a');
-      d.choose('s06-seat-dispatch', 'eric'); d.advance('s06-seat-eric');
-      d.advance('s06-common-b');
       const route = a === 'a' ? 'favorite-place' : 'music';
-      d.choose('s06-eric-choice', route);
-      d.advance('s06-' + route);
-      d.advance('s06-c90'); d.choose('s06-c90-choice', a); d.advance('s06-c90-answer-' + a);
-      d.advance('s06-c91'); d.choose('s06-c91-choice', b); d.advance('s06-c91-answer-' + b);
+      traverseS06(d, a, b, route);
       d.advance('s07-intro'); d.choose('s07-weather-dispatch', 'nick');
       d.advance('s07-weather-nick'); d.choose('s07-seat-dispatch', 'other');
       d.advance('s07-common-a'); d.choose('s07-consent-dispatch', 'accepted');
@@ -231,17 +241,11 @@ test('S08/S66/S09 source decisions, original answers and native visuals survive 
   assert.equal(scene('s09-intro').beats.at(-1).choices.length, 3);
 });
 
-test('64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve canonical routes', () => {
+test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve canonical routes', () => {
   const graph = defineNarrativeGraph(graphData);
   const catalog = defineNarrativeCatalog(catalogData);
   const d = makeDriver(graph, catalog, reachS06(graph, catalog));
-  d.advance('s06-intro'); d.choose('s06-weather-dispatch', 'other');
-  d.advance('s06-weather-other'); d.advance('s06-common-a');
-  d.choose('s06-seat-dispatch', 'eric'); d.advance('s06-seat-eric');
-  d.advance('s06-common-b'); d.choose('s06-eric-choice', 'favorite-place');
-  d.advance('s06-favorite-place');
-  d.advance('s06-c90'); d.choose('s06-c90-choice', 'a'); d.advance('s06-c90-answer-a');
-  d.advance('s06-c91'); d.choose('s06-c91-choice', 'a'); d.advance('s06-c91-answer-a');
+  traverseS06(d, 'a', 'a', 'favorite-place');
   d.advance('s07-intro'); d.choose('s07-weather-dispatch', 'nick');
   d.advance('s07-weather-nick'); d.choose('s07-seat-dispatch', 'other');
   d.advance('s07-common-a'); d.choose('s07-consent-dispatch', 'accepted');

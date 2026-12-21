@@ -17,6 +17,9 @@ export function selectDraftTests(tracked, paths) {
     [...sceneIds].some(id => path.split(/[-./]/).includes(id))).sort();
 }
 
+// Explicitly reserve only diagnosed long, cross-chapter matrices for full CI.
+export const draftSkipPattern = String.raw`^\[full\] `;
+
 function git(...args) {
   return execFileSync('git', args, { encoding: 'utf8' });
 }
@@ -31,7 +34,7 @@ function main() {
   const tests = selectDraftTests(tracked, changed);
   if (!contracts.every(path => tests.includes(path))) throw new Error('Missing draft CI contract');
   console.log('DRAFT_NARRATIVE_TESTS (not full release QA):', tests.join(' '));
-  const result = spawnSync(process.execPath, ['--test', '--test-concurrency=2', ...tests], { stdio: 'inherit' });
+  const result = spawnSync(process.execPath, ['--test', '--test-concurrency=2', '--test-skip-pattern', draftSkipPattern, ...tests], { stdio: 'inherit' });
   if (result.error) throw result.error;
   process.exitCode = result.status ?? 1;
 }

@@ -70,7 +70,7 @@ function makeDriver(graph, catalog, initialState) {
   };
 }
 
-test('all 16 restored S04/S05 option permutations retain canon and arrive at S06', () => {
+test('[full] all 16 restored S04/S05 option permutations retain canon and arrive at S06', () => {
   const graph = defineNarrativeGraph(graphData);
   const catalog = defineNarrativeCatalog(catalogData);
   const d = makeDriver(graph, catalog, { narrative: createNarrativeState(graph) });

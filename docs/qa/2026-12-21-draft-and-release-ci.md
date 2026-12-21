@@ -11,6 +11,12 @@ head, so a multi-commit push includes every changed test. When there is no
 previous-head field, compare the tip with its parent. Changed code under
 game-studio/src can also select tests by scene ID. The draft lane is a smoke
 gate, not a proof of coverage; add a focused regression test with every fix.
+Exactly three measured long integration matrices (S04/S05, S06/S07 and
+S08 through S11) are currently marked `[full]`. They run unchanged in M3
+full; the draft runner excludes their names, not their files. Static checks
+in those files and focused native S04/S06 timing replays still run in draft.
+The preceding S04 draft timed out after 12 minutes (50831388746); increasing
+the timeout rather than separating these checks would not deliver fast CI.
 
 The M4 static test selection was a subset of the M3 full suite. It now runs
 once in M3; full acceptance still requires both jobs independently. M4 retains
