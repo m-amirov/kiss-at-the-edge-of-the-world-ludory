@@ -1228,3 +1228,22 @@ export const s18s20CorrectionSplits=Object.freeze({
 export const s18s20CorrectionAddedIds=Object.freeze([
   's18-intro-middle','s18-intro-tail','s20-intro-middle','s20-intro-tail',
 ]);
+
+const s19s21s61ReplyFragments=(id,cut,rest,next)=>[
+  [id,cut,id.slice(0,3)+'-c91'],[id+'-tail',rest,next],
+];
+export const s19s21s61CorrectionSplits=Object.freeze({
+  's19-intro': [['s19-intro',22,'s19-c90'],['s19-intro-tail',21,null]],
+  's21-intro': [['s21-intro',4,'s21-c90'],['s21-intro-tail',3,'s21-choice-note']],
+  's61-intro': [['s61-intro',7,'s61-c90'],['s61-intro-tail',5,'s61-editor-dispatch']],
+  ...Object.fromEntries(['private-photo','no-photo','ask-tomorrow'].map(x=>
+    ['s19-'+x,s19s21s61ReplyFragments('s19-'+x,2,4,'s19-common-a')])),
+  ...Object.fromEntries(['people','place','own'].map(x=>
+    ['s21-'+x,s19s21s61ReplyFragments('s21-'+x,1,1,'s21-common')])),
+  ...Object.fromEntries(['r-a','r-b','r-c'].map(x=>
+    ['s61-'+x,s19s21s61ReplyFragments('s61-'+x,2,1,'s61-common-a')])),
+});
+export const s19s21s61CorrectionAddedIds=Object.freeze([
+  ...Object.keys(s19s21s61CorrectionSplits).map(x=>x+'-tail'),
+  's19-c91-resume','s21-c91-resume','s61-c91-resume',
+]);
