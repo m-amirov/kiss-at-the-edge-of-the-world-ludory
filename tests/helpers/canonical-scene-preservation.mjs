@@ -1070,3 +1070,19 @@ export const s05CorrectionSplits = Object.freeze({
   's05-common': [['s05-common', 28, 's05-c91'], ['s05-common-tail', 32, 's06-intro']],
 });
 export const s05CorrectionAddedIds = Object.freeze(['s05-weather', 's05-common-tail']);
+
+// S04 branches differ by one paragraph; the same two choice nodes are shared.
+export const s04CorrectionSplits = Object.freeze({
+  's04-common': [
+    ['s04-common', 23, 's04-pacing-enter-90'],
+    ['s04-common-24', 1, 's04-pacing-after-24'],
+    ['s04-common-middle', 42, 's04-pacing-enter-91'],
+    ['s04-common-67', 1, 's04-pacing-after-67'],
+    ['s04-common-tail', 42, null],
+  ],
+});
+export const s04CorrectionAddedIds = Object.freeze([
+  's04-common-24','s04-common-middle','s04-common-67','s04-common-tail',
+  's04-pacing-enter-90','s04-pacing-after-24','s04-pacing-resume-90',
+  's04-pacing-enter-91','s04-pacing-after-67','s04-pacing-resume-91',
+]);

@@ -125,9 +125,16 @@ function reachS06(graph, catalog) {
   d.advance('s03-waterfront-tail'); d.choose('s03-after-pharmacy-choice', 'message'); d.advance('s03-message');
   d.advance('s04-intro'); d.choose('s04-camera-consent-choice', 'accepted');
   d.advance('s04-accepted'); d.advance('s04-common');
-  d.choose('s04-s03-dispatch', 'message'); d.advance('s04-after-message');
+  d.choose('s04-pacing-enter-90-choice', 'standard');
   d.advance('s04-c90'); d.choose('s04-c90-choice', 'b'); d.advance('s04-c90-answer-b');
+  d.choose('s04-pacing-resume-90-choice', 'standard');
+  d.advance('s04-common-24'); d.choose('s04-pacing-after-24-choice', 'standard');
+  d.advance('s04-common-middle'); d.choose('s04-pacing-enter-91-choice', 'standard');
   d.advance('s04-c91'); d.choose('s04-c91-choice', 'b'); d.advance('s04-c91-answer-b');
+  d.choose('s04-pacing-resume-91-choice', 'standard');
+  d.advance('s04-common-67'); d.choose('s04-pacing-after-67-choice', 'standard');
+  d.advance('s04-common-tail');
+  d.choose('s04-s03-dispatch', 'message'); d.advance('s04-after-message');
   d.advance('s05-intro');
   d.advance('s05-c90'); d.choose('s05-c90-choice', 'a'); d.advance('s05-c90-answer-a');
   d.advance('s05-weather'); d.choose('s05-weather-choice', 'nick');

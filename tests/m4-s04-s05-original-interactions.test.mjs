@@ -13,8 +13,8 @@ const textOf = id => scene(id).beats.filter(b => b.type === 'dialogue').map(b =>
 test('all four S04/S05 C90/C91 decisions use exact source prose and native media', () => {
   assert.doesNotThrow(() => defineNarrativeGraph(graphData));
   assert.doesNotThrow(() => defineNarrativeCatalog(catalogData));
-  assert.equal(scene('s04-after-message').nextSceneId, 's04-c90');
-  assert.equal(scene('s04-after-silence').nextSceneId, 's04-c90');
+  assert.equal(scene('s04-after-message').nextSceneId, 's05-intro');
+  assert.equal(scene('s04-after-silence').nextSceneId, 's05-intro');
   assert.equal(scene('s05-intro').nextSceneId, 's05-c90');
   assert.equal(scene('s05-common').nextSceneId, 's05-c91');
   assert.equal(scene('s04-intro').beats.at(-1).choices.length, 3,
@@ -103,7 +103,7 @@ test('all 16 restored S04/S05 option permutations retain canon and arrive at S06
   d.advance('s03-waterfront-tail'); d.choose('s03-after-pharmacy-choice', 'message'); d.advance('s03-message');
   d.advance('s04-intro'); d.choose('s04-camera-consent-choice', 'accepted');
   d.advance('s04-accepted'); d.advance('s04-common');
-  d.choose('s04-s03-dispatch', 'message'); d.advance('s04-after-message');
+  d.choose('s04-pacing-enter-90-choice', 'standard');
   assert.equal(d.state.narrative.sceneId, 's04-c90');
   const saveSnapshot = JSON.parse(JSON.stringify(d.state));
   for (const a of ['a', 'b']) for (const b of ['a', 'b'])
@@ -111,8 +111,15 @@ test('all 16 restored S04/S05 option permutations retain canon and arrive at S06
       const run = makeDriver(graph, catalog, JSON.parse(JSON.stringify(saveSnapshot)));
       run.advance('s04-c90'); run.choose('s04-c90-choice', a);
       run.advance('s04-c90-answer-' + a);
+      run.choose('s04-pacing-resume-90-choice', 'standard');
+      run.advance('s04-common-24'); run.choose('s04-pacing-after-24-choice', 'standard');
+      run.advance('s04-common-middle'); run.choose('s04-pacing-enter-91-choice', 'standard');
       run.advance('s04-c91'); run.choose('s04-c91-choice', b);
       run.advance('s04-c91-answer-' + b);
+      run.choose('s04-pacing-resume-91-choice', 'standard');
+      run.advance('s04-common-67'); run.choose('s04-pacing-after-67-choice', 'standard');
+      run.advance('s04-common-tail');
+      run.choose('s04-s03-dispatch', 'message'); run.advance('s04-after-message');
       run.advance('s05-intro');
       run.advance('s05-c90'); run.choose('s05-c90-choice', c);
       run.advance('s05-c90-answer-' + c);
