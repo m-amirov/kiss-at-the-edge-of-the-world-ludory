@@ -1134,3 +1134,12 @@ export const s08CorrectionAddedIds=Object.freeze([
   's08-weather','s08-common-29-30','s08-common-middle','s08-common-61-62','s08-common-tail',
   's08-pacing-at-28','s08-pacing-at-30','s08-pacing-at-60','s08-pacing-at-62','s08-c90-resume','s08-c91-resume',
 ]);
+
+export const s66s09s10CorrectionSplits=Object.freeze({
+  's66-intro': [['s66-intro',33,'s66-c90'],['s66-intro-middle',34,'s66-c91'],['s66-intro-tail',24,null]],
+  's09-intro': [['s09-intro',12,'s09-c90'],['s09-intro-middle',12,'s09-c91'],['s09-intro-tail',2,null]],
+  's10-intro': [['s10-intro',15,'s10-c90'],['s10-intro-middle',16,'s10-c91'],['s10-intro-tail',7,null]],
+});
+export const s66s09s10CorrectionAddedIds=Object.freeze([
+  's66-intro-middle','s66-intro-tail','s09-intro-middle','s09-intro-tail','s10-intro-middle','s10-intro-tail',
+]);

@@ -215,11 +215,11 @@ test('[full] 16 S06/S07 answer permutations preserve native route effects and S0
 
 test('S08/S66/S09 source decisions, original answers and native visuals survive porting', () => {
   const sources = [
-    ['S08', 's08-guesthouse-strap', 'cg', 's66-intro'],
-    ['S66', 's66-hveragerdi-greenhouse', 'background', 's09-intro'],
-    ['S09', 's09-skogafoss-trail', 'background', 's10-intro'],
+    ['S08', 's08-guesthouse-strap', 'cg'],
+    ['S66', 's66-hveragerdi-greenhouse', 'background'],
+    ['S09', 's09-skogafoss-trail', 'background'],
   ];
-  for (const [sourceId, artwork, kind, continuation] of sources) {
+  for (const [sourceId, artwork, kind] of sources) {
     assert.equal(interactionBeats[sourceId].length, 2);
     for (let index = 0; index < 2; index++) {
       const name = sourceId.toLowerCase() + '-c' + (90 + index);
@@ -233,7 +233,7 @@ test('S08/S66/S09 source decisions, original answers and native visuals survive 
         const answer = scene(name + '-answer-' + code);
         assert.equal(sourceText(answer.id), option.text, answer.id + ' author prose');
         assert.equal(answer.nextSceneId, sourceId==='S08' ? name+'-resume' :
-          (index === 0 ? sourceId.toLowerCase() + '-c91' : continuation));
+          sourceId.toLowerCase() + (index===0 ? '-intro-middle' : '-intro-tail'));
         assert.ok(!node.beats[1].choices.some(c => c.effects?.length),
           name + ' must not introduce monetization or relationship mutations');
       }
@@ -250,13 +250,13 @@ test('S08/S66/S09 source decisions, original answers and native visuals survive 
     's08-warm': 's66-intro',
     's08-neutral': 's66-intro',
     's08-personal': 's66-intro',
-    's66-common-b': 's66-c90',
-    's09-common-b': 's09-c90',
+    's66-common-b': 's09-intro',
+    's09-common-b': 's10-intro',
   })) {
     assert.equal(scene(id).nextSceneId, expected, id + ': compatibility bridge lost');
   }
   assert.equal(scene('s08-common-tail').beats.at(-1).choices.length, 3);
-  assert.equal(scene('s09-intro').beats.at(-1).choices.length, 3);
+  assert.equal(scene('s09-intro-tail').beats.at(-1).choices.length, 3);
 });
 
 test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve canonical routes', () => {
@@ -293,10 +293,7 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
     prefix.advance('s08-common-tail'); prefix.choose('s08-damir-care-choice','warm');
     prefix.advance('s08-warm');
 
-    prefix.advance('s66-intro'); prefix.choose('s66-damir-dispatch', 'warm');
-    prefix.advance('s66-damir-warm'); prefix.advance('s66-common-a');
-    prefix.choose('s66-career-dispatch', 'people');
-    prefix.advance('s66-career-people'); prefix.advance('s66-common-b');
+    prefix.advance('s66-intro');
     assert.equal(prefix.state.narrative.sceneId, 's66-c90');
     const savedS66 = JSON.stringify(prefix.state);
 
@@ -304,15 +301,16 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
       const middle = makeDriver(graph, catalog, JSON.parse(savedS66));
       middle.advance('s66-c90');
       middle.choose('s66-c90-choice', c);
-      middle.advance('s66-c90-answer-' + c);
+      middle.advance('s66-c90-answer-' + c); middle.advance('s66-intro-middle');
       middle.advance('s66-c91');
       middle.choose('s66-c91-choice', e);
       middle.advance('s66-c91-answer-' + e);
 
-      middle.advance('s09-intro'); middle.choose('s09-voice-choice', 'eric');
-      middle.advance('s09-eric'); middle.advance('s09-common-a');
-      middle.choose('s09-career-dispatch', 'people');
-      middle.advance('s09-career-people'); middle.advance('s09-common-b');
+      middle.advance('s66-intro-tail'); middle.choose('s66-damir-dispatch','warm');
+      middle.advance('s66-damir-warm'); middle.advance('s66-common-a');
+      middle.choose('s66-career-dispatch','people');
+      middle.advance('s66-career-people'); middle.advance('s66-common-b');
+      middle.advance('s09-intro');
       assert.equal(middle.state.narrative.sceneId, 's09-c90');
       const savedS09 = JSON.stringify(middle.state);
 
@@ -324,9 +322,13 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
         const checkpoint = JSON.stringify(route.state);
         for (const g of ['a', 'b']) {
           const resumed = makeDriver(graph, catalog, JSON.parse(checkpoint));
-          resumed.advance('s09-c91');
+          resumed.advance('s09-intro-middle'); resumed.advance('s09-c91');
           resumed.choose('s09-c91-choice', g);
           resumed.advance('s09-c91-answer-' + g);
+          resumed.advance('s09-intro-tail'); resumed.choose('s09-voice-choice','eric');
+          resumed.advance('s09-eric'); resumed.advance('s09-common-a');
+          resumed.choose('s09-career-dispatch','people');
+          resumed.advance('s09-career-people'); resumed.advance('s09-common-b');
           assert.equal(resumed.state.narrative.sceneId, 's10-intro',
             [a,b,c,e,f,g].join('') + ': narrative lost at S10');
           assert.equal(resumed.state.narrative.flags['damir-care-warm'], true);
@@ -349,18 +351,18 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
     for (const c of ['a', 'b']) for (const e of ['a', 'b']) {
       const route = makeDriver(graph, catalog, JSON.parse(JSON.stringify(checkpointS10)));
       route.advance('s10-intro');
+      route.advance('s10-c90');
+      route.choose('s10-c90-choice', a);
+      route.advance('s10-c90-answer-' + a); route.advance('s10-intro-middle');
+      route.advance('s10-c91');
+      route.choose('s10-c91-choice', b);
+      route.advance('s10-c91-answer-' + b); route.advance('s10-intro-tail');
       route.choose('s10-seat-dispatch', 'eric');
       route.advance('s10-seat-eric');
       route.advance('s10-choice');
       route.choose('s10-tone-choice', 'playful');
       route.advance('s10-playful');
       route.advance('s10-common');
-      route.advance('s10-c90');
-      route.choose('s10-c90-choice', a);
-      route.advance('s10-c90-answer-' + a);
-      route.advance('s10-c91');
-      route.choose('s10-c91-choice', b);
-      route.advance('s10-c91-answer-' + b);
       route.advance('s11-intro');
       route.choose('s11-consent-dispatch', 'accepted');
       route.advance('s11-camera-accepted');
@@ -554,7 +556,7 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
 test('S10/S11 extra choices exactly match authored source and preserve safety consent', () => {
   assert.doesNotThrow(() => defineNarrativeGraph(graphData));
   assert.doesNotThrow(() => defineNarrativeCatalog(catalogData));
-  assert.equal(scene('s10-common').nextSceneId, 's10-c90');
+  assert.equal(scene('s10-common').nextSceneId, 's11-intro');
   assert.equal(scene('s11-common-b').nextSceneId, 's11-c90');
   assert.equal(scene('s11-common-a').beats.at(-1).choices.length, 3,
     'Existing canonical water safety choices were reduced or replaced');
@@ -569,8 +571,8 @@ test('S10/S11 extra choices exactly match authored source and preserve safety co
       assert.equal(sceneNode.beats[1].choices.length, 2);
       assert.ok(sceneNode.beats[1].choices.every(choice => !choice.effects?.length),
         id + ': author reflective choice must not invent route/economy state');
-      const next = index === 0 ? sourceId.toLowerCase() + '-c91' :
-        sourceId === 'S10' ? 's11-intro' : 's12-intro';
+      const next = sourceId==='S10' ? (index===0?'s10-intro-middle':'s10-intro-tail') :
+        (index===0?'s11-c91':'s12-intro');
       for (const option of original.options) {
         const answerId = id + '-answer-' + option.code.toLowerCase();
         assert.equal(sourceText(answerId), option.text, 'Original prose changed: ' + answerId);
