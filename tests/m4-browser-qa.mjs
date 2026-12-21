@@ -887,6 +887,14 @@ async function main() {
       await assertPilotCue(desktop.page, 's17-c91-prompt', 'original-s17-c91-source-art',
         'S17 evening self-choice', 's17-hofn-guesthouse');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s17-original-choices.png'), fullPage: true });
+      // The restored harbour choices occur before the next morning.
+      await advanceToBeat(desktop.page, 's18-c90-prompt');
+      await assertPilotCue(desktop.page, 's18-c90-prompt', 'source-original-s18-c90-art',
+        'Original S18 Eric reflective choice', 's18-hofn-harbour');
+      await advanceToBeat(desktop.page, 's18-c91-prompt');
+      await assertPilotCue(desktop.page, 's18-c91-prompt', 'source-original-s18-c91-art',
+        'Original S18 Eric walking choice', 's18-hofn-harbour');
+      await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s18-restored-choices.png'), fullPage: true });
       await advanceToBeat(desktop.page, 's18-common-01');
       await assertPilotCue(desktop.page, 's18-common-01', 'visual-s18-hofn-breakfast-morning-1', 'S18 day-ten morning', 's18-hofn-breakfast-morning');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s18-day-ten-morning.png'), fullPage: true });
@@ -895,13 +903,6 @@ async function main() {
       await advanceToBeat(desktop.page, 's18-common-04');
       await assertPilotCue(desktop.page, 's18-common-04', 'visual-s18-hofn-breakfast-group-1', 'S18 breakfast group', 's18-hofn-breakfast-group');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s18-breakfast-group.png'), fullPage: true });
-      await advanceToBeat(desktop.page, 's18-c90-prompt');
-      await assertPilotCue(desktop.page, 's18-c90-prompt', 'source-original-s18-c90-art',
-        'Original S18 Eric reflective choice', 's18-hofn-harbour');
-      await advanceToBeat(desktop.page, 's18-c91-prompt');
-      await assertPilotCue(desktop.page, 's18-c91-prompt', 'source-original-s18-c91-art',
-        'Original S18 Eric walking choice', 's18-hofn-harbour');
-      await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s18-restored-choices.png'), fullPage: true });
       await advanceToBeat(desktop.page, 's22-intro-01');
       await advanceToBeat(desktop.page, 's22-s17-c90-echo-a-01');
       assert.equal(await desktop.page.locator('.ludory-narrative__panel').getAttribute('data-beat-id'),
