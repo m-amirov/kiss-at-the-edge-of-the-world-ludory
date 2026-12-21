@@ -1210,3 +1210,13 @@ export const s16CorrectionSplits=Object.freeze({
   's16-tea': [['s16-tea',5,'s16-c91'],['s16-tea-tail',4,'s16-common']],
 });
 export const s16CorrectionAddedIds=Object.freeze(['s16-intro-tail','s16-tea-tail','s16-c91-resume']);
+
+export const s17CorrectionSplits=Object.freeze({
+  's17-intro': [['s17-intro',16,'s17-c90'],['s17-intro-tail',11,'s17-n-dispatch']],
+  's17-e-a': [['s17-e-a',1,'s17-e-a-pacing'],['s17-e-a-tail',1,'s17-d-dispatch']],
+  's17-e-b': [['s17-e-b',1,'s17-e-b-pacing'],['s17-e-b-tail',1,'s17-d-dispatch']],
+});
+export const s17CorrectionAddedIds=Object.freeze([
+  's17-intro-tail','s17-e-a-pacing','s17-e-a-tail','s17-e-b-pacing','s17-e-b-tail',
+  's17-pacing-common','s17-c91-resume',
+]);

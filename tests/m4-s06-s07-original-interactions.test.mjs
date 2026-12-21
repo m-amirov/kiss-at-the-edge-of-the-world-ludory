@@ -511,15 +511,15 @@ test('[full] 64 S08/S66/S09 combinations and 16 S10/S11 combinations preserve ca
       d.advance('s16-c91'); d.choose('s16-c91-choice',b); d.advance('s16-c91-answer-'+b);
       d.choose('s16-c91-resume-choice','tea'); d.advance('s16-tea-tail'); d.advance('s16-common');
       d.advance('s17-intro');
-      d.choose('s17-n-dispatch', 'a'); d.advance('s17-n-a');
-      d.advance('s17-common-a');
-      d.choose('s17-e-dispatch', 'a'); d.advance('s17-e-a');
-      d.choose('s17-d-dispatch', 'a'); d.advance('s17-d-a');
-      d.choose('s17-group-choice', 'a'); d.advance('s17-group-a');
-      d.advance('s17-c90'); d.choose('s17-c90-choice', c);
-      d.advance('s17-c90-answer-' + c);
-      d.advance('s17-c91'); d.choose('s17-c91-choice', e);
-      d.advance('s17-c91-answer-' + e);
+      d.advance('s17-c90'); d.choose('s17-c90-choice',c); d.advance('s17-c90-answer-'+c);
+      d.advance('s17-intro-tail'); d.choose('s17-n-dispatch','a'); d.advance('s17-n-a');
+      d.advance('s17-c91'); d.choose('s17-c91-choice',e); d.advance('s17-c91-answer-'+e);
+      d.choose('s17-c91-resume-choice','private');
+      d.advance('s17-common-a'); d.choose('s17-pacing-common-choice','private');
+      d.choose('s17-e-dispatch','a'); d.advance('s17-e-a');
+      d.choose('s17-e-a-pacing-choice','private'); d.advance('s17-e-a-tail');
+      d.choose('s17-d-dispatch','a'); d.advance('s17-d-a');
+      d.choose('s17-group-choice','a'); d.advance('s17-group-a');
       d.advance('s17-common-b');
       // Deliberately exercise Eric's route for both C90 A and C90 B:
       // first Eric trial has C90=A, third trial has C90=B.
@@ -700,9 +700,9 @@ test('S14/S15 original questions, responses and admitted original art remain exa
 test('S16/S17 original choices and S22 delayed echo keep canonical scene and image data', () => {
   assert.doesNotThrow(() => defineNarrativeGraph(graphData));
   assert.doesNotThrow(() => defineNarrativeCatalog(catalogData));
-  for (const [sourceId, successors, images] of [
-    ['S16','s17-intro',['s16-guesthouse-help','s16-kitchen-soup']],
-    ['S17','s17-common-b',['s17-hofn-guesthouse','s17-hofn-guesthouse']],
+  for (const [sourceId, images] of [
+    ['S16',['s16-guesthouse-help','s16-kitchen-soup']],
+    ['S17',['s17-hofn-guesthouse','s17-hofn-guesthouse']],
   ]) {
     for (let i = 0; i < 2; i++) {
       const id = sourceId.toLowerCase() + '-c' + (90 + i);
@@ -714,7 +714,7 @@ test('S16/S17 original choices and S22 delayed echo keep canonical scene and ima
         const responseId = id + '-answer-' + option.code.toLowerCase();
         assert.equal(sourceText(responseId), option.text, responseId);
         assert.equal(scene(responseId).nextSceneId,
-          sourceId==='S16' ? (i===0?'s16-intro-tail':'s16-c91-resume') : (i===0?'s17-c91':successors));
+          sourceId==='S16' ? (i===0?'s16-intro-tail':'s16-c91-resume') : (i===0?'s17-intro-tail':'s17-c91-resume'));
       }
       if (sourceId === 'S17' && i === 0) {
         for (const opt of scene(id).beats[1].choices) {
@@ -731,7 +731,7 @@ test('S16/S17 original choices and S22 delayed echo keep canonical scene and ima
   }
   assert.equal(scene('s16-common').nextSceneId,'s17-intro');
   for (const suffix of ['a','b','c','d']) {
-    assert.equal(scene('s17-group-' + suffix).nextSceneId,'s17-c90');
+    assert.equal(scene('s17-group-' + suffix).nextSceneId,'s17-common-b');
   }
   assert.equal(scene('s22-intro').nextSceneId,'s22-s17-c90-echo-dispatch');
   assert.equal(scene('s22-s17-c90-echo-dispatch').beats[0].choices.length,3);
