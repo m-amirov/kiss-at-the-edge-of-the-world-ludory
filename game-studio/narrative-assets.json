@@ -150,6 +150,10 @@
       "path": "assets/vis-s09-skogafoss-eric-remembered-road.png",
       "sha256": "f143aa2a09cdfeb2c4915f5385c1b54064f3ea9d45a50c105de07d8292c8ba43"
     },
+    "s09-skogafoss-found-mitten": {
+      "path": "assets/vis-s09-skogafoss-found-mitten.png",
+      "sha256": "b06a062848f3d150ba83ef7c1622f5613862f97ab3ee629c6efdc22b8818fff1"
+    },
     "s09-skogafoss-nick-missed-frame": {
       "path": "assets/vis-s09-skogafoss-nick-missed-frame.png",
       "sha256": "6674614cd14a50096ec48802b1f7a6d0d9bb09d93b906e6edc0bbeafb8c78862"
@@ -1133,6 +1137,15 @@
       "desktopPath": "assets/vis-s09-skogafoss-damir-tea.png",
       "portraitPath": "assets/vis-s09-skogafoss-damir-tea-portrait.png",
       "sha256": "b1d917a9b407e6045bda73e1715c44e0eb1d0db226977ca7b3da9233a3832434",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s09-skogafoss-found-mitten-portrait": {
+      "desktopMediaId": "s09-skogafoss-found-mitten",
+      "desktopPath": "assets/vis-s09-skogafoss-found-mitten.png",
+      "portraitPath": "assets/vis-s09-skogafoss-found-mitten-portrait.png",
+      "sha256": "febc742f04dd30745bca1116865c59cfbb6a7f24ab2e0072095a5db22eeaab9d",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -1026,6 +1026,14 @@ export const presentationData = {
         "ru": "Дамир предлагает Алисе чай; Ник удерживает жёлтую шапку на ветру",
         "en": "Damir offers Alice tea while Nick holds his yellow hat in the wind"
       }
+    },
+    "s09-skogafoss-found-mitten": {
+      "kind": "cg",
+      "src": "assets/vis-s09-skogafoss-found-mitten.png",
+      "alt": {
+        "ru": "Ник показывает друзьям найденную детскую варежку на верхней площадке",
+        "en": "Nick shows the group the child's lost mitten on the upper viewpoint"
+      }
     }
   },
   "beats": {
@@ -19365,6 +19373,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-skogafoss-damir-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-21": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-found-mitten",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-22": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-found-mitten",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-23": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-found-mitten",
           "mode": "replace-stage"
         }
       }
