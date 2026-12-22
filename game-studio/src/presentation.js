@@ -1042,6 +1042,14 @@ export const presentationData = {
         "ru": "Друзья складывают три полотенца и обсуждают планы за карточной игрой в гостиной Vík",
         "en": "The travelers fold three towels and discuss tomorrow's plans in the Vík guesthouse lounge"
       }
+    },
+    "s12-vik-stationery-notebook": {
+      "kind": "cg",
+      "src": "assets/vis-s12-vik-stationery-notebook.png",
+      "alt": {
+        "ru": "Алиса и Дамир выбирают карандаши и смеются над рисунком в блокноте в магазине Vík",
+        "en": "Alice and Damir choose pencils and share a funny notebook drawing in a Vík shop"
+      }
     }
   },
   "beats": {
@@ -19543,6 +19551,69 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s12-vik-guesthouse-towel-game",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-c-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-stationery-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-c-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-stationery-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-c-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-stationery-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-c-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-stationery-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-c-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-stationery-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-c-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-stationery-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-c-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-stationery-notebook",
           "mode": "replace-stage"
         }
       }
