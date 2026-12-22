@@ -896,6 +896,14 @@
         "ru": "Алиса и Эрик разговаривают у ручья",
         "en": "Alice and Eric talk at the geothermal stream before consent"
       }
+    },
+    "s66-nick-terrace-tea-offer": {
+      "kind": "cg",
+      "src": "assets/vis-s66-nick-terrace-tea-offer.png",
+      "alt": {
+        "ru": "Ник приносит Алисе чай",
+        "en": "Nick joins Alice and Eric on the terrace and offers tea"
+      }
     }
   },
   "beats": {
@@ -17339,6 +17347,69 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-75": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-nick-terrace-tea-offer",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-76": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-nick-terrace-tea-offer",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-77": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-nick-terrace-tea-offer",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-78": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-nick-terrace-tea-offer",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-79": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-nick-terrace-tea-offer",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-80": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-nick-terrace-tea-offer",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-81": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-nick-terrace-tea-offer",
           "mode": "replace-stage"
         }
       }
