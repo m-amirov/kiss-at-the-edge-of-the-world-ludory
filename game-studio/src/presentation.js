@@ -1346,6 +1346,14 @@ export const presentationData = {
         "ru": "Алиса приезжает засветло, хозяйка гостевого дома показывает общую кухню",
         "en": "Alice arrives in daylight; the guesthouse host shows her the shared kitchen"
       }
+    },
+    "s55-shum-first-step-corrected": {
+      "kind": "cg",
+      "src": "assets/vis-s55-shum-first-step-corrected.png",
+      "alt": {
+        "ru": "Алиса и Дамир в шлемах на лошадях у ворот фермы, инструктор показывает направление",
+        "en": "Alice and Damir in helmets on horseback at the farm gate, as the instructor explains direction"
+      }
     }
   },
   "beats": {
@@ -2348,7 +2356,7 @@ export const presentationData = {
       {
         "id": "restored-original-s55-shum-first-step",
         "cg": {
-          "mediaId": "s55-shum-first-step-original",
+          "mediaId": "s55-shum-first-step-corrected",
           "mode": "replace-stage"
         }
       }
@@ -13183,7 +13191,7 @@ export const presentationData = {
       {
         "id": "source-art-continuity",
         "cg": {
-          "mediaId": "s55-shum-first-step-original",
+          "mediaId": "s55-shum-first-step-corrected",
           "mode": "replace-stage"
         }
       }
@@ -13192,7 +13200,7 @@ export const presentationData = {
       {
         "id": "source-art-continuity",
         "cg": {
-          "mediaId": "s55-shum-first-step-original",
+          "mediaId": "s55-shum-first-step-corrected",
           "mode": "replace-stage"
         }
       }
@@ -21935,6 +21943,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s16-guesthouse-daylight-arrival",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-shum-first-step-corrected",
           "mode": "replace-stage"
         }
       }

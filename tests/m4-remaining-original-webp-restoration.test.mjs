@@ -12,7 +12,7 @@ const inventory = JSON.parse(readFileSync(join(root, 'docs/migration/m4-assets-i
 const sha256 = b => createHash('sha256').update(b).digest('hex');
 const blobSha = b => createHash('sha1').update(Buffer.from('blob '+b.length+String.fromCharCode(0))).update(b).digest('hex');
 
-test('15 byte-identical original WebP files cover the remaining 16 source-art cues', () => {
+test('15 byte-identical original WebP files preserved; 16 source-art cues mapped including corrected S52 and S55', () => {
   const expected = [
     ['s29-nick-playback','6de857f94b82cfca1ded40a9ea859b59ffe66408b734d7d97105b50e4a1b3d1b','39aa5eff8acc4282dadcd23f72afb24b2efdefbf'],
     ['s52-glove-found','62baca9c9dea6701fd442f19530461da65eef798e61665a29367f6c29bc4c6a5','874f57dee70ea78a093714059044c7e9dd9bee65'],
@@ -46,7 +46,23 @@ test('15 byte-identical original WebP files cover the remaining 16 source-art cu
     assert.equal(entry?.licenseEvidence, null, 'rights approval must not be fabricated');
   }
   const restoredCues = sourceMap.entries.filter(item => expected.some(([id]) => item.admittedMediaId === id));
-  assert.equal(restoredCues.length, 16);
+  assert.equal(restoredCues.length, 14);
+  const glove = sourceMap.entries.filter(item => item.sourceCueId === 's52-glove-found');
+  assert.equal(glove.length, 1);
+  assert.equal(glove[0].sourceArt, 'cg/s52-glove-found.webp');
+  assert.equal(glove[0].graphBeatId, 's52-intro-05');
+  assert.equal(glove[0].admittedMediaId, 's52-hofn-streets-post-workshop');
+  assert.equal(presentationData.beats['s52-intro-05'][0].background, glove[0].admittedMediaId);
+  assert.equal(presentationData.beats['s52-intro-08'][0].cg.mediaId, 's52-glove-found');
+  const corrected = sourceMap.entries.filter(item => item.sourceCueId === 's55-shum-first-step');
+  assert.equal(corrected.length, 1);
+  assert.equal(corrected[0].sourceArt, 'cg/s55-shum-first-step.webp');
+  assert.equal(corrected[0].graphBeatId, 's55-intro-04');
+  assert.equal(corrected[0].admittedMediaId, 's55-shum-first-step-corrected');
+  assert.equal(presentationData.beats['s55-intro-04'][0].cg.mediaId, corrected[0].admittedMediaId);
+  const replacement = inventory.entries.find(item => item.id === corrected[0].admittedMediaId);
+  assert.equal(replacement.sourceKind, 'generated-source-bound');
+  assert.ok(replacement.referenceSources.some(ref => ref.sourceBlobSha === '72ff558612b3f10f014a0930d7a89de86e92887d' && ref.sha256 === '24063b015131a27b345da15398f91b79e5ff2ee2790f218d3ec604411a81ae96'));
   for (const cue of restoredCues) {
     const variants = presentationData.beats[cue.graphBeatId];
     assert.ok(variants?.some(variant => variant.background === cue.admittedMediaId || variant.cg?.mediaId === cue.admittedMediaId), cue.graphBeatId + ': original cue not shown');

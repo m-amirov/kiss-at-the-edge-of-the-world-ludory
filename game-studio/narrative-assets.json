@@ -538,6 +538,10 @@
       "path": "assets/vis-s54-alice-nick-karaoke.png",
       "sha256": "c9327f345d06886001e2e60edd2e32e0dbed7526f3a7a033530412ef4d4fc26e"
     },
+    "s55-shum-first-step-corrected": {
+      "path": "assets/vis-s55-shum-first-step-corrected.png",
+      "sha256": "6114dcf8ea8a3a2ea676a4ef4fb08acecca5a8475c46a151f088034fdb1a3348"
+    },
     "s55-shum-first-step-original": {
       "path": "assets/vis-s55-shum-first-step-original.webp",
       "sha256": "24063b015131a27b345da15398f91b79e5ff2ee2790f218d3ec604411a81ae96"
@@ -1653,6 +1657,15 @@
       "desktopPath": "assets/vis-s16-guesthouse-daylight-arrival.png",
       "portraitPath": "assets/vis-s16-guesthouse-daylight-arrival-portrait.png",
       "sha256": "6c658e3eded74795acf28f2b79a1570a577778a9dd1dd33ba75b69c155bc7dcf",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s55-shum-first-step-corrected-portrait": {
+      "desktopMediaId": "s55-shum-first-step-corrected",
+      "desktopPath": "assets/vis-s55-shum-first-step-corrected.png",
+      "portraitPath": "assets/vis-s55-shum-first-step-corrected-portrait.png",
+      "sha256": "15db0e0717ce6457033a96a1bf7975d43bb44e8ba5e04cbd72617f41c9a3e82f",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

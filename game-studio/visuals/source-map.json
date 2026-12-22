@@ -772,9 +772,9 @@
       "status": "mapped",
       "location": "Конная ферма у Mývatn: огороженная дорожка",
       "sourceArt": "cg/s55-shum-first-step.webp",
-      "admittedMediaId": "s55-shum-first-step-original",
+      "admittedMediaId": "s55-shum-first-step-corrected",
       "fallback": "neutral",
-      "mappingNote": "Pinned original WebP restored byte-for-byte: 72ff558612b3f10f014a0930d7a89de86e92887d; source cue unchanged; rights tracked separately"
+      "mappingNote": "Pinned original WebP 72ff558612b3f10f014a0930d7a89de86e92887d retained byte-for-byte; source-bound replacement restores both helmets and removes baked panel, with separate tall composition. Source cue location unchanged; original rights tracked separately."
     },
     {
       "sourceSceneId": "S31",
