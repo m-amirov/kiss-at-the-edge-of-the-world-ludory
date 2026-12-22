@@ -1402,6 +1402,14 @@ export const presentationData = {
         "ru": "Четверо путешественников ждут возле машины, парковка гостевого дома занята синим автомобилем",
         "en": "The four travelers wait beside the van while a blue car occupies the guesthouse parking spot"
       }
+    },
+    "s04-guesthouse-luggage-unload": {
+      "kind": "cg",
+      "src": "assets/vis-s04-guesthouse-luggage-unload.png",
+      "alt": {
+        "ru": "Дамир разгружает сумки, Ник берёт чемодан Алисы, вся группа у машины",
+        "en": "Damir unloads the bags and Nick takes Alice's suitcase beside the van"
+      }
     }
   },
   "beats": {
@@ -22225,6 +22233,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s04-guesthouse-parking-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-82": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-luggage-unload",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-83": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-luggage-unload",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-84": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-luggage-unload",
           "mode": "replace-stage"
         }
       }
