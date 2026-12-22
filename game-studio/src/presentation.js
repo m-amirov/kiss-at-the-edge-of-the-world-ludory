@@ -1098,6 +1098,14 @@ export const presentationData = {
         "ru": "Друзья просматривают запись; Дамир спокойно уточняет, какую секунду убрать",
         "en": "The group reviews the recording and Damir calmly indicates the second to remove"
       }
+    },
+    "s19-hofn-street-neutral-conversation": {
+      "kind": "cg",
+      "src": "assets/vis-s19-hofn-street-neutral-conversation.png",
+      "alt": {
+        "ru": "Алиса и Ник разговаривают на вечерней улице, сохраняя дистанцию",
+        "en": "Alice and Nick talk on the evening street, keeping comfortable distance"
+      }
     }
   },
   "beats": {
@@ -20238,6 +20246,150 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s08-roadside-group-recording-review",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-common-a-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-common-a-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-common-a-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-common-a-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-common-a-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-contact-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-kiss-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-kiss-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-kiss-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-kiss-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-hug-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-distance-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-distance-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-distance-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-distance-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-distance-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-street-neutral-conversation",
           "mode": "replace-stage"
         }
       }
