@@ -1506,6 +1506,14 @@ export const presentationData = {
         "ru": "Алиса самостоятельно поднимает рюкзак, Дамир лишь придерживает дверь багажника",
         "en": "Alice lifts her backpack herself while Damir only holds the trunk door"
       }
+    },
+    "s20-damir-corrected-shopping-list": {
+      "kind": "cg",
+      "src": "assets/vis-s20-damir-corrected-shopping-list.png",
+      "alt": {
+        "ru": "Дамир протягивает Алисе исправленный список продуктов, она держит блокнот",
+        "en": "Damir offers Alice the corrected shopping list while she holds her notebook"
+      }
     }
   },
   "beats": {
@@ -22638,6 +22646,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s20-alice-independent-bag-lift",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-t-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s20-damir-corrected-shopping-list",
           "mode": "replace-stage"
         }
       }
