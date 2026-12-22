@@ -21868,6 +21868,18 @@ export const presentationData = {
           "mode": "replace-stage"
         }
       }
+    ],
+    "s26-common-alice-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-choice",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "alice"
+        }
+      }
     ]
   }
 };

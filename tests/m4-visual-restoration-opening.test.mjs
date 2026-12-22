@@ -439,3 +439,13 @@ test('S16 room branch reuses the exact authored soup serving CG only after Damir
  assert.equal(createHash('sha256').update(readFileSync(asset(src))).digest('hex'), '4f5afd577454e72853bbdfcbde639801f2c127d9c8df9dc22520ac4e5db5e718');
  assert.equal(createHash('sha256').update(readFileSync(asset('assets/vis-s16-kitchen-soup-portrait.png'))).digest('hex'), '65ef2c909502a7912d1799f2ba97d537c0a03b5d99f85d29fef6a8cb9c2147c6');
 });
+
+
+test('S26 Alice original mug and notebook scene closes only her own route',()=>{
+ const id='s26-alice-choice';const m=presentationData.media[id];assert.equal(m?.src,'assets/vis-s26-alice-choice.png');
+ assert.equal(createHash('sha256').update(readFileSync(asset(m.src))).digest('hex'),'d6b566b4ec753e88603d0eb16822ea4bf9fb1d9415615fad7d4e0c96829cef4f');
+ assert.equal(createHash('sha256').update(readFileSync(asset('assets/vis-s26-damir-choice-portrait.png'))).digest('hex'),'11c5da7c3fc3cb7568bd15751d6902b6f8c47e9d4b3edb452d696b4ff5d35b43');
+ assert.deepEqual(presentationData.beats['s26-common-alice-03']?.[0],{id:'source-art-continuity',cg:{mediaId:id,mode:'replace-stage'},when:{routeIntent:'alice'}});
+ for(const beat of ['s26-common-alice-01','s26-common-alice-02','s26-common-eric-01','s26-common-nick-01','s26-common-damir-01'])assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,id,beat);
+ assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
+});
