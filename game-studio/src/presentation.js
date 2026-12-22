@@ -1274,6 +1274,14 @@ export const presentationData = {
         "ru": "Ник шутит с бородой из петрушки, Алиса смеётся, но не фотографирует",
         "en": "Nick plays with a parsley beard; Alice laughs without photographing or recording the moment"
       }
+    },
+    "s58-nick-parsley-in-basket": {
+      "kind": "cg",
+      "src": "assets/vis-s58-nick-parsley-in-basket.png",
+      "alt": {
+        "ru": "Ник кладёт петрушку в корзину, не пытаясь сохранить шутку на камеру",
+        "en": "Nick places the parsley in the basket after the joke without recording it"
+      }
     }
   },
   "beats": {
@@ -21557,6 +21565,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s58-nick-parsley-beard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-nick-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-nick-parsley-in-basket",
           "mode": "replace-stage"
         }
       }
