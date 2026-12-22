@@ -605,9 +605,9 @@ test('S10/S11 extra choices exactly match authored source and preserve safety co
           assert.equal(index === 0 ? actual?.[0]?.cg?.mediaId : actual?.[0]?.background,
             image, beatId + ': pinned original S10 art was lost');
         } else {
-          // The pinned source cue inventory has no S11 original image. A false
-          // S10 image pasted onto S11 would be worse than an honest neutral stage.
-          assert.equal(actual, undefined, beatId + ': falsely attributed image to S11');
+          // Restored exact pinned Reynisfjara original, not a borrowed S10 image.
+          assert.equal(actual?.[0]?.background, 'reynisfjara-master', beatId + ': exact S11 beach setting');
+          assert.equal(actual?.[0]?.cg, undefined, beatId + ': beach background must not be a fabricated CG');
         }
       }
     }

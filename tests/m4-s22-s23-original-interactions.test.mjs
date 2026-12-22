@@ -45,11 +45,17 @@ test('original S22/S23 questions, answers, and all canonical branch guards are p
           assert.equal(option[forbidden], undefined, stem + ':' + forbidden);
         }
       }
-      // S22 has no source artwork cue; the S23 harbor CG depicts a specific
-      // Eric paragraph and must not be silently duplicated for every route.
+      // S22 uses the recovered exact original coastal road. S23's two choices
+      // both occur in Eric's actual harbour conversation before the group rejoins.
       for (const suffix of ['prompt','choice','answer-a-01','answer-b-01']) {
-        assert.equal(presentationData.beats[stem + '-' + suffix], undefined,
-          'Misattributed image to ' + stem + '-' + suffix);
+        const visual = presentationData.beats[stem + '-' + suffix]?.[0];
+        if (id === 'S22') {
+          assert.equal(visual?.background, 'eastfjords-road-master', stem + '-' + suffix);
+          assert.equal(visual?.cg, undefined, stem + '-' + suffix);
+        } else {
+          assert.deepEqual(visual?.cg, { mediaId: 's23-eric-harbor-plan', mode: 'replace-stage' }, stem + '-' + suffix);
+          assert.equal(visual?.portraits, undefined, stem + '-' + suffix);
+        }
       }
     }
   }
