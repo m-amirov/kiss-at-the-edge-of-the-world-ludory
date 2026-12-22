@@ -398,6 +398,10 @@
       "path": "assets/vis-s20-damir-alice-grain-choice.png",
       "sha256": "7fb6fe3e57c718b2b279d7cc60dcf4c91c25939e38390197f5e7502f8604c86a"
     },
+    "s20-damir-fish-postcard": {
+      "path": "assets/vis-s20-damir-fish-postcard.png",
+      "sha256": "3832b96c4434761b97915b3259b841e8f7640f8951f905da655b45b3e0dc9593"
+    },
     "s20-hofn-damir-kitchen": {
       "path": "assets/vis-s20-hofn-damir-kitchen.png",
       "sha256": "1dc4dc153162ed94c4d1315558576c23cc29964a090b30f02dc2c82deea70996"
@@ -1852,6 +1856,15 @@
       "desktopPath": "assets/vis-s20-damir-alice-grain-choice.png",
       "portraitPath": "assets/vis-s20-damir-alice-grain-choice-portrait.png",
       "sha256": "2352210410d6a23bef1ab8bccb786be885b5397abf158982de43ff3ebf2573dc",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s20-damir-fish-postcard-portrait": {
+      "desktopMediaId": "s20-damir-fish-postcard",
+      "desktopPath": "assets/vis-s20-damir-fish-postcard.png",
+      "portraitPath": "assets/vis-s20-damir-fish-postcard-portrait.png",
+      "sha256": "a9dfa461aead7c0ba3da897ef0e0772064a1440d69d57fab843c4b113d80a87f",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -1474,6 +1474,14 @@ export const presentationData = {
         "ru": "Дамир останавливается у полки с крупами и спрашивает Алису о выборе продуктов",
         "en": "Damir pauses at the grain shelf and asks Alice about the choice"
       }
+    },
+    "s20-damir-fish-postcard": {
+      "kind": "cg",
+      "src": "assets/vis-s20-damir-fish-postcard.png",
+      "alt": {
+        "ru": "Дамир показывает Алисе забавную открытку с рыбой, продавец взвешивает копчёную рыбу",
+        "en": "Damir shows Alice the funny fish postcard while the shopkeeper weighs smoked fish"
+      }
     }
   },
   "beats": {
@@ -22543,6 +22551,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s20-damir-alice-grain-choice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s20-damir-fish-postcard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s20-damir-fish-postcard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s20-damir-fish-postcard",
           "mode": "replace-stage"
         }
       }
