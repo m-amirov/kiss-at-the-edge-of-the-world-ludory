@@ -1368,6 +1368,14 @@
         "ru": "Алиса и Дамир обсуждают покупки пластырей в аптеке, Дамир смотрит на упаковки у кассы",
         "en": "Alice and Damir discuss the bandage purchases at the pharmacy counter"
       }
+    },
+    "s03-damir-pharmacy-receipt": {
+      "kind": "cg",
+      "src": "assets/vis-s03-damir-pharmacy-receipt.png",
+      "alt": {
+        "ru": "Дамир с улыбкой протягивает Алисе чек на улице возле аптеки",
+        "en": "Damir smiles and offers Alice the receipt outside the pharmacy"
+      }
     }
   },
   "beats": {
@@ -22047,6 +22055,51 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s03-damir-pharmacy-purchases",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-45": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-pharmacy-receipt",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-46": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-pharmacy-receipt",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-47": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-pharmacy-receipt",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-48": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-pharmacy-receipt",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-49": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-pharmacy-receipt",
           "mode": "replace-stage"
         }
       }
