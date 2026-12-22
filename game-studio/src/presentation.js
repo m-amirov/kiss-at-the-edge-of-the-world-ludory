@@ -1090,6 +1090,14 @@ export const presentationData = {
         "ru": "Ник показывает друзьям маленький игрушечный волчок на капоте машины",
         "en": "Nick demonstrates a tiny wooden spinning top on the van hood to his friends"
       }
+    },
+    "s08-roadside-group-recording-review": {
+      "kind": "cg",
+      "src": "assets/vis-s08-roadside-group-recording-review.png",
+      "alt": {
+        "ru": "Друзья просматривают запись; Дамир спокойно уточняет, какую секунду убрать",
+        "en": "The group reviews the recording and Damir calmly indicates the second to remove"
+      }
     }
   },
   "beats": {
@@ -20158,6 +20166,78 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s08-roadside-nick-spinning-top",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-82": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-group-recording-review",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-83": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-group-recording-review",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-84": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-group-recording-review",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-85": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-group-recording-review",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-86": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-group-recording-review",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-87": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-group-recording-review",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-88": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-group-recording-review",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-89": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-group-recording-review",
           "mode": "replace-stage"
         }
       }

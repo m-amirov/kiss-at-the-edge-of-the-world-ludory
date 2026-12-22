@@ -142,6 +142,10 @@
       "path": "assets/vis-s08-guesthouse-strap.png",
       "sha256": "cd8e44eb13dcbec7a8d5ccd1612cdbda1a0c92edad3b93a77e3118e8cca990d6"
     },
+    "s08-roadside-group-recording-review": {
+      "path": "assets/vis-s08-roadside-group-recording-review.png",
+      "sha256": "93d9e00a047ece94450e795898e4698230b69981b6d4044d1bf45dc641f94e7b"
+    },
     "s08-roadside-nick-spinning-top": {
       "path": "assets/vis-s08-roadside-nick-spinning-top.png",
       "sha256": "e59f4fdb828e94140d4a1a27859eac47bc9919cf25d283017f1e6835d3f31fa1"
@@ -1237,6 +1241,15 @@
       "desktopPath": "assets/vis-s08-roadside-nick-spinning-top.png",
       "portraitPath": "assets/vis-s08-roadside-nick-spinning-top-portrait.png",
       "sha256": "53f7e0254000744b620407da4b161d3c4367e00de8d2ed4e176107e0b535fc23",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s08-roadside-group-recording-review-portrait": {
+      "desktopMediaId": "s08-roadside-group-recording-review",
+      "desktopPath": "assets/vis-s08-roadside-group-recording-review.png",
+      "portraitPath": "assets/vis-s08-roadside-group-recording-review-portrait.png",
+      "sha256": "774abdf43cb872d8d730da89f295dc85c14fca1bd5d30ec9e60ccfa338a21f6b",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

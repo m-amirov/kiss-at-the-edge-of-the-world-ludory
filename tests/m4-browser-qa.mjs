@@ -26,6 +26,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s08-roadside-group-recording-review', 'vis-s08-roadside-group-recording-review-portrait.png'],
   ['s08-roadside-nick-spinning-top', 'vis-s08-roadside-nick-spinning-top-portrait.png'],
   ['s08-roadside-nick-tripod-interview', 'vis-s08-roadside-nick-tripod-interview-portrait.png'],
   ['s08-corridor-interview-invitation', 'vis-s08-corridor-interview-invitation-portrait.png'],
@@ -263,6 +264,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's08-roadside-group-recording-review': 'vis-s08-roadside-group-recording-review.png',
       's08-roadside-nick-spinning-top': 'vis-s08-roadside-nick-spinning-top.png',
       's08-roadside-nick-tripod-interview': 'vis-s08-roadside-nick-tripod-interview.png',
       's08-corridor-interview-invitation': 'vis-s08-corridor-interview-invitation.png',
