@@ -1027,8 +1027,8 @@
     },
     {
       "id": "s62-alice-bookstore-choice-portrait-original",
-      "desktopMediaId": "s62-alice-bookstore-choice",
-      "desktopPath": "assets/vis-s62-alice-bookstore-choice.webp",
+      "desktopMediaId": "s62-alice-bookstore-choice-corrected",
+      "desktopPath": "assets/vis-s62-alice-bookstore-choice-corrected.png",
       "portraitPath": "assets/vis-s62-alice-bookstore-choice-portrait.png",
       "sourceKind": "pinned-original-portrait",
       "status": "accepted",

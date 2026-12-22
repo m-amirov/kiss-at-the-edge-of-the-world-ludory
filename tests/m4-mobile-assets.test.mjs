@@ -416,8 +416,8 @@ const newlyRestored = [
     "dimensions": "941x1672"
   },
   {
-    "id": "s62-alice-bookstore-choice",
-    "desktopPath": "assets/vis-s62-alice-bookstore-choice.webp",
+    "id": "s62-alice-bookstore-choice-corrected",
+    "desktopPath": "assets/vis-s62-alice-bookstore-choice-corrected.png",
     "sha256": "d451dc921a48e214341b8e95a33a0e9cec5d393c9171b429891afd119379b6ad",
     "sourceBlobSha": "cfec680755342a76db186e3131813c019b2f683c",
     "dimensions": "940x1672"

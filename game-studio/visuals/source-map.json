@@ -802,9 +802,9 @@
       "status": "mapped",
       "location": "Reykjahlíð: небольшой книжный магазин",
       "sourceArt": "cg/s62-alice-bookstore-choice.webp",
-      "admittedMediaId": "s62-alice-bookstore-choice",
+      "admittedMediaId": "s62-alice-bookstore-choice-corrected",
       "fallback": "neutral",
-      "mappingNote": "Pinned original WebP restored byte-for-byte: 6080abd10b649683309157f7fad2a26a536288aa; source cue unchanged; rights tracked separately"
+      "mappingNote": "Pinned original WebP 6080abd10b649683309157f7fad2a26a536288aa retained byte-for-byte; source-bound clean landscape removes baked ornate dialogue frame, paired with unchanged original portrait. Source cue location unchanged; original rights tracked separately."
     },
     {
       "sourceSceneId": "S32",

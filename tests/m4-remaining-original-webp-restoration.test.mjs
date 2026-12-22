@@ -12,7 +12,7 @@ const inventory = JSON.parse(readFileSync(join(root, 'docs/migration/m4-assets-i
 const sha256 = b => createHash('sha256').update(b).digest('hex');
 const blobSha = b => createHash('sha1').update(Buffer.from('blob '+b.length+String.fromCharCode(0))).update(b).digest('hex');
 
-test('15 byte-identical original WebP files preserved; 16 source-art cues mapped including corrected S52 and S55', () => {
+test('15 byte-identical original WebP files preserved; 16 source-art cues mapped including corrected S52, S55 and S62', () => {
   const expected = [
     ['s29-nick-playback','6de857f94b82cfca1ded40a9ea859b59ffe66408b734d7d97105b50e4a1b3d1b','39aa5eff8acc4282dadcd23f72afb24b2efdefbf'],
     ['s52-glove-found','62baca9c9dea6701fd442f19530461da65eef798e61665a29367f6c29bc4c6a5','874f57dee70ea78a093714059044c7e9dd9bee65'],
@@ -46,7 +46,16 @@ test('15 byte-identical original WebP files preserved; 16 source-art cues mapped
     assert.equal(entry?.licenseEvidence, null, 'rights approval must not be fabricated');
   }
   const restoredCues = sourceMap.entries.filter(item => expected.some(([id]) => item.admittedMediaId === id));
-  assert.equal(restoredCues.length, 14);
+  assert.equal(restoredCues.length, 13);
+  const bookstore = sourceMap.entries.filter(item => item.sourceCueId === 's62-alice-bookstore-choice');
+  assert.equal(bookstore.length, 1);
+  assert.equal(bookstore[0].sourceArt, 'cg/s62-alice-bookstore-choice.webp');
+  assert.equal(bookstore[0].graphBeatId, 's62-intro-02');
+  assert.equal(bookstore[0].admittedMediaId, 's62-alice-bookstore-choice-corrected');
+  assert.equal(presentationData.beats['s62-intro-02'][0].cg.mediaId, bookstore[0].admittedMediaId);
+  const bookstoreReplacement = inventory.entries.find(item => item.id === bookstore[0].admittedMediaId);
+  assert.equal(bookstoreReplacement.sourceKind, 'generated-source-bound');
+  assert.ok(bookstoreReplacement.referenceSources.some(ref => ref.sourceBlobSha === 'cfec680755342a76db186e3131813c019b2f683c' && ref.sha256 === 'd451dc921a48e214341b8e95a33a0e9cec5d393c9171b429891afd119379b6ad'));
   const glove = sourceMap.entries.filter(item => item.sourceCueId === 's52-glove-found');
   assert.equal(glove.length, 1);
   assert.equal(glove[0].sourceArt, 'cg/s52-glove-found.webp');

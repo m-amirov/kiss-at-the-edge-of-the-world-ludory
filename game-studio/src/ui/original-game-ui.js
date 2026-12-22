@@ -119,7 +119,7 @@ const ORIGINAL_CG_RESPONSIVE_SOURCES = Object.freeze({
   'vis-s49-reykjahlid-window-dance.png': Object.freeze({ portrait: 'vis-s49-reykjahlid-window-dance-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s52-glove-found.webp': Object.freeze({ portrait: 'vis-s52-glove-found-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s56-cafe-musicians.webp': Object.freeze({ portrait: 'vis-s56-cafe-musicians-portrait.png', composition: 'a1-portrait-original' }),
-  'vis-s62-alice-bookstore-choice.webp': Object.freeze({ portrait: 'vis-s62-alice-bookstore-choice-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s62-alice-bookstore-choice-corrected.png': Object.freeze({ portrait: 'vis-s62-alice-bookstore-choice-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s63-alice-solo-concert.webp': Object.freeze({ portrait: 'vis-s63-alice-solo-concert-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s16-guesthouse-help.png': Object.freeze({ portrait: 'vis-s16-guesthouse-help-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s24-nick-pier-consent.png': Object.freeze({ portrait: 'vis-s24-nick-pier-consent-portrait.png', composition: 'a1-portrait-original' }),

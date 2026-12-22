@@ -470,3 +470,14 @@ test('new source-bound CG s16-guesthouse-daylight-arrival',()=>{
 test('new source-bound CG s55-shum-first-step-corrected',()=>{
  const row={"id": "s55-shum-first-step-corrected", "sha": "6114dcf8ea8a3a2ea676a4ef4fb08acecca5a8475c46a151f088034fdb1a3348", "portrait_sha": "15db0e0717ce6457033a96a1bf7975d43bb44e8ba5e04cbd72617f41c9a3e82f", "beats": ["s55-intro-01", "s55-intro-02", "s55-intro-03", "s55-intro-04"], "boundaries": ["s55-intro-05"]};const m=presentationData.media[row.id];assert.equal(m?.kind,'cg');const b=readFileSync(asset(m.src));const p=readFileSync(asset('assets/vis-'+row.id+'-portrait.png'));assert.equal(createHash('sha256').update(b).digest('hex'),row.sha);assert.equal(createHash('sha256').update(p).digest('hex'),row.portrait_sha);assert.deepEqual([p.readUInt32BE(16),p.readUInt32BE(20)],[941,1672]);for(const beat of row.beats)assert.deepEqual(presentationData.beats[beat]?.[0]?.cg,{mediaId:row.id,mode:'replace-stage'},beat);for(const beat of row.boundaries)assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,row.id,beat);assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
 });
+
+test('S62 clean landscape preserves the original portrait and source cue',()=>{
+ const id='s62-alice-bookstore-choice-corrected', m=presentationData.media[id]; assert.equal(m?.kind,'cg');
+ const desktop=readFileSync(asset('assets/vis-s62-alice-bookstore-choice-corrected.png')), portrait=readFileSync(asset('assets/vis-s62-alice-bookstore-choice-portrait.png'));
+ assert.equal(createHash('sha256').update(desktop).digest('hex'),'aa72660ff10a43bf2a3c1a16c5f1cb51bc696cb12d8b8eafbab84ee442373dd1');
+ assert.equal(createHash('sha256').update(portrait).digest('hex'),'d451dc921a48e214341b8e95a33a0e9cec5d393c9171b429891afd119379b6ad');
+ assert.deepEqual([portrait.readUInt32BE(16),portrait.readUInt32BE(20)],[940,1672]);
+ assert.equal(presentationData.beats['s62-intro-02'][0].cg.mediaId,id);
+ for(const beat of ['s62-intro-01','s62-intro-03'])assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,id);
+ assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
+});

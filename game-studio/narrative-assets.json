@@ -622,6 +622,10 @@
       "path": "assets/vis-s62-alice-bookstore-choice.webp",
       "sha256": "ff691e7bc432581d79aa572ad8623d3ddf37fc45775e5544f1ff6052dfcd2d04"
     },
+    "s62-alice-bookstore-choice-corrected": {
+      "path": "assets/vis-s62-alice-bookstore-choice-corrected.png",
+      "sha256": "aa72660ff10a43bf2a3c1a16c5f1cb51bc696cb12d8b8eafbab84ee442373dd1"
+    },
     "s63-alice-solo-concert": {
       "path": "assets/vis-s63-alice-solo-concert.webp",
       "sha256": "215afee53da5ff0fe1f9f4ccb2bdb3cc43449cec2dfee1a32f33126efb69660e"
@@ -987,8 +991,8 @@
       "artStatus": "reviewed-original-portrait"
     },
     "s62-alice-bookstore-choice-portrait-original": {
-      "desktopMediaId": "s62-alice-bookstore-choice",
-      "desktopPath": "assets/vis-s62-alice-bookstore-choice.webp",
+      "desktopMediaId": "s62-alice-bookstore-choice-corrected",
+      "desktopPath": "assets/vis-s62-alice-bookstore-choice-corrected.png",
       "portraitPath": "assets/vis-s62-alice-bookstore-choice-portrait.png",
       "sha256": "d451dc921a48e214341b8e95a33a0e9cec5d393c9171b429891afd119379b6ad",
       "dimensions": "940x1672",

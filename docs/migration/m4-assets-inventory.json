@@ -6941,6 +6941,46 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s62-alice-bookstore-choice-corrected",
+      "role": "cg",
+      "path": "assets/vis-s62-alice-bookstore-choice-corrected.png",
+      "targetPath": "assets/vis-s62-alice-bookstore-choice-corrected.png",
+      "sourceBlobSha": null,
+      "sha256": "aa72660ff10a43bf2a3c1a16c5f1cb51bc696cb12d8b8eafbab84ee442373dd1",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s62-alice-bookstore-choice-corrected.png",
+        "method": "Built-in source-bound generation from canonical Alice and exact original clean portrait; fixes baked desktop dialogue frame. Owner authorized missing art; final rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "aa72660ff10a43bf2a3c1a16c5f1cb51bc696cb12d8b8eafbab84ee442373dd1"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s62-alice-bookstore-choice-corrected.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/cg/s62-alice-bookstore-choice-portrait.png",
+          "sourceBlobSha": "cfec680755342a76db186e3131813c019b2f683c",
+          "sha256": "d451dc921a48e214341b8e95a33a0e9cec5d393c9171b429891afd119379b6ad"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact PNG SHA-256 and 1672x941; canonical character, original bookshop and open book matched to clean pinned portrait. Independent review pending."
+      }
     }
   ],
   "summary": {

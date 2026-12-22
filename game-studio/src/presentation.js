@@ -1354,6 +1354,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир в шлемах на лошадях у ворот фермы, инструктор показывает направление",
         "en": "Alice and Damir in helmets on horseback at the farm gate, as the instructor explains direction"
       }
+    },
+    "s62-alice-bookstore-choice-corrected": {
+      "kind": "cg",
+      "src": "assets/vis-s62-alice-bookstore-choice-corrected.png",
+      "alt": {
+        "ru": "Алиса читает книгу о старинных исландских кухнях в книжном магазине",
+        "en": "Alice reads about old Icelandic kitchens in a bookshop"
+      }
     }
   },
   "beats": {
@@ -2374,7 +2382,7 @@ export const presentationData = {
       {
         "id": "restored-original-s62-alice-bookstore-choice",
         "cg": {
-          "mediaId": "s62-alice-bookstore-choice",
+          "mediaId": "s62-alice-bookstore-choice-corrected",
           "mode": "replace-stage"
         }
       }
