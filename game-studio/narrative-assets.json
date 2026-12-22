@@ -394,6 +394,10 @@
       "path": "assets/vis-s19-pool-lobby-reflections.png",
       "sha256": "aaa04da8cdddb8360ed112784fa6b8c6455aa1131148ca2d3d48a4c52e517302"
     },
+    "s20-damir-alice-bag-space": {
+      "path": "assets/vis-s20-damir-alice-bag-space.png",
+      "sha256": "8781173cd627f51b6e912515b4af1e7afeb5e88c76260eff72fe18d40f507a15"
+    },
     "s20-damir-alice-grain-choice": {
       "path": "assets/vis-s20-damir-alice-grain-choice.png",
       "sha256": "7fb6fe3e57c718b2b279d7cc60dcf4c91c25939e38390197f5e7502f8604c86a"
@@ -1878,6 +1882,15 @@
       "desktopPath": "assets/vis-s20-damir-apartment-wall-phone.png",
       "portraitPath": "assets/vis-s20-damir-apartment-wall-phone-portrait.png",
       "sha256": "fa648652e1d2f1284b04a2630d6c9a7201aa93594f6a21ad88c876e4841666ed",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s20-damir-alice-bag-space-portrait": {
+      "desktopMediaId": "s20-damir-alice-bag-space",
+      "desktopPath": "assets/vis-s20-damir-alice-bag-space.png",
+      "portraitPath": "assets/vis-s20-damir-alice-bag-space-portrait.png",
+      "sha256": "451e4279c4a7f73b3eaf7082de591c4d8c985109a28e6f928b0b7bfce73050e1",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

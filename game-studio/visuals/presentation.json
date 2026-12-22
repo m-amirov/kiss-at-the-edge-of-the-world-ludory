@@ -1488,6 +1488,14 @@
         "ru": "Дамир показывает Алисе фотографию стены с полочкой и крючком, держа открытку с рыбой",
         "en": "Damir shows Alice the photo of his wall with bookshelf and hook, keeping his fish postcard"
       }
+    },
+    "s20-damir-alice-bag-space": {
+      "kind": "cg",
+      "src": "assets/vis-s20-damir-alice-bag-space.png",
+      "alt": {
+        "ru": "Алиса и Дамир у открытого багажника, между их сумками оставлено место",
+        "en": "Alice and Damir stand at the open trunk, with space left between their bags"
+      }
     }
   },
   "beats": {
@@ -22593,6 +22601,24 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s20-damir-apartment-wall-phone",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-common-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s20-damir-alice-bag-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-k-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s20-damir-alice-bag-space",
           "mode": "replace-stage"
         }
       }
