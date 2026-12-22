@@ -107,12 +107,12 @@ test('fresh Studio game contains all approved visuals, with canonical proof', ()
   const admitted = readdirSync(join(studio, 'assets'))
     .filter(name => /^vis-.*\.png$/i.test(name) && !/-portrait(?:-v2)?\.png$/i.test(name))
     .sort();
-  assert.equal(admitted.length, 127);
+  assert.equal(admitted.length, 128);
   assert.ok(existsSync(join(studio, 'assets/branding/kiss-at-the-edge-icon.png')));
   assert.ok(admitted.includes('vis-s02-roadside-cafe.png'));
   assert.ok(admitted.includes('vis-s03-guesthouse-morning.png'));
   assert.ok(admitted.includes('vis-s03-damir.png'));
-  assert.equal(Object.keys(manifest.assets).length, 150);
+  assert.equal(Object.keys(manifest.assets).length, 151);
   assert.ok(existsSync(join(studio, 'assets/vis-s01-airport-arrivals.webp')));
   assert.ok(existsSync(join(studio, 'assets/vis-s01-road-trip-van-interior.webp')));
   assert.deepEqual(Object.keys(authored.media).sort(), Object.keys(manifest.assets).sort());

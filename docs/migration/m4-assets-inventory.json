@@ -6061,6 +6061,46 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s61-hofn-alice-ceramic-cup",
+      "role": "cg",
+      "path": "assets/vis-s61-hofn-alice-ceramic-cup.png",
+      "targetPath": "assets/vis-s61-hofn-alice-ceramic-cup.png",
+      "sourceBlobSha": null,
+      "sha256": "8f19a6a238acef1b08d9790c4bfbba9498a75f5b1fe1fa5efe580ea230541221",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s61-hofn-alice-ceramic-cup.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "8f19a6a238acef1b08d9790c4bfbba9498a75f5b1fe1fa5efe580ea230541221"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s61-hofn-alice-ceramic-cup.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/backgrounds/s61-hofn-streets.png",
+          "sourceBlobSha": "33df43ce2a5423c5f12c0d24b1845fb017939a5d",
+          "sha256": "dd24ec408fbd1770d27dc5d9c72d468df7e6760ff9b3ce13829f202c91dc6ec8"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

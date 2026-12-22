@@ -1202,6 +1202,14 @@ export const presentationData = {
         "ru": "Рагна встречает Алису у стойки кафе и предлагает стол у окна",
         "en": "Ragna welcomes Alice while arranging cups behind the café counter and offers the table by the window"
       }
+    },
+    "s61-hofn-alice-ceramic-cup": {
+      "kind": "cg",
+      "src": "assets/vis-s61-hofn-alice-ceramic-cup.png",
+      "alt": {
+        "ru": "Алиса выбирает синюю керамическую чашку и готовит её к упаковке",
+        "en": "Alice chooses her own blue ceramic mug with packing paper and box ready on the shop counter"
+      }
     }
   },
   "beats": {
@@ -21170,6 +21178,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s61-hofn-ragna-cafe-counter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-intro-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-alice-ceramic-cup",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-intro-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-alice-ceramic-cup",
           "mode": "replace-stage"
         }
       }
