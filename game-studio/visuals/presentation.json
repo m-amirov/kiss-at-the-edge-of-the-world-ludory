@@ -1032,6 +1032,14 @@
         "ru": "Ник показывает друзьям найденную детскую варежку на верхней площадке",
         "en": "Nick shows the group the child's lost mitten on the upper viewpoint"
       }
+    },
+    "s12-vik-guesthouse-towel-game": {
+      "kind": "cg",
+      "src": "assets/vis-s12-vik-guesthouse-towel-game.png",
+      "alt": {
+        "ru": "Друзья складывают три полотенца и обсуждают планы за карточной игрой в гостиной Vík",
+        "en": "The travelers fold three towels and discuss tomorrow's plans in the Vík guesthouse lounge"
+      }
     }
   },
   "beats": {
@@ -19398,6 +19406,141 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-skogafoss-found-mitten",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-guesthouse-towel-game",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-guesthouse-towel-game",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-guesthouse-towel-game",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-guesthouse-towel-game",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-guesthouse-towel-game",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-guesthouse-towel-game",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-guesthouse-towel-game",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-guesthouse-towel-game",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-guesthouse-towel-game",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-guesthouse-towel-game",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-12": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-guesthouse-towel-game",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-13": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-guesthouse-towel-game",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-14": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-guesthouse-towel-game",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-15": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-guesthouse-towel-game",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-16": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-guesthouse-towel-game",
           "mode": "replace-stage"
         }
       }

@@ -182,6 +182,10 @@
       "path": "assets/vis-s12-vik-cafe-damir.png",
       "sha256": "7344fdda79eea8bf02bc3fb49e79bb94df78e93e387bd2a198a610cd648be99e"
     },
+    "s12-vik-guesthouse-towel-game": {
+      "path": "assets/vis-s12-vik-guesthouse-towel-game.png",
+      "sha256": "ac80a706608e60be0721ace52dadb2c466ab516fc2820f6ebf73589b61feb8d1"
+    },
     "s12-vik-street-day": {
       "path": "assets/vis-s12-vik-street-day.png",
       "sha256": "31cbbebd5a782f5f0cfbb77495ef39cee2fbb14939feed6f44deea25c7b4b770"
@@ -1146,6 +1150,15 @@
       "desktopPath": "assets/vis-s09-skogafoss-found-mitten.png",
       "portraitPath": "assets/vis-s09-skogafoss-found-mitten-portrait.png",
       "sha256": "febc742f04dd30745bca1116865c59cfbb6a7f24ab2e0072095a5db22eeaab9d",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s12-vik-guesthouse-towel-game-portrait": {
+      "desktopMediaId": "s12-vik-guesthouse-towel-game",
+      "desktopPath": "assets/vis-s12-vik-guesthouse-towel-game.png",
+      "portraitPath": "assets/vis-s12-vik-guesthouse-towel-game-portrait.png",
+      "sha256": "33eb819615ac50853dc50c1cc649d3147eed4fa21b8958ec228d6b9e65e59bad",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
