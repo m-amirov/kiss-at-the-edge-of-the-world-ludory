@@ -26,6 +26,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s65-first-grocery-shop', 'vis-s65-first-grocery-shop-portrait.png'],
   ['s65-guesthouse-locked-kitchen', 'vis-s65-guesthouse-locked-kitchen-portrait.png'],
   ['s03-damir-city-crossing', 'vis-s03-damir-city-crossing-portrait.png'],
   ['s19-pool-lobby-reflections', 'vis-s19-pool-lobby-reflections-portrait.png'],
@@ -245,6 +246,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's65-first-grocery-shop': 'vis-s65-first-grocery-shop.png',
       's65-guesthouse-locked-kitchen': 'vis-s65-guesthouse-locked-kitchen.png',
       's09-skogafoss-trail': 'vis-s09-skogafoss-trail.webp',
       's13-skaftafell-travelers': 'vis-s13-skaftafell-travelers.webp',

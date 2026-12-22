@@ -442,6 +442,10 @@
       "path": "assets/vis-s64-alice-snaefellsnes-trail.png",
       "sha256": "697c61cfc89eae4fb8494dd15dd223258c920e7c6bfa940c55bd626819e0aab1"
     },
+    "s65-first-grocery-shop": {
+      "path": "assets/vis-s65-first-grocery-shop.png",
+      "sha256": "627370b9a02074fd29db4ed9113eef8dbd743ca762f11c423e8df3b7c444b7c1"
+    },
     "s65-guesthouse-locked-kitchen": {
       "path": "assets/vis-s65-guesthouse-locked-kitchen.png",
       "sha256": "d815505d3d51057111cf93a62fba44c0c291cb05b4a2c0d707a554befbfa4978"
@@ -1003,6 +1007,15 @@
       "desktopPath": "assets/vis-s65-guesthouse-locked-kitchen.png",
       "portraitPath": "assets/vis-s65-guesthouse-locked-kitchen-portrait.png",
       "sha256": "3a92ac6935e6ee59e968817deffdc79ee7ed4a06232ea2d27ee28c2ad2c34eef",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s65-first-grocery-shop-portrait": {
+      "desktopMediaId": "s65-first-grocery-shop",
+      "desktopPath": "assets/vis-s65-first-grocery-shop.png",
+      "portraitPath": "assets/vis-s65-first-grocery-shop-portrait.png",
+      "sha256": "4d72af0fd0e1526d875a7f4caf4c0056155956bc303cb1ba155688e0d748f58d",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

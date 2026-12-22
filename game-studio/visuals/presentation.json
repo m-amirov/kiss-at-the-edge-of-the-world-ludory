@@ -944,6 +944,14 @@
         "ru": "Друзья ищут ключ от кухни",
         "en": "Four friends search for the locked kitchen key"
       }
+    },
+    "s65-first-grocery-shop": {
+      "kind": "cg",
+      "src": "assets/vis-s65-first-grocery-shop.png",
+      "alt": {
+        "ru": "Друзья выбирают продукты на первый ужин",
+        "en": "Four friends choose groceries for their first dinner"
+      }
     }
   },
   "beats": {
@@ -18218,6 +18226,150 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s65-guesthouse-locked-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-14": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-15": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-16": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-17": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-18": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-19": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-20": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-21": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-22": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-23": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-24": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-25": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-26": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-27": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-28": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-29": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-first-grocery-shop",
           "mode": "replace-stage"
         }
       }
