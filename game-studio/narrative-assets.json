@@ -78,6 +78,10 @@
       "path": "assets/vis-s03-damir-city-crossing.png",
       "sha256": "56cd9c7712c53f832b0d076aee92c673a6218defc778035680c2f26c90983f9d"
     },
+    "s03-damir-pharmacy-purchases": {
+      "path": "assets/vis-s03-damir-pharmacy-purchases.png",
+      "sha256": "eccea3c4ba80026c54885d150a4202d3f1a658527ff4f3cb3a3a12a8a446af47"
+    },
     "s03-damir-waterfront-talk": {
       "path": "assets/vis-s03-damir-waterfront-talk.png",
       "sha256": "e32bb8ad79c06e3abd33540f7d4b5f4d0adefbbd11461ee6a77b3e3e63a10826"
@@ -1670,6 +1674,15 @@
       "desktopPath": "assets/vis-s55-shum-first-step-corrected.png",
       "portraitPath": "assets/vis-s55-shum-first-step-corrected-portrait.png",
       "sha256": "15db0e0717ce6457033a96a1bf7975d43bb44e8ba5e04cbd72617f41c9a3e82f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s03-damir-pharmacy-purchases-portrait": {
+      "desktopMediaId": "s03-damir-pharmacy-purchases",
+      "desktopPath": "assets/vis-s03-damir-pharmacy-purchases.png",
+      "portraitPath": "assets/vis-s03-damir-pharmacy-purchases-portrait.png",
+      "sha256": "e1aaf6e2d06fcb1d6fbcc9559d4162ced496025c3ee864bdcf693c5085b83985",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

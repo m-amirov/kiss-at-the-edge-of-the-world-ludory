@@ -1360,6 +1360,14 @@
         "ru": "Алиса читает книгу о старинных исландских кухнях в книжном магазине",
         "en": "Alice reads about old Icelandic kitchens in a bookshop"
       }
+    },
+    "s03-damir-pharmacy-purchases": {
+      "kind": "cg",
+      "src": "assets/vis-s03-damir-pharmacy-purchases.png",
+      "alt": {
+        "ru": "Алиса и Дамир обсуждают покупки пластырей в аптеке, Дамир смотрит на упаковки у кассы",
+        "en": "Alice and Damir discuss the bandage purchases at the pharmacy counter"
+      }
     }
   },
   "beats": {
@@ -21958,6 +21966,87 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s55-shum-first-step-corrected",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-36": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-pharmacy-purchases",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-37": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-pharmacy-purchases",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-38": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-pharmacy-purchases",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-39": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-pharmacy-purchases",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-40": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-pharmacy-purchases",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-41": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-pharmacy-purchases",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-42": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-pharmacy-purchases",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-43": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-pharmacy-purchases",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-44": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-pharmacy-purchases",
           "mode": "replace-stage"
         }
       }
