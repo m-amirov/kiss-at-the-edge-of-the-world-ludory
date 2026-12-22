@@ -1162,6 +1162,14 @@ export const presentationData = {
         "ru": "Алиса одна в комнате перечитывает первый абзац и отвечает Марине",
         "en": "Alice alone in her room reads her first paragraph and responds to Marina"
       }
+    },
+    "s66-terrace-alice-accepted-tea": {
+      "kind": "cg",
+      "src": "assets/vis-s66-terrace-alice-accepted-tea.png",
+      "alt": {
+        "ru": "Алиса приняла чашку чая; Ник и Эрик договариваются о музыке на завтрашнюю дорогу",
+        "en": "Alice has accepted the tea; Nick and Eric agree about music for the next day's drive"
+      }
     }
   },
   "beats": {
@@ -20743,6 +20751,69 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-hveragerdi-alice-first-paragraph",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-82": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-alice-accepted-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-83": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-alice-accepted-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-84": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-alice-accepted-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-85": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-alice-accepted-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-86": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-alice-accepted-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-87": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-alice-accepted-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-88": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-alice-accepted-tea",
           "mode": "replace-stage"
         }
       }

@@ -570,6 +570,10 @@
       "path": "assets/vis-s66-nick-terrace-tea-offer.png",
       "sha256": "ad545b465cfa3a93e4724874f93d72e8f9c6710cd90cefce1ac9423f70db979b"
     },
+    "s66-terrace-alice-accepted-tea": {
+      "path": "assets/vis-s66-terrace-alice-accepted-tea.png",
+      "sha256": "b3e4bd0cf02947f20907e2966b6be9af2b4ec12db2af0a81faf0b748bd172ca8"
+    },
     "s66-terrace-eric-talk": {
       "path": "assets/vis-s66-terrace-eric-talk.png",
       "sha256": "f8d68c35e9c18d56949d4d6bfbcfb66331f10813a52f6083d23bbfd9c0cf9931"
@@ -1354,6 +1358,15 @@
       "desktopPath": "assets/vis-s66-hveragerdi-alice-first-paragraph.png",
       "portraitPath": "assets/vis-s66-hveragerdi-alice-first-paragraph-portrait.png",
       "sha256": "c66989e386082167c9cd1be55f28c31696ca00dcd952d0f76d1c53d86d39d97f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s66-terrace-alice-accepted-tea-portrait": {
+      "desktopMediaId": "s66-terrace-alice-accepted-tea",
+      "desktopPath": "assets/vis-s66-terrace-alice-accepted-tea.png",
+      "portraitPath": "assets/vis-s66-terrace-alice-accepted-tea-portrait.png",
+      "sha256": "533ed8121b3cbc6d66c7037ab29d077a9a649a299b5eeb422b664c28c5f60f82",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
