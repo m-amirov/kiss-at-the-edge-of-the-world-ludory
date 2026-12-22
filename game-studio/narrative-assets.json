@@ -274,6 +274,10 @@
       "path": "assets/vis-s16-damir-guesthouse-respectful-space.png",
       "sha256": "b08d6e6dae1b1575b0839b7a602b33502ef553ae0d4d7b53ae323b7bc16ad778"
     },
+    "s16-damir-guesthouse-tea-return": {
+      "path": "assets/vis-s16-damir-guesthouse-tea-return.png",
+      "sha256": "f58f34f0ecbc008088855497424140822da8ad0053697a738860005025207f64"
+    },
     "s16-damir-guesthouse-whale-tea": {
       "path": "assets/vis-s16-damir-guesthouse-whale-tea.png",
       "sha256": "eea4362a8076532f36766074983f793b6222f44686160931f252b8eeeaf2cf87"
@@ -1627,6 +1631,15 @@
       "desktopPath": "assets/vis-s16-damir-guesthouse-whale-tea.png",
       "portraitPath": "assets/vis-s16-damir-guesthouse-whale-tea-portrait.png",
       "sha256": "6db3ab9ee5638eab86e86ff03287c40237933bfa6169a2a4ec5287dcb604eadd",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s16-damir-guesthouse-tea-return-portrait": {
+      "desktopMediaId": "s16-damir-guesthouse-tea-return",
+      "desktopPath": "assets/vis-s16-damir-guesthouse-tea-return.png",
+      "portraitPath": "assets/vis-s16-damir-guesthouse-tea-return-portrait.png",
+      "sha256": "ebdefdb625070928da8e56df971e50d80d22d41312c6015d6df3cc993427d178",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

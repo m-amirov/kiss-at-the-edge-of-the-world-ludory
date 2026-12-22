@@ -458,3 +458,7 @@ test('S36 evening arrival uses original Snaefellsnes landscape cutaway only',()=
  for(const beat of ['s36-intro-01','s36-intro-03','s36-intro-04','s36-c1-a-01','s36-c1-b-01'])assert.notEqual(presentationData.beats[beat]?.[0]?.background,id,beat);
  assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
 });
+
+test('new source-bound CG s16-damir-guesthouse-tea-return',()=>{
+ const row={"id": "s16-damir-guesthouse-tea-return", "sha": "f58f34f0ecbc008088855497424140822da8ad0053697a738860005025207f64", "portrait_sha": "ebdefdb625070928da8e56df971e50d80d22d41312c6015d6df3cc993427d178", "beats": ["s16-tea-07", "s16-tea-08", "s16-tea-09"], "boundaries": ["s16-tea-06", "s16-room-04", "s16-room-05", "s16-common-01"]};const m=presentationData.media[row.id];assert.equal(m?.kind,'cg');const b=readFileSync(asset(m.src));const p=readFileSync(asset('assets/vis-'+row.id+'-portrait.png'));assert.equal(createHash('sha256').update(b).digest('hex'),row.sha);assert.equal(createHash('sha256').update(p).digest('hex'),row.portrait_sha);assert.deepEqual([p.readUInt32BE(16),p.readUInt32BE(20)],[941,1672]);for(const beat of row.beats)assert.deepEqual(presentationData.beats[beat]?.[0]?.cg,{mediaId:row.id,mode:'replace-stage'},beat);for(const beat of row.boundaries)assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,row.id,beat);assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
+});

@@ -1330,6 +1330,14 @@ export const presentationData = {
         "ru": "Дамир держит кружку с китом в шарфе, Алиса пьёт чай из кружки с картой острова",
         "en": "Alice and Damir quietly enjoy tea in two distinct mugs, a faded island map and a whimsical scarf-wearing whale"
       }
+    },
+    "s16-damir-guesthouse-tea-return": {
+      "kind": "cg",
+      "src": "assets/vis-s16-damir-guesthouse-tea-return.png",
+      "alt": {
+        "ru": "Дамир сам решает вернуться на кухню, Алиса открывает дверь и замечает забавного кита на кружке",
+        "en": "After tea, Damir chooses to return to the kitchen holding the whale mug while Alice opens the door"
+      }
     }
   },
   "beats": {
@@ -21885,6 +21893,33 @@ export const presentationData = {
       {
         "id": "source-art-continuity",
         "background": "s36-snaefellsnes-drive"
+      }
+    ],
+    "s16-tea-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-tea-return",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-tea-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-tea-return",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-tea-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-tea-return",
+          "mode": "replace-stage"
+        }
       }
     ]
   }
