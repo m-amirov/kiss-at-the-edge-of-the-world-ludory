@@ -1108,9 +1108,9 @@
       "status": "mapped",
       "location": "Геотермальная долина Hveragerði: площадка над ручьём",
       "sourceArt": "cg/s06-hveragerdi-eric-alice.webp",
-      "admittedMediaId": "s06-hveragerdi-geothermal-day",
+      "admittedMediaId": "s06-eric-alice-before-touch",
       "fallback": "neutral",
-      "mappingNote": "Original stream CG depicts Eric touching Alice hair, retained at s06-common-b-18 after she consents. Actual original geothermal valley setting before touch."
+      "mappingNote": "Original stream CG depicts Eric touching Alice hair, retained at s06-common-b-18 after she consents. Owner-authorized source-bound full CG at original cue before touch, with separate true portrait and exact reference hashes. Independent art review pending."
     },
     {
       "sourceSceneId": "S07",

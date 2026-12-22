@@ -98,6 +98,10 @@
       "path": "assets/vis-s05-hveragerdi-road.png",
       "sha256": "a01b6ca5147810cdb88faefc7187053027fd69105e976b7ad2f42a586a6d030f"
     },
+    "s06-eric-alice-before-touch": {
+      "path": "assets/vis-s06-eric-alice-before-touch.png",
+      "sha256": "06e4f3cbe8ca68ca1299217de2a9e38484fe0051222da2a36103b339c9dfe27c"
+    },
     "s06-hveragerdi-eric-alice": {
       "path": "assets/vis-s06-hveragerdi-eric-alice.png",
       "sha256": "03541d251c355d14f35b2e6efc813a83a2a304b0729ef413d78b34553c21e8f9"
@@ -912,6 +916,15 @@
       "desktopPath": "assets/vis-s04-guesthouse-group-playback.png",
       "portraitPath": "assets/vis-s04-guesthouse-group-playback-portrait.png",
       "sha256": "a32377f08ee15ef4ea78dcc27279fb2ef85b6a5c58a4e8835d8560d4bd107a13",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s06-eric-alice-before-touch-portrait": {
+      "desktopMediaId": "s06-eric-alice-before-touch",
+      "desktopPath": "assets/vis-s06-eric-alice-before-touch.png",
+      "portraitPath": "assets/vis-s06-eric-alice-before-touch-portrait.png",
+      "sha256": "53603cb137427227dbd580a94d562f756375a0d83f510dfac5373bcf9c3ff08f",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

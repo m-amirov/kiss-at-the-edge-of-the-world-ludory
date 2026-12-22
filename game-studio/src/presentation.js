@@ -890,6 +890,14 @@ export const presentationData = {
         "ru": "Друзья смотрят первые кадры поездки",
         "en": "Four friends watch their first travel footage in the living room"
       }
+    },
+    "s06-eric-alice-before-touch": {
+      "kind": "cg",
+      "src": "assets/vis-s06-eric-alice-before-touch.png",
+      "alt": {
+        "ru": "Алиса и Эрик разговаривают у ручья",
+        "en": "Alice and Eric talk at the geothermal stream before consent"
+      }
     }
   },
   "beats": {
@@ -2071,7 +2079,10 @@ export const presentationData = {
     "s06-common-b-07": [
       {
         "id": "visual-s06-hveragerdi-eric-alice-1",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-eric-alice-before-touch",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s07-common-a-01": [
@@ -15696,67 +15707,100 @@ export const presentationData = {
     "s06-common-b-08": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-eric-alice-before-touch",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-09": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-eric-alice-before-touch",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-10": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-eric-alice-before-touch",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-11": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-eric-alice-before-touch",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-12": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-eric-alice-before-touch",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-13": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-eric-alice-before-touch",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-14": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-eric-alice-before-touch",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-15": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-eric-alice-before-touch",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-16": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-eric-alice-before-touch",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-17": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-eric-alice-before-touch",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-22": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-eric-alice-before-touch",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-23": [
