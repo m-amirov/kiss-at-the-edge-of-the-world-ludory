@@ -6521,6 +6521,46 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s58-alice-salt-noticeboard",
+      "role": "cg",
+      "path": "assets/vis-s58-alice-salt-noticeboard.png",
+      "targetPath": "assets/vis-s58-alice-salt-noticeboard.png",
+      "sourceBlobSha": null,
+      "sha256": "a5720b991b077affcf0201d3758e226e2100cba1c0de944b8b3b377c8147acf1",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s58-alice-salt-noticeboard.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "a5720b991b077affcf0201d3758e226e2100cba1c0de944b8b3b377c8147acf1"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s58-alice-salt-noticeboard.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s58-seydisfjordur-group-grocery-shopping.png",
+          "sourceBlobSha": null,
+          "sha256": "dd7265252b127183f5a173f8650f87af789721f3763c271f042ae3a6df6ef705"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

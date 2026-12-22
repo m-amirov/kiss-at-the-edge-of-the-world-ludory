@@ -1282,6 +1282,14 @@ export const presentationData = {
         "ru": "Ник кладёт петрушку в корзину, не пытаясь сохранить шутку на камеру",
         "en": "Nick places the parsley in the basket after the joke without recording it"
       }
+    },
+    "s58-alice-salt-noticeboard": {
+      "kind": "cg",
+      "src": "assets/vis-s58-alice-salt-noticeboard.png",
+      "alt": {
+        "ru": "Алиса берёт соль и останавливается у местной доски объявлений",
+        "en": "Alice chooses salt alone and notices the local community bulletin board before returning to the group"
+      }
     }
   },
   "beats": {
@@ -21574,6 +21582,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s58-nick-parsley-in-basket",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-alone-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-alice-salt-noticeboard",
           "mode": "replace-stage"
         }
       }
