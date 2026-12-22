@@ -1498,6 +1498,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир у открытого багажника, между их сумками оставлено место",
         "en": "Alice and Damir stand at the open trunk, with space left between their bags"
       }
+    },
+    "s20-alice-independent-bag-lift": {
+      "kind": "cg",
+      "src": "assets/vis-s20-alice-independent-bag-lift.png",
+      "alt": {
+        "ru": "Алиса самостоятельно поднимает рюкзак, Дамир лишь придерживает дверь багажника",
+        "en": "Alice lifts her backpack herself while Damir only holds the trunk door"
+      }
     }
   },
   "beats": {
@@ -22621,6 +22629,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s20-damir-alice-bag-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-l-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s20-alice-independent-bag-lift",
           "mode": "replace-stage"
         }
       }
