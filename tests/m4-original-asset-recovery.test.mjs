@@ -50,7 +50,7 @@ test('all 58 provenance-matched candidates are admitted as original PNG bytes', 
   const byId = new Map(inventory.entries.map(entry => [entry.id, entry]));
   assert.equal(inventory.sourceCommit, '1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c');
   assert.equal(restoredIds.length, 58);
-  assert.equal(inventory.entries.filter(entry => entry.status === 'accepted').length, 185);
+  assert.equal(inventory.entries.filter(entry => entry.status === 'accepted').length, 186);
   assert.equal(inventory.entries.filter(entry => entry.status === 'candidate').length, 0);
   assert.equal(inventory.entries.filter(entry => entry.status === 'blocked').length, 45);
 
@@ -76,8 +76,8 @@ test('all 58 provenance-matched candidates are admitted as original PNG bytes', 
 test('presentation contains every admitted story image and keeps authored route boundaries', () => {
   const byId = new Map(inventory.entries.map(entry => [entry.id, entry]));
   const admittedStory = [...byId.values()].filter(entry => entry.status === 'accepted' && entry.admittedProject === 'game-studio' && entry.role !== 'branding');
-  assert.equal(admittedStory.length, 182);
-  assert.equal(Object.keys(presentationData.media).length, 182);
+  assert.equal(admittedStory.length, 183);
+  assert.equal(Object.keys(presentationData.media).length, 183);
   for (const entry of admittedStory) {
     const match = mediaBySource.get(entry.admittedPath);
     assert.ok(match, `${entry.id}: missing presentation media`);
@@ -94,7 +94,7 @@ test('presentation contains every admitted story image and keeps authored route 
     ['s26-choice-eric-01', 's26-eric-car-conversation'],
     ['s26-choice-nick-01', 's26-nick-steps-conversation'],
     ['s26-choice-damir-01', 's26-damir-entrance-conversation'],
-    ['s26-choice-alice-01', 's26-alice-choice'],
+    ['s26-choice-alice-01', 's26-alice-group-decision'],
   ]) {
     assert.equal(beat(scene).cg.mediaId, mediaId);
     assert.deepEqual(beat(scene).when, { routeIntent: scene.split('-')[2] });

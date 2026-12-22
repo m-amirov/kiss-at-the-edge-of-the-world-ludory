@@ -1458,6 +1458,14 @@ export const presentationData = {
         "ru": "Дамир придерживает дверь пекарни, Алиса выходит первой, Эрик несёт пакет хлеба, Ник следует за ними",
         "en": "Damir holds the bakery door while Alice exits first, Eric carries the bread bag and Nick follows"
       }
+    },
+    "s26-alice-group-decision": {
+      "kind": "cg",
+      "src": "assets/vis-s26-alice-group-decision.png",
+      "alt": {
+        "ru": "Алиса спокойно сообщает троим друзьям о самостоятельном решении за столом на кухне",
+        "en": "Alice tells her three friends her independent decision at the kitchen table"
+      }
     }
   },
   "beats": {
@@ -2399,12 +2407,12 @@ export const presentationData = {
     "s26-choice-alice-01": [
       {
         "id": "visual-s26-alice-choice-1",
+        "cg": {
+          "mediaId": "s26-alice-group-decision",
+          "mode": "replace-stage"
+        },
         "when": {
           "routeIntent": "alice"
-        },
-        "cg": {
-          "mediaId": "s26-alice-choice",
-          "mode": "replace-stage"
         }
       }
     ],
@@ -22453,6 +22461,54 @@ export const presentationData = {
         "cg": {
           "mediaId": "s05-bakery-exit-to-van",
           "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-choice-alice-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-group-decision",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "alice"
+        }
+      }
+    ],
+    "s26-choice-alice-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-group-decision",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "alice"
+        }
+      }
+    ],
+    "s26-common-alice-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-group-decision",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "alice"
+        }
+      }
+    ],
+    "s26-common-alice-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-group-decision",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "alice"
         }
       }
     ]

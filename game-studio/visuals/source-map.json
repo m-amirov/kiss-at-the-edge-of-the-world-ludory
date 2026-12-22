@@ -664,9 +664,9 @@
       "status": "mapped",
       "location": "Гостевой дом восточных фьордов: коридор и двор",
       "sourceArt": "cg/s26-alice-choice.webp",
-      "admittedMediaId": "s26-alice-choice",
+      "admittedMediaId": "s26-alice-group-decision",
       "fallback": "neutral",
-      "mappingNote": "Pinned source cue mapped to s26-choice-alice-01; admitted s26-alice-choice as byte-identical PNG",
+      "mappingNote": "Original solo Alice kitchen CG retained byte-identical and active at s26-common-alice-03 (four mugs and notebook). Source-bound four-person group conversation replaces original premature solo composition at independent-route source cue; same routeIntent and beat.",
       "when": {
         "routeIntent": "alice"
       }

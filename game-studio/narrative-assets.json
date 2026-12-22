@@ -418,6 +418,10 @@
       "path": "assets/vis-s26-alice-choice.png",
       "sha256": "d6b566b4ec753e88603d0eb16822ea4bf9fb1d9415615fad7d4e0c96829cef4f"
     },
+    "s26-alice-group-decision": {
+      "path": "assets/vis-s26-alice-group-decision.png",
+      "sha256": "c004c5d51f0bd0abfb792c75a878f0fba2d318b4b63076f79d11d3257bac13e3"
+    },
     "s26-damir-choice": {
       "path": "assets/vis-s26-damir-choice.png",
       "sha256": "16ec16e047283ab0fc858c6a52d7b54d6932c0037d04395cbd7a7835447cc206"
@@ -1826,6 +1830,15 @@
       "desktopPath": "assets/vis-s05-bakery-exit-to-van.png",
       "portraitPath": "assets/vis-s05-bakery-exit-to-van-portrait.png",
       "sha256": "6759538129ce3acfc9d818ce4ab9bc91839427fcac29301b0a6e4c8132320bda",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s26-alice-group-decision-portrait": {
+      "desktopMediaId": "s26-alice-group-decision",
+      "desktopPath": "assets/vis-s26-alice-group-decision.png",
+      "portraitPath": "assets/vis-s26-alice-group-decision-portrait.png",
+      "sha256": "5be5b403a7cc99e445d6bc1dd90522dd30a33254cc0d626d349d1d249ce1f6c0",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
