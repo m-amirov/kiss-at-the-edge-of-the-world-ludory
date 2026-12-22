@@ -880,6 +880,14 @@
         "ru": "Алиса и Эрик на кухне ночью",
         "en": "Alice and Eric share a bun at midnight in the guesthouse kitchen"
       }
+    },
+    "s04-guesthouse-group-playback": {
+      "kind": "cg",
+      "src": "assets/vis-s04-guesthouse-group-playback.png",
+      "alt": {
+        "ru": "Друзья смотрят первые кадры поездки",
+        "en": "Four friends watch their first travel footage in the living room"
+      }
     }
   },
   "beats": {
@@ -17107,6 +17115,186 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s05-bakery-order-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-86": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-87": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-88": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-89": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-90": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-91": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-92": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-93": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-94": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-95": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-96": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-97": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-98": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-99": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-100": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-101": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-102": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-103": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-104": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-105": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-group-playback",
           "mode": "replace-stage"
         }
       }

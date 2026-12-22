@@ -78,6 +78,10 @@
       "path": "assets/vis-s03-damir-waterfront-talk.png",
       "sha256": "e32bb8ad79c06e3abd33540f7d4b5f4d0adefbbd11461ee6a77b3e3e63a10826"
     },
+    "s04-guesthouse-group-playback": {
+      "path": "assets/vis-s04-guesthouse-group-playback.png",
+      "sha256": "7acdecd114f59b25cc5daa1373998a4d486bd851ac1ed54d4595dd1ecd86e77d"
+    },
     "s04-thingvellir-trail": {
       "path": "assets/vis-s04-thingvellir-trail.webp",
       "sha256": "bd2dc9a7e5b74a92506a0da81ac8e81eec546d499f65e831c732f218b8c8b7a2"
@@ -899,6 +903,15 @@
       "desktopPath": "assets/vis-s65-midnight-eric-alice.png",
       "portraitPath": "assets/vis-s65-midnight-eric-alice-portrait.png",
       "sha256": "e80966ab81eccdce926e2403f6ecfac1080697e4efbd202cde414dcf8e1474f7",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s04-guesthouse-group-playback-portrait": {
+      "desktopMediaId": "s04-guesthouse-group-playback",
+      "desktopPath": "assets/vis-s04-guesthouse-group-playback.png",
+      "portraitPath": "assets/vis-s04-guesthouse-group-playback-portrait.png",
+      "sha256": "a32377f08ee15ef4ea78dcc27279fb2ef85b6a5c58a4e8835d8560d4bd107a13",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
