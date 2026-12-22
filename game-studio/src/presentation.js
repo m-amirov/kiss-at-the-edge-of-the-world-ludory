@@ -1322,6 +1322,14 @@ export const presentationData = {
         "ru": "Алиса садится в отдельное кресло и даёт Дамиру спокойно решить, чего он хочет",
         "en": "Alice sits apart with a table between them, offering Damir a choice of tea or time alone without pressing"
       }
+    },
+    "s16-damir-guesthouse-whale-tea": {
+      "kind": "cg",
+      "src": "assets/vis-s16-damir-guesthouse-whale-tea.png",
+      "alt": {
+        "ru": "Дамир держит кружку с китом в шарфе, Алиса пьёт чай из кружки с картой острова",
+        "en": "Alice and Damir quietly enjoy tea in two distinct mugs, a faded island map and a whimsical scarf-wearing whale"
+      }
     }
   },
   "beats": {
@@ -21812,6 +21820,42 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s16-damir-guesthouse-respectful-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-tea-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-whale-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-tea-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-whale-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-tea-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-whale-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-tea-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-whale-tea",
           "mode": "replace-stage"
         }
       }
