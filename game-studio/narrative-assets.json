@@ -142,6 +142,10 @@
       "path": "assets/vis-s08-guesthouse-strap.png",
       "sha256": "cd8e44eb13dcbec7a8d5ccd1612cdbda1a0c92edad3b93a77e3118e8cca990d6"
     },
+    "s08-roadside-nick-tripod-interview": {
+      "path": "assets/vis-s08-roadside-nick-tripod-interview.png",
+      "sha256": "436f331369ad74b645d0ac08b574d5608ae2884ef6973ef81faaf6c6d2a9c064"
+    },
     "s08-roadside-object-interviews": {
       "path": "assets/vis-s08-roadside-object-interviews.png",
       "sha256": "91b76aef059d68adabbaaae9039203cb342cff8775e5d298ef25e403d671a8fb"
@@ -1211,6 +1215,15 @@
       "desktopPath": "assets/vis-s08-corridor-interview-invitation.png",
       "portraitPath": "assets/vis-s08-corridor-interview-invitation-portrait.png",
       "sha256": "5f91602835a5d22849485b564dd082bd4b201bcf92f2959f7b948cf5515514fe",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s08-roadside-nick-tripod-interview-portrait": {
+      "desktopMediaId": "s08-roadside-nick-tripod-interview",
+      "desktopPath": "assets/vis-s08-roadside-nick-tripod-interview.png",
+      "portraitPath": "assets/vis-s08-roadside-nick-tripod-interview-portrait.png",
+      "sha256": "ac713366be2f58d8868e7cc8d4e6321201ce0ba629fadba006acb79a261e984d",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

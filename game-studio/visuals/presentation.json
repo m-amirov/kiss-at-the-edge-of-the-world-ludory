@@ -1072,6 +1072,14 @@
         "ru": "Ник предлагает Алисе и Дамиру будущую съёмку, не включая камеру",
         "en": "Nick invites Alice and Damir to a future interview with his camera inactive"
       }
+    },
+    "s08-roadside-nick-tripod-interview": {
+      "kind": "cg",
+      "src": "assets/vis-s08-roadside-nick-tripod-interview.png",
+      "alt": {
+        "ru": "Ник встаёт перед камерой на штативе с пустыми руками, друзья слушают",
+        "en": "Nick stands empty-handed in front of his tripod camera while friends listen"
+      }
     }
   },
   "beats": {
@@ -20032,6 +20040,51 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s08-corridor-interview-invitation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-70": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-nick-tripod-interview",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-71": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-nick-tripod-interview",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-72": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-nick-tripod-interview",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-73": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-nick-tripod-interview",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-74": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-nick-tripod-interview",
           "mode": "replace-stage"
         }
       }
