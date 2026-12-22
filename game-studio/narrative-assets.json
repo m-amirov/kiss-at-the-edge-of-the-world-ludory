@@ -398,6 +398,10 @@
       "path": "assets/vis-s20-damir-alice-grain-choice.png",
       "sha256": "7fb6fe3e57c718b2b279d7cc60dcf4c91c25939e38390197f5e7502f8604c86a"
     },
+    "s20-damir-apartment-wall-phone": {
+      "path": "assets/vis-s20-damir-apartment-wall-phone.png",
+      "sha256": "b988b8bfddec387ec1cda46bba380a70a18b98fddf097fb70607e1cce2053c39"
+    },
     "s20-damir-fish-postcard": {
       "path": "assets/vis-s20-damir-fish-postcard.png",
       "sha256": "3832b96c4434761b97915b3259b841e8f7640f8951f905da655b45b3e0dc9593"
@@ -1865,6 +1869,15 @@
       "desktopPath": "assets/vis-s20-damir-fish-postcard.png",
       "portraitPath": "assets/vis-s20-damir-fish-postcard-portrait.png",
       "sha256": "a9dfa461aead7c0ba3da897ef0e0772064a1440d69d57fab843c4b113d80a87f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s20-damir-apartment-wall-phone-portrait": {
+      "desktopMediaId": "s20-damir-apartment-wall-phone",
+      "desktopPath": "assets/vis-s20-damir-apartment-wall-phone.png",
+      "portraitPath": "assets/vis-s20-damir-apartment-wall-phone-portrait.png",
+      "sha256": "fa648652e1d2f1284b04a2630d6c9a7201aa93594f6a21ad88c876e4841666ed",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

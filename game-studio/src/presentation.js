@@ -1482,6 +1482,14 @@ export const presentationData = {
         "ru": "Дамир показывает Алисе забавную открытку с рыбой, продавец взвешивает копчёную рыбу",
         "en": "Damir shows Alice the funny fish postcard while the shopkeeper weighs smoked fish"
       }
+    },
+    "s20-damir-apartment-wall-phone": {
+      "kind": "cg",
+      "src": "assets/vis-s20-damir-apartment-wall-phone.png",
+      "alt": {
+        "ru": "Дамир показывает Алисе фотографию стены с полочкой и крючком, держа открытку с рыбой",
+        "en": "Damir shows Alice the photo of his wall with bookshelf and hook, keeping his fish postcard"
+      }
     }
   },
   "beats": {
@@ -22578,6 +22586,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s20-damir-fish-postcard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s20-damir-apartment-wall-phone",
           "mode": "replace-stage"
         }
       }
