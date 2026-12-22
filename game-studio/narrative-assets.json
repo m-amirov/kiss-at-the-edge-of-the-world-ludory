@@ -38,6 +38,14 @@
       "path": "assets/vis-hofn-open-pool-evening.png",
       "sha256": "c9f0034f869c6a4ea574460c38ebe91549e847871e739ec39bbc58a90f08bef5"
     },
+    "keflavik-airport-departures": {
+      "path": "assets/vis-keflavik-airport-departures.png",
+      "sha256": "a232967851c5a47b21005c85d2622ee0a9bd75f985fe7d4609e8c8a399c79c05"
+    },
+    "lagarfljot-volunteer-trail": {
+      "path": "assets/vis-lagarfljot-volunteer-trail.png",
+      "sha256": "c75abb37b42483f40f47b37f75c047986d77c78b1a9fbf85f21c2d25064bef87"
+    },
     "myvatn-rainy-lodge-interior": {
       "path": "assets/vis-myvatn-rainy-lodge-interior.png",
       "sha256": "8d04133a79bca4dbc6f37664a144496c709902a8c5c09c5f3bcf0fafb4a23bf3"

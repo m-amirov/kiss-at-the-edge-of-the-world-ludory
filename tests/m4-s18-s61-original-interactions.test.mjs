@@ -120,10 +120,12 @@ test('source-verbatim S18/S19/S20/S21/S61 choices and original art, without econ
       for (const suffix of ['prompt', 'choice', 'answer-a-01', 'answer-b-01']) {
         const beatId = stem + '-' + suffix;
         const variant = presentationData.beats[beatId]?.[0];
-        const kind = ['S18', 'S19', 'S61'].includes(sourceId) ? 'background' : 'cg';
-        assert.equal(presentationData.media[mediaId].kind, kind, beatId + ': source media kind');
+        const isShopping = sourceId === 'S20' && i === 0;
+        const expectedMediaId = isShopping ? 's61-hofn-streets' : mediaId;
+        const kind = isShopping || ['S18', 'S19', 'S61'].includes(sourceId) ? 'background' : 'cg';
+        assert.equal(presentationData.media[expectedMediaId].kind, kind, beatId + ': source media kind');
         assert.equal(kind === 'background' ? variant?.background : variant?.cg?.mediaId,
-          mediaId, beatId + ': admitted original media lost');
+          expectedMediaId, beatId + ': admitted original media lost');
         if (kind === 'background') assert.equal(variant.cg, undefined, beatId + ': background must not be a CG');
       }
     }

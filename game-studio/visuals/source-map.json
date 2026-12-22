@@ -382,9 +382,9 @@
       "status": "mapped",
       "location": "Гостевой дом Höfn: общая кухня",
       "sourceArt": "cg/s17-hofn-guesthouse.webp",
-      "admittedMediaId": "s17-hofn-guesthouse",
+      "admittedMediaId": "s01-road-trip-van-interior",
       "fallback": "neutral",
-      "mappingNote": "Pinned source cue mapped to s17-intro-01; admitted s17-hofn-guesthouse as byte-identical PNG"
+      "mappingNote": "Exact original van environment while the group is on the road to Hofn. Full original group dinner CG retained from their actual meal at s17-intro-12."
     },
     {
       "sourceSceneId": "S18",
@@ -487,9 +487,9 @@
       "status": "mapped",
       "location": "Гостевой дом Höfn: магазин и общая кухня",
       "sourceArt": "cg/s20-hofn-damir-kitchen.webp",
-      "admittedMediaId": "s20-hofn-damir-kitchen",
+      "admittedMediaId": "s18-hofn-breakfast-group",
       "fallback": "neutral",
-      "mappingNote": "Pinned source cue mapped to s20-intro-01; admitted s20-hofn-damir-kitchen as byte-identical PNG"
+      "mappingNote": "Beat ends at shared breakfast in Hofn, not the later private cooking. Original breakfast group CG is shown; Damir/Alice cooking CG retained at actual cooking from s20-intro-16."
     },
     {
       "sourceSceneId": "S21",
@@ -682,9 +682,9 @@
       "status": "mapped",
       "location": "Lagarfljót: ремонт приозёрного настила",
       "sourceArt": "cg/s27-egilsstadir-boardwalk.webp",
-      "admittedMediaId": "s27-egilsstadir-boardwalk",
+      "admittedMediaId": "lagarfljot-volunteer-trail",
       "fallback": "neutral",
-      "mappingNote": "Pinned source cue mapped to s27-intro-01; admitted s27-egilsstadir-boardwalk as byte-identical PNG"
+      "mappingNote": "Exact original location establishing shot before volunteering; group boardwalk CG retained and shown during actual work in s27-work-inga-01."
     },
     {
       "sourceSceneId": "S28",
@@ -742,9 +742,9 @@
       "status": "mapped",
       "location": "Улица у почты и мастерской",
       "sourceArt": "cg/s52-glove-found.webp",
-      "admittedMediaId": "s52-glove-found",
+      "admittedMediaId": "s52-hofn-streets-post-workshop",
       "fallback": "neutral",
-      "mappingNote": "Pinned original WebP restored byte-for-byte: 874f57dee70ea78a093714059044c7e9dd9bee65; source cue unchanged; rights tracked separately"
+      "mappingNote": "Exact original street setting while glove still missing. Original found-glove CG preserved byte-identical and displayed from s52-intro-08, when prose reports discovery; original cue timing retained."
     },
     {
       "sourceSceneId": "S30",
@@ -847,9 +847,9 @@
       "status": "mapped",
       "location": "Акюрейри: бассейн, чай после камеры в багажнике",
       "sourceArt": "cg/s53-nick-no-camera-pool.webp",
-      "admittedMediaId": "s53-nick-no-camera-pool",
+      "admittedMediaId": "akureyri-street-master",
       "fallback": "neutral",
-      "mappingNote": "Pinned source cue mapped to s53-active-01; admitted s53-nick-no-camera-pool as byte-identical PNG"
+      "mappingNote": "Original pool CG resembles Eric rather than Nick. Interim pinned original Akureyri city establishing shot before pool; Nick sprite holds camera and is excluded because prose leaves camera in the trunk. Original art retained; corrected full pool CG required."
     },
     {
       "sourceSceneId": "S34",
@@ -1050,7 +1050,7 @@
       "sourceArt": "cg/s46-airport-goodbye.webp",
       "admittedMediaId": "s46-airport-checkin",
       "fallback": "neutral",
-      "mappingNote": "Pinned original WebP restored byte-for-byte: d3def9c31ef12a0e5fec9000239fbfbcc3513992; source cue unchanged; rights tracked separately"
+      "mappingNote": "Pinned original WebP restored byte-for-byte; reviewed against exact original Damir stage reference (dark green coat, wavy black hair), confirming original intended partner. Retain complete original airport goodbye CG."
     },
     {
       "sourceSceneId": "S46",
@@ -1318,9 +1318,9 @@
       "status": "mapped",
       "location": "Höfn: гостевой дом и маяк",
       "sourceArt": "assets/backgrounds/s18-hofn-breakfast-morning.png",
-      "admittedMediaId": "s18-hofn-breakfast-morning",
+      "admittedMediaId": "s21-alice-hofn-room",
       "fallback": "neutral",
-      "mappingNote": "Day-ten breakfast transition background"
+      "mappingNote": "Alice writes privately at night before breakfast; use original Alice Hofn room CG, with original breakfast art preserved. Source cue location corrected, prose unchanged."
     },
     {
       "sourceSceneId": "S26",

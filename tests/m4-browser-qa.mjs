@@ -1029,7 +1029,7 @@ async function main() {
       ['s19-c90-prompt', 1, new Map(),
         'source-original-s19-c90-art', 'original S19 camera-free pool setting', 'hofn-open-pool-evening'],
       ['s20-c90-prompt', 2, new Map(),
-        'source-original-s20-c90-art', 'original S20 Damir evening choice', 's20-hofn-damir-kitchen'],
+        'source-original-s20-c90-art', 'original S20 Hofn street shopping choice', 's61-hofn-streets'],
       ['s21-c90-prompt', 3, new Map(),
         'source-original-s21-c90-art', 'original S21 Alice independent choice', 's21-alice-hofn-room'],
       ['s61-c90-prompt', 3, new Map(),
