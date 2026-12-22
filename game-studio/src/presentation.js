@@ -1378,6 +1378,14 @@ export const presentationData = {
         "ru": "Дамир с улыбкой протягивает Алисе чек на улице возле аптеки",
         "en": "Damir smiles and offers Alice the receipt outside the pharmacy"
       }
+    },
+    "s03-damir-alice-separate-walk": {
+      "kind": "cg",
+      "src": "assets/vis-s03-damir-alice-separate-walk.png",
+      "alt": {
+        "ru": "Алиса идёт к гостевому дому самостоятельно, Дамир остаётся у кофейни вдалеке",
+        "en": "Alice walks to the guesthouse alone while Damir stops by the coffee shop in the distance"
+      }
     }
   },
   "beats": {
@@ -22102,6 +22110,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s03-damir-pharmacy-receipt",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-50": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-alice-separate-walk",
           "mode": "replace-stage"
         }
       }

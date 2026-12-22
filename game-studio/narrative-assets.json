@@ -74,6 +74,10 @@
       "path": "assets/vis-s02-expedition-planning-iceland.png",
       "sha256": "fbb61e3cc29b1185f0fb901d0a0f72d433e1c7c3dfa9eca6d28cc57a819378e8"
     },
+    "s03-damir-alice-separate-walk": {
+      "path": "assets/vis-s03-damir-alice-separate-walk.png",
+      "sha256": "ad2e6628c60862c4424e3a5e4c337f74c7abc69df4f8e8e23d01c1ddb6597ac3"
+    },
     "s03-damir-city-crossing": {
       "path": "assets/vis-s03-damir-city-crossing.png",
       "sha256": "56cd9c7712c53f832b0d076aee92c673a6218defc778035680c2f26c90983f9d"
@@ -1696,6 +1700,15 @@
       "desktopPath": "assets/vis-s03-damir-pharmacy-receipt.png",
       "portraitPath": "assets/vis-s03-damir-pharmacy-receipt-portrait.png",
       "sha256": "cc05f776caece59a997909b8fcf246fa7d5fe33332289c2fafffa5bffc7dea6b",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s03-damir-alice-separate-walk-portrait": {
+      "desktopMediaId": "s03-damir-alice-separate-walk",
+      "desktopPath": "assets/vis-s03-damir-alice-separate-walk.png",
+      "portraitPath": "assets/vis-s03-damir-alice-separate-walk-portrait.png",
+      "sha256": "be6edf1e163a23a44649ec407193e968da75fcba51d9c2568c45327cad805067",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
