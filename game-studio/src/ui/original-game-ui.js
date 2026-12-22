@@ -16,6 +16,7 @@ export function originalMenuActionLabel(hasSave) {
 }
 
 const ORIGINAL_CG_RESPONSIVE_SOURCES = Object.freeze({
+  'vis-s66-hveragerdi-alice-first-paragraph.png': Object.freeze({ portrait: 'vis-s66-hveragerdi-alice-first-paragraph-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s13-skaftafell-damir-paper-map.png': Object.freeze({ portrait: 'vis-s13-skaftafell-damir-paper-map-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s13-skaftafell-trail-coordination.png': Object.freeze({ portrait: 'vis-s13-skaftafell-trail-coordination-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s13-skaftafell-notebook-remembered-voices.png': Object.freeze({ portrait: 'vis-s13-skaftafell-notebook-remembered-voices-portrait.png', composition: 'a1-portrait-original' }),

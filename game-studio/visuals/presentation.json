@@ -1152,6 +1152,14 @@
         "ru": "Дамир придерживает край бумажной карты, которую держит Алиса",
         "en": "Damir steadies the paper map Alice holds against the wind"
       }
+    },
+    "s66-hveragerdi-alice-first-paragraph": {
+      "kind": "cg",
+      "src": "assets/vis-s66-hveragerdi-alice-first-paragraph.png",
+      "alt": {
+        "ru": "Алиса одна в комнате перечитывает первый абзац и отвечает Марине",
+        "en": "Alice alone in her room reads her first paragraph and responds to Marina"
+      }
     }
   },
   "beats": {
@@ -20679,6 +20687,60 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s13-skaftafell-damir-paper-map",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-common-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-hveragerdi-alice-first-paragraph",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-career-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-hveragerdi-alice-first-paragraph",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-career-people-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-hveragerdi-alice-first-paragraph",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-career-place-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-hveragerdi-alice-first-paragraph",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-career-own-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-hveragerdi-alice-first-paragraph",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-common-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-hveragerdi-alice-first-paragraph",
           "mode": "replace-stage"
         }
       }
