@@ -429,3 +429,13 @@ test('new source-bound CG s16-damir-guesthouse-respectful-space',()=>{
 test('new source-bound CG s16-damir-guesthouse-whale-tea',()=>{
  const row={"id": "s16-damir-guesthouse-whale-tea", "sha": "eea4362a8076532f36766074983f793b6222f44686160931f252b8eeeaf2cf87", "portrait_sha": "6db3ab9ee5638eab86e86ff03287c40237933bfa6169a2a4ec5287dcb604eadd", "beats": ["s16-tea-03", "s16-tea-04", "s16-tea-05", "s16-tea-06"], "boundaries": ["s16-tea-02", "s16-tea-07", "s16-room-04", "s16-room-05"]};const m=presentationData.media[row.id];assert.equal(m?.kind,'cg');const b=readFileSync(asset(m.src));const p=readFileSync(asset('assets/vis-'+row.id+'-portrait.png'));assert.equal(createHash('sha256').update(b).digest('hex'),row.sha);assert.equal(createHash('sha256').update(p).digest('hex'),row.portrait_sha);assert.deepEqual([p.readUInt32BE(16),p.readUInt32BE(20)],[941,1672]);for(const beat of row.beats)assert.deepEqual(presentationData.beats[beat]?.[0]?.cg,{mediaId:row.id,mode:'replace-stage'},beat);for(const beat of row.boundaries)assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,row.id,beat);assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
 });
+
+test('S16 room branch reuses the exact authored soup serving CG only after Damir rejoins',()=> {
+ const media='s16-kitchen-soup';
+ assert.deepEqual(presentationData.beats['s16-room-05']?.[0]?.cg,{mediaId:media,mode:'replace-stage'});
+ assert.notEqual(presentationData.beats['s16-room-04']?.[0]?.cg?.mediaId,media);
+ assert.notEqual(presentationData.beats['s16-tea-06']?.[0]?.cg?.mediaId,media);
+ const src=presentationData.media[media].src;
+ assert.equal(createHash('sha256').update(readFileSync(asset(src))).digest('hex'), '4f5afd577454e72853bbdfcbde639801f2c127d9c8df9dc22520ac4e5db5e718');
+ assert.equal(createHash('sha256').update(readFileSync(asset('assets/vis-s16-kitchen-soup-portrait.png'))).digest('hex'), '65ef2c909502a7912d1799f2ba97d537c0a03b5d99f85d29fef6a8cb9c2147c6');
+});

@@ -21859,6 +21859,15 @@ export const presentationData = {
           "mode": "replace-stage"
         }
       }
+    ],
+    "s16-room-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-kitchen-soup",
+          "mode": "replace-stage"
+        }
+      }
     ]
   }
 };
