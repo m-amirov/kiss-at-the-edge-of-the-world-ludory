@@ -266,6 +266,10 @@
       "path": "assets/vis-s15-lagoon-nick-talk.png",
       "sha256": "a04ff607ddfff54eaf70e079b54fd750a7ad137c8aa55e53fb611202876c166e"
     },
+    "s16-damir-guesthouse-quiet-request": {
+      "path": "assets/vis-s16-damir-guesthouse-quiet-request.png",
+      "sha256": "9c4aa2bcf2c7ddd9431495f8d1bd26bc6f1567cd32bae72ab8d223fa8c014178"
+    },
     "s16-guesthouse-help": {
       "path": "assets/vis-s16-guesthouse-help.png",
       "sha256": "8b492ae3e84d9dcdfc830e00fd0dcf18b3cfc0048748db67b49fa3fdd37d6656"
@@ -1588,6 +1592,15 @@
       "desktopPath": "assets/vis-s58-seydisfjordur-evening-conversation.png",
       "portraitPath": "assets/vis-s58-seydisfjordur-evening-conversation-portrait.png",
       "sha256": "30cb1505954e5023dd9d23d8d5b7add488895226351a81591e737cf6edff98dd",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s16-damir-guesthouse-quiet-request-portrait": {
+      "desktopMediaId": "s16-damir-guesthouse-quiet-request",
+      "desktopPath": "assets/vis-s16-damir-guesthouse-quiet-request.png",
+      "portraitPath": "assets/vis-s16-damir-guesthouse-quiet-request-portrait.png",
+      "sha256": "0c4270945c93ee239a7df71f20653db4c37851cf672dc736ff0b7d11652749f2",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

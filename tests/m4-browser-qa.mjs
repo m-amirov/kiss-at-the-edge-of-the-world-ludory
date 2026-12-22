@@ -26,6 +26,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s16-damir-guesthouse-quiet-request', 'vis-s16-damir-guesthouse-quiet-request-portrait.png'],
   ['s58-seydisfjordur-evening-conversation', 'vis-s58-seydisfjordur-evening-conversation-portrait.png'],
   ['s58-group-checkout-community-note', 'vis-s58-group-checkout-community-note-portrait.png'],
   ['s58-alice-salt-noticeboard', 'vis-s58-alice-salt-noticeboard-portrait.png'],
@@ -290,6 +291,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's16-damir-guesthouse-quiet-request': 'vis-s16-damir-guesthouse-quiet-request.png',
       's58-seydisfjordur-evening-conversation': 'vis-s58-seydisfjordur-evening-conversation.png',
       's58-group-checkout-community-note': 'vis-s58-group-checkout-community-note.png',
       's58-alice-salt-noticeboard': 'vis-s58-alice-salt-noticeboard.png',

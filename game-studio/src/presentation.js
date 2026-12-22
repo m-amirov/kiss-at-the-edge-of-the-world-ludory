@@ -1306,6 +1306,14 @@ export const presentationData = {
         "ru": "Друзья беседуют на вечерней улице, Алиса размышляет о своём выборе",
         "en": "The four travelers talk on the quiet village street after dinner while Alice considers her choices"
       }
+    },
+    "s16-damir-guesthouse-quiet-request": {
+      "kind": "cg",
+      "src": "assets/vis-s16-damir-guesthouse-quiet-request.png",
+      "alt": {
+        "ru": "Дамир отдыхает после помощи туристке, Алиса стоит у двери и уважает просьбу о тишине",
+        "en": "Damir rests on the sofa after helping the traveler, while Alice pauses at the doorway and listens to his request for quiet"
+      }
     }
   },
   "beats": {
@@ -21625,6 +21633,51 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s58-seydisfjordur-evening-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-quiet-request",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-quiet-request",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-quiet-request",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-quiet-request",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-quiet-request",
           "mode": "replace-stage"
         }
       }
