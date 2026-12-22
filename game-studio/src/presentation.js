@@ -1234,6 +1234,14 @@ export const presentationData = {
         "ru": "Дамир сосредоточенно сортирует картофель, Алиса замечает необычную картофелину",
         "en": "Damir sorts similarly sized potatoes and Alice notices an unusually crooked one before picking it"
       }
+    },
+    "s58-damir-crooked-potato": {
+      "kind": "cg",
+      "src": "assets/vis-s58-damir-crooked-potato.png",
+      "alt": {
+        "ru": "Алиса кладёт необычную картофелину в пакет, Дамир улыбается её шутке",
+        "en": "Alice places the crooked potato on top of the others and shares an amused moment with Damir"
+      }
     }
   },
   "beats": {
@@ -21355,6 +21363,51 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s58-damir-sorting-potatoes",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-damir-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-damir-crooked-potato",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-damir-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-damir-crooked-potato",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-damir-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-damir-crooked-potato",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-damir-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-damir-crooked-potato",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-damir-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-damir-crooked-potato",
           "mode": "replace-stage"
         }
       }

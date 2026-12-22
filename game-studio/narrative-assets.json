@@ -526,6 +526,10 @@
       "path": "assets/vis-s56-cafe-musicians.webp",
       "sha256": "50b6d978cdecba97e5bedc2badc6e635d38968065b325c5b5c79beb9c3fad590"
     },
+    "s58-damir-crooked-potato": {
+      "path": "assets/vis-s58-damir-crooked-potato.png",
+      "sha256": "10b0bd20d1e3cddb2c22490d1ab04c65e1aad2953c31517c9ff8fe963451cc6e"
+    },
     "s58-damir-sorting-potatoes": {
       "path": "assets/vis-s58-damir-sorting-potatoes.png",
       "sha256": "9f3d47b0e6886150805abf17789dd51ec6631673d817a0d433212fde928a2ea5"
@@ -1471,6 +1475,15 @@
       "desktopPath": "assets/vis-s58-damir-sorting-potatoes.png",
       "portraitPath": "assets/vis-s58-damir-sorting-potatoes-portrait.png",
       "sha256": "e17dcd68dd82757688260a76842009d6ccb7e5d38b1ec12ad5403be09b745edc",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s58-damir-crooked-potato-portrait": {
+      "desktopMediaId": "s58-damir-crooked-potato",
+      "desktopPath": "assets/vis-s58-damir-crooked-potato.png",
+      "portraitPath": "assets/vis-s58-damir-crooked-potato-portrait.png",
+      "sha256": "350a2b59b3120ce289590988f88975d4814293146e71e2a638acd5ed0361c6dd",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

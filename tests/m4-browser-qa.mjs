@@ -26,6 +26,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s58-damir-crooked-potato', 'vis-s58-damir-crooked-potato-portrait.png'],
   ['s58-damir-sorting-potatoes', 'vis-s58-damir-sorting-potatoes-portrait.png'],
   ['s58-seydisfjordur-group-grocery-shopping', 'vis-s58-seydisfjordur-group-grocery-shopping-portrait.png'],
   ['s58-seydisfjordur-group-grocery-walk', 'vis-s58-seydisfjordur-group-grocery-walk-portrait.png'],
@@ -281,6 +282,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's58-damir-crooked-potato': 'vis-s58-damir-crooked-potato.png',
       's58-damir-sorting-potatoes': 'vis-s58-damir-sorting-potatoes.png',
       's58-seydisfjordur-group-grocery-shopping': 'vis-s58-seydisfjordur-group-grocery-shopping.png',
       's58-seydisfjordur-group-grocery-walk': 'vis-s58-seydisfjordur-group-grocery-walk.png',
