@@ -906,6 +906,14 @@ export const presentationData = {
         "ru": "Ник приносит Алисе чай",
         "en": "Nick joins Alice and Eric on the terrace and offers tea"
       }
+    },
+    "s08-roadside-object-interviews": {
+      "kind": "cg",
+      "src": "assets/vis-s08-roadside-object-interviews.png",
+      "alt": {
+        "ru": "Друзья снимают интервью у машины",
+        "en": "Four friends film object interviews by the parked van"
+      }
     }
   },
   "beats": {
@@ -3602,7 +3610,7 @@ export const presentationData = {
       {
         "id": "original-s08-c91-art",
         "cg": {
-          "mediaId": "s08-guesthouse-strap",
+          "mediaId": "s08-roadside-object-interviews",
           "mode": "replace-stage"
         }
       }
@@ -3611,7 +3619,7 @@ export const presentationData = {
       {
         "id": "original-s08-c91-art",
         "cg": {
-          "mediaId": "s08-guesthouse-strap",
+          "mediaId": "s08-roadside-object-interviews",
           "mode": "replace-stage"
         }
       }
@@ -3620,7 +3628,7 @@ export const presentationData = {
       {
         "id": "original-s08-c91-art",
         "cg": {
-          "mediaId": "s08-guesthouse-strap",
+          "mediaId": "s08-roadside-object-interviews",
           "mode": "replace-stage"
         }
       }
@@ -3629,7 +3637,7 @@ export const presentationData = {
       {
         "id": "original-s08-c91-art",
         "cg": {
-          "mediaId": "s08-guesthouse-strap",
+          "mediaId": "s08-roadside-object-interviews",
           "mode": "replace-stage"
         }
       }
@@ -17412,6 +17420,132 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-nick-terrace-tea-offer",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-56": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-57": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-58": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-59": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-60": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-61": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-62": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-63": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-64": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-65": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-66": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-67": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-68": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-69": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
           "mode": "replace-stage"
         }
       }

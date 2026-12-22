@@ -130,6 +130,10 @@
       "path": "assets/vis-s08-guesthouse-strap.png",
       "sha256": "cd8e44eb13dcbec7a8d5ccd1612cdbda1a0c92edad3b93a77e3118e8cca990d6"
     },
+    "s08-roadside-object-interviews": {
+      "path": "assets/vis-s08-roadside-object-interviews.png",
+      "sha256": "91b76aef059d68adabbaaae9039203cb342cff8775e5d298ef25e403d671a8fb"
+    },
     "s09-guesthouse-to-skogafoss-morning": {
       "path": "assets/vis-s09-guesthouse-to-skogafoss-morning.png",
       "sha256": "f47a9a30b9668d4c50e466d914e2612dc45c61bfc4ba46b85a29ea686df91a49"
@@ -938,6 +942,15 @@
       "desktopPath": "assets/vis-s66-nick-terrace-tea-offer.png",
       "portraitPath": "assets/vis-s66-nick-terrace-tea-offer-portrait.png",
       "sha256": "ed2f73cfb3e6a0f37d488e77b92402174f296093cc4f887485450001a488be4d",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s08-roadside-object-interviews-portrait": {
+      "desktopMediaId": "s08-roadside-object-interviews",
+      "desktopPath": "assets/vis-s08-roadside-object-interviews.png",
+      "portraitPath": "assets/vis-s08-roadside-object-interviews-portrait.png",
+      "sha256": "f056b79ae7726a3700d3fa6f75c5de032c6e86007ac6f8b79c038eabc8d6419c",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
