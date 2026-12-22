@@ -183,3 +183,11 @@ test('waterfront conversation uses the exact owner-authorized Alice-Damir CG onl
  for(const beat of ['s03-waterfront-21','s03-waterfront-36','s03-waterfront-45'])assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,id,beat);
  assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
 });
+test('opening coffee and route transitions use only matching original locations',()=>{
+ const cg=['s03-c90-prompt','s03-c90-choice','s03-c90-answer-a-01','s03-c90-answer-b-01','s03-waterfront-01'];for(const id of cg)assert.equal(presentationData.beats[id]?.[0]?.cg?.mediaId,'damir-coffee-cg',id);
+ const ranges=[['s04-intro',14,15,'s04-thingvellir-trail'],['s04-accepted',1,4,'s04-thingvellir-trail'],['s04-declined',1,4,'s04-thingvellir-trail'],['s04-negotiated',1,3,'s04-thingvellir-trail'],['s04-common',61,75,'s01-road-trip-van-interior'],['s13-intro',9,12,'s13-skaftafell-visitor-parking']];
+ for(const [prefix,start,end,media] of ranges)for(let n=start;n<=end;n++){const id=prefix+'-'+String(n).padStart(2,'0');assert.equal(presentationData.beats[id]?.[0]?.background,media,id);assert.equal(presentationData.beats[id]?.[0]?.cg,undefined,id);}
+ for(const id of ['s04-camera-consent-choice','s04-after-message-01','s04-after-silence-01'])assert.equal(presentationData.beats[id]?.[0]?.background,'s04-thingvellir-trail',id);
+ assert.equal(presentationData.beats['s13-intro-07']?.[0]?.background,'s01-road-trip-van-interior');
+ assert.notEqual(presentationData.beats['s04-common-76']?.[0]?.background,'s01-road-trip-van-interior');assert.notEqual(presentationData.beats['s03-waterfront-02']?.[0]?.cg?.mediaId,'damir-coffee-cg');assert.equal(presentationData.beats['s13-intro-13'][0].cg.mediaId,'s13-skaftafell-travelers');assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
+});
