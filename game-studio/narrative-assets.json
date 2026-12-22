@@ -290,6 +290,10 @@
       "path": "assets/vis-s19-hofn-nick-consensual-kiss.png",
       "sha256": "4fd7ae4077f2b8e980d9dc94cde83804cfb588a758b820c43db65385d5ffa00e"
     },
+    "s19-hofn-nick-playful-street-dance": {
+      "path": "assets/vis-s19-hofn-nick-playful-street-dance.png",
+      "sha256": "a516b5a99b57db40e18d88db6f0063a08fe6399b539d57ee3ab1f197f7154df9"
+    },
     "s19-hofn-pool": {
       "path": "assets/vis-s19-hofn-pool.png",
       "sha256": "f1d5704a588a699ddb09acc3dfc7f2d7ac9626544f349f93810156384d11d213"
@@ -1289,6 +1293,15 @@
       "desktopPath": "assets/vis-s19-hofn-nick-consensual-hug.png",
       "portraitPath": "assets/vis-s19-hofn-nick-consensual-hug-portrait.png",
       "sha256": "18a19bed50e72a4e531680994f16b316a79a40d0b1f718ee399efd0dec36427f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s19-hofn-nick-playful-street-dance-portrait": {
+      "desktopMediaId": "s19-hofn-nick-playful-street-dance",
+      "desktopPath": "assets/vis-s19-hofn-nick-playful-street-dance.png",
+      "portraitPath": "assets/vis-s19-hofn-nick-playful-street-dance-portrait.png",
+      "sha256": "d18abad335424c59021975661e1fe50ee17a9f381426fd8e0006e110080f9f4b",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

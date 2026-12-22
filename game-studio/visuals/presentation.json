@@ -1120,6 +1120,14 @@
         "ru": "Алиса и Ник ненадолго обнимаются, без поцелуя, после её согласия",
         "en": "Alice and Nick share a brief mutually chosen hug without kissing"
       }
+    },
+    "s19-hofn-nick-playful-street-dance": {
+      "kind": "cg",
+      "src": "assets/vis-s19-hofn-nick-playful-street-dance.png",
+      "alt": {
+        "ru": "Алиса и Ник делают несколько забавных танцевальных шагов, держась за одну руку",
+        "en": "Alice and Nick share a few playful dance steps holding one hand"
+      }
     }
   },
   "beats": {
@@ -20440,6 +20448,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-hofn-nick-consensual-hug",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-common-a-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-nick-playful-street-dance",
           "mode": "replace-stage"
         }
       }
