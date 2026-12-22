@@ -1050,6 +1050,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир выбирают карандаши и смеются над рисунком в блокноте в магазине Vík",
         "en": "Alice and Damir choose pencils and share a funny notebook drawing in a Vík shop"
       }
+    },
+    "s12-vik-street-draft-conversation": {
+      "kind": "cg",
+      "src": "assets/vis-s12-vik-street-draft-conversation.png",
+      "alt": {
+        "ru": "Алиса держит телефон экраном к себе и спокойно разговаривает с Дамиром на улице Vík",
+        "en": "Alice keeps her phone screen private while talking calmly with Damir on the Vík street"
+      }
     }
   },
   "beats": {
@@ -19614,6 +19622,186 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s12-vik-stationery-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-c-12": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-damir-pacing-1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-damir-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-damir-pacing-2-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-damir-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-damir-pacing-3-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-damir-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-damir-pacing-4-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-damir-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-damir-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-damir-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-damir-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-private-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-private-pacing-1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-private-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-private-pacing-2-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-private-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-private-pacing-3-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
           "mode": "replace-stage"
         }
       }
