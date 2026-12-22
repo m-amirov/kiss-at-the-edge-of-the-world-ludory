@@ -826,6 +826,14 @@ export const presentationData = {
         "ru": "Алиса, Эрик, Ник и Дамир помогают с рассадой",
         "en": "Alice, Eric, Nick and Damir work with seedlings in the greenhouse"
       }
+    },
+    "s03-damir-waterfront-talk": {
+      "kind": "cg",
+      "src": "assets/vis-s03-damir-waterfront-talk.png",
+      "alt": {
+        "ru": "Алиса и Дамир на набережной",
+        "en": "Alice and Damir talk at the Reykjavik waterfront"
+      }
     }
   },
   "beats": {
@@ -16213,6 +16221,168 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-22": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-23": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-24": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-25": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-26": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-27": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-28": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-29": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-30": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-31": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-32": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-33": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-34": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-35": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-c91-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-c91-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-c91-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-c91-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-waterfront-talk",
           "mode": "replace-stage"
         }
       }

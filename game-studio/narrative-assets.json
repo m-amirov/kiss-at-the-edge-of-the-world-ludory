@@ -74,6 +74,10 @@
       "path": "assets/vis-s02-expedition-planning-iceland.png",
       "sha256": "fbb61e3cc29b1185f0fb901d0a0f72d433e1c7c3dfa9eca6d28cc57a819378e8"
     },
+    "s03-damir-waterfront-talk": {
+      "path": "assets/vis-s03-damir-waterfront-talk.png",
+      "sha256": "e32bb8ad79c06e3abd33540f7d4b5f4d0adefbbd11461ee6a77b3e3e63a10826"
+    },
     "s04-thingvellir-trail": {
       "path": "assets/vis-s04-thingvellir-trail.webp",
       "sha256": "bd2dc9a7e5b74a92506a0da81ac8e81eec546d499f65e831c732f218b8c8b7a2"
@@ -808,6 +812,15 @@
       "desktopPath": "assets/vis-s66-greenhouse-team.png",
       "portraitPath": "assets/vis-s66-greenhouse-team-portrait.png",
       "sha256": "86020fd318be12a37493b78ca837a5240d1ab8ee0ccc026a59b22a1a0305310f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s03-damir-waterfront-talk-portrait": {
+      "desktopMediaId": "s03-damir-waterfront-talk",
+      "desktopPath": "assets/vis-s03-damir-waterfront-talk.png",
+      "portraitPath": "assets/vis-s03-damir-waterfront-talk-portrait.png",
+      "sha256": "386598323757748f6be85ad24107d59af236efd0647176e96963e72a1c3db653",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
