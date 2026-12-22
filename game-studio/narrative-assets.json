@@ -126,6 +126,10 @@
       "path": "assets/vis-s07-kitchen-pasta.png",
       "sha256": "452ab108a997fd6371dd338635ddfe94bdbcf7b85a39fb552ae00fbcde3dd6df"
     },
+    "s08-corridor-interview-invitation": {
+      "path": "assets/vis-s08-corridor-interview-invitation.png",
+      "sha256": "b134b2292c831dfb24cc0f1917e546f18ef233f68c223698329ab965db45f4e3"
+    },
     "s08-corridor-nick-missing-boot": {
       "path": "assets/vis-s08-corridor-nick-missing-boot.png",
       "sha256": "7d5077dd6d33cda7bb902180a97754b7e846e1b1dda4a74a2028a9870386e385"
@@ -1198,6 +1202,15 @@
       "desktopPath": "assets/vis-s08-guesthouse-staircase-conversation.png",
       "portraitPath": "assets/vis-s08-guesthouse-staircase-conversation-portrait.png",
       "sha256": "7fca15f0c8bde748e283606d904f786ff107c6f7eda4cb937c98d821c20866fa",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s08-corridor-interview-invitation-portrait": {
+      "desktopMediaId": "s08-corridor-interview-invitation",
+      "desktopPath": "assets/vis-s08-corridor-interview-invitation.png",
+      "portraitPath": "assets/vis-s08-corridor-interview-invitation-portrait.png",
+      "sha256": "5f91602835a5d22849485b564dd082bd4b201bcf92f2959f7b948cf5515514fe",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

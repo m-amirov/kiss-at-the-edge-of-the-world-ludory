@@ -1066,6 +1066,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир спокойно разговаривают у лестницы гостевого дома",
         "en": "Alice and Damir talk calmly on the guesthouse staircase landing"
       }
+    },
+    "s08-corridor-interview-invitation": {
+      "kind": "cg",
+      "src": "assets/vis-s08-corridor-interview-invitation.png",
+      "alt": {
+        "ru": "Ник предлагает Алисе и Дамиру будущую съёмку, не включая камеру",
+        "en": "Nick invites Alice and Damir to a future interview with his camera inactive"
+      }
     }
   },
   "beats": {
@@ -19954,6 +19962,78 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-48": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-interview-invitation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-49": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-interview-invitation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-50": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-interview-invitation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-51": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-interview-invitation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-52": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-interview-invitation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-53": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-interview-invitation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-54": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-interview-invitation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-55": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-interview-invitation",
           "mode": "replace-stage"
         }
       }
