@@ -1108,9 +1108,9 @@
       "status": "mapped",
       "location": "Геотермальная долина Hveragerði: площадка над ручьём",
       "sourceArt": "cg/s06-hveragerdi-eric-alice.webp",
-      "admittedMediaId": "s06-hveragerdi-eric-alice",
+      "admittedMediaId": "s06-hveragerdi-geothermal-day",
       "fallback": "neutral",
-      "mappingNote": "Pinned source cue mapped to s06-common-b-07; admitted s06-hveragerdi-eric-alice as byte-identical PNG"
+      "mappingNote": "Original stream CG depicts Eric touching Alice hair, retained at s06-common-b-18 after she consents. Actual original geothermal valley setting before touch."
     },
     {
       "sourceSceneId": "S07",
@@ -1258,9 +1258,9 @@
       "status": "mapped",
       "location": "Гостевой дом и дорога к Hveragerði",
       "sourceArt": "assets/backgrounds/s05-hveragerdi-road.png",
-      "admittedMediaId": "s05-hveragerdi-road",
+      "admittedMediaId": "guesthouse-morning",
       "fallback": "neutral",
-      "mappingNote": "Hveragerði road establishing background"
+      "mappingNote": "The weather decision starts at breakfast before departure in Reykjavik guesthouse; original morning room setting. Original Hveragerdi road art remains at roadside decision."
     },
     {
       "sourceSceneId": "S06",

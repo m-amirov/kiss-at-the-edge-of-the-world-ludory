@@ -1999,10 +1999,7 @@ export const presentationData = {
     "s06-common-b-07": [
       {
         "id": "visual-s06-hveragerdi-eric-alice-1",
-        "cg": {
-          "mediaId": "s06-hveragerdi-eric-alice",
-          "mode": "replace-stage"
-        }
+        "background": "s06-hveragerdi-geothermal-day"
       }
     ],
     "s07-common-a-01": [
@@ -2091,7 +2088,7 @@ export const presentationData = {
     "s05-intro-01": [
       {
         "id": "visual-s05-hveragerdi-road-1",
-        "background": "s05-hveragerdi-road"
+        "background": "guesthouse-morning"
       }
     ],
     "s06-intro-01": [
@@ -15178,6 +15175,882 @@ export const presentationData = {
           "mediaId": "s15-lagoon-nick-talk",
           "mode": "replace-stage"
         }
+      }
+    ],
+    "s05-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-09": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-10": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-11": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-12": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-13": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-14": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-15": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-16": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-17": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-18": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-19": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-20": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-21": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-22": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-23": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-24": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-25": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-26": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-27": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-morning"
+      }
+    ],
+    "s05-intro-28": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s05-intro-29": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s05-intro-30": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s05-intro-31": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s05-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s05-damir-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s05-damir-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s05-damir-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s66-intro-30": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s66-intro-31": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s66-intro-32": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s66-intro-33": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s05-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s05-hveragerdi-road"
+      }
+    ],
+    "s05-nick-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "s05-hveragerdi-road"
+      }
+    ],
+    "s05-nick-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "s05-hveragerdi-road"
+      }
+    ],
+    "s05-nick-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "s05-hveragerdi-road"
+      }
+    ],
+    "s05-erik-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s05-hveragerdi-road"
+      }
+    ],
+    "s05-erik-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "s05-hveragerdi-road"
+      }
+    ],
+    "s05-erik-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "s05-hveragerdi-road"
+      }
+    ],
+    "s05-erik-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "s05-hveragerdi-road"
+      }
+    ],
+    "s06-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-intro-09": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-weather-erik-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-weather-erik-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-weather-erik-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-weather-other-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-seat-eric-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-seat-other-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-06": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-08": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-09": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-10": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-11": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-12": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-13": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-14": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-15": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-16": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-17": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-22": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-23": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-24": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-25": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-26": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-27": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-28": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-29": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-30": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-31": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-32": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-33": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-34": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-35": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-36": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-37": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-38": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-39": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-40": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-41": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-42": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-43": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-44": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-45": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-46": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-47": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-48": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-49": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-50": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-51": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-52": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-53": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-54": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-55": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-56": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-57": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-58": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-59": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-60": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-61": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-62": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-63": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-64": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-65": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-66": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-67": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-68": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-69": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-70": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-71": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-72": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-73": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-74": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-75": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-76": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-77": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-78": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-79": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-80": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-81": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-82": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-common-b-83": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-favorite-place-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-music-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s66-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "s66-hveragerdi-greenhouse"
+      }
+    ],
+    "s66-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "s66-hveragerdi-greenhouse"
+      }
+    ],
+    "s66-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "s66-hveragerdi-greenhouse"
+      }
+    ],
+    "s66-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "s66-hveragerdi-greenhouse"
+      }
+    ],
+    "s66-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "background": "s66-hveragerdi-greenhouse"
       }
     ]
   }
