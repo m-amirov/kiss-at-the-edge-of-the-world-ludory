@@ -1522,6 +1522,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир обсуждают покупки за завтраком, на телефоне фото пустой чашки от Ника",
         "en": "Alice and Damir plan groceries over breakfast and view Nick's photo of an empty cup"
       }
+    },
+    "s03-alice-private-message-entry": {
+      "kind": "cg",
+      "src": "assets/vis-s03-alice-private-message-entry.png",
+      "alt": {
+        "ru": "Алиса одна у входа читает ответ Дамира, снимая мокрые ботинки",
+        "en": "Alice reads Damir's reply alone in the entrance while removing wet hiking boots"
+      }
     }
   },
   "beats": {
@@ -22672,6 +22680,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s20-alice-damir-breakfast-chat",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-message-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-alice-private-message-entry",
           "mode": "replace-stage"
         }
       }

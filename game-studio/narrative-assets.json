@@ -74,6 +74,10 @@
       "path": "assets/vis-s02-expedition-planning-iceland.png",
       "sha256": "fbb61e3cc29b1185f0fb901d0a0f72d433e1c7c3dfa9eca6d28cc57a819378e8"
     },
+    "s03-alice-private-message-entry": {
+      "path": "assets/vis-s03-alice-private-message-entry.png",
+      "sha256": "a1f143f6f2928435d2aa6ae26e742e53618c14bc5343ed8b93c6dbfc807d5cbb"
+    },
     "s03-damir-alice-separate-walk": {
       "path": "assets/vis-s03-damir-alice-separate-walk.png",
       "sha256": "ad2e6628c60862c4424e3a5e4c337f74c7abc69df4f8e8e23d01c1ddb6597ac3"
@@ -1930,6 +1934,15 @@
       "desktopPath": "assets/vis-s20-alice-damir-breakfast-chat.png",
       "portraitPath": "assets/vis-s20-alice-damir-breakfast-chat-portrait.png",
       "sha256": "6cb2566aeaea28d07248563ad1576c9df4b9e165c6e0830e1573c286cead7391",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s03-alice-private-message-entry-portrait": {
+      "desktopMediaId": "s03-alice-private-message-entry",
+      "desktopPath": "assets/vis-s03-alice-private-message-entry.png",
+      "portraitPath": "assets/vis-s03-alice-private-message-entry-portrait.png",
+      "sha256": "7f13e9b837de6f28e7729b0ad4560f99bf71e708f6852b692c527a581c44793f",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
