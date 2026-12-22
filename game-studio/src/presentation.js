@@ -1114,6 +1114,14 @@ export const presentationData = {
         "ru": "Алиса и Ник ненадолго целуются после взаимного согласия",
         "en": "Alice and Nick share a brief mutually chosen kiss"
       }
+    },
+    "s19-hofn-nick-consensual-hug": {
+      "kind": "cg",
+      "src": "assets/vis-s19-hofn-nick-consensual-hug.png",
+      "alt": {
+        "ru": "Алиса и Ник ненадолго обнимаются, без поцелуя, после её согласия",
+        "en": "Alice and Nick share a brief mutually chosen hug without kissing"
+      }
     }
   },
   "beats": {
@@ -20407,6 +20415,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-hofn-nick-consensual-kiss",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-hug-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-nick-consensual-hug",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-hug-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-nick-consensual-hug",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-hug-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-nick-consensual-hug",
           "mode": "replace-stage"
         }
       }

@@ -282,6 +282,10 @@
       "path": "assets/vis-s18-hofn-room-morning.png",
       "sha256": "fc75aa2d8fbd96ae2ac78a0d47906b8f211680bebdff8bf1f2443894ce33f2ed"
     },
+    "s19-hofn-nick-consensual-hug": {
+      "path": "assets/vis-s19-hofn-nick-consensual-hug.png",
+      "sha256": "f7ebe2c1ced3940fb94c8c7c8e2779e8ad67879b50a4b45febd0cabb5d08b4aa"
+    },
     "s19-hofn-nick-consensual-kiss": {
       "path": "assets/vis-s19-hofn-nick-consensual-kiss.png",
       "sha256": "4fd7ae4077f2b8e980d9dc94cde83804cfb588a758b820c43db65385d5ffa00e"
@@ -1276,6 +1280,15 @@
       "desktopPath": "assets/vis-s19-hofn-nick-consensual-kiss.png",
       "portraitPath": "assets/vis-s19-hofn-nick-consensual-kiss-portrait.png",
       "sha256": "19a261d1aef0f3b82ff3bdd905a39fdbb40fb87d44bd3deb27ed43d4a8c9a385",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s19-hofn-nick-consensual-hug-portrait": {
+      "desktopMediaId": "s19-hofn-nick-consensual-hug",
+      "desktopPath": "assets/vis-s19-hofn-nick-consensual-hug.png",
+      "portraitPath": "assets/vis-s19-hofn-nick-consensual-hug-portrait.png",
+      "sha256": "18a19bed50e72a4e531680994f16b316a79a40d0b1f718ee399efd0dec36427f",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
