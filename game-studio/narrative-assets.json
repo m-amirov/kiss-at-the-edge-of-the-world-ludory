@@ -218,6 +218,10 @@
       "path": "assets/vis-s12-vik-street-draft-conversation.png",
       "sha256": "edc199ec2cdd7dbd99f415f304a319727ee0e896b6b089b6a61ef7adeeedee28"
     },
+    "s13-skaftafell-notebook-remembered-voices": {
+      "path": "assets/vis-s13-skaftafell-notebook-remembered-voices.png",
+      "sha256": "5ac8c542fe54a62342a962d46212c8c40c256adcde01d01ecaac88063f1e49d1"
+    },
     "s13-skaftafell-travelers": {
       "path": "assets/vis-s13-skaftafell-travelers.webp",
       "sha256": "c6883632633276f0882ad1c532dd659762e0917f95d485df6f11718c40d809c2"
@@ -1302,6 +1306,15 @@
       "desktopPath": "assets/vis-s19-hofn-nick-playful-street-dance.png",
       "portraitPath": "assets/vis-s19-hofn-nick-playful-street-dance-portrait.png",
       "sha256": "d18abad335424c59021975661e1fe50ee17a9f381426fd8e0006e110080f9f4b",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s13-skaftafell-notebook-remembered-voices-portrait": {
+      "desktopMediaId": "s13-skaftafell-notebook-remembered-voices",
+      "desktopPath": "assets/vis-s13-skaftafell-notebook-remembered-voices.png",
+      "portraitPath": "assets/vis-s13-skaftafell-notebook-remembered-voices-portrait.png",
+      "sha256": "75bb122ca5885b71c701aca0425473eb398bd684dc820210ad363283a92c5c19",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

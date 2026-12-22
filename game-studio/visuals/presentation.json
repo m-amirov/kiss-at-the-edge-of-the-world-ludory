@@ -1128,6 +1128,14 @@
         "ru": "Алиса и Ник делают несколько забавных танцевальных шагов, держась за одну руку",
         "en": "Alice and Nick share a few playful dance steps holding one hand"
       }
+    },
+    "s13-skaftafell-notebook-remembered-voices": {
+      "kind": "cg",
+      "src": "assets/vis-s13-skaftafell-notebook-remembered-voices.png",
+      "alt": {
+        "ru": "Алиса держит открытую страницу старых заметок, друзья обсуждают воспоминания на тропе",
+        "en": "Alice holds an earlier notebook page as the travelers recall the preceding day on the trail"
+      }
     }
   },
   "beats": {
@@ -20457,6 +20465,114 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-hofn-nick-playful-street-dance",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-28": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-notebook-remembered-voices",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-voice-eric-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-notebook-remembered-voices",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-voice-eric-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-notebook-remembered-voices",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-voice-eric-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-notebook-remembered-voices",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-voice-eric-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-notebook-remembered-voices",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-voice-eric-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-notebook-remembered-voices",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-voice-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-notebook-remembered-voices",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-voice-nick-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-notebook-remembered-voices",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-voice-nick-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-notebook-remembered-voices",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-voice-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-notebook-remembered-voices",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-voice-damir-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-notebook-remembered-voices",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-voice-damir-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-notebook-remembered-voices",
           "mode": "replace-stage"
         }
       }
