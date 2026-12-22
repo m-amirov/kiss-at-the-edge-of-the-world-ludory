@@ -286,6 +286,10 @@
       "path": "assets/vis-s26-nick-choice.png",
       "sha256": "1320a9dce97e3905c1296de8d4c4634866614d3d0db3567ac10d3fb35827fa2b"
     },
+    "s26-nick-steps-conversation": {
+      "path": "assets/vis-s26-nick-steps-conversation.png",
+      "sha256": "6dc2fac99dc6b8a2af0f338159f6df4f8c8fb8141b764196804b74f40c3fdbdf"
+    },
     "s27-egilsstadir-boardwalk": {
       "path": "assets/vis-s27-egilsstadir-boardwalk.png",
       "sha256": "2f8c46ad171940ca1b0ffaae9c8ece0ed72f7c470dc0cd81887b972b34fc26d6"
@@ -1042,6 +1046,15 @@
       "desktopPath": "assets/vis-s26-eric-car-conversation.png",
       "portraitPath": "assets/vis-s26-eric-car-conversation-portrait.png",
       "sha256": "dcb8c85b6004863a4006c9a7178eafd8ec558cd1d349748f5ef4be7ed93e250b",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s26-nick-steps-conversation-portrait": {
+      "desktopMediaId": "s26-nick-steps-conversation",
+      "desktopPath": "assets/vis-s26-nick-steps-conversation.png",
+      "portraitPath": "assets/vis-s26-nick-steps-conversation-portrait.png",
+      "sha256": "6993d898e65c854500b18f1886ae9aceaaf7c0552119fbd2c96b9ecddcbd6d4f",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

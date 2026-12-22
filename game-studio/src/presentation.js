@@ -970,6 +970,14 @@ export const presentationData = {
         "ru": "Алиса и Эрик разговаривают у машины",
         "en": "Alice and Eric have an honest conversation near the car before consent"
       }
+    },
+    "s26-nick-steps-conversation": {
+      "kind": "cg",
+      "src": "assets/vis-s26-nick-steps-conversation.png",
+      "alt": {
+        "ru": "Алиса и Ник разговаривают у ступеней",
+        "en": "Alice and Nick have an honest conversation near steps before handholding"
+      }
     }
   },
   "beats": {
@@ -1887,12 +1895,12 @@ export const presentationData = {
     "s26-choice-nick-01": [
       {
         "id": "visual-s26-nick-choice-1",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
         "when": {
           "routeIntent": "nick"
-        },
-        "cg": {
-          "mediaId": "s26-nick-choice",
-          "mode": "replace-stage"
         }
       }
     ],
@@ -18751,6 +18759,198 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s26-eric-car-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "damir"
+        }
+      }
+    ],
+    "s26-choice-nick-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "nick"
+        }
+      }
+    ],
+    "s26-choice-nick-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "nick"
+        }
+      }
+    ],
+    "s26-choice-nick-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "nick"
+        }
+      }
+    ],
+    "s26-choice-nick-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "nick"
+        }
+      }
+    ],
+    "s26-choice-nick-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "nick"
+        }
+      }
+    ],
+    "s26-callback-nick-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "nick"
+        }
+      }
+    ],
+    "s26-callback-nick-self-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "nick"
+        }
+      }
+    ],
+    "s26-callback-eric-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "eric"
+        }
+      }
+    ],
+    "s26-callback-eric-nick-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "eric"
+        }
+      }
+    ],
+    "s26-callback-eric-nick-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "eric"
+        }
+      }
+    ],
+    "s26-callback-eric-nick-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "eric"
+        }
+      }
+    ],
+    "s26-callback-eric-nick-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "eric"
+        }
+      }
+    ],
+    "s26-callback-damir-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "damir"
+        }
+      }
+    ],
+    "s26-callback-damir-nick-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "damir"
+        }
+      }
+    ],
+    "s26-callback-damir-nick-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "damir"
+        }
+      }
+    ],
+    "s26-callback-damir-nick-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
           "mode": "replace-stage"
         },
         "when": {

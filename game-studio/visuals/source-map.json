@@ -628,9 +628,9 @@
       "status": "mapped",
       "location": "Гостевой дом восточных фьордов: коридор и двор",
       "sourceArt": "cg/s26-nick-choice.webp",
-      "admittedMediaId": "s26-nick-choice",
+      "admittedMediaId": "s26-nick-steps-conversation",
       "fallback": "neutral",
-      "mappingNote": "Pinned source cue mapped to s26-choice-nick-01; admitted s26-nick-choice as byte-identical PNG",
+      "mappingNote": "Original handholding CG retained byte-identical and active at consensual s26-common-nick-01; owner-authorized canonical source-bound conversation replaces premature handholding at original route cue, with routeIntent preserved.",
       "when": {
         "routeIntent": "nick"
       }
