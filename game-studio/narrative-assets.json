@@ -530,6 +530,10 @@
       "path": "assets/vis-s61-hofn-marina-phone-call.png",
       "sha256": "9805991a8f786264f04494f05cf614d43e4ef7cbe1d9ede7a8d300340cedf0e9"
     },
+    "s61-hofn-ragna-cafe-conversation": {
+      "path": "assets/vis-s61-hofn-ragna-cafe-conversation.png",
+      "sha256": "b57d48783a50cb91de63c9f71602410908c62c96d29103cbd9d306e26e684451"
+    },
     "s61-hofn-streets": {
       "path": "assets/vis-s61-hofn-streets.png",
       "sha256": "dd24ec408fbd1770d27dc5d9c72d468df7e6760ff9b3ce13829f202c91dc6ec8"
@@ -1393,6 +1397,15 @@
       "desktopPath": "assets/vis-s61-hofn-marina-phone-call.png",
       "portraitPath": "assets/vis-s61-hofn-marina-phone-call-portrait.png",
       "sha256": "20899799e7374ef2737a3974c26d8b755279d9aa7cf8154d5fcf94675d3e165d",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s61-hofn-ragna-cafe-conversation-portrait": {
+      "desktopMediaId": "s61-hofn-ragna-cafe-conversation",
+      "desktopPath": "assets/vis-s61-hofn-ragna-cafe-conversation.png",
+      "portraitPath": "assets/vis-s61-hofn-ragna-cafe-conversation-portrait.png",
+      "sha256": "8f05e7cd0c0be83c93455cb368f98e4cbde02c88f77aa5969f2963d3a6043595",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

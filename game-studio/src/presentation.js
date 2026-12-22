@@ -1186,6 +1186,14 @@ export const presentationData = {
         "ru": "Алиса у стены дома в Хёбне разговаривает по телефону с редактором Мариной",
         "en": "Alice stops by a sheltered timber wall in Höfn to take her editor Marina's phone call"
       }
+    },
+    "s61-hofn-ragna-cafe-conversation": {
+      "kind": "cg",
+      "src": "assets/vis-s61-hofn-ragna-cafe-conversation.png",
+      "alt": {
+        "ru": "Рагна и Алиса беседуют за столиком у окна кафе в Хёбне",
+        "en": "Ragna talks with Alice at the window table after bringing coffee, without a recorded interview"
+      }
     }
   },
   "beats": {
@@ -21091,6 +21099,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s61-hofn-marina-phone-call",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-ragna-cafe-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-ragna-cafe-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-intro-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-ragna-cafe-conversation",
           "mode": "replace-stage"
         }
       }
