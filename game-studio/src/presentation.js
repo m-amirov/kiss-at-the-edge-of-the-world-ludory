@@ -1106,6 +1106,14 @@ export const presentationData = {
         "ru": "Алиса и Ник разговаривают на вечерней улице, сохраняя дистанцию",
         "en": "Alice and Nick talk on the evening street, keeping comfortable distance"
       }
+    },
+    "s19-hofn-nick-consensual-kiss": {
+      "kind": "cg",
+      "src": "assets/vis-s19-hofn-nick-consensual-kiss.png",
+      "alt": {
+        "ru": "Алиса и Ник ненадолго целуются после взаимного согласия",
+        "en": "Alice and Nick share a brief mutually chosen kiss"
+      }
     }
   },
   "beats": {
@@ -20390,6 +20398,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-hofn-street-neutral-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-kiss-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-hofn-nick-consensual-kiss",
           "mode": "replace-stage"
         }
       }
