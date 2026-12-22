@@ -4371,6 +4371,44 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s16-guesthouse-daylight-arrival-portrait",
+      "desktopMediaId": "s16-guesthouse-daylight-arrival",
+      "desktopPath": "assets/vis-s16-guesthouse-daylight-arrival.png",
+      "portraitPath": "assets/vis-s16-guesthouse-daylight-arrival-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "6c658e3eded74795acf28f2b79a1570a577778a9dd1dd33ba75b69c155bc7dcf",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "6c658e3eded74795acf28f2b79a1570a577778a9dd1dd33ba75b69c155bc7dcf"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s16-guesthouse-daylight-arrival.png",
+          "sourceBlobSha": null,
+          "sha256": "2429568ff12a1c6b710b863f8b293a60e9f5152e542e7bed07ee384c89c62853"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

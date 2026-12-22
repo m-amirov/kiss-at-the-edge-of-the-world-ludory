@@ -1338,6 +1338,14 @@ export const presentationData = {
         "ru": "Дамир сам решает вернуться на кухню, Алиса открывает дверь и замечает забавного кита на кружке",
         "en": "After tea, Damir chooses to return to the kitchen holding the whale mug while Alice opens the door"
       }
+    },
+    "s16-guesthouse-daylight-arrival": {
+      "kind": "cg",
+      "src": "assets/vis-s16-guesthouse-daylight-arrival.png",
+      "alt": {
+        "ru": "Алиса приезжает засветло, хозяйка гостевого дома показывает общую кухню",
+        "en": "Alice arrives in daylight; the guesthouse host shows her the shared kitchen"
+      }
     }
   },
   "beats": {
@@ -21918,6 +21926,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s16-damir-guesthouse-tea-return",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-guesthouse-daylight-arrival",
           "mode": "replace-stage"
         }
       }

@@ -26,6 +26,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s16-guesthouse-daylight-arrival', 'vis-s16-guesthouse-daylight-arrival-portrait.png'],
   ['s16-damir-guesthouse-tea-return', 'vis-s16-damir-guesthouse-tea-return-portrait.png'],
   ['s16-damir-guesthouse-whale-tea', 'vis-s16-damir-guesthouse-whale-tea-portrait.png'],
   ['s16-damir-guesthouse-respectful-space', 'vis-s16-damir-guesthouse-respectful-space-portrait.png'],
@@ -294,6 +295,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's16-guesthouse-daylight-arrival': 'vis-s16-guesthouse-daylight-arrival.png',
       's16-damir-guesthouse-tea-return': 'vis-s16-damir-guesthouse-tea-return.png',
       's16-damir-guesthouse-whale-tea': 'vis-s16-damir-guesthouse-whale-tea.png',
       's16-damir-guesthouse-respectful-space': 'vis-s16-damir-guesthouse-respectful-space.png',

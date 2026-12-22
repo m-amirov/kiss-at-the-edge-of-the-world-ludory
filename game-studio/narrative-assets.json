@@ -282,6 +282,10 @@
       "path": "assets/vis-s16-damir-guesthouse-whale-tea.png",
       "sha256": "eea4362a8076532f36766074983f793b6222f44686160931f252b8eeeaf2cf87"
     },
+    "s16-guesthouse-daylight-arrival": {
+      "path": "assets/vis-s16-guesthouse-daylight-arrival.png",
+      "sha256": "2429568ff12a1c6b710b863f8b293a60e9f5152e542e7bed07ee384c89c62853"
+    },
     "s16-guesthouse-help": {
       "path": "assets/vis-s16-guesthouse-help.png",
       "sha256": "8b492ae3e84d9dcdfc830e00fd0dcf18b3cfc0048748db67b49fa3fdd37d6656"
@@ -1640,6 +1644,15 @@
       "desktopPath": "assets/vis-s16-damir-guesthouse-tea-return.png",
       "portraitPath": "assets/vis-s16-damir-guesthouse-tea-return-portrait.png",
       "sha256": "ebdefdb625070928da8e56df971e50d80d22d41312c6015d6df3cc993427d178",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s16-guesthouse-daylight-arrival-portrait": {
+      "desktopMediaId": "s16-guesthouse-daylight-arrival",
+      "desktopPath": "assets/vis-s16-guesthouse-daylight-arrival.png",
+      "portraitPath": "assets/vis-s16-guesthouse-daylight-arrival-portrait.png",
+      "sha256": "6c658e3eded74795acf28f2b79a1570a577778a9dd1dd33ba75b69c155bc7dcf",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
