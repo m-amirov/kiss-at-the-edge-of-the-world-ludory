@@ -1010,6 +1010,14 @@ export const presentationData = {
         "ru": "Эрик показывает Алисе дорогу внизу и рассказывает о сестре",
         "en": "Eric shows Alice the distant road and tells her about his sister"
       }
+    },
+    "s09-skogafoss-nick-missed-frame": {
+      "kind": "cg",
+      "src": "assets/vis-s09-skogafoss-nick-missed-frame.png",
+      "alt": {
+        "ru": "Ник шутит об упущенном кадре, Алиса смеётся, Дамир слушает",
+        "en": "Nick jokes about the missed frame; Alice laughs and Damir listens"
+      }
     }
   },
   "beats": {
@@ -19223,6 +19231,78 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-skogafoss-eric-remembered-road",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-nick-missed-frame",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-nick-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-nick-missed-frame",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-nick-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-nick-missed-frame",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-nick-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-nick-missed-frame",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-nick-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-nick-missed-frame",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-nick-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-nick-missed-frame",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-nick-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-nick-missed-frame",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-nick-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-nick-missed-frame",
           "mode": "replace-stage"
         }
       }
