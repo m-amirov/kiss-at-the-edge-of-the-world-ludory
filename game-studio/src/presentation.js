@@ -1138,6 +1138,14 @@ export const presentationData = {
         "ru": "Алиса держит открытую страницу старых заметок, друзья обсуждают воспоминания на тропе",
         "en": "Alice holds an earlier notebook page as the travelers recall the preceding day on the trail"
       }
+    },
+    "s13-skaftafell-trail-coordination": {
+      "kind": "cg",
+      "src": "assets/vis-s13-skaftafell-trail-coordination.png",
+      "alt": {
+        "ru": "Друзья согласовывают безопасный путь, Алиса держит карту, камера убрана",
+        "en": "The travelers coordinate their safe route; Alice holds the map and the camera is stowed"
+      }
     }
   },
   "beats": {
@@ -20575,6 +20583,60 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s13-skaftafell-notebook-remembered-voices",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-common-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-trail-coordination",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-common-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-trail-coordination",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-common-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-trail-coordination",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-common-b-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-trail-coordination",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-common-b-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-trail-coordination",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-common-b-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-trail-coordination",
           "mode": "replace-stage"
         }
       }
