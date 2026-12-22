@@ -1514,6 +1514,14 @@ export const presentationData = {
         "ru": "Дамир протягивает Алисе исправленный список продуктов, она держит блокнот",
         "en": "Damir offers Alice the corrected shopping list while she holds her notebook"
       }
+    },
+    "s20-alice-damir-breakfast-chat": {
+      "kind": "cg",
+      "src": "assets/vis-s20-alice-damir-breakfast-chat.png",
+      "alt": {
+        "ru": "Алиса и Дамир обсуждают покупки за завтраком, на телефоне фото пустой чашки от Ника",
+        "en": "Alice and Damir plan groceries over breakfast and view Nick's photo of an empty cup"
+      }
     }
   },
   "beats": {
@@ -22655,6 +22663,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s20-damir-corrected-shopping-list",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-breakfast-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s20-alice-damir-breakfast-chat",
           "mode": "replace-stage"
         }
       }
