@@ -646,9 +646,9 @@
       "status": "mapped",
       "location": "Гостевой дом восточных фьордов: коридор и двор",
       "sourceArt": "cg/s26-damir-choice.webp",
-      "admittedMediaId": "s26-damir-choice",
+      "admittedMediaId": "s26-damir-entrance-conversation",
       "fallback": "neutral",
-      "mappingNote": "Pinned source cue mapped to s26-choice-damir-01; admitted s26-damir-choice as byte-identical PNG",
+      "mappingNote": "Original refusal CG retained byte-identical and active at s26-common-damir-01; owner-authorized canonical source-bound conversation replaces premature refusal at original route cue, with routeIntent preserved.",
       "when": {
         "routeIntent": "damir"
       }

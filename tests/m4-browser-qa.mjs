@@ -26,6 +26,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s26-damir-entrance-conversation', 'vis-s26-damir-entrance-conversation-portrait.png'],
   ['s26-nick-steps-conversation', 'vis-s26-nick-steps-conversation-portrait.png'],
   ['s26-eric-car-conversation', 'vis-s26-eric-car-conversation-portrait.png'],
   ['s65-corridor-improvised-dinner', 'vis-s65-corridor-improvised-dinner-portrait.png'],
@@ -309,6 +310,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's26-eric-car-conversation': 'vis-s26-eric-car-conversation.png',
       's26-nick-choice': 'vis-s26-nick-choice.png',
       's26-nick-steps-conversation': 'vis-s26-nick-steps-conversation.png',
+      's26-damir-entrance-conversation': 'vis-s26-damir-entrance-conversation.png',
       's26-damir-choice': 'vis-s26-damir-choice.png',
       's26-alice-choice': 'vis-s26-alice-choice.png',
       's38-alice-nick-ordinary-day': 'vis-s38-alice-nick-ordinary-day.png',
@@ -569,6 +571,7 @@ async function assertResponsiveSourceSwitch(page, mediaId, label) {
       's26-eric-car-conversation': 'vis-s26-eric-car-conversation.png',
     's26-nick-choice': 'vis-s26-nick-choice.png',
       's26-nick-steps-conversation': 'vis-s26-nick-steps-conversation.png',
+      's26-damir-entrance-conversation': 'vis-s26-damir-entrance-conversation.png',
     's26-damir-choice': 'vis-s26-damir-choice.png',
     's26-alice-choice': 'vis-s26-alice-choice.png',
     's38-alice-nick-ordinary-day': 'vis-s38-alice-nick-ordinary-day.png',
@@ -1086,7 +1089,7 @@ async function main() {
       ['s26-choice-nick-01', 0, new Map([['s26-route-choice', 1]]),
         'visual-s26-nick-choice-1', 'S26 Nick route', 's26-nick-steps-conversation'],
       ['s26-choice-damir-01', 0, new Map([['s26-route-choice', 2]]),
-        'visual-s26-damir-choice-1', 'S26 Damir route', 's26-damir-choice'],
+        'visual-s26-damir-choice-1', 'S26 Damir route', 's26-damir-entrance-conversation'],
       ['s26-choice-alice-01', 0, new Map([['s26-route-choice', 3]]),
         'visual-s26-alice-choice-1', 'S26 Alice route', 's26-alice-choice'],
       ['s38-paused-01', 1, new Map([['s26-route-choice', 1], ['s33-c1-choice', 1], ['s36-route-choice', 0]]),

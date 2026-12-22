@@ -266,6 +266,10 @@
       "path": "assets/vis-s26-damir-choice.png",
       "sha256": "16ec16e047283ab0fc858c6a52d7b54d6932c0037d04395cbd7a7835447cc206"
     },
+    "s26-damir-entrance-conversation": {
+      "path": "assets/vis-s26-damir-entrance-conversation.png",
+      "sha256": "185ca942ad3dfc3c4b44d0fd9f9057027ac798aff2488d82ab28d2d88f443b60"
+    },
     "s26-eastfjords-courtyard-group": {
       "path": "assets/vis-s26-eastfjords-courtyard-group.png",
       "sha256": "dff3a7f5738ef5ea7c6369fdefed6a81285dece3a3892a92146047144c0c05b9"
@@ -1055,6 +1059,15 @@
       "desktopPath": "assets/vis-s26-nick-steps-conversation.png",
       "portraitPath": "assets/vis-s26-nick-steps-conversation-portrait.png",
       "sha256": "6993d898e65c854500b18f1886ae9aceaaf7c0552119fbd2c96b9ecddcbd6d4f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s26-damir-entrance-conversation-portrait": {
+      "desktopMediaId": "s26-damir-entrance-conversation",
+      "desktopPath": "assets/vis-s26-damir-entrance-conversation.png",
+      "portraitPath": "assets/vis-s26-damir-entrance-conversation-portrait.png",
+      "sha256": "065a67839ea08099420ac692232bd07454ef71715fd6760576ebcaa56abc0381",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

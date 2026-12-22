@@ -978,6 +978,14 @@ export const presentationData = {
         "ru": "Алиса и Ник разговаривают у ступеней",
         "en": "Alice and Nick have an honest conversation near steps before handholding"
       }
+    },
+    "s26-damir-entrance-conversation": {
+      "kind": "cg",
+      "src": "assets/vis-s26-damir-entrance-conversation.png",
+      "alt": {
+        "ru": "Алиса и Дамир спокойно разговаривают у входа в гостевой дом",
+        "en": "Alice and Damir talk calmly by the guesthouse entrance"
+      }
     }
   },
   "beats": {
@@ -1907,12 +1915,12 @@ export const presentationData = {
     "s26-choice-damir-01": [
       {
         "id": "visual-s26-damir-choice-1",
+        "cg": {
+          "mediaId": "s26-damir-entrance-conversation",
+          "mode": "replace-stage"
+        },
         "when": {
           "routeIntent": "damir"
-        },
-        "cg": {
-          "mediaId": "s26-damir-choice",
-          "mode": "replace-stage"
         }
       }
     ],
@@ -9566,7 +9574,7 @@ export const presentationData = {
       {
         "id": "source-art-continuity",
         "cg": {
-          "mediaId": "s26-damir-choice",
+          "mediaId": "s26-damir-entrance-conversation",
           "mode": "replace-stage"
         },
         "when": {
@@ -9578,7 +9586,7 @@ export const presentationData = {
       {
         "id": "source-art-continuity",
         "cg": {
-          "mediaId": "s26-damir-choice",
+          "mediaId": "s26-damir-entrance-conversation",
           "mode": "replace-stage"
         },
         "when": {
@@ -9590,7 +9598,7 @@ export const presentationData = {
       {
         "id": "source-art-continuity",
         "cg": {
-          "mediaId": "s26-damir-choice",
+          "mediaId": "s26-damir-entrance-conversation",
           "mode": "replace-stage"
         },
         "when": {
@@ -9602,7 +9610,7 @@ export const presentationData = {
       {
         "id": "source-art-continuity",
         "cg": {
-          "mediaId": "s26-damir-choice",
+          "mediaId": "s26-damir-entrance-conversation",
           "mode": "replace-stage"
         },
         "when": {
@@ -9614,7 +9622,7 @@ export const presentationData = {
       {
         "id": "source-art-continuity",
         "cg": {
-          "mediaId": "s26-damir-choice",
+          "mediaId": "s26-damir-entrance-conversation",
           "mode": "replace-stage"
         },
         "when": {
@@ -9626,7 +9634,7 @@ export const presentationData = {
       {
         "id": "source-art-continuity",
         "cg": {
-          "mediaId": "s26-damir-choice",
+          "mediaId": "s26-damir-entrance-conversation",
           "mode": "replace-stage"
         },
         "when": {
@@ -18955,6 +18963,54 @@ export const presentationData = {
         },
         "when": {
           "routeIntent": "damir"
+        }
+      }
+    ],
+    "s26-callback-eric-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-damir-entrance-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "eric"
+        }
+      }
+    ],
+    "s26-callback-eric-damir-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-damir-entrance-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "eric"
+        }
+      }
+    ],
+    "s26-callback-nick-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-damir-entrance-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "nick"
+        }
+      }
+    ],
+    "s26-callback-nick-damir-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-damir-entrance-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "nick"
         }
       }
     ]
