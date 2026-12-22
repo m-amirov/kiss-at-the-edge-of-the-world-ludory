@@ -125,7 +125,9 @@ function traverse(run, stop, choices = {}, visited = [], limit = 6500) {
   assert.fail('Exceeded native action bound while reaching target');
 }
 
-test('all four S17 evenings lead through S22/S23 original choices to S24 after save/restore', () => {
+// Full 64-route cross-chapter matrix: keep in the mandatory full release suite,
+// not the quick draft run. The focused source-and-art check above remains in draft.
+test('[full] all four S17 evenings lead through S22/S23 original choices to S24 after save/restore', () => {
   const initial = driver();
   traverse(initial, (_,beat) => beat.id === 's17-evening-choice');
   const eveningCheckpoint = JSON.parse(JSON.stringify(initial.state));
