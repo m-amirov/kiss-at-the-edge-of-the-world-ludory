@@ -1466,6 +1466,14 @@ export const presentationData = {
         "ru": "Алиса спокойно сообщает троим друзьям о самостоятельном решении за столом на кухне",
         "en": "Alice tells her three friends her independent decision at the kitchen table"
       }
+    },
+    "s20-damir-alice-grain-choice": {
+      "kind": "cg",
+      "src": "assets/vis-s20-damir-alice-grain-choice.png",
+      "alt": {
+        "ru": "Дамир останавливается у полки с крупами и спрашивает Алису о выборе продуктов",
+        "en": "Damir pauses at the grain shelf and asks Alice about the choice"
+      }
     }
   },
   "beats": {
@@ -22509,6 +22517,33 @@ export const presentationData = {
         },
         "when": {
           "routeIntent": "alice"
+        }
+      }
+    ],
+    "s20-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s20-damir-alice-grain-choice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s20-damir-alice-grain-choice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s20-damir-alice-grain-choice",
+          "mode": "replace-stage"
         }
       }
     ]
