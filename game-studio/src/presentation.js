@@ -1410,6 +1410,14 @@ export const presentationData = {
         "ru": "Дамир разгружает сумки, Ник берёт чемодан Алисы, вся группа у машины",
         "en": "Damir unloads the bags and Nick takes Alice's suitcase beside the van"
       }
+    },
+    "s04-guesthouse-doorway-arrival": {
+      "kind": "cg",
+      "src": "assets/vis-s04-guesthouse-doorway-arrival.png",
+      "alt": {
+        "ru": "Группа добралась до двери гостевого дома с чемоданами, синий автомобиль уезжает, Эрик продолжает идти внутрь",
+        "en": "The group reaches the guesthouse doorway with luggage as the blue car leaves; Eric continues inside"
+      }
     }
   },
   "beats": {
@@ -22260,6 +22268,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s04-guesthouse-luggage-unload",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-85": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-doorway-arrival",
           "mode": "replace-stage"
         }
       }
