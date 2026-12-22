@@ -1418,6 +1418,14 @@ export const presentationData = {
         "ru": "Группа добралась до двери гостевого дома с чемоданами, синий автомобиль уезжает, Эрик продолжает идти внутрь",
         "en": "The group reaches the guesthouse doorway with luggage as the blue car leaves; Eric continues inside"
       }
+    },
+    "s04-alice-guesthouse-empty-draft": {
+      "kind": "cg",
+      "src": "assets/vis-s04-alice-guesthouse-empty-draft.png",
+      "alt": {
+        "ru": "Алиса одна в гостиной пытается написать текст Марине, оставляет пустой черновик",
+        "en": "Alice sits alone in the guesthouse lounge, drafting and deleting her message"
+      }
     }
   },
   "beats": {
@@ -22277,6 +22285,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s04-guesthouse-doorway-arrival",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-106": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-alice-guesthouse-empty-draft",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-107": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-alice-guesthouse-empty-draft",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-108": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-alice-guesthouse-empty-draft",
           "mode": "replace-stage"
         }
       }

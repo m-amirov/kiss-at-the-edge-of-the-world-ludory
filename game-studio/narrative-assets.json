@@ -94,6 +94,10 @@
       "path": "assets/vis-s03-damir-waterfront-talk.png",
       "sha256": "e32bb8ad79c06e3abd33540f7d4b5f4d0adefbbd11461ee6a77b3e3e63a10826"
     },
+    "s04-alice-guesthouse-empty-draft": {
+      "path": "assets/vis-s04-alice-guesthouse-empty-draft.png",
+      "sha256": "98ea1913b40abe35ed9b41b2ebdd7c2b60db7e7b0eb95cc82a29f67e79bd4873"
+    },
     "s04-eric-alice-windy-car-door": {
       "path": "assets/vis-s04-eric-alice-windy-car-door.png",
       "sha256": "6e8c2e83c30acf0cbb5ba7ecde4bf09bd5d85d68a2b972a8eb58950c741a0fef"
@@ -1761,6 +1765,15 @@
       "desktopPath": "assets/vis-s04-guesthouse-doorway-arrival.png",
       "portraitPath": "assets/vis-s04-guesthouse-doorway-arrival-portrait.png",
       "sha256": "6925f7ad4a1cec8058a0f8b0be8ffc69e8093461967953885b6df08d4340a46f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s04-alice-guesthouse-empty-draft-portrait": {
+      "desktopMediaId": "s04-alice-guesthouse-empty-draft",
+      "desktopPath": "assets/vis-s04-alice-guesthouse-empty-draft.png",
+      "portraitPath": "assets/vis-s04-alice-guesthouse-empty-draft-portrait.png",
+      "sha256": "9350cfbc8a7dc77e1fb21b971fb753f59fd192be05263059f9cdac1740d865fc",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
