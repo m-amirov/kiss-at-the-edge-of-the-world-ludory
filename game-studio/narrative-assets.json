@@ -394,6 +394,10 @@
       "path": "assets/vis-s64-alice-snaefellsnes-trail.png",
       "sha256": "697c61cfc89eae4fb8494dd15dd223258c920e7c6bfa940c55bd626819e0aab1"
     },
+    "s66-greenhouse-team": {
+      "path": "assets/vis-s66-greenhouse-team.png",
+      "sha256": "9baed4f4ddee0e917814bf2114195576a884cab16099431ab00d49df3dce7f8d"
+    },
     "s66-hveragerdi-greenhouse": {
       "path": "assets/vis-s66-hveragerdi-greenhouse.png",
       "sha256": "07b303976b97d186c37f3dc7950e5c4207c8f78a6681ae156733ef019e3c75af"
@@ -795,6 +799,15 @@
       "desktopPath": "assets/vis-s19-hofn-pool-camera-free.png",
       "portraitPath": "assets/vis-s19-hofn-pool-camera-free-portrait.png",
       "sha256": "709ca9f78321b491b465d7a4b087e4183a356e3b7e5278b5e6f1d8af0b81fcab",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s66-greenhouse-team-portrait": {
+      "desktopMediaId": "s66-greenhouse-team",
+      "desktopPath": "assets/vis-s66-greenhouse-team.png",
+      "portraitPath": "assets/vis-s66-greenhouse-team-portrait.png",
+      "sha256": "86020fd318be12a37493b78ca837a5240d1ab8ee0ccc026a59b22a1a0305310f",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

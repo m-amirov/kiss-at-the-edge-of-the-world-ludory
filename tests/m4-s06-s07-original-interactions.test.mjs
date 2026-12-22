@@ -242,7 +242,7 @@ test('S08/S66/S09 source decisions, original answers and native visuals survive 
       ]) {
         const visual = presentationData.beats[beatId]?.[0];
         assert.ok(visual, beatId + ' lacks mapped original artwork');
-        if (sourceId === 'S66' && index === 1) assert.equal(visual.cg?.mediaId, 's66-terrace-eric-talk', beatId);
+        if (sourceId === 'S66') assert.equal(visual.cg?.mediaId, index === 0 ? 's66-greenhouse-team' : 's66-terrace-eric-talk', beatId);
         else assert.equal(kind === 'cg' ? visual.cg?.mediaId : visual.background, artwork, beatId);
       }
     }

@@ -818,6 +818,14 @@ export const presentationData = {
         "ru": "Алиса и Ник разговаривают в бассейне Хёбна без камеры",
         "en": "Alice and Nick talk at the Hofn pool without a camera"
       }
+    },
+    "s66-greenhouse-team": {
+      "kind": "cg",
+      "src": "assets/vis-s66-greenhouse-team.png",
+      "alt": {
+        "ru": "Алиса, Эрик, Ник и Дамир помогают с рассадой",
+        "en": "Alice, Eric, Nick and Damir work with seedlings in the greenhouse"
+      }
     }
   },
   "beats": {
@@ -3546,25 +3554,37 @@ export const presentationData = {
     "s66-c90-prompt": [
       {
         "id": "original-s66-c90-art",
-        "background": "s66-hveragerdi-greenhouse"
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s66-c90-choice": [
       {
         "id": "original-s66-c90-art",
-        "background": "s66-hveragerdi-greenhouse"
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s66-c90-answer-a-01": [
       {
         "id": "original-s66-c90-art",
-        "background": "s66-hveragerdi-greenhouse"
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s66-c90-answer-b-01": [
       {
         "id": "original-s66-c90-art",
-        "background": "s66-hveragerdi-greenhouse"
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s66-c91-prompt": [
@@ -16051,6 +16071,150 @@ export const presentationData = {
       {
         "id": "source-art-continuity",
         "background": "s66-hveragerdi-greenhouse"
+      }
+    ],
+    "s66-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-12": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-13": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-14": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-15": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-16": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-17": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-18": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-19": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-20": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-21": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-22": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-greenhouse-team",
+          "mode": "replace-stage"
+        }
       }
     ]
   }

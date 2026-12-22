@@ -26,6 +26,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s66-greenhouse-team', 'vis-s66-greenhouse-team-portrait.png'],
   ['s19-hofn-pool-camera-free', 'vis-s19-hofn-pool-camera-free-portrait.png'],
   ['s66-terrace-eric-talk', 'vis-s66-terrace-eric-talk-portrait.png'],
   ['s15-lagoon-nick-talk', 'vis-s15-lagoon-nick-talk-portrait.png'],
@@ -237,6 +238,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's18-hofn-harbour': 'vis-s18-hofn-harbour.webp',
       's08-guesthouse-strap': 'vis-s08-guesthouse-strap.png',
       's66-hveragerdi-greenhouse': 'vis-s66-hveragerdi-greenhouse.png',
+      's66-greenhouse-team': 'vis-s66-greenhouse-team.png',
       's10-vik-road-song': 'vis-s10-vik-road-song.png',
       's10-vik-guesthouse-arrival': 'vis-s10-vik-guesthouse-arrival.png',
       's12-vik-cafe-damir': 'vis-s12-vik-cafe-damir.png',
@@ -875,7 +877,7 @@ async function main() {
         'S08 original care choice', 's08-guesthouse-strap');
       await advanceToBeat(desktop.page, 's66-c90-prompt');
       await assertPilotCue(desktop.page, 's66-c90-prompt', 'original-s66-c90-art',
-        'S66 original greenhouse choice', 's66-hveragerdi-greenhouse');
+        'S66 original greenhouse choice', 's66-greenhouse-team');
       await advanceToBeat(desktop.page, 's09-c90-prompt');
       await assertPilotCue(desktop.page, 's09-c90-prompt', 'original-s09-c90-art',
         'S09 original waterfall choice', 's09-skogafoss-trail');
