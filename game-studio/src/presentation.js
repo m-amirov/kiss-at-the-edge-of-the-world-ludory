@@ -1018,6 +1018,14 @@ export const presentationData = {
         "ru": "Ник шутит об упущенном кадре, Алиса смеётся, Дамир слушает",
         "en": "Nick jokes about the missed frame; Alice laughs and Damir listens"
       }
+    },
+    "s09-skogafoss-damir-tea": {
+      "kind": "cg",
+      "src": "assets/vis-s09-skogafoss-damir-tea.png",
+      "alt": {
+        "ru": "Дамир предлагает Алисе чай; Ник удерживает жёлтую шапку на ветру",
+        "en": "Damir offers Alice tea while Nick holds his yellow hat in the wind"
+      }
     }
   },
   "beats": {
@@ -19303,6 +19311,60 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-skogafoss-nick-missed-frame",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-damir-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-damir-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-damir-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-damir-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-damir-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-damir-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-damir-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-damir-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-damir-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-damir-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-damir-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-damir-tea",
           "mode": "replace-stage"
         }
       }

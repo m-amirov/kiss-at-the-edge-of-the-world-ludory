@@ -16,6 +16,7 @@ export function originalMenuActionLabel(hasSave) {
 }
 
 const ORIGINAL_CG_RESPONSIVE_SOURCES = Object.freeze({
+  'vis-s09-skogafoss-damir-tea.png': Object.freeze({ portrait: 'vis-s09-skogafoss-damir-tea-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s09-skogafoss-nick-missed-frame.png': Object.freeze({ portrait: 'vis-s09-skogafoss-nick-missed-frame-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s09-skogafoss-eric-remembered-road.png': Object.freeze({ portrait: 'vis-s09-skogafoss-eric-remembered-road-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s09-skogafoss-shelter-conversation.png': Object.freeze({ portrait: 'vis-s09-skogafoss-shelter-conversation-portrait.png', composition: 'a1-portrait-original' }),
