@@ -98,6 +98,10 @@
       "path": "assets/vis-s06-hveragerdi-geothermal-day.png",
       "sha256": "0610dbae504ca1a3de51f9c74936f402b02d9af016f2c1020eb07ffb4dd6d1a7"
     },
+    "s06-trailhead-thermos": {
+      "path": "assets/vis-s06-trailhead-thermos.png",
+      "sha256": "dafa3e7154705cf7961a0b799d6969bd9de0624a1abb7c5abd14cff5ee73cec1"
+    },
     "s07-kitchen-cards": {
       "path": "assets/vis-s07-kitchen-cards.png",
       "sha256": "ed50cfb8cad1615427df2b0e1802f32cc4c17f32b313cc6367403ebfeba73b8b"
@@ -847,6 +851,15 @@
       "desktopPath": "assets/vis-s53-akureyri-pool-tea.png",
       "portraitPath": "assets/vis-s53-akureyri-pool-tea-portrait.png",
       "sha256": "1f115407093dd52269679822e1b6c3bcc748b3ea8144a171662ee116ca7b2059",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s06-trailhead-thermos-portrait": {
+      "desktopMediaId": "s06-trailhead-thermos",
+      "desktopPath": "assets/vis-s06-trailhead-thermos.png",
+      "portraitPath": "assets/vis-s06-trailhead-thermos-portrait.png",
+      "sha256": "3b00d795625fd9987aa0767e155e2c1e8dc07e910e402cb92841c30b379f31d9",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

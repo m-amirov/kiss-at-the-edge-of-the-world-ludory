@@ -24,12 +24,12 @@ test('mobile provenance admits only explicit portrait sources and preserves thei
   assert.equal(mobile.schemaVersion, 1);
   assert.equal(mobile.sourceCommit, '1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c');
   assert.equal(mobile.mobileBreakpoint, 680);
-  assert.equal(mobile.entries.length, 18 + newlyRestored.length);
+  assert.equal(mobile.entries.length, 19 + newlyRestored.length);
   assert.deepEqual([...active.keys()].sort(), [
     'damir-coffee-cg', 's07-kitchen-cards', 's07-kitchen-pasta',
     's26-alice-choice', 's26-damir-choice', 's26-eric-choice', 's26-nick-choice',
     's38-alice-nick-ordinary-day', 's39-alice-damir-cafe', 's39-alice-damir-cafe-walk',
-    's05-bakery-pastries', 's66-terrace-eric-talk', 's15-lagoon-nick-talk', 's19-hofn-pool-camera-free', 's66-greenhouse-team', 's03-damir-waterfront-talk', 's33-nick-hotel-confrontation', 's53-akureyri-pool-tea',
+    's05-bakery-pastries', 's66-terrace-eric-talk', 's15-lagoon-nick-talk', 's19-hofn-pool-camera-free', 's66-greenhouse-team', 's03-damir-waterfront-talk', 's33-nick-hotel-confrontation', 's53-akureyri-pool-tea', 's06-trailhead-thermos',
     ...newlyRestored.map(entry => entry.id),
   ].sort());
   for (const entry of mobile.entries) {
@@ -61,7 +61,7 @@ test('mobile provenance admits only explicit portrait sources and preserves thei
   }
   const walk = active.get('s39-alice-damir-cafe-walk');
   assert.equal(walk.artStatus, 'approved-independent');
-  assert.equal(mobile.entries.filter(entry => entry.artStatus === 'pending-independent-review').length, 11,
+  assert.equal(mobile.entries.filter(entry => entry.artStatus === 'pending-independent-review').length, 12,
     'S03, S38 and S39 café still await independent art approval');
   assert.equal(walk.sha256, '815361d1236108ff64644d33bf56bc1c477977a7d4e68ed7de78fef41d9060fe');
   assert.equal(walk.referenceSources[0].sha256, '229f4d2898d66f135e027d6d871517363174c4e40c9fc580dbcf1fe0163f282e');
@@ -83,6 +83,7 @@ test('rejected original portraits stay explicit and S39 walk portrait is connect
 
 test('responsive source mapping switches without changing the authored desktop source', () => {
   const cases = [
+    ['vis-s06-trailhead-thermos.png', 'vis-s06-trailhead-thermos-portrait.png', 'a1-portrait-original'],
     ['vis-s53-akureyri-pool-tea.png', 'vis-s53-akureyri-pool-tea-portrait.png', 'a1-portrait-original'],
     ['vis-s33-nick-hotel-confrontation.png', 'vis-s33-nick-hotel-confrontation-portrait.png', 'a1-portrait-original'],
     ['vis-s03-damir-waterfront-talk.png', 'vis-s03-damir-waterfront-talk-portrait.png', 'a1-portrait-original'],

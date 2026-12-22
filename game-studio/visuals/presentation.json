@@ -848,6 +848,14 @@
         "ru": "Алиса и Ник пьют чай у бассейна",
         "en": "Alice and Nick drink tea at Akureyri pool without a camera"
       }
+    },
+    "s06-trailhead-thermos": {
+      "kind": "cg",
+      "src": "assets/vis-s06-trailhead-thermos.png",
+      "alt": {
+        "ru": "Друзья пьют чай у начала тропы",
+        "en": "Four friends drink tea at the Hveragerdi trailhead"
+      }
     }
   },
   "beats": {
@@ -15876,127 +15884,190 @@
     "s06-common-b-54": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-55": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-56": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-57": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-58": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-59": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-60": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-61": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-62": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-63": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-64": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-65": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-66": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-67": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-68": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-69": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-70": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-71": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-72": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-73": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-74": [
       {
         "id": "source-art-continuity",
-        "background": "s06-hveragerdi-geothermal-day"
+        "cg": {
+          "mediaId": "s06-trailhead-thermos",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-75": [
