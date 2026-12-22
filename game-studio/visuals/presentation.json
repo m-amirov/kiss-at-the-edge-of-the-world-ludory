@@ -936,6 +936,14 @@
         "ru": "Алиса и Дамир на улице Рейкьявика",
         "en": "Alice and Damir talk by the city crossing before reaching the harbor"
       }
+    },
+    "s65-guesthouse-locked-kitchen": {
+      "kind": "cg",
+      "src": "assets/vis-s65-guesthouse-locked-kitchen.png",
+      "alt": {
+        "ru": "Друзья ищут ключ от кухни",
+        "en": "Four friends search for the locked kitchen key"
+      }
     }
   },
   "beats": {
@@ -18093,6 +18101,123 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-guesthouse-locked-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-guesthouse-locked-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-guesthouse-locked-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-guesthouse-locked-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-guesthouse-locked-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-guesthouse-locked-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-guesthouse-locked-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-guesthouse-locked-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-guesthouse-locked-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-guesthouse-locked-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-guesthouse-locked-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-12": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-guesthouse-locked-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-13": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-guesthouse-locked-kitchen",
           "mode": "replace-stage"
         }
       }
