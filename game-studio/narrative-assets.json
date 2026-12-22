@@ -102,6 +102,10 @@
       "path": "assets/vis-s04-guesthouse-group-playback.png",
       "sha256": "7acdecd114f59b25cc5daa1373998a4d486bd851ac1ed54d4595dd1ecd86e77d"
     },
+    "s04-guesthouse-parking-wait": {
+      "path": "assets/vis-s04-guesthouse-parking-wait.png",
+      "sha256": "21cf5431c6b105bd6e9c93caa86b32f1033c4de78c84975f3af82abe4e9bc3ed"
+    },
     "s04-thingvellir-trail": {
       "path": "assets/vis-s04-thingvellir-trail.webp",
       "sha256": "bd2dc9a7e5b74a92506a0da81ac8e81eec546d499f65e831c732f218b8c8b7a2"
@@ -1722,6 +1726,15 @@
       "desktopPath": "assets/vis-s04-eric-alice-windy-car-door.png",
       "portraitPath": "assets/vis-s04-eric-alice-windy-car-door-portrait.png",
       "sha256": "2a172a4c02dc05778b73b391ab3630efcffac75dd432e98e3c277f4e3221db1e",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s04-guesthouse-parking-wait-portrait": {
+      "desktopMediaId": "s04-guesthouse-parking-wait",
+      "desktopPath": "assets/vis-s04-guesthouse-parking-wait.png",
+      "portraitPath": "assets/vis-s04-guesthouse-parking-wait-portrait.png",
+      "sha256": "6a9f8602f87019534c83978221cf1336308efa5d80cea2223a642cfa5e76ae07",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

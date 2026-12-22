@@ -1394,6 +1394,14 @@ export const presentationData = {
         "ru": "Эрик придерживает дверь машины на ветру, Алиса самостоятельно выходит",
         "en": "Eric holds the car door against the wind while Alice steps out independently"
       }
+    },
+    "s04-guesthouse-parking-wait": {
+      "kind": "cg",
+      "src": "assets/vis-s04-guesthouse-parking-wait.png",
+      "alt": {
+        "ru": "Четверо путешественников ждут возле машины, парковка гостевого дома занята синим автомобилем",
+        "en": "The four travelers wait beside the van while a blue car occupies the guesthouse parking spot"
+      }
     }
   },
   "beats": {
@@ -22163,6 +22171,60 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s04-eric-alice-windy-car-door",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-76": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-parking-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-77": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-parking-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-78": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-parking-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-79": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-parking-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-80": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-parking-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-common-81": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-guesthouse-parking-wait",
           "mode": "replace-stage"
         }
       }
