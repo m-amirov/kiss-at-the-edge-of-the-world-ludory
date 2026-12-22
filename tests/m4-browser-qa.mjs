@@ -26,6 +26,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s61-hofn-ragna-cafe-counter', 'vis-s61-hofn-ragna-cafe-counter-portrait.png'],
   ['s61-hofn-ragna-cafe-conversation', 'vis-s61-hofn-ragna-cafe-conversation-portrait.png'],
   ['s61-hofn-marina-phone-call', 'vis-s61-hofn-marina-phone-call-portrait.png'],
   ['s14-skaftafell-chosen-walking-pace', 'vis-s14-skaftafell-chosen-walking-pace-portrait.png'],
@@ -276,6 +277,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's61-hofn-ragna-cafe-counter': 'vis-s61-hofn-ragna-cafe-counter.png',
       's61-hofn-ragna-cafe-conversation': 'vis-s61-hofn-ragna-cafe-conversation.png',
       's61-hofn-marina-phone-call': 'vis-s61-hofn-marina-phone-call.png',
       's14-skaftafell-chosen-walking-pace': 'vis-s14-skaftafell-chosen-walking-pace.png',

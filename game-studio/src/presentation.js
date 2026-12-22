@@ -1194,6 +1194,14 @@ export const presentationData = {
         "ru": "Рагна и Алиса беседуют за столиком у окна кафе в Хёбне",
         "en": "Ragna talks with Alice at the window table after bringing coffee, without a recorded interview"
       }
+    },
+    "s61-hofn-ragna-cafe-counter": {
+      "kind": "cg",
+      "src": "assets/vis-s61-hofn-ragna-cafe-counter.png",
+      "alt": {
+        "ru": "Рагна встречает Алису у стойки кафе и предлагает стол у окна",
+        "en": "Ragna welcomes Alice while arranging cups behind the café counter and offers the table by the window"
+      }
     }
   },
   "beats": {
@@ -21126,6 +21134,42 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s61-hofn-ragna-cafe-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-ragna-cafe-counter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-ragna-cafe-counter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-ragna-cafe-counter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-ragna-cafe-counter",
           "mode": "replace-stage"
         }
       }

@@ -534,6 +534,10 @@
       "path": "assets/vis-s61-hofn-ragna-cafe-conversation.png",
       "sha256": "b57d48783a50cb91de63c9f71602410908c62c96d29103cbd9d306e26e684451"
     },
+    "s61-hofn-ragna-cafe-counter": {
+      "path": "assets/vis-s61-hofn-ragna-cafe-counter.png",
+      "sha256": "9ffc29af0836292657ee3070320eb1c6df428bfce62c1389c6700e187fc448b9"
+    },
     "s61-hofn-streets": {
       "path": "assets/vis-s61-hofn-streets.png",
       "sha256": "dd24ec408fbd1770d27dc5d9c72d468df7e6760ff9b3ce13829f202c91dc6ec8"
@@ -1406,6 +1410,15 @@
       "desktopPath": "assets/vis-s61-hofn-ragna-cafe-conversation.png",
       "portraitPath": "assets/vis-s61-hofn-ragna-cafe-conversation-portrait.png",
       "sha256": "8f05e7cd0c0be83c93455cb368f98e4cbde02c88f77aa5969f2963d3a6043595",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s61-hofn-ragna-cafe-counter-portrait": {
+      "desktopMediaId": "s61-hofn-ragna-cafe-counter",
+      "desktopPath": "assets/vis-s61-hofn-ragna-cafe-counter.png",
+      "portraitPath": "assets/vis-s61-hofn-ragna-cafe-counter-portrait.png",
+      "sha256": "762c5c2e9e6ffda591871348d9794f2f07cf1c145334e4e926c943cb8858cb6d",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
