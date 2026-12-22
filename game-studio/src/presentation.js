@@ -1434,6 +1434,14 @@ export const presentationData = {
         "ru": "Ник стоит у стола в пекарне, камера занимает стул у окна, остальные шутят",
         "en": "Nick stands at the bakery table with his camera on the window chair as the others joke"
       }
+    },
+    "s05-bakery-camera-on-floor": {
+      "kind": "cg",
+      "src": "assets/vis-s05-bakery-camera-on-floor.png",
+      "alt": {
+        "ru": "Алиса пересадила камеру на пол рядом с сумкой, Ник сел на освободившийся стул",
+        "en": "Alice places the camera on the floor next to her bag and Nick takes the freed seat"
+      }
     }
   },
   "beats": {
@@ -22356,6 +22364,51 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s05-bakery-camera-on-chair",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-camera-on-floor",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-camera-on-floor",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-camera-on-floor",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-camera-on-floor",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-camera-on-floor",
           "mode": "replace-stage"
         }
       }
