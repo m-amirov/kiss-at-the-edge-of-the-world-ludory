@@ -142,6 +142,10 @@
       "path": "assets/vis-s09-guesthouse-to-skogafoss-morning.png",
       "sha256": "f47a9a30b9668d4c50e466d914e2612dc45c61bfc4ba46b85a29ea686df91a49"
     },
+    "s09-skogafoss-shelter-conversation": {
+      "path": "assets/vis-s09-skogafoss-shelter-conversation.png",
+      "sha256": "d72b175148919a6aa95182bdac3d2efbc8f67efc63d716bf9c4fd3e135e5e478"
+    },
     "s09-skogafoss-trail": {
       "path": "assets/vis-s09-skogafoss-trail.webp",
       "sha256": "277976da1aa259a9f50171811de31888d4651842047b6954bb9b9e44ffaf714b"
@@ -1081,6 +1085,15 @@
       "desktopPath": "assets/vis-s09-van-morning-conversation.png",
       "portraitPath": "assets/vis-s09-van-morning-conversation-portrait.png",
       "sha256": "4d34a9bf059a139e84d5fdf5a953ba331687d34f95ccfd55786f8899638a9d01",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s09-skogafoss-shelter-conversation-portrait": {
+      "desktopMediaId": "s09-skogafoss-shelter-conversation",
+      "desktopPath": "assets/vis-s09-skogafoss-shelter-conversation.png",
+      "portraitPath": "assets/vis-s09-skogafoss-shelter-conversation-portrait.png",
+      "sha256": "bd38fc4b0340b5239215ea9ed5c0a51085d0859bb4c73aa6ba8a5c8617286342",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

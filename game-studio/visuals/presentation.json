@@ -992,6 +992,14 @@
         "ru": "Утренний разговор Алисы, Ника, Дамира и Эрика в машине до водопада",
         "en": "Alice, Nick, Damir and Eric talk in the van before reaching the waterfall"
       }
+    },
+    "s09-skogafoss-shelter-conversation": {
+      "kind": "cg",
+      "src": "assets/vis-s09-skogafoss-shelter-conversation.png",
+      "alt": {
+        "ru": "Друзья пережидают ветер за постройкой у стоянки; Дамир открывает термос",
+        "en": "The travelers shelter from wind behind the parking building as Damir opens his thermos"
+      }
     }
   },
   "beats": {
@@ -19079,6 +19087,60 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-van-morning-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-13": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-shelter-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-14": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-shelter-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-15": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-shelter-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-17": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-shelter-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-18": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-shelter-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-19": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-shelter-conversation",
           "mode": "replace-stage"
         }
       }
