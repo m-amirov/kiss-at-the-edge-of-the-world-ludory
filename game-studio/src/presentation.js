@@ -842,6 +842,14 @@ export const presentationData = {
         "ru": "Алиса и Ник в гостинице",
         "en": "Alice and Nick confront the unauthorized teaser in the Akureyri hotel"
       }
+    },
+    "s53-akureyri-pool-tea": {
+      "kind": "cg",
+      "src": "assets/vis-s53-akureyri-pool-tea.png",
+      "alt": {
+        "ru": "Алиса и Ник пьют чай у бассейна",
+        "en": "Alice and Nick drink tea at Akureyri pool without a camera"
+      }
     }
   },
   "beats": {
@@ -16778,6 +16786,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s33-nick-hotel-confrontation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s53-active-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s53-akureyri-pool-tea",
           "mode": "replace-stage"
         }
       }

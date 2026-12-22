@@ -370,6 +370,10 @@
       "path": "assets/vis-s52-hofn-streets-post-workshop.png",
       "sha256": "05af3a95007cf4abbc07dc3f866c11d6974d36a29229d1302e1cd7304aff1332"
     },
+    "s53-akureyri-pool-tea": {
+      "path": "assets/vis-s53-akureyri-pool-tea.png",
+      "sha256": "50f04f25f548740a91c459f3c534916677762ad5ff438a1472e975580717e619"
+    },
     "s53-nick-no-camera-pool": {
       "path": "assets/vis-s53-nick-no-camera-pool.png",
       "sha256": "f1b6bb4204e8034520c5644f1e94e9019983c666962d67cfeb845ec94f29b8df"
@@ -834,6 +838,15 @@
       "desktopPath": "assets/vis-s33-nick-hotel-confrontation.png",
       "portraitPath": "assets/vis-s33-nick-hotel-confrontation-portrait.png",
       "sha256": "47fd90b0a653c712ea093c12d47dd8f721d7c23fc159055c28d26ad8e4aabfe7",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s53-akureyri-pool-tea-portrait": {
+      "desktopMediaId": "s53-akureyri-pool-tea",
+      "desktopPath": "assets/vis-s53-akureyri-pool-tea.png",
+      "portraitPath": "assets/vis-s53-akureyri-pool-tea-portrait.png",
+      "sha256": "1f115407093dd52269679822e1b6c3bcc748b3ea8144a171662ee116ca7b2059",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
