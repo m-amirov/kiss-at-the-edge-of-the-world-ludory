@@ -418,6 +418,10 @@
       "path": "assets/vis-s64-alice-snaefellsnes-trail.png",
       "sha256": "697c61cfc89eae4fb8494dd15dd223258c920e7c6bfa940c55bd626819e0aab1"
     },
+    "s65-midnight-eric-alice": {
+      "path": "assets/vis-s65-midnight-eric-alice.png",
+      "sha256": "424d53e4fba76bc490d22c399a6cd59304f28f60fe696bd2d719f3f2b30d17d5"
+    },
     "s66-greenhouse-team": {
       "path": "assets/vis-s66-greenhouse-team.png",
       "sha256": "9baed4f4ddee0e917814bf2114195576a884cab16099431ab00d49df3dce7f8d"
@@ -886,6 +890,15 @@
       "desktopPath": "assets/vis-s05-bakery-order-wait.png",
       "portraitPath": "assets/vis-s05-bakery-order-wait-portrait.png",
       "sha256": "aae935a1dd95a3ace4822c35f435031c946e523a4a961bf205e7c5f7d1f68a40",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s65-midnight-eric-alice-portrait": {
+      "desktopMediaId": "s65-midnight-eric-alice",
+      "desktopPath": "assets/vis-s65-midnight-eric-alice.png",
+      "portraitPath": "assets/vis-s65-midnight-eric-alice-portrait.png",
+      "sha256": "e80966ab81eccdce926e2403f6ecfac1080697e4efbd202cde414dcf8e1474f7",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

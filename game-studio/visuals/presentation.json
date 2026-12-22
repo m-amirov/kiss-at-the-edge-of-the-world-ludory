@@ -872,6 +872,14 @@
         "ru": "Друзья ждут заказ в пекарне",
         "en": "Four friends wait for their bakery order"
       }
+    },
+    "s65-midnight-eric-alice": {
+      "kind": "cg",
+      "src": "assets/vis-s65-midnight-eric-alice.png",
+      "alt": {
+        "ru": "Алиса и Эрик на кухне ночью",
+        "en": "Alice and Eric share a bun at midnight in the guesthouse kitchen"
+      }
     }
   },
   "beats": {
@@ -10392,61 +10400,91 @@
     "s65-guesthouse-61": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-eric-alice",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-62": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-eric-alice",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-63": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-eric-alice",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-64": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-eric-alice",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-65": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-eric-alice",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-66": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-eric-alice",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-67": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-eric-alice",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-68": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-eric-alice",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-69": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-eric-alice",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-70": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-eric-alice",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-71": [
