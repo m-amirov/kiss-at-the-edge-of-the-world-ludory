@@ -786,6 +786,38 @@ export const presentationData = {
         "ru": "Приозёрный настил Лагарфльоута",
         "en": "Lagarfljot boardwalk"
       }
+    },
+    "s05-bakery-pastries": {
+      "kind": "cg",
+      "src": "assets/vis-s05-bakery-pastries.png",
+      "alt": {
+        "ru": "Алиса, Эрик, Ник и Дамир за столом в пекарне",
+        "en": "Alice, Eric, Nick and Damir in a bakery"
+      }
+    },
+    "s66-terrace-eric-talk": {
+      "kind": "cg",
+      "src": "assets/vis-s66-terrace-eric-talk.png",
+      "alt": {
+        "ru": "Алиса и Эрик разговаривают на террасе гостевого дома",
+        "en": "Alice and Eric talk on the guesthouse terrace"
+      }
+    },
+    "s15-lagoon-nick-talk": {
+      "kind": "cg",
+      "src": "assets/vis-s15-lagoon-nick-talk.png",
+      "alt": {
+        "ru": "Алиса слушает Ника у ледниковой лагуны",
+        "en": "Alice listens to Nick by the glacial lagoon"
+      }
+    },
+    "s19-hofn-pool-camera-free": {
+      "kind": "cg",
+      "src": "assets/vis-s19-hofn-pool-camera-free.png",
+      "alt": {
+        "ru": "Алиса и Ник разговаривают в бассейне Хёбна без камеры",
+        "en": "Alice and Nick talk at the Hofn pool without a camera"
+      }
     }
   },
   "beats": {
@@ -3271,25 +3303,37 @@ export const presentationData = {
     "s05-c91-prompt": [
       {
         "id": "original-s05-c91-continuity",
-        "background": "s05-hveragerdi-road"
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s05-c91-choice": [
       {
         "id": "original-s05-c91-continuity",
-        "background": "s05-hveragerdi-road"
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s05-c91-answer-a-01": [
       {
         "id": "original-s05-c91-continuity",
-        "background": "s05-hveragerdi-road"
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s05-c91-answer-b-01": [
       {
         "id": "original-s05-c91-continuity",
-        "background": "s05-hveragerdi-road"
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-c90-prompt": [
@@ -3529,25 +3573,37 @@ export const presentationData = {
     "s66-c91-prompt": [
       {
         "id": "original-s66-c91-art",
-        "background": "s66-hveragerdi-greenhouse"
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s66-c91-choice": [
       {
         "id": "original-s66-c91-art",
-        "background": "s66-hveragerdi-greenhouse"
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s66-c91-answer-a-01": [
       {
         "id": "original-s66-c91-art",
-        "background": "s66-hveragerdi-greenhouse"
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s66-c91-answer-b-01": [
       {
         "id": "original-s66-c91-art",
-        "background": "s66-hveragerdi-greenhouse"
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s09-c90-prompt": [
@@ -3841,49 +3897,73 @@ export const presentationData = {
     "s15-c90-prompt": [
       {
         "id": "authored-s15-c90-original",
-        "background": "s15-jokulsarlon-lagoon"
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s15-c90-choice": [
       {
         "id": "authored-s15-c90-original",
-        "background": "s15-jokulsarlon-lagoon"
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s15-c90-answer-a-01": [
       {
         "id": "authored-s15-c90-original",
-        "background": "s15-jokulsarlon-lagoon"
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s15-c90-answer-b-01": [
       {
         "id": "authored-s15-c90-original",
-        "background": "s15-jokulsarlon-lagoon"
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s15-c91-prompt": [
       {
         "id": "authored-s15-c91-original",
-        "background": "s15-jokulsarlon-parking-day"
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s15-c91-choice": [
       {
         "id": "authored-s15-c91-original",
-        "background": "s15-jokulsarlon-parking-day"
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s15-c91-answer-a-01": [
       {
         "id": "authored-s15-c91-original",
-        "background": "s15-jokulsarlon-parking-day"
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s15-c91-answer-b-01": [
       {
         "id": "authored-s15-c91-original",
-        "background": "s15-jokulsarlon-parking-day"
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s16-c90-prompt": [
@@ -4081,25 +4161,37 @@ export const presentationData = {
     "s19-c90-prompt": [
       {
         "id": "source-original-s19-c90-art",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-c90-choice": [
       {
         "id": "source-original-s19-c90-art",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-c90-answer-a-01": [
       {
         "id": "source-original-s19-c90-art",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-c90-answer-b-01": [
       {
         "id": "source-original-s19-c90-art",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-c91-prompt": [
@@ -11761,121 +11853,181 @@ export const presentationData = {
     "s19-intro-16": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-17": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-18": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-19": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-20": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-21": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-22": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-23": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-24": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-25": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-26": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-27": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-28": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-29": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-30": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-31": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-32": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-33": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-34": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-intro-35": [
       {
         "id": "source-art-continuity",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-hofn-pool-camera-free",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s32-intro-02": [
@@ -13791,6 +13943,1239 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s20-hofn-damir-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-23": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-24": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-25": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-26": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-27": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-28": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-29": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-30": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-31": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-32": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-33": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-34": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-35": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-36": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-37": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-38": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-39": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-40": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-41": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-42": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-43": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-44": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-45": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-46": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-47": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-48": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-49": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-50": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-51": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-52": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-53": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-54": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-55": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-56": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-57": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-pastries",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-40": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-41": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-42": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-43": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-44": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-45": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-46": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-47": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-48": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-49": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-50": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-51": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-52": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-53": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-54": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-55": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-56": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-57": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-58": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-59": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-60": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-61": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-62": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-63": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-64": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-65": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-66": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-67": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-68": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-69": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-70": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-71": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-72": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-73": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-74": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-intro-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-intro-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-intro-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-intro-12": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-nick-voice-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-nick-voice-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-nick-voice-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-nick-voice-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-nick-voice-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-nick-voice-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-nick-voice-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-other-voice-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-other-voice-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-other-voice-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-other-voice-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-12": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-13": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-14": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-15": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-16": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-17": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-18": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-19": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-20": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-21": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-22": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-23": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-24": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-25": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-26": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-27": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-28": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-a-29": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-privacy-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-privacy-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-privacy-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-privacy-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-privacy-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-privacy-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-observed-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-observed-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-observed-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-observed-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-observed-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-observed-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-shared-file-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-shared-file-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-shared-file-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-shared-file-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-shared-file-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-shared-file-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-shared-file-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-shared-file-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-privacy-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
           "mode": "replace-stage"
         }
       }

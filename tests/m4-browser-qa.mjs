@@ -26,6 +26,10 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s19-hofn-pool-camera-free', 'vis-s19-hofn-pool-camera-free-portrait.png'],
+  ['s66-terrace-eric-talk', 'vis-s66-terrace-eric-talk-portrait.png'],
+  ['s15-lagoon-nick-talk', 'vis-s15-lagoon-nick-talk-portrait.png'],
+  ['s05-bakery-pastries', 'vis-s05-bakery-pastries-portrait.png'],
   ['s06-hveragerdi-eric-alice', 'vis-s06-hveragerdi-eric-alice-portrait.png'],
   ['s08-guesthouse-strap', 'vis-s08-guesthouse-strap-portrait.png'],
   ['s16-kitchen-soup', 'vis-s16-kitchen-soup-portrait.png'],
@@ -228,6 +232,8 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's09-skogafoss-trail': 'vis-s09-skogafoss-trail.webp',
       's13-skaftafell-travelers': 'vis-s13-skaftafell-travelers.webp',
       's15-jokulsarlon-lagoon': 'vis-s15-jokulsarlon-lagoon.webp',
+      's15-lagoon-nick-talk': 'vis-s15-lagoon-nick-talk.png',
+      's66-terrace-eric-talk': 'vis-s66-terrace-eric-talk.png',
       's18-hofn-harbour': 'vis-s18-hofn-harbour.webp',
       's08-guesthouse-strap': 'vis-s08-guesthouse-strap.png',
       's66-hveragerdi-greenhouse': 'vis-s66-hveragerdi-greenhouse.png',
@@ -245,6 +251,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's17-hofn-guesthouse': 'vis-s17-hofn-guesthouse.png',
       's19-hofn-pool': 'vis-s19-hofn-pool.png',
       'hofn-open-pool-evening': 'vis-hofn-open-pool-evening.png',
+      's19-hofn-pool-camera-free': 'vis-s19-hofn-pool-camera-free.png',
       's20-hofn-damir-kitchen': 'vis-s20-hofn-damir-kitchen.png',
       's21-alice-hofn-room': 'vis-s21-alice-hofn-room.png',
       's61-hofn-streets': 'vis-s61-hofn-streets.png',
@@ -899,10 +906,10 @@ async function main() {
         'S14 original Eric conversation choice', 's14-lagoon-road');
       await advanceToBeat(desktop.page, 's15-c90-prompt');
       await assertPilotCue(desktop.page, 's15-c90-prompt', 'authored-s15-c90-original',
-        'S15 original Nick consent choice', 's15-jokulsarlon-lagoon');
+        'S15 original Nick consent choice', 's15-lagoon-nick-talk');
       await advanceToBeat(desktop.page, 's15-c91-prompt');
       await assertPilotCue(desktop.page, 's15-c91-prompt', 'authored-s15-c91-original',
-        'S15 original private footage choice', 's15-jokulsarlon-parking-day');
+        'S15 original private footage choice', 's15-lagoon-nick-talk');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s15-original-choices.png'), fullPage: true });
       await advanceToBeat(desktop.page, 's16-c90-prompt');
       await assertPilotCue(desktop.page, 's16-c90-prompt', 'original-s16-c90-source-art',
@@ -1027,7 +1034,7 @@ async function main() {
       // Four real native S17 branches; each starts from the verified S17 save.
       // Verify the original media is decoded in the restored C90 player choice.
       ['s19-c90-prompt', 1, new Map(),
-        'source-original-s19-c90-art', 'original S19 camera-free pool setting', 'hofn-open-pool-evening'],
+        'source-original-s19-c90-art', 'original S19 camera-free pool CG', 's19-hofn-pool-camera-free'],
       ['s20-c90-prompt', 2, new Map(),
         'source-original-s20-c90-art', 'original S20 Hofn street shopping choice', 's61-hofn-streets'],
       ['s21-c90-prompt', 3, new Map(),

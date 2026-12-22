@@ -242,7 +242,8 @@ test('S08/S66/S09 source decisions, original answers and native visuals survive 
       ]) {
         const visual = presentationData.beats[beatId]?.[0];
         assert.ok(visual, beatId + ' lacks mapped original artwork');
-        assert.equal(kind === 'cg' ? visual.cg?.mediaId : visual.background, artwork, beatId);
+        if (sourceId === 'S66' && index === 1) assert.equal(visual.cg?.mediaId, 's66-terrace-eric-talk', beatId);
+        else assert.equal(kind === 'cg' ? visual.cg?.mediaId : visual.background, artwork, beatId);
       }
     }
   }
@@ -664,7 +665,7 @@ test('S14/S15 original questions, responses and admitted original art remain exa
   assert.doesNotThrow(() => defineNarrativeCatalog(catalogData));
   const groups = [
     ['S14', 's15-intro', [['cg', 's14-skaftafell-pace'], ['background', 's14-lagoon-road']]],
-    ['S15', 's16-intro', [['background', 's15-jokulsarlon-lagoon'], ['background', 's15-jokulsarlon-parking-day']]],
+    ['S15', 's16-intro', [['cg', 's15-lagoon-nick-talk'], ['cg', 's15-lagoon-nick-talk']]],
   ];
   for (const [sourceId, next, illustrations] of groups) {
     assert.equal(interactionBeats[sourceId].length, 2);
