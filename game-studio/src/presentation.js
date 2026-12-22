@@ -1226,6 +1226,14 @@ export const presentationData = {
         "ru": "Друзья выбирают продукты для общего ужина в магазине Сейдисфьордюра",
         "en": "The four travelers choose groceries for dinner, each contributing in their own way"
       }
+    },
+    "s58-damir-sorting-potatoes": {
+      "kind": "cg",
+      "src": "assets/vis-s58-damir-sorting-potatoes.png",
+      "alt": {
+        "ru": "Дамир сосредоточенно сортирует картофель, Алиса замечает необычную картофелину",
+        "en": "Damir sorts similarly sized potatoes and Alice notices an unusually crooked one before picking it"
+      }
     }
   },
   "beats": {
@@ -21320,6 +21328,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s58-seydisfjordur-group-grocery-shopping",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-damir-sorting-potatoes",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-damir-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-damir-sorting-potatoes",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-damir-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-damir-sorting-potatoes",
           "mode": "replace-stage"
         }
       }
