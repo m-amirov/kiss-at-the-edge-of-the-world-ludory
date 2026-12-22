@@ -1080,6 +1080,14 @@
         "ru": "Ник встаёт перед камерой на штативе с пустыми руками, друзья слушают",
         "en": "Nick stands empty-handed in front of his tripod camera while friends listen"
       }
+    },
+    "s08-roadside-nick-spinning-top": {
+      "kind": "cg",
+      "src": "assets/vis-s08-roadside-nick-spinning-top.png",
+      "alt": {
+        "ru": "Ник показывает друзьям маленький игрушечный волчок на капоте машины",
+        "en": "Nick demonstrates a tiny wooden spinning top on the van hood to his friends"
+      }
     }
   },
   "beats": {
@@ -20085,6 +20093,69 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s08-roadside-nick-tripod-interview",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-75": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-nick-spinning-top",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-76": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-nick-spinning-top",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-77": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-nick-spinning-top",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-78": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-nick-spinning-top",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-79": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-nick-spinning-top",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-80": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-nick-spinning-top",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-81": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-nick-spinning-top",
           "mode": "replace-stage"
         }
       }

@@ -142,6 +142,10 @@
       "path": "assets/vis-s08-guesthouse-strap.png",
       "sha256": "cd8e44eb13dcbec7a8d5ccd1612cdbda1a0c92edad3b93a77e3118e8cca990d6"
     },
+    "s08-roadside-nick-spinning-top": {
+      "path": "assets/vis-s08-roadside-nick-spinning-top.png",
+      "sha256": "e59f4fdb828e94140d4a1a27859eac47bc9919cf25d283017f1e6835d3f31fa1"
+    },
     "s08-roadside-nick-tripod-interview": {
       "path": "assets/vis-s08-roadside-nick-tripod-interview.png",
       "sha256": "436f331369ad74b645d0ac08b574d5608ae2884ef6973ef81faaf6c6d2a9c064"
@@ -1224,6 +1228,15 @@
       "desktopPath": "assets/vis-s08-roadside-nick-tripod-interview.png",
       "portraitPath": "assets/vis-s08-roadside-nick-tripod-interview-portrait.png",
       "sha256": "ac713366be2f58d8868e7cc8d4e6321201ce0ba629fadba006acb79a261e984d",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s08-roadside-nick-spinning-top-portrait": {
+      "desktopMediaId": "s08-roadside-nick-spinning-top",
+      "desktopPath": "assets/vis-s08-roadside-nick-spinning-top.png",
+      "portraitPath": "assets/vis-s08-roadside-nick-spinning-top-portrait.png",
+      "sha256": "53f7e0254000744b620407da4b161d3c4367e00de8d2ed4e176107e0b535fc23",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
