@@ -1146,6 +1146,14 @@ export const presentationData = {
         "ru": "Друзья согласовывают безопасный путь, Алиса держит карту, камера убрана",
         "en": "The travelers coordinate their safe route; Alice holds the map and the camera is stowed"
       }
+    },
+    "s13-skaftafell-damir-paper-map": {
+      "kind": "cg",
+      "src": "assets/vis-s13-skaftafell-damir-paper-map.png",
+      "alt": {
+        "ru": "Дамир придерживает край бумажной карты, которую держит Алиса",
+        "en": "Damir steadies the paper map Alice holds against the wind"
+      }
     }
   },
   "beats": {
@@ -20637,6 +20645,42 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s13-skaftafell-trail-coordination",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-voice-damir-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-damir-paper-map",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-common-a-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-damir-paper-map",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-editor-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-damir-paper-map",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-editor-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-damir-paper-map",
           "mode": "replace-stage"
         }
       }
