@@ -6721,6 +6721,51 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s16-damir-guesthouse-respectful-space",
+      "role": "cg",
+      "path": "assets/vis-s16-damir-guesthouse-respectful-space.png",
+      "targetPath": "assets/vis-s16-damir-guesthouse-respectful-space.png",
+      "sourceBlobSha": null,
+      "sha256": "b08d6e6dae1b1575b0839b7a602b33502ef553ae0d4d7b53ae323b7bc16ad778",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s16-damir-guesthouse-respectful-space.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "b08d6e6dae1b1575b0839b7a602b33502ef553ae0d4d7b53ae323b7bc16ad778"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s16-damir-guesthouse-respectful-space.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s16-damir-guesthouse-quiet-request.png",
+          "sourceBlobSha": null,
+          "sha256": "9c4aa2bcf2c7ddd9431495f8d1bd26bc6f1567cd32bae72ab8d223fa8c014178"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

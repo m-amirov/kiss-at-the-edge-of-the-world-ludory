@@ -270,6 +270,10 @@
       "path": "assets/vis-s16-damir-guesthouse-quiet-request.png",
       "sha256": "9c4aa2bcf2c7ddd9431495f8d1bd26bc6f1567cd32bae72ab8d223fa8c014178"
     },
+    "s16-damir-guesthouse-respectful-space": {
+      "path": "assets/vis-s16-damir-guesthouse-respectful-space.png",
+      "sha256": "b08d6e6dae1b1575b0839b7a602b33502ef553ae0d4d7b53ae323b7bc16ad778"
+    },
     "s16-guesthouse-help": {
       "path": "assets/vis-s16-guesthouse-help.png",
       "sha256": "8b492ae3e84d9dcdfc830e00fd0dcf18b3cfc0048748db67b49fa3fdd37d6656"
@@ -1601,6 +1605,15 @@
       "desktopPath": "assets/vis-s16-damir-guesthouse-quiet-request.png",
       "portraitPath": "assets/vis-s16-damir-guesthouse-quiet-request-portrait.png",
       "sha256": "0c4270945c93ee239a7df71f20653db4c37851cf672dc736ff0b7d11652749f2",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s16-damir-guesthouse-respectful-space-portrait": {
+      "desktopMediaId": "s16-damir-guesthouse-respectful-space",
+      "desktopPath": "assets/vis-s16-damir-guesthouse-respectful-space.png",
+      "portraitPath": "assets/vis-s16-damir-guesthouse-respectful-space-portrait.png",
+      "sha256": "10f7c5470ab05a80bb31cd0fa446ec06d500456c84706c39c35e1cd2f2d16dbc",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

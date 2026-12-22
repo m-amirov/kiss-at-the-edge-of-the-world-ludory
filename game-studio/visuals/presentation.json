@@ -1312,6 +1312,14 @@
         "ru": "Дамир отдыхает после помощи туристке, Алиса стоит у двери и уважает просьбу о тишине",
         "en": "Damir rests on the sofa after helping the traveler, while Alice pauses at the doorway and listens to his request for quiet"
       }
+    },
+    "s16-damir-guesthouse-respectful-space": {
+      "kind": "cg",
+      "src": "assets/vis-s16-damir-guesthouse-respectful-space.png",
+      "alt": {
+        "ru": "Алиса садится в отдельное кресло и даёт Дамиру спокойно решить, чего он хочет",
+        "en": "Alice sits apart with a table between them, offering Damir a choice of tea or time alone without pressing"
+      }
     }
   },
   "beats": {
@@ -21676,6 +21684,132 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s16-damir-guesthouse-quiet-request",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-respectful-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-12": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-respectful-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-13": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-respectful-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-14": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-respectful-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-15": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-respectful-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-16": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-respectful-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-17": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-respectful-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-care-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-respectful-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-tea-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-respectful-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-tea-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-respectful-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-room-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-respectful-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-room-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-respectful-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-room-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-respectful-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-room-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s16-damir-guesthouse-respectful-space",
           "mode": "replace-stage"
         }
       }
