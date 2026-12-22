@@ -1424,6 +1424,14 @@
         "ru": "Алиса одна в гостиной пытается написать текст Марине, оставляет пустой черновик",
         "en": "Alice sits alone in the guesthouse lounge, drafting and deleting her message"
       }
+    },
+    "s05-bakery-camera-on-chair": {
+      "kind": "cg",
+      "src": "assets/vis-s05-bakery-camera-on-chair.png",
+      "alt": {
+        "ru": "Ник стоит у стола в пекарне, камера занимает стул у окна, остальные шутят",
+        "en": "Nick stands at the bakery table with his camera on the window chair as the others joke"
+      }
     }
   },
   "beats": {
@@ -22310,6 +22318,42 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s04-alice-guesthouse-empty-draft",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-camera-on-chair",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-camera-on-chair",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-camera-on-chair",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-camera-on-chair",
           "mode": "replace-stage"
         }
       }
