@@ -26,6 +26,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s05-bakery-exit-to-van', 'vis-s05-bakery-exit-to-van-portrait.png'],
   ['s05-bakery-bread-order-counter', 'vis-s05-bakery-bread-order-counter-portrait.png'],
   ['s05-bakery-camera-on-floor', 'vis-s05-bakery-camera-on-floor-portrait.png'],
   ['s05-bakery-camera-on-chair', 'vis-s05-bakery-camera-on-chair-portrait.png'],
@@ -307,6 +308,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's05-bakery-exit-to-van': 'vis-s05-bakery-exit-to-van.png',
       's05-bakery-bread-order-counter': 'vis-s05-bakery-bread-order-counter.png',
       's05-bakery-camera-on-floor': 'vis-s05-bakery-camera-on-floor.png',
       's05-bakery-camera-on-chair': 'vis-s05-bakery-camera-on-chair.png',

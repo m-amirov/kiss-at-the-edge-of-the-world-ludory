@@ -1450,6 +1450,14 @@ export const presentationData = {
         "ru": "Эрик забирает хлеб у стойки, Ник спрашивает Алису о булочках, Дамир допивает воду",
         "en": "Eric collects bread at the counter while Nick asks Alice about pastries and Damir finishes his water"
       }
+    },
+    "s05-bakery-exit-to-van": {
+      "kind": "cg",
+      "src": "assets/vis-s05-bakery-exit-to-van.png",
+      "alt": {
+        "ru": "Дамир придерживает дверь пекарни, Алиса выходит первой, Эрик несёт пакет хлеба, Ник следует за ними",
+        "en": "Damir holds the bakery door while Alice exits first, Eric carries the bread bag and Nick follows"
+      }
     }
   },
   "beats": {
@@ -22435,6 +22443,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s05-bakery-bread-order-counter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-60": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-exit-to-van",
           "mode": "replace-stage"
         }
       }

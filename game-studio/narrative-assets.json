@@ -134,6 +134,10 @@
       "path": "assets/vis-s05-bakery-camera-on-floor.png",
       "sha256": "729b0b57ab3e7de2f08132018c931673115e790d6d315b88a18bae1d59e37eff"
     },
+    "s05-bakery-exit-to-van": {
+      "path": "assets/vis-s05-bakery-exit-to-van.png",
+      "sha256": "62e201e700310fa911f06372ff5e2da69c75b7b5667b50a33df4e1da14b7def0"
+    },
     "s05-bakery-order-wait": {
       "path": "assets/vis-s05-bakery-order-wait.png",
       "sha256": "b1d7186c2b96ba33245861f10d20db87679a979ce89a44f3909d2f90e07f07cb"
@@ -1813,6 +1817,15 @@
       "desktopPath": "assets/vis-s05-bakery-bread-order-counter.png",
       "portraitPath": "assets/vis-s05-bakery-bread-order-counter-portrait.png",
       "sha256": "c97e5986260b78e9b732c159000854796591e0c1cd076399314939a7ff0e1bd9",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s05-bakery-exit-to-van-portrait": {
+      "desktopMediaId": "s05-bakery-exit-to-van",
+      "desktopPath": "assets/vis-s05-bakery-exit-to-van.png",
+      "portraitPath": "assets/vis-s05-bakery-exit-to-van-portrait.png",
+      "sha256": "6759538129ce3acfc9d818ce4ab9bc91839427fcac29301b0a6e4c8132320bda",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
