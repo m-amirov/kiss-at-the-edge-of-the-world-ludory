@@ -26,6 +26,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s58-nick-parsley-beard', 'vis-s58-nick-parsley-beard-portrait.png'],
   ['s58-nick-choosing-herbs', 'vis-s58-nick-choosing-herbs-portrait.png'],
   ['s58-eric-bread-memory', 'vis-s58-eric-bread-memory-portrait.png'],
   ['s58-eric-asks-about-bread', 'vis-s58-eric-asks-about-bread-portrait.png'],
@@ -285,6 +286,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's58-nick-parsley-beard': 'vis-s58-nick-parsley-beard.png',
       's58-nick-choosing-herbs': 'vis-s58-nick-choosing-herbs.png',
       's58-eric-bread-memory': 'vis-s58-eric-bread-memory.png',
       's58-eric-asks-about-bread': 'vis-s58-eric-asks-about-bread.png',

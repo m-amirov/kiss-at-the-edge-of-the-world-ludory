@@ -1266,6 +1266,14 @@ export const presentationData = {
         "ru": "Ник предлагает укроп и петрушку, Алиса шутливо настаивает на одном пучке",
         "en": "Nick presents two bunches of herbs and Alice insists on only one"
       }
+    },
+    "s58-nick-parsley-beard": {
+      "kind": "cg",
+      "src": "assets/vis-s58-nick-parsley-beard.png",
+      "alt": {
+        "ru": "Ник шутит с бородой из петрушки, Алиса смеётся, но не фотографирует",
+        "en": "Nick plays with a parsley beard; Alice laughs without photographing or recording the moment"
+      }
     }
   },
   "beats": {
@@ -21513,6 +21521,42 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s58-nick-choosing-herbs",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-nick-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-nick-parsley-beard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-nick-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-nick-parsley-beard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-nick-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-nick-parsley-beard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-nick-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-nick-parsley-beard",
           "mode": "replace-stage"
         }
       }
