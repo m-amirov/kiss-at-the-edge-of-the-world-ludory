@@ -914,6 +914,14 @@ export const presentationData = {
         "ru": "Друзья снимают интервью у машины",
         "en": "Four friends film object interviews by the parked van"
       }
+    },
+    "s13-trail-team-discussion": {
+      "kind": "cg",
+      "src": "assets/vis-s13-trail-team-discussion.png",
+      "alt": {
+        "ru": "Друзья обсуждают материал на тропе",
+        "en": "Four friends discuss their travel story on the Skaftafell trail"
+      }
     }
   },
   "beats": {
@@ -17546,6 +17554,186 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-editor-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-editor-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-editor-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-editor-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-editor-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-editor-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-editor-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-editor-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-editor-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-shared-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-shared-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-shared-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-shared-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-shared-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-shared-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-shared-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-shared-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-shared-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-shared-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-shared-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
           "mode": "replace-stage"
         }
       }
