@@ -126,8 +126,9 @@ const ORIGINAL_CG_RESPONSIVE_SOURCES = Object.freeze({
   'vis-s07-kitchen-cards.png': Object.freeze({ portrait: 'vis-s07-kitchen-cards-portrait.png', composition: 'a1-s07' }),
   'vis-s26-eric-choice.png': Object.freeze({ portrait: 'vis-s26-eric-choice-portrait.png', composition: 'a2-s26' }),
   'vis-s26-nick-choice.png': Object.freeze({ portrait: 'vis-s26-nick-choice-portrait.png', composition: 'a2-s26' }),
-  'vis-s26-damir-choice.png': Object.freeze({ portrait: 'vis-s26-damir-choice-portrait.png', composition: 'a2-s26' }),
-  'vis-s26-alice-choice.png': Object.freeze({ portrait: 'vis-s26-alice-choice-portrait.png', composition: 'a2-s26' }),
+  // The pinned Alice/Damir portrait filenames were swapped; retain the original PNG bytes and match their depicted scenes.
+  'vis-s26-damir-choice.png': Object.freeze({ portrait: 'vis-s26-alice-choice-portrait.png', composition: 'a2-s26' }),
+  'vis-s26-alice-choice.png': Object.freeze({ portrait: 'vis-s26-damir-choice-portrait.png', composition: 'a2-s26' }),
   'vis-s38-alice-nick-ordinary-day.png': Object.freeze({ portrait: 'vis-s38-alice-nick-ordinary-day-portrait-v2.png', composition: 'a2-group' }),
   'vis-s39-alice-damir-cafe.png': Object.freeze({ portrait: 'vis-s39-alice-damir-cafe-portrait-v2.png', composition: 'a2-s39' }),
   'vis-s39-alice-damir-cafe-walk.png': Object.freeze({

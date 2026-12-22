@@ -156,8 +156,8 @@ test('responsive source mapping switches without changing the authored desktop s
     ['vis-s07-kitchen-cards.png', 'vis-s07-kitchen-cards-portrait.png', 'a1-s07'],
     ['vis-s26-eric-choice.png', 'vis-s26-eric-choice-portrait.png', 'a2-s26'],
     ['vis-s26-nick-choice.png', 'vis-s26-nick-choice-portrait.png', 'a2-s26'],
-    ['vis-s26-damir-choice.png', 'vis-s26-damir-choice-portrait.png', 'a2-s26'],
-    ['vis-s26-alice-choice.png', 'vis-s26-alice-choice-portrait.png', 'a2-s26'],
+    ['vis-s26-damir-choice.png', 'vis-s26-alice-choice-portrait.png', 'a2-s26'],
+    ['vis-s26-alice-choice.png', 'vis-s26-damir-choice-portrait.png', 'a2-s26'],
     ['vis-s38-alice-nick-ordinary-day.png', 'vis-s38-alice-nick-ordinary-day-portrait-v2.png', 'a2-group'],
     ['vis-s39-alice-damir-cafe.png', 'vis-s39-alice-damir-cafe-portrait-v2.png', 'a2-s39'],
     ['vis-s39-alice-damir-cafe-walk.png', 'vis-s39-alice-damir-cafe-walk-portrait.png', 'a2-s39'],
@@ -168,6 +168,25 @@ test('responsive source mapping switches without changing the authored desktop s
     assert.equal(originalCgMobileMode(desktop, 390), 'portrait', `${desktop}: mobile mode`);
     assert.equal(originalCgMobileMode(desktop, 1440), 'desktop', `${desktop}: desktop mode`);
     assert.equal(originalCgComposition(portrait), composition, `${portrait}: composition alias`);
+  }
+});
+
+test('S26 Alice and Damir portrait associations follow the actual depicted scene, not swapped source filenames', () => {
+  const cases = [
+    ['s26-alice-choice', 'vis-s26-damir-choice-portrait.png', '11c5da7c3fc3cb7568bd15751d6902b6f8c47e9d4b3edb452d696b4ff5d35b43', '15d52d86baf261a4ca5b9f27b5e2b7bde71d18c4'],
+    ['s26-damir-choice', 'vis-s26-alice-choice-portrait.png', '0e7ffbace60602f06b039c9732ab5e7858717a58220387fe87822ec383e06281', '45e3fa865fffc8a0f2602df03248eea84b30f45f'],
+  ];
+  for (const [id, portrait, hash, blob] of cases) {
+    const desktop = `vis-${id}.png`;
+    const entry = active.get(id);
+    assert.equal(entry.desktopPath, `assets/${desktop}`);
+    assert.equal(entry.portraitPath, `assets/${portrait}`);
+    assert.equal(entry.sourceBlobSha, blob);
+    assert.equal(entry.sha256, hash);
+    assert.equal(sha256(readFileSync(join(studio, entry.portraitPath))), hash);
+    assert.equal(originalCgSource(desktop, 390), portrait);
+    assert.equal(originalCgSource(desktop, 1440), desktop);
+    assert.equal(originalCgDesktopMediaForSource('', portrait), desktop);
   }
 });
 

@@ -151,8 +151,8 @@
     },
     {
       "id": "s26-damir-choice-portrait",
-      "desktopMediaId": "s26-damir-choice",
-      "desktopPath": "assets/vis-s26-damir-choice.png",
+      "desktopMediaId": "s26-alice-choice",
+      "desktopPath": "assets/vis-s26-alice-choice.png",
       "portraitPath": "assets/vis-s26-damir-choice-portrait.png",
       "sourceKind": "pinned-original-derivative",
       "status": "accepted",
@@ -179,8 +179,8 @@
     },
     {
       "id": "s26-alice-choice-portrait",
-      "desktopMediaId": "s26-alice-choice",
-      "desktopPath": "assets/vis-s26-alice-choice.png",
+      "desktopMediaId": "s26-damir-choice",
+      "desktopPath": "assets/vis-s26-damir-choice.png",
       "portraitPath": "assets/vis-s26-alice-choice-portrait.png",
       "sourceKind": "pinned-original-derivative",
       "status": "accepted",
