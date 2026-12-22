@@ -21880,6 +21880,12 @@ export const presentationData = {
           "routeIntent": "alice"
         }
       }
+    ],
+    "s36-common-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s36-snaefellsnes-drive"
+      }
     ]
   }
 };

@@ -449,3 +449,12 @@ test('S26 Alice original mug and notebook scene closes only her own route',()=>{
  for(const beat of ['s26-common-alice-01','s26-common-alice-02','s26-common-eric-01','s26-common-nick-01','s26-common-damir-01'])assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,id,beat);
  assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
 });
+
+
+test('S36 evening arrival uses original Snaefellsnes landscape cutaway only',()=>{
+ const id='s36-snaefellsnes-drive';assert.equal(presentationData.media[id]?.kind,'background');
+ assert.equal(createHash('sha256').update(readFileSync(asset(presentationData.media[id].src))).digest('hex'),'6949555cabd32c01bb5c8e9ea9f87ee5e0bc5fc94b2b05589ca817bd50e102ce');
+ assert.deepEqual(presentationData.beats['s36-common-01']?.[0],{id:'source-art-continuity',background:id});
+ for(const beat of ['s36-intro-01','s36-intro-03','s36-intro-04','s36-c1-a-01','s36-c1-b-01'])assert.notEqual(presentationData.beats[beat]?.[0]?.background,id,beat);
+ assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
+});
