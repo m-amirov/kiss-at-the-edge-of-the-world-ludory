@@ -1218,6 +1218,14 @@ export const presentationData = {
         "ru": "Друзья идут по дождливой улице Сейдисфьордюра за продуктами",
         "en": "The four travelers walk through rain-wet Seydisfjordur to the grocery store; Eric checks the time"
       }
+    },
+    "s58-seydisfjordur-group-grocery-shopping": {
+      "kind": "cg",
+      "src": "assets/vis-s58-seydisfjordur-group-grocery-shopping.png",
+      "alt": {
+        "ru": "Друзья выбирают продукты для общего ужина в магазине Сейдисфьордюра",
+        "en": "The four travelers choose groceries for dinner, each contributing in their own way"
+      }
     }
   },
   "beats": {
@@ -21258,6 +21266,60 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s58-seydisfjordur-group-grocery-walk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-seydisfjordur-group-grocery-shopping",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-shop-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-seydisfjordur-group-grocery-shopping",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-seydisfjordur-group-grocery-shopping",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-seydisfjordur-group-grocery-shopping",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-seydisfjordur-group-grocery-shopping",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-seydisfjordur-group-grocery-shopping",
           "mode": "replace-stage"
         }
       }
