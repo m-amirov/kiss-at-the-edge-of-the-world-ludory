@@ -146,6 +146,10 @@
       "path": "assets/vis-s09-skogafoss-trail.webp",
       "sha256": "277976da1aa259a9f50171811de31888d4651842047b6954bb9b9e44ffaf714b"
     },
+    "s09-van-morning-conversation": {
+      "path": "assets/vis-s09-van-morning-conversation.png",
+      "sha256": "a8a77932fc198c87d8380f7b3980fa62c0d8199443de9e97204fe1b6bfc74071"
+    },
     "s10-vik-guesthouse-arrival": {
       "path": "assets/vis-s10-vik-guesthouse-arrival.png",
       "sha256": "94356b1e97aa3ed8559b6864d4d948de03e96df4a07872b3f82dedbf98ddb894"
@@ -1068,6 +1072,15 @@
       "desktopPath": "assets/vis-s26-damir-entrance-conversation.png",
       "portraitPath": "assets/vis-s26-damir-entrance-conversation-portrait.png",
       "sha256": "065a67839ea08099420ac692232bd07454ef71715fd6760576ebcaa56abc0381",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s09-van-morning-conversation-portrait": {
+      "desktopMediaId": "s09-van-morning-conversation",
+      "desktopPath": "assets/vis-s09-van-morning-conversation.png",
+      "portraitPath": "assets/vis-s09-van-morning-conversation-portrait.png",
+      "sha256": "4d34a9bf059a139e84d5fdf5a953ba331687d34f95ccfd55786f8899638a9d01",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

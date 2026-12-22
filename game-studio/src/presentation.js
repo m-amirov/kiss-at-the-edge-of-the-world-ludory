@@ -986,6 +986,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир спокойно разговаривают у входа в гостевой дом",
         "en": "Alice and Damir talk calmly by the guesthouse entrance"
       }
+    },
+    "s09-van-morning-conversation": {
+      "kind": "cg",
+      "src": "assets/vis-s09-van-morning-conversation.png",
+      "alt": {
+        "ru": "Утренний разговор Алисы, Ника, Дамира и Эрика в машине до водопада",
+        "en": "Alice, Nick, Damir and Eric talk in the van before reaching the waterfall"
+      }
     }
   },
   "beats": {
@@ -19011,6 +19019,69 @@ export const presentationData = {
         },
         "when": {
           "routeIntent": "nick"
+        }
+      }
+    ],
+    "s09-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-van-morning-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-van-morning-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-van-morning-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-van-morning-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-van-morning-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-van-morning-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-van-morning-conversation",
+          "mode": "replace-stage"
         }
       }
     ]
