@@ -1178,6 +1178,14 @@ export const presentationData = {
         "ru": "Алиса и Эрик идут рядом по безопасной тропе и обсуждают выбранный ею темп",
         "en": "Alice and Eric walk side by side and discuss her chosen walking pace"
       }
+    },
+    "s61-hofn-marina-phone-call": {
+      "kind": "cg",
+      "src": "assets/vis-s61-hofn-marina-phone-call.png",
+      "alt": {
+        "ru": "Алиса у стены дома в Хёбне разговаривает по телефону с редактором Мариной",
+        "en": "Alice stops by a sheltered timber wall in Höfn to take her editor Marina's phone call"
+      }
     }
   },
   "beats": {
@@ -20984,6 +20992,105 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-intro-12": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-marina-phone-call",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-editor-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-marina-phone-call",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-r-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-marina-phone-call",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-r-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-marina-phone-call",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-r-a-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-marina-phone-call",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-r-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-marina-phone-call",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-r-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-marina-phone-call",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-r-b-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-marina-phone-call",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-r-c-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-marina-phone-call",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-r-c-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-marina-phone-call",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-r-c-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-hofn-marina-phone-call",
           "mode": "replace-stage"
         }
       }
