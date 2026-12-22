@@ -21,6 +21,22 @@ test('primary menu action names the actual fresh or restored runtime state', asy
   assert.equal(originalMenuActionLabel(true), 'Продолжить чтение');
 });
 
+test('menu follows only the validated native save or restore status, in either language', async () => {
+  const { originalSaveAvailableFromRuntimeStatus } = await import(ui.href);
+  for (const status of ['Сохранено', 'Сохранение восстановлено', 'Saved', 'Save restored']) {
+    assert.equal(originalSaveAvailableFromRuntimeStatus(status), true, status);
+  }
+  for (const status of ['История запущена', 'Story started', 'Сохранения недоступны',
+    'Saving is unavailable', 'Не удалось восстановить сохранение. Исходная запись не изменена.',
+    'Could not restore your save. The original record was kept.', '', 'unrecognized status']) {
+    assert.equal(originalSaveAvailableFromRuntimeStatus(status, true), false, status);
+  }
+  for (const status of ['Не удалось сохранить', 'Could not save']) {
+    assert.equal(originalSaveAvailableFromRuntimeStatus(status, false), false, status);
+    assert.equal(originalSaveAvailableFromRuntimeStatus(status, true), true, status);
+  }
+});
+
 test('reader parity keeps the menu first, keeps runtime utilities real, and protects mobile artwork', async () => {
   const source = await readFile(css, 'utf8');
   assert.match(source, /\.reader-chrome\s*\{[^}]*left:\s*0/s);

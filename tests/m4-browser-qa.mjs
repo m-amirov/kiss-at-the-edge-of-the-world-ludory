@@ -889,9 +889,13 @@ async function main() {
       await openReaderSettings(mobile.page);
       await mobile.page.locator('#save').click();
       await mobile.page.waitForFunction(() => document.querySelector('#status')?.textContent === 'Сохранено');
+      assert.equal(await mobile.page.locator('[data-ui="continue-story"]').textContent(), 'Продолжить чтение',
+        'a successful native Save must update the visible primary action without a reload');
       const savedBeat = await mobile.page.locator('.ludory-narrative__panel').getAttribute('data-beat-id');
       await mobile.page.reload({ waitUntil: 'networkidle' });
       await mobile.page.waitForFunction(() => document.querySelector('#status')?.textContent === 'Сохранение восстановлено');
+      assert.equal(await mobile.page.locator('[data-ui="continue-story"]').textContent(), 'Продолжить чтение',
+        'the menu must reflect the validated restored runtime state before opening the reader');
       await mobile.page.locator('[data-ui="continue-story"]').click();
       assert.equal(await mobile.page.locator('.ludory-narrative__panel').getAttribute('data-beat-id'), savedBeat);
       await assertViewport(mobile.page, 'mobile-restored');

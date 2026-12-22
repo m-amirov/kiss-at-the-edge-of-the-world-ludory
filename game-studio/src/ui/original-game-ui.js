@@ -15,6 +15,14 @@ export function originalMenuActionLabel(hasSave) {
   return hasSave ? 'Продолжить чтение' : 'Новая игра';
 }
 
+// The pinned Studio shell exposes native save/restore outcomes in #status.
+// Observe those outcomes, not a localStorage key: the platform may use SDK storage.
+export function originalSaveAvailableFromRuntimeStatus(status, previous = false) {
+  if (['Сохранено', 'Сохранение восстановлено', 'Saved', 'Save restored'].includes(status)) return true;
+  if (['Не удалось сохранить', 'Could not save'].includes(status)) return previous === true;
+  return false;
+}
+
 const ORIGINAL_CG_RESPONSIVE_SOURCES = Object.freeze({
   'vis-s16-damir-guesthouse-whale-tea.png': Object.freeze({ portrait: 'vis-s16-damir-guesthouse-whale-tea-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s16-damir-guesthouse-respectful-space.png': Object.freeze({ portrait: 'vis-s16-damir-guesthouse-respectful-space-portrait.png', composition: 'a1-portrait-original' }),
@@ -237,14 +245,17 @@ export async function installOriginalGameUi({ document: doc, start = null }) {
   controls.prepend(menu);
 
   const storageKey = 'kiss-at-the-edge-ui-preferences-v1';
-  const saveStorageKey = 'ludory-narrative-v1:kiss-at-the-edge-of-the-world-ludory:narrative-demo';
   const primaryAction = home.querySelector('[data-ui="continue-story"]');
-  function hasStoredSave() {
-    try { return doc.defaultView.localStorage.getItem(saveStorageKey) !== null; }
-    catch { return false; }
-  }
+  const nativeStatus = doc.querySelector('#status');
+  let hasValidatedSave = false;
   function updateMenuAction() {
-    primaryAction.textContent = originalMenuActionLabel(hasStoredSave());
+    hasValidatedSave = originalSaveAvailableFromRuntimeStatus(nativeStatus?.textContent, hasValidatedSave);
+    primaryAction.textContent = originalMenuActionLabel(hasValidatedSave);
+  }
+  if (nativeStatus && doc.defaultView.MutationObserver) {
+    // The author UI installs before startNarrative finishes its asynchronous restore.
+    new doc.defaultView.MutationObserver(updateMenuAction).observe(nativeStatus,
+      { childList: true, characterData: true, subtree: true });
   }
   try { doc.body.dataset.readingSize = doc.defaultView.localStorage.getItem(storageKey) === 'large' ? 'large' : 'normal'; }
   catch { doc.body.dataset.readingSize = 'normal'; }
