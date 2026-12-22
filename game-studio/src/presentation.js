@@ -1298,6 +1298,14 @@ export const presentationData = {
         "ru": "Алиса у кассы рассказывает друзьям о местной записке, друзья слушают",
         "en": "Alice shows her copied community note to the group at checkout, before any decision to help"
       }
+    },
+    "s58-seydisfjordur-evening-conversation": {
+      "kind": "cg",
+      "src": "assets/vis-s58-seydisfjordur-evening-conversation.png",
+      "alt": {
+        "ru": "Друзья беседуют на вечерней улице, Алиса размышляет о своём выборе",
+        "en": "The four travelers talk on the quiet village street after dinner while Alice considers her choices"
+      }
     }
   },
   "beats": {
@@ -21608,6 +21616,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s58-group-checkout-community-note",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-common-b-12": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-seydisfjordur-evening-conversation",
           "mode": "replace-stage"
         }
       }

@@ -562,6 +562,10 @@
       "path": "assets/vis-s58-nick-parsley-in-basket.png",
       "sha256": "58fc7b8cfa896b991d7fda9f6af8f49a0c0fc9bea0c7120dfbdb6ced86692931"
     },
+    "s58-seydisfjordur-evening-conversation": {
+      "path": "assets/vis-s58-seydisfjordur-evening-conversation.png",
+      "sha256": "f22df87ccc3e7b00df7c81a41a2bc6aa2118d2754cfddb007ea66dcacd12a012"
+    },
     "s58-seydisfjordur-group-grocery-shopping": {
       "path": "assets/vis-s58-seydisfjordur-group-grocery-shopping.png",
       "sha256": "dd7265252b127183f5a173f8650f87af789721f3763c271f042ae3a6df6ef705"
@@ -1575,6 +1579,15 @@
       "desktopPath": "assets/vis-s58-group-checkout-community-note.png",
       "portraitPath": "assets/vis-s58-group-checkout-community-note-portrait.png",
       "sha256": "76f6eb0d9b01b1bc8e9d6b2b6071a2c89f721fac50ebd18a6c9c0212c4a1ea84",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s58-seydisfjordur-evening-conversation-portrait": {
+      "desktopMediaId": "s58-seydisfjordur-evening-conversation",
+      "desktopPath": "assets/vis-s58-seydisfjordur-evening-conversation.png",
+      "portraitPath": "assets/vis-s58-seydisfjordur-evening-conversation-portrait.png",
+      "sha256": "30cb1505954e5023dd9d23d8d5b7add488895226351a81591e737cf6edff98dd",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
