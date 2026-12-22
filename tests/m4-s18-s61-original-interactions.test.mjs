@@ -122,8 +122,9 @@ test('source-verbatim S18/S19/S20/S21/S61 choices and original art, without econ
         const variant = presentationData.beats[beatId]?.[0];
         const isShopping = sourceId === 'S20' && i === 0;
         const isPool = sourceId === 'S19' && i === 0;
-        const expectedMediaId = isPool ? 's19-hofn-pool-camera-free' : isShopping ? 's61-hofn-streets' : mediaId;
-        const kind = !isPool && (isShopping || ['S18', 'S19', 'S61'].includes(sourceId)) ? 'background' : 'cg';
+        const isLobby = sourceId === 'S19' && i === 1;
+        const expectedMediaId = isPool ? 's19-hofn-pool-camera-free' : isLobby ? 's19-pool-lobby-reflections' : isShopping ? 's61-hofn-streets' : mediaId;
+        const kind = !isPool && !isLobby && (isShopping || ['S18', 'S19', 'S61'].includes(sourceId)) ? 'background' : 'cg';
         assert.equal(presentationData.media[expectedMediaId].kind, kind, beatId + ': source media kind');
         assert.equal(kind === 'background' ? variant?.background : variant?.cg?.mediaId,
           expectedMediaId, beatId + ': admitted original media lost');

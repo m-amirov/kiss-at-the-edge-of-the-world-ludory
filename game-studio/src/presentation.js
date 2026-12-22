@@ -922,6 +922,14 @@ export const presentationData = {
         "ru": "Друзья обсуждают материал на тропе",
         "en": "Four friends discuss their travel story on the Skaftafell trail"
       }
+    },
+    "s19-pool-lobby-reflections": {
+      "kind": "cg",
+      "src": "assets/vis-s19-pool-lobby-reflections.png",
+      "alt": {
+        "ru": "Алиса и Ник в холле бассейна",
+        "en": "Alice and Nick talk about their reflections in the Hofn pool lobby"
+      }
     }
   },
   "beats": {
@@ -4313,25 +4321,37 @@ export const presentationData = {
     "s19-c91-prompt": [
       {
         "id": "source-original-s19-c91-art",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-c91-choice": [
       {
         "id": "source-original-s19-c91-art",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-c91-answer-a-01": [
       {
         "id": "source-original-s19-c91-art",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s19-c91-answer-b-01": [
       {
         "id": "source-original-s19-c91-art",
-        "background": "hofn-open-pool-evening"
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s20-c90-prompt": [
@@ -17734,6 +17754,177 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-intro-36": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-intro-38": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-intro-39": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-intro-40": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-intro-41": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-intro-42": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-photo-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-private-photo-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-private-photo-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-no-photo-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-no-photo-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-no-photo-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-no-photo-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-no-photo-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-ask-tomorrow-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-ask-tomorrow-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-ask-tomorrow-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-ask-tomorrow-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-ask-tomorrow-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
           "mode": "replace-stage"
         }
       }
