@@ -534,6 +534,10 @@
       "path": "assets/vis-s58-damir-sorting-potatoes.png",
       "sha256": "9f3d47b0e6886150805abf17789dd51ec6631673d817a0d433212fde928a2ea5"
     },
+    "s58-eric-asks-about-bread": {
+      "path": "assets/vis-s58-eric-asks-about-bread.png",
+      "sha256": "416a836dbcb6e552f9718ef4c3245b1f3a7370c9260d9d0e623ff5a873f11e59"
+    },
     "s58-seydisfjordur-group-grocery-shopping": {
       "path": "assets/vis-s58-seydisfjordur-group-grocery-shopping.png",
       "sha256": "dd7265252b127183f5a173f8650f87af789721f3763c271f042ae3a6df6ef705"
@@ -1484,6 +1488,15 @@
       "desktopPath": "assets/vis-s58-damir-crooked-potato.png",
       "portraitPath": "assets/vis-s58-damir-crooked-potato-portrait.png",
       "sha256": "350a2b59b3120ce289590988f88975d4814293146e71e2a638acd5ed0361c6dd",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s58-eric-asks-about-bread-portrait": {
+      "desktopMediaId": "s58-eric-asks-about-bread",
+      "desktopPath": "assets/vis-s58-eric-asks-about-bread.png",
+      "portraitPath": "assets/vis-s58-eric-asks-about-bread-portrait.png",
+      "sha256": "e90747401e4669dc49ec88e9e98936786387e6e5cfbe6d34e3c33e6295461d1d",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

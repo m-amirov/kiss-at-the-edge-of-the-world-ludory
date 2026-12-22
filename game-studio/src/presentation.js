@@ -1242,6 +1242,14 @@ export const presentationData = {
         "ru": "Алиса кладёт необычную картофелину в пакет, Дамир улыбается её шутке",
         "en": "Alice places the crooked potato on top of the others and shares an amused moment with Damir"
       }
+    },
+    "s58-eric-asks-about-bread": {
+      "kind": "cg",
+      "src": "assets/vis-s58-eric-asks-about-bread.png",
+      "alt": {
+        "ru": "Эрик останавливается у последней буханки и спрашивает Алису о её выборе",
+        "en": "Eric pauses by the last loaf and asks Alice what she prefers before taking it"
+      }
     }
   },
   "beats": {
@@ -21408,6 +21416,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s58-damir-crooked-potato",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-eric-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-eric-asks-about-bread",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-eric-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-eric-asks-about-bread",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-eric-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-eric-asks-about-bread",
           "mode": "replace-stage"
         }
       }
