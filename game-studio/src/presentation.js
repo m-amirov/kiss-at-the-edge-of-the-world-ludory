@@ -858,6 +858,14 @@ export const presentationData = {
         "ru": "Друзья пьют чай у начала тропы",
         "en": "Four friends drink tea at the Hveragerdi trailhead"
       }
+    },
+    "s08-corridor-nick-missing-boot": {
+      "kind": "cg",
+      "src": "assets/vis-s08-corridor-nick-missing-boot.png",
+      "alt": {
+        "ru": "Ник ищет ботинок в коридоре",
+        "en": "Nick looks for his missing boot in the guesthouse corridor"
+      }
     }
   },
   "beats": {
@@ -16866,6 +16874,78 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s53-akureyri-pool-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-40": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-nick-missing-boot",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-41": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-nick-missing-boot",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-42": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-nick-missing-boot",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-43": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-nick-missing-boot",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-44": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-nick-missing-boot",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-45": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-nick-missing-boot",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-46": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-nick-missing-boot",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-47": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-corridor-nick-missing-boot",
           "mode": "replace-stage"
         }
       }

@@ -110,6 +110,10 @@
       "path": "assets/vis-s07-kitchen-pasta.png",
       "sha256": "452ab108a997fd6371dd338635ddfe94bdbcf7b85a39fb552ae00fbcde3dd6df"
     },
+    "s08-corridor-nick-missing-boot": {
+      "path": "assets/vis-s08-corridor-nick-missing-boot.png",
+      "sha256": "7d5077dd6d33cda7bb902180a97754b7e846e1b1dda4a74a2028a9870386e385"
+    },
     "s08-guesthouse-strap": {
       "path": "assets/vis-s08-guesthouse-strap.png",
       "sha256": "cd8e44eb13dcbec7a8d5ccd1612cdbda1a0c92edad3b93a77e3118e8cca990d6"
@@ -860,6 +864,15 @@
       "desktopPath": "assets/vis-s06-trailhead-thermos.png",
       "portraitPath": "assets/vis-s06-trailhead-thermos-portrait.png",
       "sha256": "3b00d795625fd9987aa0767e155e2c1e8dc07e910e402cb92841c30b379f31d9",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s08-corridor-nick-missing-boot-portrait": {
+      "desktopMediaId": "s08-corridor-nick-missing-boot",
+      "desktopPath": "assets/vis-s08-corridor-nick-missing-boot.png",
+      "portraitPath": "assets/vis-s08-corridor-nick-missing-boot-portrait.png",
+      "sha256": "3d101c87c0504e3c23e7a2fa40887c59a35bcbaf88813acd8f5ec1b4686e39eb",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
