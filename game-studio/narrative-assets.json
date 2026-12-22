@@ -442,6 +442,10 @@
       "path": "assets/vis-s64-alice-snaefellsnes-trail.png",
       "sha256": "697c61cfc89eae4fb8494dd15dd223258c920e7c6bfa940c55bd626819e0aab1"
     },
+    "s65-corridor-improvised-dinner": {
+      "path": "assets/vis-s65-corridor-improvised-dinner.png",
+      "sha256": "a7ef30c51d4376e926f5597d1ea62f85d295e13efceed3a22e18babbd5d9dc78"
+    },
     "s65-first-grocery-shop": {
       "path": "assets/vis-s65-first-grocery-shop.png",
       "sha256": "627370b9a02074fd29db4ed9113eef8dbd743ca762f11c423e8df3b7c444b7c1"
@@ -1016,6 +1020,15 @@
       "desktopPath": "assets/vis-s65-first-grocery-shop.png",
       "portraitPath": "assets/vis-s65-first-grocery-shop-portrait.png",
       "sha256": "4d72af0fd0e1526d875a7f4caf4c0056155956bc303cb1ba155688e0d748f58d",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s65-corridor-improvised-dinner-portrait": {
+      "desktopMediaId": "s65-corridor-improvised-dinner",
+      "desktopPath": "assets/vis-s65-corridor-improvised-dinner.png",
+      "portraitPath": "assets/vis-s65-corridor-improvised-dinner-portrait.png",
+      "sha256": "0d9bb5490949042b53f32849101b3e3b9ae5205df0922395001f92ba7aca1577",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

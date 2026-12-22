@@ -954,6 +954,14 @@ export const presentationData = {
         "ru": "Друзья выбирают продукты на первый ужин",
         "en": "Four friends choose groceries for their first dinner"
       }
+    },
+    "s65-corridor-improvised-dinner": {
+      "kind": "cg",
+      "src": "assets/vis-s65-corridor-improvised-dinner.png",
+      "alt": {
+        "ru": "Друзья устраивают ужин в коридоре",
+        "en": "Four friends improvise dinner on a suitcase in the corridor"
+      }
     }
   },
   "beats": {
@@ -18372,6 +18380,204 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s65-first-grocery-shop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-30": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-31": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-32": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-33": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-34": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-35": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-36": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-37": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-38": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-39": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-40": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-41": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-42": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-43": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-44": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-45": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-46": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-47": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-corridor-improvised-dinner",
           "mode": "replace-stage"
         }
       }
