@@ -3453,6 +3453,49 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s14-skaftafell-chosen-walking-pace-portrait",
+      "desktopMediaId": "s14-skaftafell-chosen-walking-pace",
+      "desktopPath": "assets/vis-s14-skaftafell-chosen-walking-pace.png",
+      "portraitPath": "assets/vis-s14-skaftafell-chosen-walking-pace-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "4cb49554532777472e8638744c586eb6bf6b9a0cb42a3105f166332c60565409",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "4cb49554532777472e8638744c586eb6bf6b9a0cb42a3105f166332c60565409"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s14-skaftafell-chosen-walking-pace.png",
+          "sourceBlobSha": null,
+          "sha256": "a2e261aab8c9b782e72d3a3bdfe497a6d2ea6437bdb73821efdc10c90adb0854"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

@@ -1170,6 +1170,14 @@ export const presentationData = {
         "ru": "Алиса приняла чашку чая; Ник и Эрик договариваются о музыке на завтрашнюю дорогу",
         "en": "Alice has accepted the tea; Nick and Eric agree about music for the next day's drive"
       }
+    },
+    "s14-skaftafell-chosen-walking-pace": {
+      "kind": "cg",
+      "src": "assets/vis-s14-skaftafell-chosen-walking-pace.png",
+      "alt": {
+        "ru": "Алиса и Эрик идут рядом по безопасной тропе и обсуждают выбранный ею темп",
+        "en": "Alice and Eric walk side by side and discuss her chosen walking pace"
+      }
     }
   },
   "beats": {
@@ -20814,6 +20822,168 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-terrace-alice-accepted-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-tone-playful-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-tone-playful-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-tone-playful-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-tone-playful-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-tone-quiet-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-tone-quiet-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-tone-quiet-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-tone-quiet-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-pace-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-pace-slow-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-pace-slow-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-pace-slow-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-pace-short-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-pace-short-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-pace-short-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-pace-short-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-pace-short-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-pace-short-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-chosen-walking-pace",
           "mode": "replace-stage"
         }
       }

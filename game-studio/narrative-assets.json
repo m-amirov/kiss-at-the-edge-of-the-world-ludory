@@ -246,6 +246,10 @@
       "path": "assets/vis-s14-lagoon-road.png",
       "sha256": "17c88d319dff19d82022a8369f51c0614b369391a1282f1422f07392108eb2a9"
     },
+    "s14-skaftafell-chosen-walking-pace": {
+      "path": "assets/vis-s14-skaftafell-chosen-walking-pace.png",
+      "sha256": "a2e261aab8c9b782e72d3a3bdfe497a6d2ea6437bdb73821efdc10c90adb0854"
+    },
     "s14-skaftafell-pace": {
       "path": "assets/vis-s14-skaftafell-pace.png",
       "sha256": "e13e3a9296cea4cb8eef1dddcfa0c734bd0391f5a4f6e1fa5cc44c60d822406e"
@@ -1367,6 +1371,15 @@
       "desktopPath": "assets/vis-s66-terrace-alice-accepted-tea.png",
       "portraitPath": "assets/vis-s66-terrace-alice-accepted-tea-portrait.png",
       "sha256": "533ed8121b3cbc6d66c7037ab29d077a9a649a299b5eeb422b664c28c5f60f82",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s14-skaftafell-chosen-walking-pace-portrait": {
+      "desktopMediaId": "s14-skaftafell-chosen-walking-pace",
+      "desktopPath": "assets/vis-s14-skaftafell-chosen-walking-pace.png",
+      "portraitPath": "assets/vis-s14-skaftafell-chosen-walking-pace-portrait.png",
+      "sha256": "4cb49554532777472e8638744c586eb6bf6b9a0cb42a3105f166332c60565409",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
