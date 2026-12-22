@@ -1384,6 +1384,14 @@
         "ru": "Алиса идёт к гостевому дому самостоятельно, Дамир остаётся у кофейни вдалеке",
         "en": "Alice walks to the guesthouse alone while Damir stops by the coffee shop in the distance"
       }
+    },
+    "s04-eric-alice-windy-car-door": {
+      "kind": "cg",
+      "src": "assets/vis-s04-eric-alice-windy-car-door.png",
+      "alt": {
+        "ru": "Эрик придерживает дверь машины на ветру, Алиса самостоятельно выходит",
+        "en": "Eric holds the car door against the wind while Alice steps out independently"
+      }
     }
   },
   "beats": {
@@ -22117,6 +22125,42 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s03-damir-alice-separate-walk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-eric-alice-windy-car-door",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-eric-alice-windy-car-door",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-eric-alice-windy-car-door",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-eric-alice-windy-car-door",
           "mode": "replace-stage"
         }
       }
