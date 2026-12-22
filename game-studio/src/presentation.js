@@ -1546,6 +1546,14 @@ export const presentationData = {
         "ru": "Алиса идёт к гавани и замечает Дамира, который направляется к аптеке",
         "en": "Alice walks toward the harbor and notices Damir heading independently to the pharmacy"
       }
+    },
+    "s03-alice-damir-silent-green-crossing": {
+      "kind": "cg",
+      "src": "assets/vis-s03-alice-damir-silent-green-crossing.png",
+      "alt": {
+        "ru": "Алиса и Дамир молча переходят улицу на зелёный сигнал",
+        "en": "Alice and Damir cross the road silently at the green pedestrian signal"
+      }
     }
   },
   "beats": {
@@ -22723,6 +22731,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s03-alice-damir-walk-to-pharmacy",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-21": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-alice-damir-silent-green-crossing",
           "mode": "replace-stage"
         }
       }

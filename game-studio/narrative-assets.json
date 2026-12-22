@@ -74,6 +74,10 @@
       "path": "assets/vis-s02-expedition-planning-iceland.png",
       "sha256": "fbb61e3cc29b1185f0fb901d0a0f72d433e1c7c3dfa9eca6d28cc57a819378e8"
     },
+    "s03-alice-damir-silent-green-crossing": {
+      "path": "assets/vis-s03-alice-damir-silent-green-crossing.png",
+      "sha256": "add834d454830b00b5f2bd01be994c3500d2e8e940ec11b9c4338eb913c29e17"
+    },
     "s03-alice-damir-walk-to-pharmacy": {
       "path": "assets/vis-s03-alice-damir-walk-to-pharmacy.png",
       "sha256": "f9adbc4ba4cb437a64c4c4e25a8e9eda87f5727d6a778389b5e6a4fcd394b3d9"
@@ -1969,6 +1973,15 @@
       "desktopPath": "assets/vis-s03-alice-damir-walk-to-pharmacy.png",
       "portraitPath": "assets/vis-s03-alice-damir-walk-to-pharmacy-portrait.png",
       "sha256": "55bcffe05e427d97f6ea4eab3815a6a82c45e7271f8d9ebd5843c987e8d88e9e",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s03-alice-damir-silent-green-crossing-portrait": {
+      "desktopMediaId": "s03-alice-damir-silent-green-crossing",
+      "desktopPath": "assets/vis-s03-alice-damir-silent-green-crossing.png",
+      "portraitPath": "assets/vis-s03-alice-damir-silent-green-crossing-portrait.png",
+      "sha256": "79565dd7f32d52fc385cd45f3e78e919b90752b45f7001b16fb24eee91bcb5f6",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
