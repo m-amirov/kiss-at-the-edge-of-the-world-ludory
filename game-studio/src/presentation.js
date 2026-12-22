@@ -1210,6 +1210,14 @@ export const presentationData = {
         "ru": "Алиса выбирает синюю керамическую чашку и готовит её к упаковке",
         "en": "Alice chooses her own blue ceramic mug with packing paper and box ready on the shop counter"
       }
+    },
+    "s58-seydisfjordur-group-grocery-walk": {
+      "kind": "cg",
+      "src": "assets/vis-s58-seydisfjordur-group-grocery-walk.png",
+      "alt": {
+        "ru": "Друзья идут по дождливой улице Сейдисфьордюра за продуктами",
+        "en": "The four travelers walk through rain-wet Seydisfjordur to the grocery store; Eric checks the time"
+      }
     }
   },
   "beats": {
@@ -21196,6 +21204,60 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s61-hofn-alice-ceramic-cup",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-seydisfjordur-group-grocery-walk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-seydisfjordur-group-grocery-walk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-seydisfjordur-group-grocery-walk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-seydisfjordur-group-grocery-walk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-seydisfjordur-group-grocery-walk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-seydisfjordur-group-grocery-walk",
           "mode": "replace-stage"
         }
       }
