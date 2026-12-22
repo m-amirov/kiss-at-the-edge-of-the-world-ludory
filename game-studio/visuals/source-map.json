@@ -832,9 +832,9 @@
       "status": "mapped",
       "location": "Гостиница Акюрейри: Ник появляется в дверях с наушниками, Алиса показывает ссылку на тизер",
       "sourceArt": "cg/s33-nick-teaser-reveal.webp",
-      "admittedMediaId": "s33-nick-teaser-reveal",
+      "admittedMediaId": "s33-nick-hotel-confrontation",
       "fallback": "neutral",
-      "mappingNote": "Pinned source cue mapped to s33-intro-02; admitted s33-nick-teaser-reveal as byte-identical PNG"
+      "mappingNote": "Original pinned source art retained byte-identical in inventory. Corrected active cue to owner-authorized source-bound full CG matching canonical Nick and original hotel composition; distinct verified mobile companion. Independent visual review pending."
     },
     {
       "sourceSceneId": "S53",

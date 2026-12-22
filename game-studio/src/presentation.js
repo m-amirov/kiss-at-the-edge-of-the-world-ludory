@@ -834,6 +834,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир на набережной",
         "en": "Alice and Damir talk at the Reykjavik waterfront"
       }
+    },
+    "s33-nick-hotel-confrontation": {
+      "kind": "cg",
+      "src": "assets/vis-s33-nick-hotel-confrontation.png",
+      "alt": {
+        "ru": "Алиса и Ник в гостинице",
+        "en": "Alice and Nick confront the unauthorized teaser in the Akureyri hotel"
+      }
     }
   },
   "beats": {
@@ -1863,7 +1871,7 @@ export const presentationData = {
       {
         "id": "visual-s33-nick-teaser-reveal-1",
         "cg": {
-          "mediaId": "s33-nick-teaser-reveal",
+          "mediaId": "s33-nick-hotel-confrontation",
           "mode": "replace-stage"
         }
       }
@@ -16646,6 +16654,132 @@ export const presentationData = {
       {
         "id": "source-art-continuity",
         "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s33-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-nick-hotel-confrontation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-nick-hotel-confrontation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-nick-hotel-confrontation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-nick-hotel-confrontation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-nick-hotel-confrontation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-nick-hotel-confrontation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-nick-hotel-confrontation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-nick-hotel-confrontation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-nick-hotel-confrontation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-nick-hotel-confrontation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-nick-hotel-confrontation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-nick-hotel-confrontation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-nick-hotel-confrontation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-c1-c-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-nick-hotel-confrontation",
+          "mode": "replace-stage"
+        }
       }
     ]
   }

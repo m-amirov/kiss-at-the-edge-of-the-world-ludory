@@ -270,6 +270,10 @@
       "path": "assets/vis-s32-eric-calendar-crossroads.png",
       "sha256": "2c24734a24b7fbf58ea281e52f230813a9b07c5747dd7c590bc40a8800f1da92"
     },
+    "s33-nick-hotel-confrontation": {
+      "path": "assets/vis-s33-nick-hotel-confrontation.png",
+      "sha256": "eca9bafe62a20de3a1b6b4c7c666aa370bc5cd432c7d3605968eed63b2c1103a"
+    },
     "s33-nick-teaser-reveal": {
       "path": "assets/vis-s33-nick-teaser-reveal.png",
       "sha256": "c0ce7b64c632f148b8f984f2ae21eec01c09c0c958aa65f42629a8180b4556cb"
@@ -821,6 +825,15 @@
       "desktopPath": "assets/vis-s03-damir-waterfront-talk.png",
       "portraitPath": "assets/vis-s03-damir-waterfront-talk-portrait.png",
       "sha256": "386598323757748f6be85ad24107d59af236efd0647176e96963e72a1c3db653",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s33-nick-hotel-confrontation-portrait": {
+      "desktopMediaId": "s33-nick-hotel-confrontation",
+      "desktopPath": "assets/vis-s33-nick-hotel-confrontation.png",
+      "portraitPath": "assets/vis-s33-nick-hotel-confrontation-portrait.png",
+      "sha256": "47fd90b0a653c712ea093c12d47dd8f721d7c23fc159055c28d26ad8e4aabfe7",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
