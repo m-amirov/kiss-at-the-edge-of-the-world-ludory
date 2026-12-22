@@ -1058,6 +1058,14 @@ export const presentationData = {
         "ru": "Алиса держит телефон экраном к себе и спокойно разговаривает с Дамиром на улице Vík",
         "en": "Alice keeps her phone screen private while talking calmly with Damir on the Vík street"
       }
+    },
+    "s08-guesthouse-staircase-conversation": {
+      "kind": "cg",
+      "src": "assets/vis-s08-guesthouse-staircase-conversation.png",
+      "alt": {
+        "ru": "Алиса и Дамир спокойно разговаривают у лестницы гостевого дома",
+        "en": "Alice and Damir talk calmly on the guesthouse staircase landing"
+      }
     }
   },
   "beats": {
@@ -19802,6 +19810,150 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-weather-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-weather-damir-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-90": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-damir-care-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-warm-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-warm-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-warm-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-neutral-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-neutral-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-personal-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-personal-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-personal-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-personal-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-personal-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-personal-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-personal-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-staircase-conversation",
           "mode": "replace-stage"
         }
       }
