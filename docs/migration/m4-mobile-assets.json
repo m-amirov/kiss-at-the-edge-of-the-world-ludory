@@ -2465,6 +2465,49 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s09-skogafoss-eric-remembered-road-portrait",
+      "desktopMediaId": "s09-skogafoss-eric-remembered-road",
+      "desktopPath": "assets/vis-s09-skogafoss-eric-remembered-road.png",
+      "portraitPath": "assets/vis-s09-skogafoss-eric-remembered-road-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "d1b7f4860d0ea37cd6e186c79ec4fb26f02eb95530964fad25306330222a5290",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "d1b7f4860d0ea37cd6e186c79ec4fb26f02eb95530964fad25306330222a5290"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s09-skogafoss-eric-remembered-road.png",
+          "sourceBlobSha": null,
+          "sha256": "f143aa2a09cdfeb2c4915f5385c1b54064f3ea9d45a50c105de07d8292c8ba43"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

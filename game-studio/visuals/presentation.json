@@ -1000,6 +1000,14 @@
         "ru": "Друзья пережидают ветер за постройкой у стоянки; Дамир открывает термос",
         "en": "The travelers shelter from wind behind the parking building as Damir opens his thermos"
       }
+    },
+    "s09-skogafoss-eric-remembered-road": {
+      "kind": "cg",
+      "src": "assets/vis-s09-skogafoss-eric-remembered-road.png",
+      "alt": {
+        "ru": "Эрик показывает Алисе дорогу внизу и рассказывает о сестре",
+        "en": "Eric shows Alice the distant road and tells her about his sister"
+      }
     }
   },
   "beats": {
@@ -19141,6 +19149,78 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-skogafoss-shelter-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-eric-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-eric-remembered-road",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-eric-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-eric-remembered-road",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-eric-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-eric-remembered-road",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-eric-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-eric-remembered-road",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-eric-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-eric-remembered-road",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-eric-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-eric-remembered-road",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-eric-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-eric-remembered-road",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-eric-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-skogafoss-eric-remembered-road",
           "mode": "replace-stage"
         }
       }

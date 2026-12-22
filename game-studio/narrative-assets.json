@@ -142,6 +142,10 @@
       "path": "assets/vis-s09-guesthouse-to-skogafoss-morning.png",
       "sha256": "f47a9a30b9668d4c50e466d914e2612dc45c61bfc4ba46b85a29ea686df91a49"
     },
+    "s09-skogafoss-eric-remembered-road": {
+      "path": "assets/vis-s09-skogafoss-eric-remembered-road.png",
+      "sha256": "f143aa2a09cdfeb2c4915f5385c1b54064f3ea9d45a50c105de07d8292c8ba43"
+    },
     "s09-skogafoss-shelter-conversation": {
       "path": "assets/vis-s09-skogafoss-shelter-conversation.png",
       "sha256": "d72b175148919a6aa95182bdac3d2efbc8f67efc63d716bf9c4fd3e135e5e478"
@@ -1094,6 +1098,15 @@
       "desktopPath": "assets/vis-s09-skogafoss-shelter-conversation.png",
       "portraitPath": "assets/vis-s09-skogafoss-shelter-conversation-portrait.png",
       "sha256": "bd38fc4b0340b5239215ea9ed5c0a51085d0859bb4c73aa6ba8a5c8617286342",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s09-skogafoss-eric-remembered-road-portrait": {
+      "desktopMediaId": "s09-skogafoss-eric-remembered-road",
+      "desktopPath": "assets/vis-s09-skogafoss-eric-remembered-road.png",
+      "portraitPath": "assets/vis-s09-skogafoss-eric-remembered-road-portrait.png",
+      "sha256": "d1b7f4860d0ea37cd6e186c79ec4fb26f02eb95530964fad25306330222a5290",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
