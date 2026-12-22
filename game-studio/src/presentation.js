@@ -1290,6 +1290,14 @@ export const presentationData = {
         "ru": "Алиса берёт соль и останавливается у местной доски объявлений",
         "en": "Alice chooses salt alone and notices the local community bulletin board before returning to the group"
       }
+    },
+    "s58-group-checkout-community-note": {
+      "kind": "cg",
+      "src": "assets/vis-s58-group-checkout-community-note.png",
+      "alt": {
+        "ru": "Алиса у кассы рассказывает друзьям о местной записке, друзья слушают",
+        "en": "Alice shows her copied community note to the group at checkout, before any decision to help"
+      }
     }
   },
   "beats": {
@@ -21591,6 +21599,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s58-alice-salt-noticeboard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-alone-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-group-checkout-community-note",
           "mode": "replace-stage"
         }
       }

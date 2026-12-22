@@ -546,6 +546,10 @@
       "path": "assets/vis-s58-eric-bread-memory.png",
       "sha256": "ec8f186707fb4ea9ac2fd3f5b6c6a585c846bb34828463403d770262345d70d4"
     },
+    "s58-group-checkout-community-note": {
+      "path": "assets/vis-s58-group-checkout-community-note.png",
+      "sha256": "0b7ddf0f1d8e0ccee94f4370ad271713393ca7f0161033d792e71bb8f6a5d6b2"
+    },
     "s58-nick-choosing-herbs": {
       "path": "assets/vis-s58-nick-choosing-herbs.png",
       "sha256": "68dc13ccca8330c1e1620fe01d62ab239ce4ad8cf17a58f83267ad03e6737dbd"
@@ -1562,6 +1566,15 @@
       "desktopPath": "assets/vis-s58-alice-salt-noticeboard.png",
       "portraitPath": "assets/vis-s58-alice-salt-noticeboard-portrait.png",
       "sha256": "d8758662231d9b8ed976ab067edcaf4fc29e97a8dfa7fe9451eaaf7d8845d9d5",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s58-group-checkout-community-note-portrait": {
+      "desktopMediaId": "s58-group-checkout-community-note",
+      "desktopPath": "assets/vis-s58-group-checkout-community-note.png",
+      "portraitPath": "assets/vis-s58-group-checkout-community-note-portrait.png",
+      "sha256": "76f6eb0d9b01b1bc8e9d6b2b6071a2c89f721fac50ebd18a6c9c0212c4a1ea84",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
