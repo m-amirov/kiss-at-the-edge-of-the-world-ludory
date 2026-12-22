@@ -1248,6 +1248,14 @@
         "ru": "Эрик останавливается у последней буханки и спрашивает Алису о её выборе",
         "en": "Eric pauses by the last loaf and asks Alice what she prefers before taking it"
       }
+    },
+    "s58-eric-bread-memory": {
+      "kind": "cg",
+      "src": "assets/vis-s58-eric-bread-memory.png",
+      "alt": {
+        "ru": "Эрик с хлебом в корзине рассказывает Алисе о детстве",
+        "en": "Eric talks honestly about his childhood after placing the chosen loaf into the basket"
+      }
     }
   },
   "beats": {
@@ -21441,6 +21449,42 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s58-eric-asks-about-bread",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-eric-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-eric-bread-memory",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-eric-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-eric-bread-memory",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-eric-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-eric-bread-memory",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-eric-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-eric-bread-memory",
           "mode": "replace-stage"
         }
       }
