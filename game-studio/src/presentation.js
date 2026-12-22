@@ -1442,6 +1442,14 @@ export const presentationData = {
         "ru": "Алиса пересадила камеру на пол рядом с сумкой, Ник сел на освободившийся стул",
         "en": "Alice places the camera on the floor next to her bag and Nick takes the freed seat"
       }
+    },
+    "s05-bakery-bread-order-counter": {
+      "kind": "cg",
+      "src": "assets/vis-s05-bakery-bread-order-counter.png",
+      "alt": {
+        "ru": "Эрик забирает хлеб у стойки, Ник спрашивает Алису о булочках, Дамир допивает воду",
+        "en": "Eric collects bread at the counter while Nick asks Alice about pastries and Damir finishes his water"
+      }
     }
   },
   "beats": {
@@ -22409,6 +22417,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s05-bakery-camera-on-floor",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-58": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-bread-order-counter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-59": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-bread-order-counter",
           "mode": "replace-stage"
         }
       }

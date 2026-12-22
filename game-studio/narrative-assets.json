@@ -122,6 +122,10 @@
       "path": "assets/vis-s04-thingvellir-trail.webp",
       "sha256": "bd2dc9a7e5b74a92506a0da81ac8e81eec546d499f65e831c732f218b8c8b7a2"
     },
+    "s05-bakery-bread-order-counter": {
+      "path": "assets/vis-s05-bakery-bread-order-counter.png",
+      "sha256": "a4d47d0dec5afb97ac64611449ae261d99543e7d6ac0a3dfbd9c12f9fac1bcec"
+    },
     "s05-bakery-camera-on-chair": {
       "path": "assets/vis-s05-bakery-camera-on-chair.png",
       "sha256": "6a3472772cf12bec04d894df6aa4c97d0f2e5f39f0a5ea9b909a18c4179308ed"
@@ -1800,6 +1804,15 @@
       "desktopPath": "assets/vis-s05-bakery-camera-on-floor.png",
       "portraitPath": "assets/vis-s05-bakery-camera-on-floor-portrait.png",
       "sha256": "581ca4c5b3d76d741fb721bb2c3a1e2e617f9de750679dcaae1aa46ec366765e",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s05-bakery-bread-order-counter-portrait": {
+      "desktopMediaId": "s05-bakery-bread-order-counter",
+      "desktopPath": "assets/vis-s05-bakery-bread-order-counter.png",
+      "portraitPath": "assets/vis-s05-bakery-bread-order-counter-portrait.png",
+      "sha256": "c97e5986260b78e9b732c159000854796591e0c1cd076399314939a7ff0e1bd9",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
