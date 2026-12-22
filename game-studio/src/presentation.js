@@ -1530,6 +1530,14 @@ export const presentationData = {
         "ru": "Алиса одна у входа читает ответ Дамира, снимая мокрые ботинки",
         "en": "Alice reads Damir's reply alone in the entrance while removing wet hiking boots"
       }
+    },
+    "s03-group-dinner-ordinary-greeting": {
+      "kind": "cg",
+      "src": "assets/vis-s03-group-dinner-ordinary-greeting.png",
+      "alt": {
+        "ru": "Алиса спокойно приветствует Дамира за общим ужином вместе с Эриком и Ником",
+        "en": "Alice greets Damir normally at the shared dinner with Eric and Nick"
+      }
     }
   },
   "beats": {
@@ -22689,6 +22697,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s03-alice-private-message-entry",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-silence-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-group-dinner-ordinary-greeting",
           "mode": "replace-stage"
         }
       }

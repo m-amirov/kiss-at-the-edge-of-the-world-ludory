@@ -98,6 +98,10 @@
       "path": "assets/vis-s03-damir-waterfront-talk.png",
       "sha256": "e32bb8ad79c06e3abd33540f7d4b5f4d0adefbbd11461ee6a77b3e3e63a10826"
     },
+    "s03-group-dinner-ordinary-greeting": {
+      "path": "assets/vis-s03-group-dinner-ordinary-greeting.png",
+      "sha256": "1acfe17f7fbeff5ee3f97d0e9ebc306e0dcce07ab7da7e0db2e5ae1891cb47d0"
+    },
     "s04-alice-guesthouse-empty-draft": {
       "path": "assets/vis-s04-alice-guesthouse-empty-draft.png",
       "sha256": "98ea1913b40abe35ed9b41b2ebdd7c2b60db7e7b0eb95cc82a29f67e79bd4873"
@@ -1943,6 +1947,15 @@
       "desktopPath": "assets/vis-s03-alice-private-message-entry.png",
       "portraitPath": "assets/vis-s03-alice-private-message-entry-portrait.png",
       "sha256": "7f13e9b837de6f28e7729b0ad4560f99bf71e708f6852b692c527a581c44793f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s03-group-dinner-ordinary-greeting-portrait": {
+      "desktopMediaId": "s03-group-dinner-ordinary-greeting",
+      "desktopPath": "assets/vis-s03-group-dinner-ordinary-greeting.png",
+      "portraitPath": "assets/vis-s03-group-dinner-ordinary-greeting-portrait.png",
+      "sha256": "0a2d20cd068e1bd591b6cad6ce812e97345ace4849c5e1e1606b5d109ed1a3df",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
