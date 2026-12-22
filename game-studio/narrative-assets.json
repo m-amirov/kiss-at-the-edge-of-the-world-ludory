@@ -542,6 +542,10 @@
       "path": "assets/vis-s58-eric-bread-memory.png",
       "sha256": "ec8f186707fb4ea9ac2fd3f5b6c6a585c846bb34828463403d770262345d70d4"
     },
+    "s58-nick-choosing-herbs": {
+      "path": "assets/vis-s58-nick-choosing-herbs.png",
+      "sha256": "68dc13ccca8330c1e1620fe01d62ab239ce4ad8cf17a58f83267ad03e6737dbd"
+    },
     "s58-seydisfjordur-group-grocery-shopping": {
       "path": "assets/vis-s58-seydisfjordur-group-grocery-shopping.png",
       "sha256": "dd7265252b127183f5a173f8650f87af789721f3763c271f042ae3a6df6ef705"
@@ -1510,6 +1514,15 @@
       "desktopPath": "assets/vis-s58-eric-bread-memory.png",
       "portraitPath": "assets/vis-s58-eric-bread-memory-portrait.png",
       "sha256": "23e75e021fdc23f2a7ca2eeb163d676d4b292f948d46ef9cae39f1e2aed7f2f5",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s58-nick-choosing-herbs-portrait": {
+      "desktopMediaId": "s58-nick-choosing-herbs",
+      "desktopPath": "assets/vis-s58-nick-choosing-herbs.png",
+      "portraitPath": "assets/vis-s58-nick-choosing-herbs-portrait.png",
+      "sha256": "339e10dd93999c1fd9ac0ae57d456f1be5d40f7516c0e4bc193862c2e35a7342",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -1258,6 +1258,14 @@ export const presentationData = {
         "ru": "Эрик с хлебом в корзине рассказывает Алисе о детстве",
         "en": "Eric talks honestly about his childhood after placing the chosen loaf into the basket"
       }
+    },
+    "s58-nick-choosing-herbs": {
+      "kind": "cg",
+      "src": "assets/vis-s58-nick-choosing-herbs.png",
+      "alt": {
+        "ru": "Ник предлагает укроп и петрушку, Алиса шутливо настаивает на одном пучке",
+        "en": "Nick presents two bunches of herbs and Alice insists on only one"
+      }
     }
   },
   "beats": {
@@ -21487,6 +21495,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s58-eric-bread-memory",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-nick-choosing-herbs",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-choice-nick-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-nick-choosing-herbs",
           "mode": "replace-stage"
         }
       }
