@@ -930,6 +930,14 @@ export const presentationData = {
         "ru": "Алиса и Ник в холле бассейна",
         "en": "Alice and Nick talk about their reflections in the Hofn pool lobby"
       }
+    },
+    "s03-damir-city-crossing": {
+      "kind": "cg",
+      "src": "assets/vis-s03-damir-city-crossing.png",
+      "alt": {
+        "ru": "Алиса и Дамир на улице Рейкьявика",
+        "en": "Alice and Damir talk by the city crossing before reaching the harbor"
+      }
     }
   },
   "beats": {
@@ -17925,6 +17933,168 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-12": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-13": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-14": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-15": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-16": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-17": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-18": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-19": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-waterfront-20": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-city-crossing",
           "mode": "replace-stage"
         }
       }

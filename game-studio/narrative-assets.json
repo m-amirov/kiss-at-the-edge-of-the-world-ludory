@@ -74,6 +74,10 @@
       "path": "assets/vis-s02-expedition-planning-iceland.png",
       "sha256": "fbb61e3cc29b1185f0fb901d0a0f72d433e1c7c3dfa9eca6d28cc57a819378e8"
     },
+    "s03-damir-city-crossing": {
+      "path": "assets/vis-s03-damir-city-crossing.png",
+      "sha256": "56cd9c7712c53f832b0d076aee92c673a6218defc778035680c2f26c90983f9d"
+    },
     "s03-damir-waterfront-talk": {
       "path": "assets/vis-s03-damir-waterfront-talk.png",
       "sha256": "e32bb8ad79c06e3abd33540f7d4b5f4d0adefbbd11461ee6a77b3e3e63a10826"
@@ -977,6 +981,15 @@
       "desktopPath": "assets/vis-s19-pool-lobby-reflections.png",
       "portraitPath": "assets/vis-s19-pool-lobby-reflections-portrait.png",
       "sha256": "99f9b7c4d32456324a6adb62fa57902f7e8590db4ac3412da01d7572ca7cb861",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s03-damir-city-crossing-portrait": {
+      "desktopMediaId": "s03-damir-city-crossing",
+      "desktopPath": "assets/vis-s03-damir-city-crossing.png",
+      "portraitPath": "assets/vis-s03-damir-city-crossing-portrait.png",
+      "sha256": "d0489ead54498ff140df45eef58ae11febbb12c0aa55279cfa801af2f553f46a",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

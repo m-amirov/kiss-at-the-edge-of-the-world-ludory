@@ -24,12 +24,12 @@ test('mobile provenance admits only explicit portrait sources and preserves thei
   assert.equal(mobile.schemaVersion, 1);
   assert.equal(mobile.sourceCommit, '1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c');
   assert.equal(mobile.mobileBreakpoint, 680);
-  assert.equal(mobile.entries.length, 28 + newlyRestored.length);
+  assert.equal(mobile.entries.length, 29 + newlyRestored.length);
   assert.deepEqual([...active.keys()].sort(), [
     'damir-coffee-cg', 's07-kitchen-cards', 's07-kitchen-pasta',
     's26-alice-choice', 's26-damir-choice', 's26-eric-choice', 's26-nick-choice',
     's38-alice-nick-ordinary-day', 's39-alice-damir-cafe', 's39-alice-damir-cafe-walk',
-    's05-bakery-pastries', 's66-terrace-eric-talk', 's15-lagoon-nick-talk', 's19-hofn-pool-camera-free', 's66-greenhouse-team', 's03-damir-waterfront-talk', 's33-nick-hotel-confrontation', 's53-akureyri-pool-tea', 's06-trailhead-thermos', 's08-corridor-nick-missing-boot', 's05-bakery-order-wait', 's65-midnight-eric-alice', 's04-guesthouse-group-playback', 's06-eric-alice-before-touch', 's66-nick-terrace-tea-offer', 's08-roadside-object-interviews', 's13-trail-team-discussion', 's19-pool-lobby-reflections',
+    's05-bakery-pastries', 's66-terrace-eric-talk', 's15-lagoon-nick-talk', 's19-hofn-pool-camera-free', 's66-greenhouse-team', 's03-damir-waterfront-talk', 's33-nick-hotel-confrontation', 's53-akureyri-pool-tea', 's06-trailhead-thermos', 's08-corridor-nick-missing-boot', 's05-bakery-order-wait', 's65-midnight-eric-alice', 's04-guesthouse-group-playback', 's06-eric-alice-before-touch', 's66-nick-terrace-tea-offer', 's08-roadside-object-interviews', 's13-trail-team-discussion', 's19-pool-lobby-reflections', 's03-damir-city-crossing',
     ...newlyRestored.map(entry => entry.id),
   ].sort());
   for (const entry of mobile.entries) {
@@ -61,7 +61,7 @@ test('mobile provenance admits only explicit portrait sources and preserves thei
   }
   const walk = active.get('s39-alice-damir-cafe-walk');
   assert.equal(walk.artStatus, 'approved-independent');
-  assert.equal(mobile.entries.filter(entry => entry.artStatus === 'pending-independent-review').length, 21,
+  assert.equal(mobile.entries.filter(entry => entry.artStatus === 'pending-independent-review').length, 22,
     'S03, S38 and S39 café still await independent art approval');
   assert.equal(walk.sha256, '815361d1236108ff64644d33bf56bc1c477977a7d4e68ed7de78fef41d9060fe');
   assert.equal(walk.referenceSources[0].sha256, '229f4d2898d66f135e027d6d871517363174c4e40c9fc580dbcf1fe0163f282e');
@@ -83,6 +83,7 @@ test('rejected original portraits stay explicit and S39 walk portrait is connect
 
 test('responsive source mapping switches without changing the authored desktop source', () => {
   const cases = [
+    ['vis-s03-damir-city-crossing.png', 'vis-s03-damir-city-crossing-portrait.png', 'a1-portrait-original'],
     ['vis-s19-pool-lobby-reflections.png', 'vis-s19-pool-lobby-reflections-portrait.png', 'a1-portrait-original'],
     ['vis-s13-trail-team-discussion.png', 'vis-s13-trail-team-discussion-portrait.png', 'a1-portrait-original'],
     ['vis-s08-roadside-object-interviews.png', 'vis-s08-roadside-object-interviews-portrait.png', 'a1-portrait-original'],
