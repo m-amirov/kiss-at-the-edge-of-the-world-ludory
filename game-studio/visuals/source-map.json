@@ -592,9 +592,9 @@
       "status": "mapped",
       "location": "Гостевой дом восточных фьордов: коридор и двор",
       "sourceArt": "cg/s26-eric-choice.webp",
-      "admittedMediaId": "s26-eric-choice",
+      "admittedMediaId": "s26-eric-car-conversation",
       "fallback": "neutral",
-      "mappingNote": "Pinned source cue mapped to s26-choice-eric-01; admitted s26-eric-choice as byte-identical PNG",
+      "mappingNote": "Original embrace CG retained byte-identical and active only at consensual s26-common-eric-01; owner-authorized canonical source-bound car conversation replaces premature embrace at original route cue, with routeIntent preserved.",
       "when": {
         "routeIntent": "eric"
       }

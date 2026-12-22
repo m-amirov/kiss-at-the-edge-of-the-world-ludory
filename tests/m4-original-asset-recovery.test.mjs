@@ -50,7 +50,7 @@ test('all 58 provenance-matched candidates are admitted as original PNG bytes', 
   const byId = new Map(inventory.entries.map(entry => [entry.id, entry]));
   assert.equal(inventory.sourceCommit, '1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c');
   assert.equal(restoredIds.length, 58);
-  assert.equal(inventory.entries.filter(entry => entry.status === 'accepted').length, 123);
+  assert.equal(inventory.entries.filter(entry => entry.status === 'accepted').length, 124);
   assert.equal(inventory.entries.filter(entry => entry.status === 'candidate').length, 0);
   assert.equal(inventory.entries.filter(entry => entry.status === 'blocked').length, 45);
 
@@ -76,8 +76,8 @@ test('all 58 provenance-matched candidates are admitted as original PNG bytes', 
 test('presentation contains every admitted story image and keeps authored route boundaries', () => {
   const byId = new Map(inventory.entries.map(entry => [entry.id, entry]));
   const admittedStory = [...byId.values()].filter(entry => entry.status === 'accepted' && entry.admittedProject === 'game-studio' && entry.role !== 'branding');
-  assert.equal(admittedStory.length, 120);
-  assert.equal(Object.keys(presentationData.media).length, 120);
+  assert.equal(admittedStory.length, 121);
+  assert.equal(Object.keys(presentationData.media).length, 121);
   for (const entry of admittedStory) {
     const match = mediaBySource.get(entry.admittedPath);
     assert.ok(match, `${entry.id}: missing presentation media`);
@@ -91,13 +91,13 @@ test('presentation contains every admitted story image and keeps authored route 
   assert.equal(beat('s18-common-04').cg.mediaId, 's18-hofn-breakfast-group');
   assert.equal(beat('s26-intro-03').cg.mediaId, 's26-eastfjords-courtyard-group');
   for (const [scene, mediaId] of [
-    ['s26-choice-eric-01', 's26-eric-choice'],
+    ['s26-choice-eric-01', 's26-eric-car-conversation'],
     ['s26-choice-nick-01', 's26-nick-choice'],
     ['s26-choice-damir-01', 's26-damir-choice'],
     ['s26-choice-alice-01', 's26-alice-choice'],
   ]) {
     assert.equal(beat(scene).cg.mediaId, mediaId);
-    assert.deepEqual(beat(scene).when, { routeIntent: mediaId.replace('s26-', '').replace('-choice', '') });
+    assert.deepEqual(beat(scene).when, { routeIntent: scene.split('-')[2] });
   }
   assert.equal(beat('s39-paused-01').cg.mediaId, 's39-alice-damir-cafe');
   assert.equal(beat('s39-active-01').background, 's39-alice-damir-cafe-walk');

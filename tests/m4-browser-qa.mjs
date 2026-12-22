@@ -26,6 +26,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s26-eric-car-conversation', 'vis-s26-eric-car-conversation-portrait.png'],
   ['s65-corridor-improvised-dinner', 'vis-s65-corridor-improvised-dinner-portrait.png'],
   ['s65-first-grocery-shop', 'vis-s65-first-grocery-shop-portrait.png'],
   ['s65-guesthouse-locked-kitchen', 'vis-s65-guesthouse-locked-kitchen-portrait.png'],
@@ -304,6 +305,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's26-eastfjords-guesthouse-courtyard': 'vis-s26-eastfjords-guesthouse-courtyard.png',
       's26-eastfjords-courtyard-group': 'vis-s26-eastfjords-courtyard-group.png',
       's26-eric-choice': 'vis-s26-eric-choice.png',
+      's26-eric-car-conversation': 'vis-s26-eric-car-conversation.png',
       's26-nick-choice': 'vis-s26-nick-choice.png',
       's26-damir-choice': 'vis-s26-damir-choice.png',
       's26-alice-choice': 'vis-s26-alice-choice.png',
@@ -562,6 +564,7 @@ async function assertResponsiveSourceSwitch(page, mediaId, label) {
     's07-kitchen-pasta': 'vis-s07-kitchen-pasta.png',
     's07-kitchen-cards': 'vis-s07-kitchen-cards.png',
     's26-eric-choice': 'vis-s26-eric-choice.png',
+      's26-eric-car-conversation': 'vis-s26-eric-car-conversation.png',
     's26-nick-choice': 'vis-s26-nick-choice.png',
     's26-damir-choice': 'vis-s26-damir-choice.png',
     's26-alice-choice': 'vis-s26-alice-choice.png',
@@ -1017,9 +1020,9 @@ async function main() {
       }
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s26-c90-before-lock.png'), fullPage: true });
       await advanceToBeat(desktop.page, 's26-choice-eric-01');
-      await assertPilotCue(desktop.page, 's26-choice-eric-01', 'visual-s26-eric-choice-1', 'S26 Eric route', 's26-eric-choice');
+      await assertPilotCue(desktop.page, 's26-choice-eric-01', 'visual-s26-eric-choice-1', 'S26 Eric route', 's26-eric-car-conversation');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s26-eric.png'), fullPage: true });
-      await captureMobileViewports(desktop.page, 'mobile-s26-choice-eric', 's26-choice-eric-01', 'visual-s26-eric-choice-1', 'mobile S26 Eric route', 's26-eric-choice');
+      await captureMobileViewports(desktop.page, 'mobile-s26-choice-eric', 's26-choice-eric-01', 'visual-s26-eric-choice-1', 'mobile S26 Eric route', 's26-eric-car-conversation');
       await desktop.page.setViewportSize({ width: 1440, height: 900 });
       for (const beatId of ['s26-c91-choice', 's27-s26-c90-echo-a-01', 's27-c90-choice', 's59-c90-choice', 's28-c90-choice', 's49-c90-choice', 's32-c90-choice', 's50-c90-choice', 's36-c90-choice', 's37-s32-c90-echo-a-01', 's37-c90-choice', 's51-c90-choice', 's60-c90-choice', 's41-c90-choice', 's42-c90-choice', 's48-c90-choice']) {
         await advanceToBeat(desktop.page, beatId);
