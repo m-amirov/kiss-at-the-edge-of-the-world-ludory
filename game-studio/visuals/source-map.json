@@ -472,9 +472,9 @@
       "status": "mapped",
       "location": "Бассейн Höfn: отражения и камера",
       "sourceArt": "cg/s19-hofn-pool.webp",
-      "admittedMediaId": "s19-hofn-pool",
+      "admittedMediaId": "hofn-open-pool-evening",
       "fallback": "neutral",
-      "mappingNote": "Pinned source cue mapped to s19-intro-01; admitted s19-hofn-pool as byte-identical PNG"
+      "mappingNote": "Original CG retained in inventory but shows phone/camera during no-camera pool story; use verified pinned original pool setting as interim background. Original source cue timing unchanged; corrected full CG still needed."
     },
     {
       "sourceSceneId": "S20",
@@ -817,9 +817,9 @@
       "status": "mapped",
       "location": "Акюрейри: перекрёсток после переезда, бумажный пакет с булочками и рукопожатие",
       "sourceArt": "cg/s32-eric-calendar-crossroads.webp",
-      "admittedMediaId": "s32-eric-calendar-crossroads",
+      "admittedMediaId": "myvatn-rainy-lodge-interior",
       "fallback": "neutral",
-      "mappingNote": "Pinned source cue mapped to s32-intro-01; admitted s32-eric-calendar-crossroads as byte-identical PNG"
+      "mappingNote": "Original CG depicts Akureyri street after the move; retained at actual street beat s32-intro-08 onward. Original cue stays at breakfast with pinned original Myvatn lodge background."
     },
     {
       "sourceSceneId": "S33",
@@ -958,9 +958,9 @@
       "status": "mapped",
       "location": "Рейкьявик: кафе, видеозвонок редактору",
       "sourceArt": null,
-      "admittedMediaId": null,
+      "admittedMediaId": "small-icelandic-cafe-rain",
       "fallback": "neutral",
-      "mappingNote": "Pinned source cue mapped to s41-intro-02; source art remains neutral because it is not admitted"
+      "mappingNote": "Original visualScenes S41 identifies the small Icelandic cafe in rain; exact original source background restored at the unchanged editorial cafe call."
     },
     {
       "sourceSceneId": "S44",

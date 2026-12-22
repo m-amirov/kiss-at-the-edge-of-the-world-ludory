@@ -13,7 +13,7 @@ const scenes = new Map(graphData.scenes.map(scene => [scene.id, scene]));
 const originIds = ['S18', 'S19', 'S20', 'S21', 'S61'];
 const originalMedia = {
   S18: 's18-hofn-harbour',
-  S19: 's19-hofn-pool',
+  S19: 'hofn-open-pool-evening',
   S20: 's20-hofn-damir-kitchen',
   S21: 's21-alice-hofn-room',
   S61: 's61-hofn-streets',
@@ -120,7 +120,7 @@ test('source-verbatim S18/S19/S20/S21/S61 choices and original art, without econ
       for (const suffix of ['prompt', 'choice', 'answer-a-01', 'answer-b-01']) {
         const beatId = stem + '-' + suffix;
         const variant = presentationData.beats[beatId]?.[0];
-        const kind = ['S18', 'S61'].includes(sourceId) ? 'background' : 'cg';
+        const kind = ['S18', 'S19', 'S61'].includes(sourceId) ? 'background' : 'cg';
         assert.equal(presentationData.media[mediaId].kind, kind, beatId + ': source media kind');
         assert.equal(kind === 'background' ? variant?.background : variant?.cg?.mediaId,
           mediaId, beatId + ': admitted original media lost');

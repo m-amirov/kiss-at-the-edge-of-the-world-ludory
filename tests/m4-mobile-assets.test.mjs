@@ -24,11 +24,12 @@ test('mobile provenance admits only explicit portrait sources and preserves thei
   assert.equal(mobile.schemaVersion, 1);
   assert.equal(mobile.sourceCommit, '1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c');
   assert.equal(mobile.mobileBreakpoint, 680);
-  assert.equal(mobile.entries.length, 10);
+  assert.equal(mobile.entries.length, 10 + newlyRestored.length);
   assert.deepEqual([...active.keys()].sort(), [
     'damir-coffee-cg', 's07-kitchen-cards', 's07-kitchen-pasta',
     's26-alice-choice', 's26-damir-choice', 's26-eric-choice', 's26-nick-choice',
     's38-alice-nick-ordinary-day', 's39-alice-damir-cafe', 's39-alice-damir-cafe-walk',
+    ...newlyRestored.map(entry => entry.id),
   ].sort());
   for (const entry of mobile.entries) {
     assert.equal(entry.status, 'accepted', `${entry.id}: technical admission missing`);
@@ -151,4 +152,220 @@ test('mobile admission fails closed for missing or tampered portrait PNGs', () =
   } finally {
     rmSync(fixtureRoot, { recursive: true, force: true });
   }
+});
+
+// Reviewed canonical original PNGs, not synthesized crops.
+const newlyRestored = [
+  {
+    "id": "s06-hveragerdi-eric-alice",
+    "desktopPath": "assets/vis-s06-hveragerdi-eric-alice.png",
+    "sha256": "7e7f017c10bcc5f86621bc80991f9d2767733e471451c0d4ac330b3b642000ca",
+    "sourceBlobSha": "1d7dae73ea8ee61f9c8213141857509669f2fcd8",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s08-guesthouse-strap",
+    "desktopPath": "assets/vis-s08-guesthouse-strap.png",
+    "sha256": "9533065cef3a31780e71b4f4de8c7325cc3a6dd48bb14f34079a02d03154abdf",
+    "sourceBlobSha": "c46b5475f93f9d8a0f3654849080cf8e59a87a9e",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s16-kitchen-soup",
+    "desktopPath": "assets/vis-s16-kitchen-soup.png",
+    "sha256": "65ef2c909502a7912d1799f2ba97d537c0a03b5d99f85d29fef6a8cb9c2147c6",
+    "sourceBlobSha": "c2116c161445597c76f47d449aba7af9ca9293b1",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s17-hofn-guesthouse",
+    "desktopPath": "assets/vis-s17-hofn-guesthouse.png",
+    "sha256": "ac09e422a2502d7f243c5be0303988ea467b093d9581908e1c65728cc0c4bd85",
+    "sourceBlobSha": "553e454001aefb3fdd158bde945012fd7d68d424",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s20-hofn-damir-kitchen",
+    "desktopPath": "assets/vis-s20-hofn-damir-kitchen.png",
+    "sha256": "7af1f46bb7427bcbbc312598ab40fd1a8ac074c33415e57ccecd3d67ce4b7eb1",
+    "sourceBlobSha": "0b29f538fe224f6c186319d14f090041e5e1d5fa",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s21-alice-hofn-room",
+    "desktopPath": "assets/vis-s21-alice-hofn-room.png",
+    "sha256": "89669ca893d8b7cfc157d734962eef85ca9749a2f98120e99afa39f0f5a9e588",
+    "sourceBlobSha": "e91e9580095ad0543332f2a60db23534e3f0e662",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s10-vik-road-song",
+    "desktopPath": "assets/vis-s10-vik-road-song.png",
+    "sha256": "19fac68e95c05b60102651bc5019ff5039a5326d1bde4a6e5ffa05b8896cd0f8",
+    "sourceBlobSha": "4f5e3aac4494fc5aa2d2a8e4e45cff87554c7c7d",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s12-vik-cafe-damir",
+    "desktopPath": "assets/vis-s12-vik-cafe-damir.png",
+    "sha256": "a97c3311d0c181e54e083e741fbea1b0ca46d073ce5c53b050702ad14a0e36a4",
+    "sourceBlobSha": "e04048f8fb5c2771c91f1a83d80ee66e3f886b4f",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s13-skaftafell-travelers",
+    "desktopPath": "assets/vis-s13-skaftafell-travelers.webp",
+    "sha256": "0c299238e5d7c7668564a79370c21c3fd6b043b20f26a98570c0c85807889762",
+    "sourceBlobSha": "d0fe561c254510a595605f6855d0087a2b665d8a",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s14-skaftafell-pace",
+    "desktopPath": "assets/vis-s14-skaftafell-pace.png",
+    "sha256": "c1b822b1f34851dd240b55f3003a8d0d38179bf7db0e441a3b686f23e557e345",
+    "sourceBlobSha": "9dfcef8bc1bf70e3f9777e9a00d711345f6cb2eb",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s18-hofn-dance-lights",
+    "desktopPath": "assets/vis-s18-hofn-dance-lights.webp",
+    "sha256": "f1d8bcda88794c68a9cc0411b703bb82cfd0882f2737ea32640b26828a2c7a33",
+    "sourceBlobSha": "935dd1c3966466761a5a167d2dee9dbe7e3b54ed",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s28-hverfjall-hood",
+    "desktopPath": "assets/vis-s28-hverfjall-hood.png",
+    "sha256": "1c5b2e669a9953246c17772e2a9ef33224ac484fb7da0dfc92f9ba15b6061f30",
+    "sourceBlobSha": "241f0e2edb1dccc9cc4d757a51f1502afc196e97",
+    "dimensions": "390x844"
+  },
+  {
+    "id": "s29-nick-playback",
+    "desktopPath": "assets/vis-s29-nick-playback.webp",
+    "sha256": "794d96c2689eb6dfb1924184fecf5216a022f152809eff8e2feef6b8bfd1b0ac",
+    "sourceBlobSha": "2dc6c3cbc5195c10d6e9269883748a8b2cfe370b",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s31-alice-independent-evening",
+    "desktopPath": "assets/vis-s31-alice-independent-evening.webp",
+    "sha256": "a77305a0969f573327791ef2e18feaaf69129d9407fa896ca2f7a4fd9dcb6180",
+    "sourceBlobSha": "54ce55de03c5b0c37bf2553ee052446a72ff7a07",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s32-eric-calendar-crossroads",
+    "desktopPath": "assets/vis-s32-eric-calendar-crossroads.png",
+    "sha256": "9bbddaaafc0cb13262d049b62453749960421983298c9cdf4cf69e13a71aae2d",
+    "sourceBlobSha": "d0fe52920492163f52f67f11900da766fe7731e1",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s34-cancelled-evening",
+    "desktopPath": "assets/vis-s34-cancelled-evening.webp",
+    "sha256": "ada136cd36903a05bf4846d4f755be97435026ed56e66dae23bc100262b5b5e7",
+    "sourceBlobSha": "12177ce30d852611ffe8d1ac325dffd76c43035e",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s37-eric-alice-cafe",
+    "desktopPath": "assets/vis-s37-eric-alice-cafe.webp",
+    "sha256": "d006a0fa4385d4a0bf6d146187801e34b765a6a4a32a7569cc113ed8d1e3a14c",
+    "sourceBlobSha": "51cf93c70da6278163af693fddd77bdcfba168a9",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s44-eric-epilogue-month-later",
+    "desktopPath": "assets/vis-s44-eric-epilogue-month-later.png",
+    "sha256": "ef6869ce864369e5ee8384f2aed0cde47aa7ccbcebed1d0b645fab350d4dcb9e",
+    "sourceBlobSha": "8b057f7ac7bb4a925071037333f36f164d020ba6",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s45-nick-home-epilogue-month-later",
+    "desktopPath": "assets/vis-s45-nick-home-epilogue-month-later.png",
+    "sha256": "5d0835e92bc326bc7a6d46f92b23f805a2cea8a154ef1fa5e89456c27d3119bb",
+    "sourceBlobSha": "847b0837bd0f68291eda5def594ff494b9970e3d",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s46-damir-epilogue-month-later",
+    "desktopPath": "assets/vis-s46-damir-epilogue-month-later.png",
+    "sha256": "0d6b51f9a549d67ddf0a38d2981257ffa450781171745123837c196c57ba9d18",
+    "sourceBlobSha": "bd61416e4bbd32bc68c51c3847fe93ed92b26259",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s47-alice-home-epilogue-month-later",
+    "desktopPath": "assets/vis-s47-alice-home-epilogue-month-later.png",
+    "sha256": "085651ef09d16d2ecb3d861fc72184644e53c89ac198f25f9b4851bf6fb59792",
+    "sourceBlobSha": "b1940309d80aafc3cdea39999b1332c6857f5d8a",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s49-reykjahlid-window-dance",
+    "desktopPath": "assets/vis-s49-reykjahlid-window-dance.png",
+    "sha256": "b08be8ce1a6004a42a4450892001fd24ad48b11b29054ec4bd632bd42e760de4",
+    "sourceBlobSha": "220dbac0081e0ba9febe8b20a5ed4117760bd346",
+    "dimensions": "390x844"
+  },
+  {
+    "id": "s52-glove-found",
+    "desktopPath": "assets/vis-s52-glove-found.webp",
+    "sha256": "65c062d5b9e49935bbab3a94d63f1a2d0e5cbe84773bb335d5d9bb0781e74528",
+    "sourceBlobSha": "597bbd26c12fe378849b11d9a91349bd60e696e5",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s56-cafe-musicians",
+    "desktopPath": "assets/vis-s56-cafe-musicians.webp",
+    "sha256": "e434c8412c5c80542f3ba839bed19934984c97009a3f6f9b4aaec370822d6d8b",
+    "sourceBlobSha": "d0f37d5856baa968aceea9d34ba85b4fe974754e",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s62-alice-bookstore-choice",
+    "desktopPath": "assets/vis-s62-alice-bookstore-choice.webp",
+    "sha256": "d451dc921a48e214341b8e95a33a0e9cec5d393c9171b429891afd119379b6ad",
+    "sourceBlobSha": "cfec680755342a76db186e3131813c019b2f683c",
+    "dimensions": "940x1672"
+  },
+  {
+    "id": "s63-alice-solo-concert",
+    "desktopPath": "assets/vis-s63-alice-solo-concert.webp",
+    "sha256": "bd10b89eb9e08320dd8ca2c384e658e5d8dfc3b8c075bd2eeaabce65c5108d8b",
+    "sourceBlobSha": "32538fe7d3c6097b489dccd403a4bcf323fdcdff",
+    "dimensions": "941x1672"
+  },
+  {
+    "id": "s16-guesthouse-help",
+    "desktopPath": "assets/vis-s16-guesthouse-help.png",
+    "sha256": "50f5353ffacf349dcf7c13709ac654a03b9eb7112af16924e9f1e6fba7193550",
+    "sourceBlobSha": "f35048765ced4f56d65a5c9dd194bc3f38fb5220",
+    "dimensions": "981x1602"
+  },
+  {
+    "id": "s24-nick-pier-consent",
+    "desktopPath": "assets/vis-s24-nick-pier-consent.png",
+    "sha256": "404c4e2501a0f0c12096b0cb2b8f7306bab8d40e5de25e8a23f9c73b2f99729a",
+    "sourceBlobSha": "3721da954d6cf7071e32e61714f096b067a24a34",
+    "dimensions": "962x1635"
+  },
+  {
+    "id": "s25-damir-clarity-talk",
+    "desktopPath": "assets/vis-s25-damir-clarity-talk.png",
+    "sha256": "2f38ecf909d4c9d3b2dab5aeab000f3b9c25884c1fb53ead73dcc0f4e360fbab",
+    "sourceBlobSha": "24dfa8a8bbd61114913d746c69d37417c9b36db1",
+    "dimensions": "968x1625"
+  }
+];
+test('all reviewed restored original portraits switch only on mobile and retain pinned bytes',()=>{
+ for(const row of newlyRestored){
+  const entry=active.get(row.id);assert.ok(entry,row.id);assert.equal(entry.desktopPath,row.desktopPath);assert.equal(entry.sha256,row.sha256);assert.equal(entry.sourceBlobSha,row.sourceBlobSha);assert.equal(entry.dimensions,row.dimensions);
+  const desktop=entry.desktopPath.split('/').at(-1),portrait=entry.portraitPath.split('/').at(-1);
+  const bytes=readFileSync(join(studio,entry.portraitPath));assert.equal(sha256(bytes),row.sha256);assert.equal(createHash('sha1').update(Buffer.from(`blob ${bytes.length}\0`)).update(bytes).digest('hex'),row.sourceBlobSha);
+  assert.equal(originalCgSource(desktop,390),portrait);assert.equal(originalCgSource(desktop,1920),desktop);assert.equal(originalCgMobileMode(desktop,390),'portrait');
+ }
+ for(const id of ['s19-hofn-pool','s27-egilsstadir-boardwalk','s33-nick-teaser-reveal','s53-nick-no-camera-pool']) assert.equal(active.has(id),false,'unreviewed or inconsistent source '+id);
 });

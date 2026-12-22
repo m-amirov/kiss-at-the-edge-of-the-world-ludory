@@ -666,6 +666,110 @@ export const presentationData = {
         "ru": "Рейкьявик: утренняя городская гавань",
         "en": "Alice on the Reykjavik harbour waterfront"
       }
+    },
+    "alice-stage": {
+      "kind": "portrait",
+      "src": "assets/vis-alice-stage.png",
+      "alt": {
+        "ru": "Алиса",
+        "en": "Alice"
+      }
+    },
+    "nick-stage": {
+      "kind": "portrait",
+      "src": "assets/vis-nick-stage.png",
+      "alt": {
+        "ru": "Ник",
+        "en": "Nick"
+      }
+    },
+    "eric-stage": {
+      "kind": "portrait",
+      "src": "assets/vis-eric-stage.png",
+      "alt": {
+        "ru": "Эрик",
+        "en": "Eric"
+      }
+    },
+    "damir-stage": {
+      "kind": "portrait",
+      "src": "assets/vis-damir-stage.png",
+      "alt": {
+        "ru": "Дамир",
+        "en": "Damir"
+      }
+    },
+    "s02-expedition-planning-iceland": {
+      "kind": "cg",
+      "src": "assets/vis-s02-expedition-planning-iceland.png",
+      "alt": {
+        "ru": "Алиса, Эрик, Ник и Дамир обсуждают маршрут экспедиции",
+        "en": "Alice, Eric, Nick and Damir discuss the expedition route"
+      }
+    },
+    "guesthouse-common-kitchen-evening": {
+      "kind": "background",
+      "src": "assets/vis-guesthouse-common-kitchen-evening.png",
+      "alt": {
+        "ru": "Вечерняя кухня гостевого дома",
+        "en": "Guesthouse common kitchen in the evening"
+      }
+    },
+    "reynisfjara-master": {
+      "kind": "background",
+      "src": "assets/vis-reynisfjara-master.png",
+      "alt": {
+        "ru": "Чёрный пляж Рейнисфьяра",
+        "en": "Reynisfjara black sand beach"
+      }
+    },
+    "eastfjords-road-master": {
+      "kind": "background",
+      "src": "assets/vis-eastfjords-road-master.png",
+      "alt": {
+        "ru": "Дорога по восточным фьордам",
+        "en": "Eastfjords coastal road"
+      }
+    },
+    "akureyri-street-master": {
+      "kind": "background",
+      "src": "assets/vis-akureyri-street-master.png",
+      "alt": {
+        "ru": "Улица Акюрейри",
+        "en": "Akureyri street"
+      }
+    },
+    "small-icelandic-cafe-rain": {
+      "kind": "background",
+      "src": "assets/vis-small-icelandic-cafe-rain.png",
+      "alt": {
+        "ru": "Исландское кафе в дождь",
+        "en": "Small Icelandic cafe in rain"
+      }
+    },
+    "snaefellsnes-bakery-dawn": {
+      "kind": "background",
+      "src": "assets/vis-snaefellsnes-bakery-dawn.png",
+      "alt": {
+        "ru": "Пекарня на рассвете",
+        "en": "Snaefellsnes bakery at dawn"
+      }
+    },
+    "hofn-open-pool-evening": {
+      "kind": "background",
+      "src": "assets/vis-hofn-open-pool-evening.png",
+      "alt": {
+        "ru": "Вечерний открытый бассейн Хёбна",
+        "en": "Hofn outdoor pool in the evening"
+      }
+    },
+    "myvatn-rainy-lodge-interior": {
+      "kind": "background",
+      "src": "assets/vis-myvatn-rainy-lodge-interior.png",
+      "alt": {
+        "ru": "Интерьер гостевого дома у Миватна",
+        "en": "Myvatn rainy lodge interior"
+      }
     }
   },
   "beats": {
@@ -678,19 +782,60 @@ export const presentationData = {
     "s01-airport-05": [
       {
         "id": "nick-arrives",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-17": [
       {
         "id": "airport-outside",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "eric",
+            "mediaId": "eric-stage",
+            "slot": "center"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-25": [
       {
         "id": "damir-arrives",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "damir",
+            "mediaId": "damir-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-eric-01": [
@@ -1455,10 +1600,7 @@ export const presentationData = {
     "s19-intro-01": [
       {
         "id": "visual-s19-hofn-pool-1",
-        "cg": {
-          "mediaId": "s19-hofn-pool",
-          "mode": "replace-stage"
-        }
+        "background": "hofn-open-pool-evening"
       }
     ],
     "s20-intro-01": [
@@ -1662,15 +1804,6 @@ export const presentationData = {
         }
       }
     ],
-    "s32-intro-01": [
-      {
-        "id": "visual-s32-eric-calendar-crossroads-1",
-        "cg": {
-          "mediaId": "s32-eric-calendar-crossroads",
-          "mode": "replace-stage"
-        }
-      }
-    ],
     "s33-intro-02": [
       {
         "id": "visual-s33-nick-teaser-reveal-1",
@@ -1749,9 +1882,7 @@ export const presentationData = {
     "s41-intro-02": [
       {
         "id": "neutral-s41-intro-02-1",
-        "neutral": {
-          "reason": "source cue has no admitted art"
-        }
+        "background": "small-icelandic-cafe-rain"
       }
     ],
     "s44-intro-01": [
@@ -2032,169 +2163,540 @@ export const presentationData = {
     "s01-airport-06": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-07": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-08": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-09": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-10": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-11": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-12": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-13": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-14": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-15": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-16": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-18": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "eric",
+            "mediaId": "eric-stage",
+            "slot": "center"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-19": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "eric",
+            "mediaId": "eric-stage",
+            "slot": "center"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-20": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "eric",
+            "mediaId": "eric-stage",
+            "slot": "center"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-21": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "eric",
+            "mediaId": "eric-stage",
+            "slot": "center"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-22": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "eric",
+            "mediaId": "eric-stage",
+            "slot": "center"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-23": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "eric",
+            "mediaId": "eric-stage",
+            "slot": "center"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-24": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "eric",
+            "mediaId": "eric-stage",
+            "slot": "center"
+          },
+          {
+            "characterId": "nick",
+            "mediaId": "nick-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-26": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "damir",
+            "mediaId": "damir-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-27": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "damir",
+            "mediaId": "damir-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-28": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "damir",
+            "mediaId": "damir-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-29": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "damir",
+            "mediaId": "damir-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-30": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "damir",
+            "mediaId": "damir-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-31": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "damir",
+            "mediaId": "damir-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-32": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "damir",
+            "mediaId": "damir-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-33": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "damir",
+            "mediaId": "damir-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-34": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "damir",
+            "mediaId": "damir-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-35": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "background": "s01-airport-arrivals",
+        "portraits": [
+          {
+            "characterId": "alice",
+            "mediaId": "alice-stage",
+            "slot": "left"
+          },
+          {
+            "characterId": "damir",
+            "mediaId": "damir-stage",
+            "slot": "right"
+          }
+        ]
       }
     ],
     "s01-airport-36": [
@@ -2392,43 +2894,71 @@ export const presentationData = {
     "s02-road-09": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "background": "s01-road-trip-van-interior",
+        "cg": {
+          "mediaId": "s02-expedition-planning-iceland",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-10": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "background": "s01-road-trip-van-interior",
+        "cg": {
+          "mediaId": "s02-expedition-planning-iceland",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-11": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "background": "s01-road-trip-van-interior",
+        "cg": {
+          "mediaId": "s02-expedition-planning-iceland",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-12": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "background": "s01-road-trip-van-interior",
+        "cg": {
+          "mediaId": "s02-expedition-planning-iceland",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-13": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "background": "s01-road-trip-van-interior",
+        "cg": {
+          "mediaId": "s02-expedition-planning-iceland",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-14": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "background": "s01-road-trip-van-interior",
+        "cg": {
+          "mediaId": "s02-expedition-planning-iceland",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-15": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "background": "s01-road-trip-van-interior",
+        "cg": {
+          "mediaId": "s02-expedition-planning-iceland",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-16": [
@@ -3544,73 +4074,49 @@ export const presentationData = {
     "s19-c90-prompt": [
       {
         "id": "source-original-s19-c90-art",
-        "cg": {
-          "mediaId": "s19-hofn-pool",
-          "mode": "replace-stage"
-        }
+        "background": "hofn-open-pool-evening"
       }
     ],
     "s19-c90-choice": [
       {
         "id": "source-original-s19-c90-art",
-        "cg": {
-          "mediaId": "s19-hofn-pool",
-          "mode": "replace-stage"
-        }
+        "background": "hofn-open-pool-evening"
       }
     ],
     "s19-c90-answer-a-01": [
       {
         "id": "source-original-s19-c90-art",
-        "cg": {
-          "mediaId": "s19-hofn-pool",
-          "mode": "replace-stage"
-        }
+        "background": "hofn-open-pool-evening"
       }
     ],
     "s19-c90-answer-b-01": [
       {
         "id": "source-original-s19-c90-art",
-        "cg": {
-          "mediaId": "s19-hofn-pool",
-          "mode": "replace-stage"
-        }
+        "background": "hofn-open-pool-evening"
       }
     ],
     "s19-c91-prompt": [
       {
         "id": "source-original-s19-c91-art",
-        "cg": {
-          "mediaId": "s19-hofn-pool",
-          "mode": "replace-stage"
-        }
+        "background": "hofn-open-pool-evening"
       }
     ],
     "s19-c91-choice": [
       {
         "id": "source-original-s19-c91-art",
-        "cg": {
-          "mediaId": "s19-hofn-pool",
-          "mode": "replace-stage"
-        }
+        "background": "hofn-open-pool-evening"
       }
     ],
     "s19-c91-answer-a-01": [
       {
         "id": "source-original-s19-c91-art",
-        "cg": {
-          "mediaId": "s19-hofn-pool",
-          "mode": "replace-stage"
-        }
+        "background": "hofn-open-pool-evening"
       }
     ],
     "s19-c91-answer-b-01": [
       {
         "id": "source-original-s19-c91-art",
-        "cg": {
-          "mediaId": "s19-hofn-pool",
-          "mode": "replace-stage"
-        }
+        "background": "hofn-open-pool-evening"
       }
     ],
     "s20-c90-prompt": [
@@ -3803,6 +4309,7971 @@ export const presentationData = {
       {
         "id": "source-original-s61-c91-art",
         "background": "s61-hofn-streets"
+      }
+    ],
+    "s07-common-a-02": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-03": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-04": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-05": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-06": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-07": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-08": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-09": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-10": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-11": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-12": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-13": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-14": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-15": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-16": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-17": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-18": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-19": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-20": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-21": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-22": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-23": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-24": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-25": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-26": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-27": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-28": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-29": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-30": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-31": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-32": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-b-01": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-b-02": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-b-03": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-b-04": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-b-05": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-b-06": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-b-07": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-b-08": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-33": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-34": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-35": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-36": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-37": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-38": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-39": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-40": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-41": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-42": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-44": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-45": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-46": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-47": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-48": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-49": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-50": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-51": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-52": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-53": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-54": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-55": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-56": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-57": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-58": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-59": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-60": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-61": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-62": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-63": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-64": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-65": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-66": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-67": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-68": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-69": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-70": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-71": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-72": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-73": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-74": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-75": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-76": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-77": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-78": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-79": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-80": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-81": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-82": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-83": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-84": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-85": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-86": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-87": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-88": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-89": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-90": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-91": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-92": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-93": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-a-94": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-intro-06": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-intro-07": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-intro-08": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-intro-09": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-intro-10": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-intro-11": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-intro-12": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-intro-13": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-01": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-02": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-03": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-04": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-05": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-06": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-07": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-08": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-09": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-10": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-11": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-12": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-13": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-14": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-15": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-16": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-17": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-18": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-19": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-20": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-21": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-22": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-23": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-24": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-25": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-26": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-27": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-28": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-29": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-30": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-31": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-32": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-33": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-34": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-35": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-36": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-37": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-38": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-39": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-40": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-41": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-42": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-43": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-44": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-45": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-46": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-47": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-48": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-49": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-50": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-51": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-52": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-53": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-54": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-55": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-56": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-57": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-58": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-59": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-common-60": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s06-common-b-18": [
+      {
+        "id": "s06-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s06-hveragerdi-eric-alice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s06-common-b-19": [
+      {
+        "id": "s06-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s06-hveragerdi-eric-alice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s06-common-b-20": [
+      {
+        "id": "s06-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s06-hveragerdi-eric-alice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s06-common-b-21": [
+      {
+        "id": "s06-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s06-hveragerdi-eric-alice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-02": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-03": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-04": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-05": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-06": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-07": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-08": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-09": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-10": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-11": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-12": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-13": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-14": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-15": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-16": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-17": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-18": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-19": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-20": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-21": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-22": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-23": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-24": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-25": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-26": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-27": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-28": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-29": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-30": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-31": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-32": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-33": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-34": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-35": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-36": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-37": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-38": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-common-39": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-03": [
+      {
+        "id": "s16-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s16-guesthouse-help",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-04": [
+      {
+        "id": "s16-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s16-guesthouse-help",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-intro-05": [
+      {
+        "id": "s16-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s16-guesthouse-help",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-common-02": [
+      {
+        "id": "s16-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s16-kitchen-soup",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-common-03": [
+      {
+        "id": "s16-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s16-kitchen-soup",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-common-04": [
+      {
+        "id": "s16-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s16-kitchen-soup",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-common-05": [
+      {
+        "id": "s16-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s16-kitchen-soup",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-common-06": [
+      {
+        "id": "s16-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s16-kitchen-soup",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-common-07": [
+      {
+        "id": "s16-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s16-kitchen-soup",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-12": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-13": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-14": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-15": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-16": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-17": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-18": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-19": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-20": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-21": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-22": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-23": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-24": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-25": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-26": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-intro-27": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-17": [
+      {
+        "id": "s20-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s20-hofn-damir-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-18": [
+      {
+        "id": "s20-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s20-hofn-damir-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-19": [
+      {
+        "id": "s20-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s20-hofn-damir-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-20": [
+      {
+        "id": "s20-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s20-hofn-damir-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-21": [
+      {
+        "id": "s20-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s20-hofn-damir-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-22": [
+      {
+        "id": "s20-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s20-hofn-damir-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-23": [
+      {
+        "id": "s20-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s20-hofn-damir-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-24": [
+      {
+        "id": "s20-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s20-hofn-damir-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-25": [
+      {
+        "id": "s20-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s20-hofn-damir-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-26": [
+      {
+        "id": "s20-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s20-hofn-damir-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-27": [
+      {
+        "id": "s20-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s20-hofn-damir-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-intro-28": [
+      {
+        "id": "s20-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s20-hofn-damir-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-intro-02": [
+      {
+        "id": "s21-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s21-alice-hofn-room",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-intro-03": [
+      {
+        "id": "s21-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s21-alice-hofn-room",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-intro-04": [
+      {
+        "id": "s21-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s21-alice-hofn-room",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-intro-06": [
+      {
+        "id": "s21-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s21-alice-hofn-room",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-intro-07": [
+      {
+        "id": "s21-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s21-alice-hofn-room",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-people-01": [
+      {
+        "id": "s21-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s21-alice-hofn-room",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-people-02": [
+      {
+        "id": "s21-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s21-alice-hofn-room",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-place-01": [
+      {
+        "id": "s21-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s21-alice-hofn-room",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-place-02": [
+      {
+        "id": "s21-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s21-alice-hofn-room",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-own-01": [
+      {
+        "id": "s21-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s21-alice-hofn-room",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-own-02": [
+      {
+        "id": "s21-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s21-alice-hofn-room",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-05": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-06": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-07": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-08": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-09": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-10": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-11": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-12": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-13": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-14": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-15": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-16": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-17": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-18": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-19": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-20": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-21": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-22": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-23": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-24": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-25": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-37": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-seat-eric-01": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-seat-eric-02": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-seat-eric-03": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-seat-eric-04": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-seat-other-01": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-seat-other-02": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-seat-other-03": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-playful-01": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-playful-02": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-playful-03": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-playful-04": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-playful-05": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-quiet-01": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-quiet-02": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-intro-02": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-intro-03": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-intro-04": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-intro-05": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-intro-06": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-warm-01": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-warm-02": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-warm-03": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-warm-04": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-warm-05": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-neutral-01": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-neutral-02": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-neutral-03": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-neutral-04": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-neutral-05": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-neutral-06": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-personal-01": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-personal-02": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-personal-03": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-personal-04": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-personal-05": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-care-personal-06": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-a-01": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-a-02": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-voice-damir-01": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-voice-damir-02": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-voice-other-01": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-voice-other-02": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-b-01": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-b-02": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-b-03": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-b-04": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-b-05": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-b-06": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-b-07": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-b-08": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-listen-01": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-listen-02": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-listen-03": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-listen-04": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-listen-05": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-listen-06": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-listen-07": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-pause-01": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-pause-02": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-pause-03": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-pause-04": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-pause-05": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-pause-06": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-pause-07": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-pause-08": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-14": [
+      {
+        "id": "s13-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-travelers",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-15": [
+      {
+        "id": "s13-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-travelers",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-16": [
+      {
+        "id": "s13-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-travelers",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-17": [
+      {
+        "id": "s13-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-travelers",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-18": [
+      {
+        "id": "s13-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-travelers",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-19": [
+      {
+        "id": "s13-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-travelers",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-20": [
+      {
+        "id": "s13-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-travelers",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-21": [
+      {
+        "id": "s13-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-travelers",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-22": [
+      {
+        "id": "s13-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-travelers",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-23": [
+      {
+        "id": "s13-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-travelers",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-24": [
+      {
+        "id": "s13-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-travelers",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-25": [
+      {
+        "id": "s13-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-travelers",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-26": [
+      {
+        "id": "s13-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-travelers",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-27": [
+      {
+        "id": "s13-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-travelers",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-01": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-02": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-03": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-04": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-05": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-06": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-07": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-08": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-09": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-10": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-11": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-12": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-13": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-14": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-15": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-16": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-17": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-18": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-19": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-20": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-21": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-22": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-23": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-24": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-25": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-a-26": [
+      {
+        "id": "s14-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-intro-37": [
+      {
+        "id": "s18-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s18-hofn-dance-lights",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-intro-38": [
+      {
+        "id": "s18-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s18-hofn-dance-lights",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-intro-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-intro-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-intro-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-evening-eric-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-evening-eric-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-evening-eric-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-evening-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-evening-nick-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-evening-nick-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-evening-nick-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-evening-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-evening-damir-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-evening-damir-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-evening-damir-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-evening-alice-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-evening-alice-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-evening-alice-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-evening-alice-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-contact-kiss-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-contact-kiss-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-contact-kiss-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-contact-kiss-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-contact-kiss-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-contact-stay-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-contact-stay-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-contact-leave-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-contact-leave-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-contact-leave-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-common-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-common-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-common-a-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-common-a-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-common-a-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-common-a-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-common-a-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-common-a-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-common-a-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-common-a-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-common-a-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-choice-read-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-choice-read-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-choice-read-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-choice-read-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-choice-read-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-choice-trial-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-choice-trial-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-choice-trial-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-choice-trial-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-stop-group-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-stop-notes-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-followup-postcards-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-followup-song-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-c91-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-c91-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-c91-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-c91-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-open-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-evening-eric-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-evening-eric-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-evening-eric-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-evening-eric-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-evening-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-evening-nick-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-evening-nick-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-evening-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-evening-damir-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-evening-damir-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-evening-alice-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-evening-alice-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-evening-alice-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-evening-alice-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-contact-kiss-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-contact-kiss-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-contact-kiss-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-contact-kiss-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-contact-hug-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-contact-hug-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-contact-hug-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-contact-hug-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-contact-distance-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-contact-distance-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-contact-distance-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-contact-distance-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-common-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-common-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-common-a-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-common-a-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-common-a-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-common-a-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-common-a-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-common-a-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-choice-limited-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-choice-limited-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-choice-limited-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-choice-limited-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-choice-limited-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-choice-no-review-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-choice-no-review-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-choice-no-review-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-choice-no-review-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-followup-camera-free-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-followup-breakfast-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-c91-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-c91-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-c91-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-c91-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-nick-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-intro-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-eric-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-eric-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-eric-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-nick-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-nick-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-nick-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-nick-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-damir-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-damir-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-damir-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-alice-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-alice-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-alice-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-contact-kiss-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-contact-kiss-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-contact-kiss-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-contact-tea-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-contact-tea-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-contact-tea-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-contact-tea-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-contact-tea-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-contact-leave-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-contact-leave-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-contact-leave-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-common-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-common-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-common-a-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-common-a-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-common-a-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-common-a-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-choice-scheduled-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-choice-scheduled-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-choice-scheduled-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-choice-wait-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-choice-wait-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-choice-wait-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-followup-shopping-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-followup-waterfront-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-c91-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-c91-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-c91-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-c91-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-damir-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-eastfjords-courtyard-group",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-eastfjords-courtyard-group",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-eastfjords-courtyard-group",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-eastfjords-courtyard-group",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-route-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-eastfjords-courtyard-group",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-choice-damir-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-damir-choice",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "damir"
+        }
+      }
+    ],
+    "s26-choice-damir-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-damir-choice",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "damir"
+        }
+      }
+    ],
+    "s26-choice-damir-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-damir-choice",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "damir"
+        }
+      }
+    ],
+    "s26-choice-damir-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-damir-choice",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "damir"
+        }
+      }
+    ],
+    "s26-callback-damir-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-damir-choice",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "damir"
+        }
+      }
+    ],
+    "s26-callback-damir-self-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-damir-choice",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "damir"
+        }
+      }
+    ],
+    "s26-common-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-damir-choice",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "damir"
+        }
+      }
+    ],
+    "s26-common-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-choice",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "nick"
+        }
+      }
+    ],
+    "s28-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-hverfjall-hood",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-hverfjall-hood",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-hverfjall-hood",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-hverfjall-hood",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-intro-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-hverfjall-hood",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-intro-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-hverfjall-hood",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-intro-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-hverfjall-hood",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-hverfjall-hood",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-hverfjall-hood",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-hverfjall-hood",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-hverfjall-hood",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-hverfjall-hood",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-nick-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-nick-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-nick-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-nick-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-nick-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-nick-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-nick-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-nick-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-nick-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-nick-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-nick-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-nick-playback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-c2-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-c2-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-independent-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-eric-calendar-crossroads",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-intro-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-eric-calendar-crossroads",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-intro-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-eric-calendar-crossroads",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-intro-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-eric-calendar-crossroads",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-eric-calendar-crossroads",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-eric-calendar-crossroads",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-eric-calendar-crossroads",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-eric-calendar-crossroads",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-eric-calendar-crossroads",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-eric-calendar-crossroads",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-c1-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-eric-calendar-crossroads",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-cancelled-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-cancelled-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-cancelled-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-cancelled-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-intro-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-cancelled-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-cancelled-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-cancelled-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-cancelled-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-cancelled-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-cancelled-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-cancelled-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-c1-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-cancelled-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-cancelled-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-c1-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-cancelled-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-c1-c-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-cancelled-evening",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-eric-alice-cafe",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-eric-alice-cafe",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-c1-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-eric-alice-cafe",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-eric-alice-cafe",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-alice-damir-cafe",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-alice-damir-cafe",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-c1-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-alice-damir-cafe",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-alice-damir-cafe",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-laptop-window",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-laptop-window",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-laptop-window",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-laptop-window",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-laptop-window",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-laptop-window",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-laptop-window",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-laptop-window",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-s35-c90-echo-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-laptop-window",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-s35-c90-echo-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-laptop-window",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-s63-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-laptop-window",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-s63-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-laptop-window",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-intro-01": [
+      {
+        "id": "visual-s32-eric-calendar-crossroads-1",
+        "background": "myvatn-rainy-lodge-interior"
+      }
+    ],
+    "s65-guesthouse-48": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-49": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-50": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-51": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-52": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-53": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-54": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-56": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-57": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-58": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-59": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-60": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-61": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-62": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-63": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-64": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-65": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-66": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-67": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-68": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-69": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-70": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-71": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-72": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-73": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-74": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-75": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-76": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-77": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-78": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-79": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-80": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-81": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-82": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-83": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-84": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-85": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-86": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-87": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-88": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-89": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-90": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-91": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-92": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-93": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-94": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-95": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-96": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-97": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-98": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-99": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-guesthouse-100": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-c91-prompt": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-c91-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-c91-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s65-c91-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s11-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-camera-accepted-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-camera-accepted-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-camera-accepted-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-camera-accepted-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-camera-declined-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-camera-declined-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-camera-declined-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-camera-declined-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-camera-negotiated-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-camera-negotiated-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-camera-negotiated-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-a-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-a-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-a-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-a-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-a-06": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-a-07": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-a-08": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-a-09": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-a-10": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-a-11": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-a-12": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-a-13": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-safe-point-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-safe-point-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-safe-point-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-safe-point-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-safe-point-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-safe-point-06": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-safe-point-07": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-safe-point-08": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-safe-point-09": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-safe-point-10": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-safe-point-11": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-leave-water-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-leave-water-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-leave-water-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-leave-water-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-leave-water-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-leave-water-06": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-check-rules-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-check-rules-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-check-rules-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-check-rules-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-check-rules-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-check-rules-06": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-check-rules-07": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-check-rules-08": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-b-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-b-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-c91-prompt": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-c91-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-c91-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-c91-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s22-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-intro-09": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-intro-10": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-intro-11": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-intro-12": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-weather-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-weather-nick-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-weather-nick-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-weather-nick-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-weather-nick-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-weather-erik-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-weather-erik-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-weather-erik-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-weather-erik-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-weather-erik-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-weather-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-weather-damir-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-weather-damir-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-weather-damir-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-06": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-07": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-08": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-09": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-10": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-11": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-12": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-13": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-14": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-15": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-16": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-17": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-18": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-19": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-20": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-a-21": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-repair-roles-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-repair-roles-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-repair-roles-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-repair-anger-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-repair-anger-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-repair-anger-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-repair-anger-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-common-b-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-c91-prompt": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-c91-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-c91-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-c91-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-stop-group-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-stop-notes-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s22-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s22-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s22-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s22-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s22-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s22-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s58-common-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-common-a-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-payoff-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-payoff-other-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-common-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-common-b-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-common-b-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-common-b-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-common-b-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-common-b-06": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-common-b-07": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-common-b-08": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-common-b-09": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-common-b-10": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-common-b-11": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-c91-prompt": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-c91-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-c91-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-c91-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s51-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s51-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s51-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s51-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s51-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s51-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s51-s37-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s51-s37-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s51-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s51-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s51-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s51-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s60-common-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s59-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s59-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s59-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s59-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s59-song-eric-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s59-song-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s59-song-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s50-active-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "akureyri-street-master"
+      }
+    ],
+    "s50-active-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "akureyri-street-master"
+      }
+    ],
+    "s50-paused-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "akureyri-street-master"
+      }
+    ],
+    "s50-common-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "akureyri-street-master"
+      }
+    ],
+    "s50-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "background": "akureyri-street-master"
+      }
+    ],
+    "s50-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "akureyri-street-master"
+      }
+    ],
+    "s50-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "akureyri-street-master"
+      }
+    ],
+    "s50-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "akureyri-street-master"
+      }
+    ],
+    "s35-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s35-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s35-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s35-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s35-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s35-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s35-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s35-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s35-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s42-eric-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s42-eric-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s42-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s42-damir-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s42-damir-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s42-damir-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s42-damir-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s43-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s43-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s43-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s43-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s57-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "snaefellsnes-bakery-dawn"
+      }
+    ],
+    "s19-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-09": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-10": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-11": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-12": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-13": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-14": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-15": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-16": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-17": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-18": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-19": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-20": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-21": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-22": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-23": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-24": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-25": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-26": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-27": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-28": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-29": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-30": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-31": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-32": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-33": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-34": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s19-intro-35": [
+      {
+        "id": "source-art-continuity",
+        "background": "hofn-open-pool-evening"
+      }
+    ],
+    "s32-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "myvatn-rainy-lodge-interior"
+      }
+    ],
+    "s32-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "myvatn-rainy-lodge-interior"
+      }
+    ],
+    "s32-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "myvatn-rainy-lodge-interior"
+      }
+    ],
+    "s32-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "myvatn-rainy-lodge-interior"
+      }
+    ],
+    "s32-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "background": "myvatn-rainy-lodge-interior"
+      }
+    ],
+    "s32-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "background": "myvatn-rainy-lodge-interior"
+      }
+    ],
+    "s41-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s41-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s41-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s41-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s41-career-people-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s41-career-place-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s41-career-own-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s41-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s41-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s41-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s41-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s41-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s41-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s41-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s41-common-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s44-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "background": "s44-reykjavik-harbour"
+      }
+    ],
+    "s44-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "background": "s44-reykjavik-harbour"
+      }
+    ],
+    "s44-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "background": "s44-reykjavik-harbour"
+      }
+    ],
+    "s44-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "s44-reykjavik-harbour"
+      }
+    ],
+    "s44-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s44-reykjavik-harbour"
+      }
+    ],
+    "s44-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s44-reykjavik-harbour"
+      }
+    ],
+    "s44-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "background": "s44-reykjavik-harbour"
+      }
+    ],
+    "s44-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "s44-reykjavik-harbour"
+      }
+    ],
+    "s44-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s44-reykjavik-harbour"
+      }
+    ],
+    "s44-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "background": "s44-reykjavik-harbour"
+      }
+    ],
+    "s45-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s45-nick-film-final",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s45-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s45-nick-film-final",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s45-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s45-nick-film-final",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s45-c1-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s45-nick-film-final",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s45-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s45-nick-film-final",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s45-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s45-nick-film-final",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s45-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s45-nick-film-final",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s45-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s45-nick-film-final",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s47-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s47-alice-morning-harbour",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s47-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s47-alice-morning-harbour",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s47-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s47-alice-morning-harbour",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s47-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s47-alice-morning-harbour",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s47-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s47-alice-morning-harbour",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s47-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s47-alice-morning-harbour",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s47-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s47-alice-morning-harbour",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s47-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s47-alice-morning-harbour",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s44-ending-a-beat": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s44-eric-epilogue-month-later",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s44-ending-b-beat": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s44-eric-epilogue-month-later",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s45-ending-a-beat": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s45-nick-home-epilogue-month-later",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s45-ending-b-beat": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s45-nick-home-epilogue-month-later",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s46-ending-a-beat": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s46-damir-epilogue-month-later",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s46-ending-b-beat": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s46-damir-epilogue-month-later",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s47-ending-beat": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s47-alice-home-epilogue-month-later",
+          "mode": "replace-stage"
+        }
       }
     ]
   }

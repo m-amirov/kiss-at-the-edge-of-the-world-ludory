@@ -116,7 +116,7 @@ body.original-game #game .ludory-narrative__cg {
   object-fit: cover; object-position: var(--focus,50% 50%);
 }
 body.original-game #game .ludory-narrative__portrait {
-  position: absolute; bottom: 0; width: min(31vw,360px); height: 83%;
+  position: absolute; bottom: 0; width: min(44vw,720px); height: 90%;
   object-fit: contain; object-position: center bottom;
   filter: drop-shadow(0 14px 18px rgba(0,0,0,.46));
 }
@@ -271,9 +271,11 @@ body.original-game #game .ludory-narrative button:focus-visible { outline: 2px s
     padding: 46px 16px max(18px,env(safe-area-inset-bottom,0px));
   }
   body.original-game #game .ludory-narrative__panel > p { font-size: 17px; }
-  body.original-game #game .ludory-narrative__portrait { width: 58vw; height: 72%; }
-  body.original-game #game .ludory-narrative__portrait[data-slot="left"] { left: -6%; }
-  body.original-game #game .ludory-narrative__portrait[data-slot="right"] { right: -6%; }
+  body.original-game #game .ludory-narrative__portrait { width: 76vw; height: 82%; bottom: 13%; }
+  body.original-game #game .ludory-narrative__portrait[data-slot="left"] { left: -9%; }
+  body.original-game #game .ludory-narrative__portrait[data-slot="right"] { right: -9%; }
+  /* Keep three-character introductions readable on narrow displays. */
+  body.original-game #game .ludory-narrative__stage:has(.ludory-narrative__portrait[data-slot="center"]) .ludory-narrative__portrait { width: 62vw; bottom: 18%; }
   body.original-game #game .ludory-narrative__toolbar { top: max(10px,env(safe-area-inset-top,0px)); }
 }
 @media (max-width: 390px) {

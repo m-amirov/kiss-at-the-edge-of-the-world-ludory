@@ -2,13 +2,53 @@
   "schemaVersion": 1,
   "storySha256": "ceb5838a610f48863330e6cbc44d53ca957871164782d0403b8edce62fb9b20b",
   "assets": {
+    "akureyri-street-master": {
+      "path": "assets/vis-akureyri-street-master.png",
+      "sha256": "ba50fb5282814f2a515380eaa1b1ad09f92d20f764f50474ebb05d207b3e0ae4"
+    },
+    "alice-stage": {
+      "path": "assets/vis-alice-stage.png",
+      "sha256": "c2a47cbe11657e96e645c4a8daf19ac5ed294579a2ca580eaf9912cb3e4a3dcf"
+    },
     "damir-coffee-cg": {
       "path": "assets/vis-s03-damir.png",
       "sha256": "aea38cdcffafe5233e8e6d3d93ad5618e41ab94addae40c0a143325a9b80561a"
     },
+    "damir-stage": {
+      "path": "assets/vis-damir-stage.png",
+      "sha256": "fddd058838e918141c8525ace8627acdfad35b16f386ccc3d666a9a08698a1d3"
+    },
+    "eastfjords-road-master": {
+      "path": "assets/vis-eastfjords-road-master.png",
+      "sha256": "36a4f35cc18eae9d2ba9f9d613096ad6963991311444610599dbdb0d2f30b810"
+    },
+    "eric-stage": {
+      "path": "assets/vis-eric-stage.png",
+      "sha256": "5c396c694a2aa9cae9382330cb12911eedfd78a5821f7f2a7e83223db199ae0a"
+    },
+    "guesthouse-common-kitchen-evening": {
+      "path": "assets/vis-guesthouse-common-kitchen-evening.png",
+      "sha256": "f6c3e566baf906961a9540d927f73477dcd1734cd8850051a1abce31af9e2fb8"
+    },
     "guesthouse-morning": {
       "path": "assets/vis-s03-guesthouse-morning.png",
       "sha256": "2ca12077112219ffbc9dfd916f504574ee624c2504a3a3c3fad90e741d3ed4bd"
+    },
+    "hofn-open-pool-evening": {
+      "path": "assets/vis-hofn-open-pool-evening.png",
+      "sha256": "c9f0034f869c6a4ea574460c38ebe91549e847871e739ec39bbc58a90f08bef5"
+    },
+    "myvatn-rainy-lodge-interior": {
+      "path": "assets/vis-myvatn-rainy-lodge-interior.png",
+      "sha256": "8d04133a79bca4dbc6f37664a144496c709902a8c5c09c5f3bcf0fafb4a23bf3"
+    },
+    "nick-stage": {
+      "path": "assets/vis-nick-stage.png",
+      "sha256": "b1a691a2e4abfe060c916dea9ff08acf9f0115ae50233e85f7e009232454c9e4"
+    },
+    "reynisfjara-master": {
+      "path": "assets/vis-reynisfjara-master.png",
+      "sha256": "686558828c88c9201f1a21c4927e0fc0202752d04b22d6380de3a52cc995924f"
     },
     "roadside-cafe": {
       "path": "assets/vis-s02-roadside-cafe.png",
@@ -21,6 +61,10 @@
     "s01-road-trip-van-interior": {
       "path": "assets/vis-s01-road-trip-van-interior.webp",
       "sha256": "84cf38930c45d7cadb49dc0f64ad0eb7fbbf256a2e61a11e27ee1b323e646dcd"
+    },
+    "s02-expedition-planning-iceland": {
+      "path": "assets/vis-s02-expedition-planning-iceland.png",
+      "sha256": "fbb61e3cc29b1185f0fb901d0a0f72d433e1c7c3dfa9eca6d28cc57a819378e8"
     },
     "s04-thingvellir-trail": {
       "path": "assets/vis-s04-thingvellir-trail.webp",
@@ -333,6 +377,14 @@
     "s66-hveragerdi-greenhouse": {
       "path": "assets/vis-s66-hveragerdi-greenhouse.png",
       "sha256": "07b303976b97d186c37f3dc7950e5c4207c8f78a6681ae156733ef019e3c75af"
+    },
+    "small-icelandic-cafe-rain": {
+      "path": "assets/vis-small-icelandic-cafe-rain.png",
+      "sha256": "8ee77c853233c5e9ccbca3a5714d46052d295284744e36550824181635c17411"
+    },
+    "snaefellsnes-bakery-dawn": {
+      "path": "assets/vis-snaefellsnes-bakery-dawn.png",
+      "sha256": "bfc88acd5919b194d4de46cf00ba0f893a6977247b75ac404360a9c7d0b7e5fa"
     }
   },
   "mobileAssets": {
@@ -425,6 +477,267 @@
       "dimensions": "1024x1536",
       "sourceKind": "generated-source-bound",
       "artStatus": "approved-independent"
+    },
+    "s06-hveragerdi-eric-alice-portrait-original": {
+      "desktopMediaId": "s06-hveragerdi-eric-alice",
+      "desktopPath": "assets/vis-s06-hveragerdi-eric-alice.png",
+      "portraitPath": "assets/vis-s06-hveragerdi-eric-alice-portrait.png",
+      "sha256": "7e7f017c10bcc5f86621bc80991f9d2767733e471451c0d4ac330b3b642000ca",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s08-guesthouse-strap-portrait-original": {
+      "desktopMediaId": "s08-guesthouse-strap",
+      "desktopPath": "assets/vis-s08-guesthouse-strap.png",
+      "portraitPath": "assets/vis-s08-guesthouse-strap-portrait.png",
+      "sha256": "9533065cef3a31780e71b4f4de8c7325cc3a6dd48bb14f34079a02d03154abdf",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s16-kitchen-soup-portrait-original": {
+      "desktopMediaId": "s16-kitchen-soup",
+      "desktopPath": "assets/vis-s16-kitchen-soup.png",
+      "portraitPath": "assets/vis-s16-kitchen-soup-portrait.png",
+      "sha256": "65ef2c909502a7912d1799f2ba97d537c0a03b5d99f85d29fef6a8cb9c2147c6",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s17-hofn-guesthouse-portrait-original": {
+      "desktopMediaId": "s17-hofn-guesthouse",
+      "desktopPath": "assets/vis-s17-hofn-guesthouse.png",
+      "portraitPath": "assets/vis-s17-hofn-guesthouse-portrait.png",
+      "sha256": "ac09e422a2502d7f243c5be0303988ea467b093d9581908e1c65728cc0c4bd85",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s20-hofn-damir-kitchen-portrait-original": {
+      "desktopMediaId": "s20-hofn-damir-kitchen",
+      "desktopPath": "assets/vis-s20-hofn-damir-kitchen.png",
+      "portraitPath": "assets/vis-s20-hofn-damir-kitchen-portrait.png",
+      "sha256": "7af1f46bb7427bcbbc312598ab40fd1a8ac074c33415e57ccecd3d67ce4b7eb1",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s21-alice-hofn-room-portrait-original": {
+      "desktopMediaId": "s21-alice-hofn-room",
+      "desktopPath": "assets/vis-s21-alice-hofn-room.png",
+      "portraitPath": "assets/vis-s21-alice-hofn-room-portrait.png",
+      "sha256": "89669ca893d8b7cfc157d734962eef85ca9749a2f98120e99afa39f0f5a9e588",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s10-vik-road-song-portrait-original": {
+      "desktopMediaId": "s10-vik-road-song",
+      "desktopPath": "assets/vis-s10-vik-road-song.png",
+      "portraitPath": "assets/vis-s10-vik-road-song-portrait.png",
+      "sha256": "19fac68e95c05b60102651bc5019ff5039a5326d1bde4a6e5ffa05b8896cd0f8",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s12-vik-cafe-damir-portrait-original": {
+      "desktopMediaId": "s12-vik-cafe-damir",
+      "desktopPath": "assets/vis-s12-vik-cafe-damir.png",
+      "portraitPath": "assets/vis-s12-vik-cafe-damir-portrait.png",
+      "sha256": "a97c3311d0c181e54e083e741fbea1b0ca46d073ce5c53b050702ad14a0e36a4",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s13-skaftafell-travelers-portrait-original": {
+      "desktopMediaId": "s13-skaftafell-travelers",
+      "desktopPath": "assets/vis-s13-skaftafell-travelers.webp",
+      "portraitPath": "assets/vis-s13-skaftafell-travelers-portrait.png",
+      "sha256": "0c299238e5d7c7668564a79370c21c3fd6b043b20f26a98570c0c85807889762",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s14-skaftafell-pace-portrait-original": {
+      "desktopMediaId": "s14-skaftafell-pace",
+      "desktopPath": "assets/vis-s14-skaftafell-pace.png",
+      "portraitPath": "assets/vis-s14-skaftafell-pace-portrait.png",
+      "sha256": "c1b822b1f34851dd240b55f3003a8d0d38179bf7db0e441a3b686f23e557e345",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s18-hofn-dance-lights-portrait-original": {
+      "desktopMediaId": "s18-hofn-dance-lights",
+      "desktopPath": "assets/vis-s18-hofn-dance-lights.webp",
+      "portraitPath": "assets/vis-s18-hofn-dance-lights-portrait.png",
+      "sha256": "f1d8bcda88794c68a9cc0411b703bb82cfd0882f2737ea32640b26828a2c7a33",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s28-hverfjall-hood-portrait-original": {
+      "desktopMediaId": "s28-hverfjall-hood",
+      "desktopPath": "assets/vis-s28-hverfjall-hood.png",
+      "portraitPath": "assets/vis-s28-hverfjall-hood-portrait.png",
+      "sha256": "1c5b2e669a9953246c17772e2a9ef33224ac484fb7da0dfc92f9ba15b6061f30",
+      "dimensions": "390x844",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s29-nick-playback-portrait-original": {
+      "desktopMediaId": "s29-nick-playback",
+      "desktopPath": "assets/vis-s29-nick-playback.webp",
+      "portraitPath": "assets/vis-s29-nick-playback-portrait.png",
+      "sha256": "794d96c2689eb6dfb1924184fecf5216a022f152809eff8e2feef6b8bfd1b0ac",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s31-alice-independent-evening-portrait-original": {
+      "desktopMediaId": "s31-alice-independent-evening",
+      "desktopPath": "assets/vis-s31-alice-independent-evening.webp",
+      "portraitPath": "assets/vis-s31-alice-independent-evening-portrait.png",
+      "sha256": "a77305a0969f573327791ef2e18feaaf69129d9407fa896ca2f7a4fd9dcb6180",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s32-eric-calendar-crossroads-portrait-original": {
+      "desktopMediaId": "s32-eric-calendar-crossroads",
+      "desktopPath": "assets/vis-s32-eric-calendar-crossroads.png",
+      "portraitPath": "assets/vis-s32-eric-calendar-crossroads-portrait.png",
+      "sha256": "9bbddaaafc0cb13262d049b62453749960421983298c9cdf4cf69e13a71aae2d",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s34-cancelled-evening-portrait-original": {
+      "desktopMediaId": "s34-cancelled-evening",
+      "desktopPath": "assets/vis-s34-cancelled-evening.webp",
+      "portraitPath": "assets/vis-s34-cancelled-evening-portrait.png",
+      "sha256": "ada136cd36903a05bf4846d4f755be97435026ed56e66dae23bc100262b5b5e7",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s37-eric-alice-cafe-portrait-original": {
+      "desktopMediaId": "s37-eric-alice-cafe",
+      "desktopPath": "assets/vis-s37-eric-alice-cafe.webp",
+      "portraitPath": "assets/vis-s37-eric-alice-cafe-portrait.png",
+      "sha256": "d006a0fa4385d4a0bf6d146187801e34b765a6a4a32a7569cc113ed8d1e3a14c",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s44-eric-epilogue-month-later-portrait-original": {
+      "desktopMediaId": "s44-eric-epilogue-month-later",
+      "desktopPath": "assets/vis-s44-eric-epilogue-month-later.png",
+      "portraitPath": "assets/vis-s44-eric-epilogue-month-later-portrait.png",
+      "sha256": "ef6869ce864369e5ee8384f2aed0cde47aa7ccbcebed1d0b645fab350d4dcb9e",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s45-nick-home-epilogue-month-later-portrait-original": {
+      "desktopMediaId": "s45-nick-home-epilogue-month-later",
+      "desktopPath": "assets/vis-s45-nick-home-epilogue-month-later.png",
+      "portraitPath": "assets/vis-s45-nick-home-epilogue-month-later-portrait.png",
+      "sha256": "5d0835e92bc326bc7a6d46f92b23f805a2cea8a154ef1fa5e89456c27d3119bb",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s46-damir-epilogue-month-later-portrait-original": {
+      "desktopMediaId": "s46-damir-epilogue-month-later",
+      "desktopPath": "assets/vis-s46-damir-epilogue-month-later.png",
+      "portraitPath": "assets/vis-s46-damir-epilogue-month-later-portrait.png",
+      "sha256": "0d6b51f9a549d67ddf0a38d2981257ffa450781171745123837c196c57ba9d18",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s47-alice-home-epilogue-month-later-portrait-original": {
+      "desktopMediaId": "s47-alice-home-epilogue-month-later",
+      "desktopPath": "assets/vis-s47-alice-home-epilogue-month-later.png",
+      "portraitPath": "assets/vis-s47-alice-home-epilogue-month-later-portrait.png",
+      "sha256": "085651ef09d16d2ecb3d861fc72184644e53c89ac198f25f9b4851bf6fb59792",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s49-reykjahlid-window-dance-portrait-original": {
+      "desktopMediaId": "s49-reykjahlid-window-dance",
+      "desktopPath": "assets/vis-s49-reykjahlid-window-dance.png",
+      "portraitPath": "assets/vis-s49-reykjahlid-window-dance-portrait.png",
+      "sha256": "b08be8ce1a6004a42a4450892001fd24ad48b11b29054ec4bd632bd42e760de4",
+      "dimensions": "390x844",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s52-glove-found-portrait-original": {
+      "desktopMediaId": "s52-glove-found",
+      "desktopPath": "assets/vis-s52-glove-found.webp",
+      "portraitPath": "assets/vis-s52-glove-found-portrait.png",
+      "sha256": "65c062d5b9e49935bbab3a94d63f1a2d0e5cbe84773bb335d5d9bb0781e74528",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s56-cafe-musicians-portrait-original": {
+      "desktopMediaId": "s56-cafe-musicians",
+      "desktopPath": "assets/vis-s56-cafe-musicians.webp",
+      "portraitPath": "assets/vis-s56-cafe-musicians-portrait.png",
+      "sha256": "e434c8412c5c80542f3ba839bed19934984c97009a3f6f9b4aaec370822d6d8b",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s62-alice-bookstore-choice-portrait-original": {
+      "desktopMediaId": "s62-alice-bookstore-choice",
+      "desktopPath": "assets/vis-s62-alice-bookstore-choice.webp",
+      "portraitPath": "assets/vis-s62-alice-bookstore-choice-portrait.png",
+      "sha256": "d451dc921a48e214341b8e95a33a0e9cec5d393c9171b429891afd119379b6ad",
+      "dimensions": "940x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s63-alice-solo-concert-portrait-original": {
+      "desktopMediaId": "s63-alice-solo-concert",
+      "desktopPath": "assets/vis-s63-alice-solo-concert.webp",
+      "portraitPath": "assets/vis-s63-alice-solo-concert-portrait.png",
+      "sha256": "bd10b89eb9e08320dd8ca2c384e658e5d8dfc3b8c075bd2eeaabce65c5108d8b",
+      "dimensions": "941x1672",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s16-guesthouse-help-portrait-original": {
+      "desktopMediaId": "s16-guesthouse-help",
+      "desktopPath": "assets/vis-s16-guesthouse-help.png",
+      "portraitPath": "assets/vis-s16-guesthouse-help-portrait.png",
+      "sha256": "50f5353ffacf349dcf7c13709ac654a03b9eb7112af16924e9f1e6fba7193550",
+      "dimensions": "981x1602",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s24-nick-pier-consent-portrait-original": {
+      "desktopMediaId": "s24-nick-pier-consent",
+      "desktopPath": "assets/vis-s24-nick-pier-consent.png",
+      "portraitPath": "assets/vis-s24-nick-pier-consent-portrait.png",
+      "sha256": "404c4e2501a0f0c12096b0cb2b8f7306bab8d40e5de25e8a23f9c73b2f99729a",
+      "dimensions": "962x1635",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
+    },
+    "s25-damir-clarity-talk-portrait-original": {
+      "desktopMediaId": "s25-damir-clarity-talk",
+      "desktopPath": "assets/vis-s25-damir-clarity-talk.png",
+      "portraitPath": "assets/vis-s25-damir-clarity-talk-portrait.png",
+      "sha256": "2f38ecf909d4c9d3b2dab5aeab000f3b9c25884c1fb53ead73dcc0f4e360fbab",
+      "dimensions": "968x1625",
+      "sourceKind": "pinned-original-portrait",
+      "artStatus": "reviewed-original-portrait"
     }
   },
   "brandingAssets": {
