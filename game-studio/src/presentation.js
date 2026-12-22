@@ -866,6 +866,14 @@ export const presentationData = {
         "ru": "Ник ищет ботинок в коридоре",
         "en": "Nick looks for his missing boot in the guesthouse corridor"
       }
+    },
+    "s05-bakery-order-wait": {
+      "kind": "cg",
+      "src": "assets/vis-s05-bakery-order-wait.png",
+      "alt": {
+        "ru": "Друзья ждут заказ в пекарне",
+        "en": "Four friends wait for their bakery order"
+      }
     }
   },
   "beats": {
@@ -16946,6 +16954,123 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s08-corridor-nick-missing-boot",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-order-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-order-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-12": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-order-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-13": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-order-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-14": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-order-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-15": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-order-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-16": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-order-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-17": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-order-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-18": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-order-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-19": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-order-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-20": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-order-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-21": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-order-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-common-22": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s05-bakery-order-wait",
           "mode": "replace-stage"
         }
       }

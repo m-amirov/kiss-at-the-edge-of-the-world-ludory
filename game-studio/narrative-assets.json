@@ -82,6 +82,10 @@
       "path": "assets/vis-s04-thingvellir-trail.webp",
       "sha256": "bd2dc9a7e5b74a92506a0da81ac8e81eec546d499f65e831c732f218b8c8b7a2"
     },
+    "s05-bakery-order-wait": {
+      "path": "assets/vis-s05-bakery-order-wait.png",
+      "sha256": "b1d7186c2b96ba33245861f10d20db87679a979ce89a44f3909d2f90e07f07cb"
+    },
     "s05-bakery-pastries": {
       "path": "assets/vis-s05-bakery-pastries.png",
       "sha256": "385ac8f81c33a0ab1812f06ff591858fcedf52a03bcd5054b6724fb86bc32528"
@@ -873,6 +877,15 @@
       "desktopPath": "assets/vis-s08-corridor-nick-missing-boot.png",
       "portraitPath": "assets/vis-s08-corridor-nick-missing-boot-portrait.png",
       "sha256": "3d101c87c0504e3c23e7a2fa40887c59a35bcbaf88813acd8f5ec1b4686e39eb",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s05-bakery-order-wait-portrait": {
+      "desktopMediaId": "s05-bakery-order-wait",
+      "desktopPath": "assets/vis-s05-bakery-order-wait.png",
+      "portraitPath": "assets/vis-s05-bakery-order-wait-portrait.png",
+      "sha256": "aae935a1dd95a3ace4822c35f435031c946e523a4a961bf205e7c5f7d1f68a40",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
