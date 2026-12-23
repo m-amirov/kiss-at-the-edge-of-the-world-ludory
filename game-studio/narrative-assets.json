@@ -206,6 +206,10 @@
       "path": "assets/vis-s07-nick-yellow-hat-on-hook.png",
       "sha256": "a8c43debf5ee43edd7b5ccf2be69b3c67c8c9abc3c0031004004dfa97483a209"
     },
+    "s07-private-photo-exchange-nick": {
+      "path": "assets/vis-s07-private-photo-exchange-nick.png",
+      "sha256": "de8c2106f3e34dc3b4eacc6748cfadedd863d467b33433014ab43233a667ad7b"
+    },
     "s07-yellow-hat-signal-equipment": {
       "path": "assets/vis-s07-yellow-hat-signal-equipment.png",
       "sha256": "9ce7aac2e90a7b95cb2cef3337d790c05374718eed3b177641e69d08cbb95060"
@@ -2047,6 +2051,15 @@
       "desktopPath": "assets/vis-s07-group-self-timer-photo.png",
       "portraitPath": "assets/vis-s07-group-self-timer-photo-portrait.png",
       "sha256": "b58121abdd25c4e04086de6f58d6a5ca777ecb747cc7673837bad5e6dfa1fbc4",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s07-private-photo-exchange-nick-portrait": {
+      "desktopMediaId": "s07-private-photo-exchange-nick",
+      "desktopPath": "assets/vis-s07-private-photo-exchange-nick.png",
+      "portraitPath": "assets/vis-s07-private-photo-exchange-nick-portrait.png",
+      "sha256": "ec172844fe3e4616bcbdfa600326815489936d8ce7b3d0d909faa877081de58d",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

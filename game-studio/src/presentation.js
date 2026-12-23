@@ -1594,6 +1594,14 @@ export const presentationData = {
         "ru": "Четверо друзей готовятся к общему снимку, Ник ставит таймер на телефон",
         "en": "Four friends prepare a consensual group picture, Nick sets the phone timer"
       }
+    },
+    "s07-private-photo-exchange-nick": {
+      "kind": "cg",
+      "src": "assets/vis-s07-private-photo-exchange-nick.png",
+      "alt": {
+        "ru": "Алиса отправляет снимок только Нику, каждый смотрит в свой телефон",
+        "en": "Alice shares the photograph privately with Nick, each checking their own phone"
+      }
     }
   },
   "beats": {
@@ -22915,6 +22923,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s07-group-self-timer-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-archive-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-private-photo-exchange-nick",
           "mode": "replace-stage"
         }
       }
