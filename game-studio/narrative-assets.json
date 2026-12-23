@@ -1146,6 +1146,10 @@
       "path": "assets/vis-s58-seydisfjordur-group-grocery-walk.png",
       "sha256": "ac3b2e51e6182e7e5f0c3c204856ba96093c9ff5413a3b9426de8d7cef118110"
     },
+    "s59-alice-saves-inga-repaired-boardwalk-photo": {
+      "path": "assets/vis-s59-alice-saves-inga-repaired-boardwalk-photo.png",
+      "sha256": "7e4045ee1df042f7a6806fdee6cd8e60b91737f00078243f9757979b3d00c93e"
+    },
     "s59-group-debates-road-song-with-keys": {
       "path": "assets/vis-s59-group-debates-road-song-with-keys.png",
       "sha256": "259edf7c02fcc730ef91620414fbeba1a22824a050f9b57814d0fb2990678e34"
@@ -3816,6 +3820,15 @@
       "portraitPath": "assets/vis-s59-group-sings-childhood-tunes-portrait.png",
       "sha256": "50d0148570af40ae8e2638822262d47080e5fd40f97e36bf257ea7e3da1ec866",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s59-alice-saves-inga-repaired-boardwalk-photo-portrait": {
+      "desktopMediaId": "s59-alice-saves-inga-repaired-boardwalk-photo",
+      "desktopPath": "assets/vis-s59-alice-saves-inga-repaired-boardwalk-photo.png",
+      "portraitPath": "assets/vis-s59-alice-saves-inga-repaired-boardwalk-photo-portrait.png",
+      "sha256": "53bf35f7a128f7e40de7922036460f49e9be6b379e352d738b7bfc8eab9f568f",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s59-alice-saves-inga-repaired-boardwalk-photo', 'vis-s59-alice-saves-inga-repaired-boardwalk-photo-portrait.png'],
   ['s59-group-sings-childhood-tunes', 'vis-s59-group-sings-childhood-tunes-portrait.png'],
   ['s59-group-debates-road-song-with-keys', 'vis-s59-group-debates-road-song-with-keys-portrait.png'],
   ['s59-group-sandwiches-and-napkins-in-van', 'vis-s59-group-sandwiches-and-napkins-in-van-portrait.png'],
@@ -462,6 +463,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's59-alice-saves-inga-repaired-boardwalk-photo': 'vis-s59-alice-saves-inga-repaired-boardwalk-photo.png',
       's59-group-sings-childhood-tunes': 'vis-s59-group-sings-childhood-tunes.png',
       's59-group-debates-road-song-with-keys': 'vis-s59-group-debates-road-song-with-keys.png',
       's59-group-sandwiches-and-napkins-in-van': 'vis-s59-group-sandwiches-and-napkins-in-van.png',

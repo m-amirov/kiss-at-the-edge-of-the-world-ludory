@@ -2682,6 +2682,14 @@ export const presentationData = {
         "ru": "Группа поёт старые мелодии и смеётся, Эрик доедает бутерброд",
         "en": "The group sings childhood tunes and laughs while Eric finishes his sandwich"
       }
+    },
+    "s59-alice-saves-inga-repaired-boardwalk-photo": {
+      "kind": "cg",
+      "src": "assets/vis-s59-alice-saves-inga-repaired-boardwalk-photo.png",
+      "alt": {
+        "ru": "Алиса сохраняет присланную Ингой фотографию починенного настила",
+        "en": "Alice saves Inga's photograph of the repaired boardwalk"
+      }
     }
   },
   "beats": {
@@ -26163,6 +26171,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s59-group-sings-childhood-tunes",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s59-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s59-alice-saves-inga-repaired-boardwalk-photo",
           "mode": "replace-stage"
         }
       }
