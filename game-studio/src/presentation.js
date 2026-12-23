@@ -1922,6 +1922,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир выходят из кафе после обеда без новой договорённости",
         "en": "Alice and Damir leave the cafe after lunch without making a new agreement"
       }
+    },
+    "s30-damir-corrects-chocolate-filling": {
+      "kind": "cg",
+      "src": "assets/vis-s30-damir-corrects-chocolate-filling.png",
+      "alt": {
+        "ru": "Дамир меняет одну шоколадку на другую начинку, Алиса принимает исправленный выбор",
+        "en": "Damir corrects his purchase by exchanging one chocolate bar for Alice's newly preferred filling"
+      }
     }
   },
   "beats": {
@@ -23909,6 +23917,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s30-alice-damir-leave-cafe-no-new-agreement",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-damir-corrects-chocolate-filling",
           "mode": "replace-stage"
         }
       }

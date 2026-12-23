@@ -28,7 +28,7 @@ const admitted = [
   },
 ];
 
-test('studio admits all 240 game images with byte-identical proof', () => {
+test('studio admits all 241 game images with byte-identical proof', () => {
   const entries = read(inventory).entries;
   const proof = read(join(studio, 'narrative-assets.json'));
   const presentation = read(join(studio, 'visuals/presentation.json'));
@@ -40,7 +40,7 @@ test('studio admits all 240 game images with byte-identical proof', () => {
     's13-skaftafell-travelers-original': 's13-skaftafell-travelers',
     's18-hofn-dance-lights-original': 's18-hofn-dance-lights',
   }[entry.id] ?? entry.id);
-  assert.equal(storyEntries.length, 240);
+  assert.equal(storyEntries.length, 241);
   for (const entry of storyEntries) {
     const id = mediaId(entry);
     assert.equal(entry.status, 'accepted', `${entry.id}: admission missing`);

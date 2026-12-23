@@ -10271,6 +10271,51 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s30-damir-corrects-chocolate-filling",
+      "role": "cg",
+      "path": "assets/vis-s30-damir-corrects-chocolate-filling.png",
+      "targetPath": "assets/vis-s30-damir-corrects-chocolate-filling.png",
+      "sourceBlobSha": null,
+      "sha256": "1c6c7a092f68f39476018f9725cafee9aecca673ecbc388026c8b67ddced5e39",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s30-damir-corrects-chocolate-filling.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "1c6c7a092f68f39476018f9725cafee9aecca673ecbc388026c8b67ddced5e39"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s30-damir-corrects-chocolate-filling.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s30-alice-damir-leave-cafe-no-new-agreement.png",
+          "sourceBlobSha": null,
+          "sha256": "2b78ff03b59bde15b59d017c70e82c3154a5a9f8125b83907bc1256b1d6a4a98"
+        },
+        {
+          "path": "assets/vis-s58-seydisfjordur-group-grocery-shopping.png",
+          "sourceBlobSha": null,
+          "sha256": "dd7265252b127183f5a173f8650f87af789721f3763c271f042ae3a6df6ef705"
+        },
+        {
+          "path": "assets/vis-s58-damir-crooked-potato-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "350a2b59b3120ce289590988f88975d4814293146e71e2a638acd5ed0361c6dd"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

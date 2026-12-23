@@ -646,6 +646,10 @@
       "path": "assets/vis-s30-alice-damir-lunch-no-premature-promise.png",
       "sha256": "1daffa4c481771a0ecf343447b312e1a1af4080979e1df4a48f2af8fb7b47636"
     },
+    "s30-damir-corrects-chocolate-filling": {
+      "path": "assets/vis-s30-damir-corrects-chocolate-filling.png",
+      "sha256": "1c6c7a092f68f39476018f9725cafee9aecca673ecbc388026c8b67ddced5e39"
+    },
     "s30-damir-sleeve-promise-original": {
       "path": "assets/vis-s30-damir-sleeve-promise-original.webp",
       "sha256": "93ba01e53165a74f7b1f67c50de7d2a7435c29058f8936700302486c1d3011b5"
@@ -2581,6 +2585,15 @@
       "portraitPath": "assets/vis-s30-alice-damir-leave-cafe-no-new-agreement-portrait.png",
       "sha256": "643b4a838d8ea4bea01c22a2438878e05e11f7ae3e34702e3d10edebcf7e46b7",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s30-damir-corrects-chocolate-filling-portrait": {
+      "desktopMediaId": "s30-damir-corrects-chocolate-filling",
+      "desktopPath": "assets/vis-s30-damir-corrects-chocolate-filling.png",
+      "portraitPath": "assets/vis-s30-damir-corrects-chocolate-filling-portrait.png",
+      "sha256": "2e4850df546df9835a2c097ce857a9b9a1ea00b737a1ab62602bcb2f72ff5fc2",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
