@@ -978,6 +978,10 @@
       "path": "assets/vis-s58-seydisfjordur-group-grocery-walk.png",
       "sha256": "ac3b2e51e6182e7e5f0c3c204856ba96093c9ff5413a3b9426de8d7cef118110"
     },
+    "s61-alice-recovers-windblown-edit-page": {
+      "path": "assets/vis-s61-alice-recovers-windblown-edit-page.png",
+      "sha256": "4139fe563c1f350b5339e81cb28d23aaa53010cdece8e503d2cf5782b1a625a0"
+    },
     "s61-alice-rejoins-group-with-cup-parcel": {
       "path": "assets/vis-s61-alice-rejoins-group-with-cup-parcel.png",
       "sha256": "74752697afdfd711b98e90f9875a659a5e3ca634319d5a8eac92ca28d4b240d6"
@@ -3087,6 +3091,15 @@
       "desktopPath": "assets/vis-s61-eric-passes-bread-damir-clears-table.png",
       "portraitPath": "assets/vis-s61-eric-passes-bread-damir-clears-table-portrait.png",
       "sha256": "053d5e6a6c0d66f688ebd842574641ae1be1a0e33ab8c4922b65ad9624eca348",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s61-alice-recovers-windblown-edit-page-portrait": {
+      "desktopMediaId": "s61-alice-recovers-windblown-edit-page",
+      "desktopPath": "assets/vis-s61-alice-recovers-windblown-edit-page.png",
+      "portraitPath": "assets/vis-s61-alice-recovers-windblown-edit-page-portrait.png",
+      "sha256": "477247d5910661bb27e5071a71c24aff784cdd8d56fc1c3ec432a822f5daa954",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

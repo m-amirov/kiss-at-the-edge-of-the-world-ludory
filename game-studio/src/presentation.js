@@ -2234,6 +2234,14 @@ export const presentationData = {
         "ru": "Эрик передаёт Алисе хлеб, Дамир освобождает место на столе",
         "en": "Eric passes Alice bread while Damir clears space on the table"
       }
+    },
+    "s61-alice-recovers-windblown-edit-page": {
+      "kind": "cg",
+      "src": "assets/vis-s61-alice-recovers-windblown-edit-page.png",
+      "alt": {
+        "ru": "Алиса подбирает у стены кафе вырванный ветром лист правки",
+        "en": "Alice recovers the windblown editing page beside the café wall"
+      }
     }
   },
   "beats": {
@@ -24842,6 +24850,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s61-eric-passes-bread-damir-clears-table",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-common-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-alice-recovers-windblown-edit-page",
           "mode": "replace-stage"
         }
       }
