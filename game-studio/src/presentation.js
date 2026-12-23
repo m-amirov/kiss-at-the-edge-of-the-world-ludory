@@ -2754,6 +2754,14 @@ export const presentationData = {
         "ru": "Ник признаётся Алисе на крыльце гостевого дома",
         "en": "Nick confesses to Alice on the guesthouse porch"
       }
+    },
+    "s54-alice-accepts-nick-invitation-camera-free": {
+      "kind": "cg",
+      "src": "assets/vis-s54-alice-accepts-nick-invitation-camera-free.png",
+      "alt": {
+        "ru": "Алиса принимает приглашение Ника без камеры",
+        "en": "Alice accepts Nick's invitation without a camera"
+      }
     }
   },
   "beats": {
@@ -26406,6 +26414,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s54-nick-confesses-on-guesthouse-porch",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s54-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s54-alice-accepts-nick-invitation-camera-free",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s54-c1-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s54-alice-accepts-nick-invitation-camera-free",
           "mode": "replace-stage"
         }
       }

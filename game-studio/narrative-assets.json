@@ -1082,6 +1082,10 @@
       "path": "assets/vis-s53-nick-no-camera-pool.png",
       "sha256": "f1b6bb4204e8034520c5644f1e94e9019983c666962d67cfeb845ec94f29b8df"
     },
+    "s54-alice-accepts-nick-invitation-camera-free": {
+      "path": "assets/vis-s54-alice-accepts-nick-invitation-camera-free.png",
+      "sha256": "ba52de611a4d2862e3782a842a6557f91b92f7eb7a5e9098311aa1c4e563d1fd"
+    },
     "s54-alice-nick-karaoke": {
       "path": "assets/vis-s54-alice-nick-karaoke.png",
       "sha256": "c9327f345d06886001e2e60edd2e32e0dbed7526f3a7a033530412ef4d4fc26e"
@@ -3933,6 +3937,15 @@
       "portraitPath": "assets/vis-s54-nick-confesses-on-guesthouse-porch-portrait.png",
       "sha256": "c95624ac23c501ff8f5f062a75472a729864996fec343e28cf1fde2446c48a9c",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s54-alice-accepts-nick-invitation-camera-free-portrait": {
+      "desktopMediaId": "s54-alice-accepts-nick-invitation-camera-free",
+      "desktopPath": "assets/vis-s54-alice-accepts-nick-invitation-camera-free.png",
+      "portraitPath": "assets/vis-s54-alice-accepts-nick-invitation-camera-free-portrait.png",
+      "sha256": "ce72f64e1da1fa419f19fc21ef110a5239d2a86447da5776da40247e1cc91d01",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
