@@ -2066,6 +2066,14 @@ export const presentationData = {
         "ru": "Эрик борется с мокрой перчаткой, Алиса шутит до того, как помогает",
         "en": "Eric struggles with his wet glove while Alice jokes before helping"
       }
+    },
+    "s14-alice-helps-eric-wet-glove-sleeve": {
+      "kind": "cg",
+      "src": "assets/vis-s14-alice-helps-eric-wet-glove-sleeve.png",
+      "alt": {
+        "ru": "Алиса придерживает рукав Эрика, пока он поправляет мокрую перчатку",
+        "en": "Alice holds Eric's sleeve as he adjusts his wet glove"
+      }
     }
   },
   "beats": {
@@ -24359,6 +24367,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s14-eric-wet-glove-humor-before-contact",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-alice-helps-eric-wet-glove-sleeve",
           "mode": "replace-stage"
         }
       }

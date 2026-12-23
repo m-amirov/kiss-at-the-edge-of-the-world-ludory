@@ -414,6 +414,10 @@
       "path": "assets/vis-s13-vik-nick-packs-camera-before-trail.png",
       "sha256": "cdd3871fd173a45f4be9fed78608c40766e3bc73d0c61a212256a47faf790a3b"
     },
+    "s14-alice-helps-eric-wet-glove-sleeve": {
+      "path": "assets/vis-s14-alice-helps-eric-wet-glove-sleeve.png",
+      "sha256": "f440ddbd2613c147cfaed7b4eed6f693d72cff2a8c206ee9d9097aba6cb0edfb"
+    },
     "s14-eric-wet-glove-humor-before-contact": {
       "path": "assets/vis-s14-eric-wet-glove-humor-before-contact.png",
       "sha256": "38d11c127200cbf5664ccb41a263bfd3aafc62f32f7a618bff04068a83a77f11"
@@ -2814,6 +2818,15 @@
       "desktopPath": "assets/vis-s14-eric-wet-glove-humor-before-contact.png",
       "portraitPath": "assets/vis-s14-eric-wet-glove-humor-before-contact-portrait.png",
       "sha256": "3bdf29b619ecc5b63831ea7dbac8bfb848250ada6268a49af4c908ab03f29569",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s14-alice-helps-eric-wet-glove-sleeve-portrait": {
+      "desktopMediaId": "s14-alice-helps-eric-wet-glove-sleeve",
+      "desktopPath": "assets/vis-s14-alice-helps-eric-wet-glove-sleeve.png",
+      "portraitPath": "assets/vis-s14-alice-helps-eric-wet-glove-sleeve-portrait.png",
+      "sha256": "cdba19a87f7da5c5d762683f52a2dca1fa98c9fecd2a26d88cb7b7a248919e95",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
