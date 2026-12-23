@@ -2208,6 +2208,14 @@
         "ru": "Ник несёт закрытый блокнот Алисы, она несёт его чехол камеры",
         "en": "Nick carries Alice's closed notebook and she carries his camera case"
       }
+    },
+    "s15-shared-file-nick-trims-alice-receipt": {
+      "kind": "cg",
+      "src": "assets/vis-s15-shared-file-nick-trims-alice-receipt.png",
+      "alt": {
+        "ru": "Ник обрезает начало звукового файла, Алиса пишет две строки на обороте чека",
+        "en": "Nick trims the audio file while Alice writes two lines on the back of a receipt"
+      }
     }
   },
   "beats": {
@@ -24753,6 +24761,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s15-privacy-alice-carries-case-nick-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-shared-file-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-shared-file-nick-trims-alice-receipt",
           "mode": "replace-stage"
         }
       }

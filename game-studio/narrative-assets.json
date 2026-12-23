@@ -510,6 +510,10 @@
       "path": "assets/vis-s15-privacy-alice-carries-case-nick-notebook.png",
       "sha256": "a62f886fd3da041da22023535422f9ae127584acc334eefae11d5e25fc1225db"
     },
+    "s15-shared-file-nick-trims-alice-receipt": {
+      "path": "assets/vis-s15-shared-file-nick-trims-alice-receipt.png",
+      "sha256": "5ca4c1fba4a8d7c43553506a9abb5d394fd224c82fc9739de487fec7941c44f9"
+    },
     "s15-van-nick-asks-eric-audio-consent": {
       "path": "assets/vis-s15-van-nick-asks-eric-audio-consent.png",
       "sha256": "6176a424a91999d14415201a23a87af94f34e81c3033b98347721c93122d1ef7"
@@ -3049,6 +3053,15 @@
       "portraitPath": "assets/vis-s15-privacy-alice-carries-case-nick-notebook-portrait.png",
       "sha256": "a2a7796f384af57d6c8dc8bc78c2761aa2b3fc335145b3ec6f6607e8d61520a4",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s15-shared-file-nick-trims-alice-receipt-portrait": {
+      "desktopMediaId": "s15-shared-file-nick-trims-alice-receipt",
+      "desktopPath": "assets/vis-s15-shared-file-nick-trims-alice-receipt.png",
+      "portraitPath": "assets/vis-s15-shared-file-nick-trims-alice-receipt-portrait.png",
+      "sha256": "ca470095a328e8daad2109e468fcebf37ba822d5a1a044f5a208436ee4dfd76f",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
