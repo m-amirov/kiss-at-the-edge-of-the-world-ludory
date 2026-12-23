@@ -374,6 +374,10 @@
       "path": "assets/vis-s13-vik-group-road-sandwich-breakfast.png",
       "sha256": "48222d31960e67218a2c93c100898fa8b74c883f185329e684ba4c5f80d14028"
     },
+    "s13-vik-nick-packs-camera-before-trail": {
+      "path": "assets/vis-s13-vik-nick-packs-camera-before-trail.png",
+      "sha256": "cdd3871fd173a45f4be9fed78608c40766e3bc73d0c61a212256a47faf790a3b"
+    },
     "s14-lagoon-road": {
       "path": "assets/vis-s14-lagoon-road.png",
       "sha256": "17c88d319dff19d82022a8369f51c0614b369391a1282f1422f07392108eb2a9"
@@ -2672,6 +2676,15 @@
       "portraitPath": "assets/vis-s13-vik-group-road-sandwich-breakfast-portrait.png",
       "sha256": "049b4cf89cb8f1a9422200296cff583e47273e6bdf5f146a7f72fbc3ef3667c5",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s13-vik-nick-packs-camera-before-trail-portrait": {
+      "desktopMediaId": "s13-vik-nick-packs-camera-before-trail",
+      "desktopPath": "assets/vis-s13-vik-nick-packs-camera-before-trail.png",
+      "portraitPath": "assets/vis-s13-vik-nick-packs-camera-before-trail-portrait.png",
+      "sha256": "d5b2a49390f9c8366c5ec544e630daaaee1abca04a529c53264564001499c8d6",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

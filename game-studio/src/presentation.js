@@ -1978,6 +1978,14 @@ export const presentationData = {
         "ru": "Утром в Вике четверо друзей собирают сэндвичи в дорогу",
         "en": "In Vík the four friends prepare road sandwiches at breakfast"
       }
+    },
+    "s13-vik-nick-packs-camera-before-trail": {
+      "kind": "cg",
+      "src": "assets/vis-s13-vik-nick-packs-camera-before-trail.png",
+      "alt": {
+        "ru": "Ник убирает камеру в чехол перед походом, Эрик объясняет границы",
+        "en": "Nick packs his camera before the hike as Eric explains boundaries"
+      }
     }
   },
   "beats": {
@@ -24100,6 +24108,51 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s13-vik-group-road-sandwich-breakfast",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-vik-nick-packs-camera-before-trail",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-vik-nick-packs-camera-before-trail",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-vik-nick-packs-camera-before-trail",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-vik-nick-packs-camera-before-trail",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-vik-nick-packs-camera-before-trail",
           "mode": "replace-stage"
         }
       }
