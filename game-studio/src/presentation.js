@@ -1946,6 +1946,14 @@ export const presentationData = {
         "ru": "Дамир показывает открытку с нелепой лошадью, Алиса предлагает носки с овцами, они обмениваются покупками",
         "en": "Damir and Alice exchange the funny horse postcard and wool socks with a sheep motif"
       }
+    },
+    "s10-alice-eric-waterfall-proof-postcard": {
+      "kind": "cg",
+      "src": "assets/vis-s10-alice-eric-waterfall-proof-postcard.png",
+      "alt": {
+        "ru": "Алиса показывает Эрику открытку с водопадом и карандашной надписью «пробная печать» в магазине перед Vík",
+        "en": "Alice shows Eric the waterfall postcard marked proof print in a roadside shop before Vik"
+      }
     }
   },
   "beats": {
@@ -23960,6 +23968,42 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s30-alice-damir-exchange-horse-postcard-sheep-socks",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-26": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s10-alice-eric-waterfall-proof-postcard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-27": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s10-alice-eric-waterfall-proof-postcard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-28": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s10-alice-eric-waterfall-proof-postcard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-29": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s10-alice-eric-waterfall-proof-postcard",
           "mode": "replace-stage"
         }
       }

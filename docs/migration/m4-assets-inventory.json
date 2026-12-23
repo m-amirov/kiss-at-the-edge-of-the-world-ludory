@@ -10396,6 +10396,51 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s10-alice-eric-waterfall-proof-postcard",
+      "role": "cg",
+      "path": "assets/vis-s10-alice-eric-waterfall-proof-postcard.png",
+      "targetPath": "assets/vis-s10-alice-eric-waterfall-proof-postcard.png",
+      "sourceBlobSha": null,
+      "sha256": "460b782f4d4508d6a44f23a32d54123ba338a32bb992cf4285800295b7ac886a",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s10-alice-eric-waterfall-proof-postcard.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "460b782f4d4508d6a44f23a32d54123ba338a32bb992cf4285800295b7ac886a"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s10-alice-eric-waterfall-proof-postcard.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s12-vik-stationery-notebook.png",
+          "sourceBlobSha": null,
+          "sha256": "0ae0bef9ce585d66db0df839866bea25477559ea9cd63fd22706079e7811b8fc"
+        },
+        {
+          "path": "assets/vis-s12-vik-stationery-notebook-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "9692824f5c37286cad717580b87f9dcb6315211760209f01987873d39765c4fa"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
