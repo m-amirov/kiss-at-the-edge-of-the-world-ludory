@@ -1744,6 +1744,14 @@
         "ru": "Дамир показывает Алисе фотографию троих друзей с тремя велосипедами у мокрого кирпичного дома",
         "en": "Damir shows Alice a photograph of exactly three friends and three bicycles beside a wet brick house"
       }
+    },
+    "s66-damir-alice-two-clean-mugs": {
+      "kind": "cg",
+      "src": "assets/vis-s66-damir-alice-two-clean-mugs.png",
+      "alt": {
+        "ru": "Дамир поставил рядом две чистые кружки, Алиса и Дамир улыбнулись друг другу на кухне",
+        "en": "Damir places two clean coffee mugs together and shares a quiet smile with Alice in the kitchen"
+      }
     }
   },
   "beats": {
@@ -23380,6 +23388,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-damir-shows-three-friends-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-damir-warm-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-damir-alice-two-clean-mugs",
           "mode": "replace-stage"
         }
       }
