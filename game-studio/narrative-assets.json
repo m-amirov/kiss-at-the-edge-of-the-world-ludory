@@ -950,6 +950,10 @@
       "path": "assets/vis-s38-nick-offers-two-museum-tickets.png",
       "sha256": "e49da556caf1c6275e1a4fe1c9e3cc3f548a18f61f92d78e1c8d6d2a8c0584d0"
     },
+    "s38-nick-posts-glove-alice-keeps-receipt": {
+      "path": "assets/vis-s38-nick-posts-glove-alice-keeps-receipt.png",
+      "sha256": "c1c20e3fa0f8e379e1da787f4fcdc87937607f81649e586d65bc22281f7f84f4"
+    },
     "s39-alice-damir-cafe": {
       "path": "assets/vis-s39-alice-damir-cafe.png",
       "sha256": "ac78f268a1d82832a34df2f930e98416c29a26e3454b750d6b15742e05899397"
@@ -3621,6 +3625,15 @@
       "portraitPath": "assets/vis-s38-alice-declines-weekend-promise-portrait.png",
       "sha256": "dc71e955eb331d7e6dcf0cf05683c5024c33afd05d7206fd5f247585f5dc7e63",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s38-nick-posts-glove-alice-keeps-receipt-portrait": {
+      "desktopMediaId": "s38-nick-posts-glove-alice-keeps-receipt",
+      "desktopPath": "assets/vis-s38-nick-posts-glove-alice-keeps-receipt.png",
+      "portraitPath": "assets/vis-s38-nick-posts-glove-alice-keeps-receipt-portrait.png",
+      "sha256": "e9a78e7de3b32f591e205f83ebfae5aead4ae740c0a3b32db2c64d1e6413c758",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

@@ -2562,6 +2562,14 @@ export const presentationData = {
         "ru": "Алиса не обещает выходные, Ник предлагает пройти до почты",
         "en": "Alice declines to promise a weekend and Nick suggests walking to the post office"
       }
+    },
+    "s38-nick-posts-glove-alice-keeps-receipt": {
+      "kind": "cg",
+      "src": "assets/vis-s38-nick-posts-glove-alice-keeps-receipt.png",
+      "alt": {
+        "ru": "Ник отправил перчатку, Алиса кладёт почтовую квитанцию в книгу",
+        "en": "Nick has mailed the glove and Alice keeps the postal receipt in her book"
+      }
     }
   },
   "beats": {
@@ -25800,6 +25808,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s38-alice-declines-weekend-promise",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-nick-posts-glove-alice-keeps-receipt",
           "mode": "replace-stage"
         }
       }
