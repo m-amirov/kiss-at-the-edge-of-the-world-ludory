@@ -278,6 +278,10 @@
       "path": "assets/vis-s09-alice-pauses-midway-on-stairs.png",
       "sha256": "5c05eed45faab8da8c8941c6504c53fa69dda76c3602933c00cb4b0607b47c51"
     },
+    "s09-boy-recovers-mitten-and-waves": {
+      "path": "assets/vis-s09-boy-recovers-mitten-and-waves.png",
+      "sha256": "6c663fffbaa944e00108a4c9faf5b14f58b10944b2e71f150728aeeb39fb075c"
+    },
     "s09-damir-notices-van-before-tea": {
       "path": "assets/vis-s09-damir-notices-van-before-tea.png",
       "sha256": "2247136e71a0e9c977858e72421631dcb3b3da94abaef8af580e5e46de7c53e6"
@@ -3399,6 +3403,15 @@
       "desktopPath": "assets/vis-s09-alice-pauses-midway-on-stairs.png",
       "portraitPath": "assets/vis-s09-alice-pauses-midway-on-stairs-portrait.png",
       "sha256": "ce6a0aaaa140ddf9515cb0222afb19fdefb9b3ff03be4f9f97a714c6a9b04c72",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s09-boy-recovers-mitten-and-waves-portrait": {
+      "desktopMediaId": "s09-boy-recovers-mitten-and-waves",
+      "desktopPath": "assets/vis-s09-boy-recovers-mitten-and-waves.png",
+      "portraitPath": "assets/vis-s09-boy-recovers-mitten-and-waves-portrait.png",
+      "sha256": "c75c1b8f2594e80ae97723502eb6b7c7b49260b9a3783a07a230e03cb44eba2b",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -2426,6 +2426,14 @@ export const presentationData = {
         "ru": "Алиса останавливается посередине подъёма, трое идут в своём темпе",
         "en": "Alice pauses halfway up the stairs while the others keep their own pace"
       }
+    },
+    "s09-boy-recovers-mitten-and-waves": {
+      "kind": "cg",
+      "src": "assets/vis-s09-boy-recovers-mitten-and-waves.png",
+      "alt": {
+        "ru": "Мальчик получает варежку и машет Дамиру",
+        "en": "The boy recovers his mitten and waves to Damir"
+      }
     }
   },
   "beats": {
@@ -25394,6 +25402,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-alice-pauses-midway-on-stairs",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-24": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-boy-recovers-mitten-and-waves",
           "mode": "replace-stage"
         }
       }

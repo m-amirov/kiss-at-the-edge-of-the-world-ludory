@@ -13631,6 +13631,66 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s09-boy-recovers-mitten-and-waves",
+      "role": "cg",
+      "path": "assets/vis-s09-boy-recovers-mitten-and-waves.png",
+      "targetPath": "assets/vis-s09-boy-recovers-mitten-and-waves.png",
+      "sourceBlobSha": null,
+      "sha256": "6c663fffbaa944e00108a4c9faf5b14f58b10944b2e71f150728aeeb39fb075c",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s09-boy-recovers-mitten-and-waves.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "6c663fffbaa944e00108a4c9faf5b14f58b10944b2e71f150728aeeb39fb075c"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s09-boy-recovers-mitten-and-waves.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s09-skogafoss-found-mitten.png",
+          "sourceBlobSha": null,
+          "sha256": "b06a062848f3d150ba83ef7c1622f5613862f97ab3ee629c6efdc22b8818fff1"
+        },
+        {
+          "path": "assets/vis-s09-mother-ties-child-shoelace.png",
+          "sourceBlobSha": null,
+          "sha256": "ce4eaa7d60ae98ad66f5c080eea82715b2624294faadf9deed4ba3edbd05008b"
+        },
+        {
+          "path": "assets/vis-s09-damir-notices-van-before-tea-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "676eacfea7cb38e543078529a74a9dcd9d6d8e14d13fb6616b13a47deb06a729"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
