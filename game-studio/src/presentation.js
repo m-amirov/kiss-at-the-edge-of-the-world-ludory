@@ -2482,6 +2482,14 @@ export const presentationData = {
         "ru": "Алиса честно отвечает Эрику у дверного косяка",
         "en": "Alice gives Eric her honest answer at the doorframe"
       }
+    },
+    "s26-eric-leaves-first-after-answer": {
+      "kind": "cg",
+      "src": "assets/vis-s26-eric-leaves-first-after-answer.png",
+      "alt": {
+        "ru": "Эрик первым уходит, Алиса остаётся у двери",
+        "en": "Eric leaves first and Alice remains by the doorway"
+      }
     }
   },
   "beats": {
@@ -25549,6 +25557,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s26-alice-eric-honest-doorframe-answer",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-callback-alice-eric-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-eric-leaves-first-after-answer",
           "mode": "replace-stage"
         }
       }

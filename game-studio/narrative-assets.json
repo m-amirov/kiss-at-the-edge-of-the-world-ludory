@@ -814,6 +814,10 @@
       "path": "assets/vis-s26-eric-choice.png",
       "sha256": "ef229a99516f80dd39cfac49ef021a25ac00630e01bf5e30d676a2401869721f"
     },
+    "s26-eric-leaves-first-after-answer": {
+      "path": "assets/vis-s26-eric-leaves-first-after-answer.png",
+      "sha256": "48180d2321629622f74f64d11a7ed51bf6e657ea8659241158659924daa50af8"
+    },
     "s26-nick-choice": {
       "path": "assets/vis-s26-nick-choice.png",
       "sha256": "1320a9dce97e3905c1296de8d4c4634866614d3d0db3567ac10d3fb35827fa2b"
@@ -3490,6 +3494,15 @@
       "desktopPath": "assets/vis-s26-alice-eric-honest-doorframe-answer.png",
       "portraitPath": "assets/vis-s26-alice-eric-honest-doorframe-answer-portrait.png",
       "sha256": "4e5209921a55b6f4d4e94b232d61318de82fadeaa8736a31f8d6e588248c989e",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s26-eric-leaves-first-after-answer-portrait": {
+      "desktopMediaId": "s26-eric-leaves-first-after-answer",
+      "desktopPath": "assets/vis-s26-eric-leaves-first-after-answer.png",
+      "portraitPath": "assets/vis-s26-eric-leaves-first-after-answer-portrait.png",
+      "sha256": "58250faa5a6677242f1e4deb903fb2693d6f2fe6cc2370e8b0ba6f48c67594cc",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s26-eric-leaves-first-after-answer', 'vis-s26-eric-leaves-first-after-answer-portrait.png'],
   ['s26-alice-eric-honest-doorframe-answer', 'vis-s26-alice-eric-honest-doorframe-answer-portrait.png'],
   ['s26-alice-crosses-out-opening-line', 'vis-s26-alice-crosses-out-opening-line-portrait.png'],
   ['s09-eric-offers-dry-napkin', 'vis-s09-eric-offers-dry-napkin-portrait.png'],
@@ -437,6 +438,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's26-eric-leaves-first-after-answer': 'vis-s26-eric-leaves-first-after-answer.png',
       's26-alice-eric-honest-doorframe-answer': 'vis-s26-alice-eric-honest-doorframe-answer.png',
       's26-alice-crosses-out-opening-line': 'vis-s26-alice-crosses-out-opening-line.png',
       's09-eric-offers-dry-napkin': 'vis-s09-eric-offers-dry-napkin.png',
