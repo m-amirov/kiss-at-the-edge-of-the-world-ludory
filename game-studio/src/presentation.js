@@ -2274,6 +2274,14 @@ export const presentationData = {
         "ru": "Алиса задерживается у полки подержанных книг",
         "en": "Alice spends a little longer browsing the secondhand book shelf"
       }
+    },
+    "s61-alice-packs-blue-cup-and-sends-paragraph": {
+      "kind": "cg",
+      "src": "assets/vis-s61-alice-packs-blue-cup-and-sends-paragraph.png",
+      "alt": {
+        "ru": "Алиса укладывает синюю чашку между шарфом и свитером и отправляет Марине абзац",
+        "en": "Alice packs her blue cup between scarf and sweater and sends Marina a paragraph"
+      }
     }
   },
   "beats": {
@@ -24927,6 +24935,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s61-alice-browses-used-book-shelf",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-common-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-alice-packs-blue-cup-and-sends-paragraph",
           "mode": "replace-stage"
         }
       }
