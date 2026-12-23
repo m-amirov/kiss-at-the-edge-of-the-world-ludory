@@ -2114,6 +2114,14 @@ export const presentationData = {
         "ru": "Дамир впереди, Эрик за рулём, Ник слушает запись, Алиса пишет в блокноте",
         "en": "Damir in front, Eric drives, Nick reviews audio and Alice writes in her notebook"
       }
+    },
+    "s14-short-route-listen-to-stream-not-record": {
+      "kind": "cg",
+      "src": "assets/vis-s14-short-route-listen-to-stream-not-record.png",
+      "alt": {
+        "ru": "На коротком обратном пути Алиса и Эрик слушают ручей без записи",
+        "en": "On the short return route Alice and Eric listen to the stream without recording"
+      }
     }
   },
   "beats": {
@@ -24506,6 +24514,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s14-van-damir-front-nick-headphones-alice-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-pace-short-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-short-route-listen-to-stream-not-record",
           "mode": "replace-stage"
         }
       }

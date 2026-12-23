@@ -438,6 +438,10 @@
       "path": "assets/vis-s14-nick-shows-sound-notes-at-van.png",
       "sha256": "bc0121b462b653d086067502573996f14f12f6856bdab52c61d206bfeadadcfd"
     },
+    "s14-short-route-listen-to-stream-not-record": {
+      "path": "assets/vis-s14-short-route-listen-to-stream-not-record.png",
+      "sha256": "4d36ed343cd282636fc3e3a3dd103749205ec1a67e915029e4c54638ed04a6ec"
+    },
     "s14-skaftafell-chosen-walking-pace": {
       "path": "assets/vis-s14-skaftafell-chosen-walking-pace.png",
       "sha256": "a2e261aab8c9b782e72d3a3bdfe497a6d2ea6437bdb73821efdc10c90adb0854"
@@ -2893,6 +2897,15 @@
       "portraitPath": "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook-portrait.png",
       "sha256": "f2b96ce9d1f51d562f223573538c470a641aec3107fee7cdc3e549887c4a01a4",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s14-short-route-listen-to-stream-not-record-portrait": {
+      "desktopMediaId": "s14-short-route-listen-to-stream-not-record",
+      "desktopPath": "assets/vis-s14-short-route-listen-to-stream-not-record.png",
+      "portraitPath": "assets/vis-s14-short-route-listen-to-stream-not-record-portrait.png",
+      "sha256": "eb6472c414d3a1f5c56d9f70dbccbb78185b1b38c7ecc803618be4941002c42b",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s14-short-route-listen-to-stream-not-record', 'vis-s14-short-route-listen-to-stream-not-record-portrait.png'],
   ['s14-van-damir-front-nick-headphones-alice-notebook', 'vis-s14-van-damir-front-nick-headphones-alice-notebook-portrait.png'],
   ['s14-group-water-check-at-van', 'vis-s14-group-water-check-at-van-portrait.png'],
   ['s14-nick-shows-sound-notes-at-van', 'vis-s14-nick-shows-sound-notes-at-van-portrait.png'],
@@ -391,6 +392,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's14-short-route-listen-to-stream-not-record': 'vis-s14-short-route-listen-to-stream-not-record.png',
       's14-van-damir-front-nick-headphones-alice-notebook': 'vis-s14-van-damir-front-nick-headphones-alice-notebook.png',
       's14-group-water-check-at-van': 'vis-s14-group-water-check-at-van.png',
       's14-nick-shows-sound-notes-at-van': 'vis-s14-nick-shows-sound-notes-at-van.png',

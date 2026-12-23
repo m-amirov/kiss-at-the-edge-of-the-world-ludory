@@ -8324,6 +8324,49 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s14-short-route-listen-to-stream-not-record-portrait",
+      "desktopMediaId": "s14-short-route-listen-to-stream-not-record",
+      "desktopPath": "assets/vis-s14-short-route-listen-to-stream-not-record.png",
+      "portraitPath": "assets/vis-s14-short-route-listen-to-stream-not-record-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "eb6472c414d3a1f5c56d9f70dbccbb78185b1b38c7ecc803618be4941002c42b",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "eb6472c414d3a1f5c56d9f70dbccbb78185b1b38c7ecc803618be4941002c42b"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s14-short-route-listen-to-stream-not-record.png",
+          "sourceBlobSha": null,
+          "sha256": "4d36ed343cd282636fc3e3a3dd103749205ec1a67e915029e4c54638ed04a6ec"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
