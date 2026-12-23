@@ -1610,6 +1610,14 @@ export const presentationData = {
         "ru": "Алиса откладывает телефон и пишет одну личную строку в блокноте, Ник спокойно слушает",
         "en": "Alice puts her phone aside and writes a private line in her notebook while Nick quietly acknowledges"
       }
+    },
+    "s07-nick-cropped-video-consent": {
+      "kind": "cg",
+      "src": "assets/vis-s07-nick-cropped-video-consent.png",
+      "alt": {
+        "ru": "Ник показывает Алисе обрезанную запись и ждёт её решения",
+        "en": "Nick shows Alice the cropped recording and waits for consent"
+      }
     }
   },
   "beats": {
@@ -22949,6 +22957,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s07-alice-keeps-private-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-camera-accepted-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-nick-cropped-video-consent",
           "mode": "replace-stage"
         }
       }

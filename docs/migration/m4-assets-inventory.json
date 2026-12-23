@@ -8476,6 +8476,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s07-nick-cropped-video-consent",
+      "role": "cg",
+      "path": "assets/vis-s07-nick-cropped-video-consent.png",
+      "targetPath": "assets/vis-s07-nick-cropped-video-consent.png",
+      "sourceBlobSha": null,
+      "sha256": "3908105de562eee92373a90be493d9ab759d800297abbfd3e6a91d3a256b37e3",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s07-nick-cropped-video-consent.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "3908105de562eee92373a90be493d9ab759d800297abbfd3e6a91d3a256b37e3"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s07-nick-cropped-video-consent.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/vis-s07-nick-wet-sleeve-footage.png",
+          "sourceBlobSha": null,
+          "sha256": "68f35b8d0fd8b2e490a0a8ce4a5004fde43eddf07cc9f6f54a5dd8f79e6b2e97"
+        },
+        {
+          "path": "assets/cg/s07-kitchen-cards.png",
+          "sourceBlobSha": "c018974b15f1caf9c21cf3c4fb1bbb95227ccf11",
+          "sha256": "ed50cfb8cad1615427df2b0e1802f32cc4c17f32b313cc6367403ebfeba73b8b"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
