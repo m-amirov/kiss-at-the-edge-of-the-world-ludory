@@ -1824,6 +1824,14 @@
         "ru": "Вечером Алиса входит на кухню, ноутбук уже закрыт, Ник предлагает чай",
         "en": "Alice enters the kitchen in the evening, Nick offers tea with his laptop already closed"
       }
+    },
+    "s19-alice-shows-private-photo-in-own-hands": {
+      "kind": "cg",
+      "src": "assets/vis-s19-alice-shows-private-photo-in-own-hands.png",
+      "alt": {
+        "ru": "Алиса показывает Нику личный снимок на своём телефоне, не передавая ему устройство или копию",
+        "en": "Alice shows Nick the private reflection photo while keeping her own phone in her hands"
+      }
     }
   },
   "beats": {
@@ -23595,6 +23603,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-nick-offers-tea-laptop-closed",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-p-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-alice-shows-private-photo-in-own-hands",
           "mode": "replace-stage"
         }
       }
