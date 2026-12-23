@@ -2146,6 +2146,14 @@ export const presentationData = {
         "ru": "Ник предлагает сначала просто пройтись, Алиса соглашается сначала посмотреть",
         "en": "Nick suggests walking first and Alice agrees to simply look"
       }
+    },
+    "s15-nick-chooses-battery-camera-on-rail": {
+      "kind": "cg",
+      "src": "assets/vis-s15-nick-chooses-battery-camera-on-rail.png",
+      "alt": {
+        "ru": "Ник выбирает аккумулятор, оставляя закрытую камеру на ограждении",
+        "en": "Nick chooses the battery and leaves his capped camera on the railing"
+      }
     }
   },
   "beats": {
@@ -24592,6 +24600,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s15-nick-wants-to-walk-before-recording",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-nick-chooses-battery-camera-on-rail",
           "mode": "replace-stage"
         }
       }
