@@ -2602,6 +2602,14 @@ export const presentationData = {
         "ru": "Алиса и Ник спокойно разговаривают о границах записи, без устройств",
         "en": "Alice and Nick quietly discuss recording boundaries without using devices"
       }
+    },
+    "s55-alice-damir-water-pause-after-riding": {
+      "kind": "cg",
+      "src": "assets/vis-s55-alice-damir-water-pause-after-riding.png",
+      "alt": {
+        "ru": "Алиса и Дамир отдыхают после верховой езды, сняв шлемы",
+        "en": "Alice and Damir take a water break after riding, their helmets removed"
+      }
     }
   },
   "beats": {
@@ -25903,6 +25911,60 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s38-alice-nick-respect-recording-boundary",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-alice-damir-water-pause-after-riding",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-alice-damir-water-pause-after-riding",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-alice-damir-water-pause-after-riding",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-alice-damir-water-pause-after-riding",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-alice-damir-water-pause-after-riding",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-alice-damir-water-pause-after-riding",
           "mode": "replace-stage"
         }
       }
