@@ -11266,6 +11266,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s59-group-debates-road-song-with-keys-portrait",
+      "desktopMediaId": "s59-group-debates-road-song-with-keys",
+      "desktopPath": "assets/vis-s59-group-debates-road-song-with-keys.png",
+      "portraitPath": "assets/vis-s59-group-debates-road-song-with-keys-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "269a4fa14ca03381b33f544d847a5ce830f8bd0ed22822f1318cd35a7f95f09f",
+      "dimensions": "941x1671",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "269a4fa14ca03381b33f544d847a5ce830f8bd0ed22822f1318cd35a7f95f09f"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s59-group-debates-road-song-with-keys.png",
+          "sourceBlobSha": null,
+          "sha256": "259edf7c02fcc730ef91620414fbeba1a22824a050f9b57814d0fb2990678e34"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

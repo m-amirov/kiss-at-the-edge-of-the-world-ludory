@@ -15266,6 +15266,46 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1671x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s59-group-debates-road-song-with-keys",
+      "role": "cg",
+      "path": "assets/vis-s59-group-debates-road-song-with-keys.png",
+      "targetPath": "assets/vis-s59-group-debates-road-song-with-keys.png",
+      "sourceBlobSha": null,
+      "sha256": "259edf7c02fcc730ef91620414fbeba1a22824a050f9b57814d0fb2990678e34",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s59-group-debates-road-song-with-keys.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "259edf7c02fcc730ef91620414fbeba1a22824a050f9b57814d0fb2990678e34"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s59-group-debates-road-song-with-keys.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s59-group-sandwiches-and-napkins-in-van.png",
+          "sourceBlobSha": null,
+          "sha256": "5fb648ac73c1d235e2453f1e55c6b28f2302e6cbfdfb77fe8ff630d6cce26980"
+        },
+        {
+          "path": "assets/vis-s59-group-sandwiches-and-napkins-in-van-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "99d38243877b7d64ba10975d7a33b72515b277e80779514defa22be61b28def0"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

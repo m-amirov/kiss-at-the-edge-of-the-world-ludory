@@ -2664,6 +2664,14 @@
         "ru": "Эрик раскладывает бутерброды, Дамир раздаёт салфетки в машине",
         "en": "Eric arranges sandwiches and Damir hands out napkins in the van"
       }
+    },
+    "s59-group-debates-road-song-with-keys": {
+      "kind": "cg",
+      "src": "assets/vis-s59-group-debates-road-song-with-keys.png",
+      "alt": {
+        "ru": "Группа обсуждает песню для дороги, Эрик показывает ключи",
+        "en": "The group debates a road song while Eric holds the keys"
+      }
     }
   },
   "beats": {
@@ -26091,6 +26099,42 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s59-group-sandwiches-and-napkins-in-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s59-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s59-group-debates-road-song-with-keys",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s59-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s59-group-debates-road-song-with-keys",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s59-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s59-group-debates-road-song-with-keys",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s59-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s59-group-debates-road-song-with-keys",
           "mode": "replace-stage"
         }
       }

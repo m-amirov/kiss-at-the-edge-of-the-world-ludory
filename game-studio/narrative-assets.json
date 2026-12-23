@@ -1146,6 +1146,10 @@
       "path": "assets/vis-s58-seydisfjordur-group-grocery-walk.png",
       "sha256": "ac3b2e51e6182e7e5f0c3c204856ba96093c9ff5413a3b9426de8d7cef118110"
     },
+    "s59-group-debates-road-song-with-keys": {
+      "path": "assets/vis-s59-group-debates-road-song-with-keys.png",
+      "sha256": "259edf7c02fcc730ef91620414fbeba1a22824a050f9b57814d0fb2990678e34"
+    },
     "s59-group-sandwiches-and-napkins-in-van": {
       "path": "assets/vis-s59-group-sandwiches-and-napkins-in-van.png",
       "sha256": "5fb648ac73c1d235e2453f1e55c6b28f2302e6cbfdfb77fe8ff630d6cce26980"
@@ -3790,6 +3794,15 @@
       "portraitPath": "assets/vis-s59-group-sandwiches-and-napkins-in-van-portrait.png",
       "sha256": "99d38243877b7d64ba10975d7a33b72515b277e80779514defa22be61b28def0",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s59-group-debates-road-song-with-keys-portrait": {
+      "desktopMediaId": "s59-group-debates-road-song-with-keys",
+      "desktopPath": "assets/vis-s59-group-debates-road-song-with-keys.png",
+      "portraitPath": "assets/vis-s59-group-debates-road-song-with-keys-portrait.png",
+      "sha256": "269a4fa14ca03381b33f544d847a5ce830f8bd0ed22822f1318cd35a7f95f09f",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
