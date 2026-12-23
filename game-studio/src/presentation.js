@@ -1650,6 +1650,14 @@ export const presentationData = {
         "ru": "После прибытия в гостевой дом Ник объявляет, что приготовит пасту",
         "en": "After arriving at the guesthouse Nick announces he will cook pasta"
       }
+    },
+    "s07-nick-makes-space-at-stove": {
+      "kind": "cg",
+      "src": "assets/vis-s07-nick-makes-space-at-stove.png",
+      "alt": {
+        "ru": "Ник молча освобождает Алисе место у плиты",
+        "en": "Nick quietly makes room for Alice at the stove"
+      }
     }
   },
   "beats": {
@@ -23043,6 +23051,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s07-nick-announces-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-seat-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-nick-makes-space-at-stove",
           "mode": "replace-stage"
         }
       }

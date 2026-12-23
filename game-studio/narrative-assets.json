@@ -222,6 +222,10 @@
       "path": "assets/vis-s07-nick-cropped-video-consent.png",
       "sha256": "3908105de562eee92373a90be493d9ab759d800297abbfd3e6a91d3a256b37e3"
     },
+    "s07-nick-makes-space-at-stove": {
+      "path": "assets/vis-s07-nick-makes-space-at-stove.png",
+      "sha256": "c906fb81cc684c4a576f757eeba578b29a4eadfa67156337b2d483284727abe9"
+    },
     "s07-nick-wet-sleeve-footage": {
       "path": "assets/vis-s07-nick-wet-sleeve-footage.png",
       "sha256": "68f35b8d0fd8b2e490a0a8ce4a5004fde43eddf07cc9f6f54a5dd8f79e6b2e97"
@@ -2138,6 +2142,15 @@
       "desktopPath": "assets/vis-s07-nick-announces-pasta.png",
       "portraitPath": "assets/vis-s07-nick-announces-pasta-portrait.png",
       "sha256": "1aea21b0ced0fc236de4fbe6b26a57c5a1182124af33edb0abcad71714a865b4",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s07-nick-makes-space-at-stove-portrait": {
+      "desktopMediaId": "s07-nick-makes-space-at-stove",
+      "desktopPath": "assets/vis-s07-nick-makes-space-at-stove.png",
+      "portraitPath": "assets/vis-s07-nick-makes-space-at-stove-portrait.png",
+      "sha256": "bd53d3b757ab69fa92e7ca003b0057f5797a439ab1164d095534b391c77e4eba",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
