@@ -2706,6 +2706,14 @@ export const presentationData = {
         "ru": "Алиса размышляет о возвращении домой до окончательного решения",
         "en": "Alice reflects on returning home before deciding the future"
       }
+    },
+    "s42-alice-tentatively-plans-meeting": {
+      "kind": "cg",
+      "src": "assets/vis-s42-alice-tentatively-plans-meeting.png",
+      "alt": {
+        "ru": "Алиса предлагает возможную встречу и сверяет дату",
+        "en": "Alice proposes a possible meeting and checks a tentative date"
+      }
     }
   },
   "beats": {
@@ -26241,6 +26249,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s42-alice-reflects-before-future-decision",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s42-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s42-alice-tentatively-plans-meeting",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s42-c1-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s42-alice-tentatively-plans-meeting",
           "mode": "replace-stage"
         }
       }

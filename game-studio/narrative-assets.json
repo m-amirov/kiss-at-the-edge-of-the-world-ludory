@@ -990,6 +990,10 @@
       "path": "assets/vis-s42-alice-reflects-before-future-decision.png",
       "sha256": "65c19e9427253ae637bef23ed60b739366d5745189c98edebbfa3d3ea45690e4"
     },
+    "s42-alice-tentatively-plans-meeting": {
+      "path": "assets/vis-s42-alice-tentatively-plans-meeting.png",
+      "sha256": "3cc9526839c94bdfc40a64a737f53418d029cb96fd636a92fdd92fd2691d8a5a"
+    },
     "s42-nick-bakery-phone-put-away": {
       "path": "assets/vis-s42-nick-bakery-phone-put-away.png",
       "sha256": "a4af3b36252a8acf8ddeb5b4c0db0845acc356cfb1af3552fba34082e81e67d3"
@@ -3854,6 +3858,15 @@
       "desktopPath": "assets/vis-s42-alice-reflects-before-future-decision.png",
       "portraitPath": "assets/vis-s42-alice-reflects-before-future-decision-portrait.png",
       "sha256": "25c8a550f0dba93f271bfc47fc8281682cca88dc95940bdf6739d7708ce9981e",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s42-alice-tentatively-plans-meeting-portrait": {
+      "desktopMediaId": "s42-alice-tentatively-plans-meeting",
+      "desktopPath": "assets/vis-s42-alice-tentatively-plans-meeting.png",
+      "portraitPath": "assets/vis-s42-alice-tentatively-plans-meeting-portrait.png",
+      "sha256": "aeffaed0318f6d2d2f2c75a6229fd4fe2729cfc9944f66bad1f217ed1d271084",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
