@@ -1086,6 +1086,10 @@
       "path": "assets/vis-s54-alice-nick-karaoke.png",
       "sha256": "c9327f345d06886001e2e60edd2e32e0dbed7526f3a7a033530412ef4d4fc26e"
     },
+    "s54-nick-confesses-on-guesthouse-porch": {
+      "path": "assets/vis-s54-nick-confesses-on-guesthouse-porch.png",
+      "sha256": "0940065e5f7cccfc1d18e9abd9385de3fc262751c0aa6dcb5d1252e4577abd72"
+    },
     "s55-alice-damir-water-pause-after-riding": {
       "path": "assets/vis-s55-alice-damir-water-pause-after-riding.png",
       "sha256": "4b79d1d366b445292449ac7166f24a0b7c773c24f856418c2bb09c7974482ba4"
@@ -3920,6 +3924,15 @@
       "portraitPath": "assets/vis-s42-group-laughs-together-at-evening-table-portrait.png",
       "sha256": "ffcb8037208db7cf8767d8488fd99c910661ff2e0fb6c120ec9fb7d97854d9a3",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s54-nick-confesses-on-guesthouse-porch-portrait": {
+      "desktopMediaId": "s54-nick-confesses-on-guesthouse-porch",
+      "desktopPath": "assets/vis-s54-nick-confesses-on-guesthouse-porch.png",
+      "portraitPath": "assets/vis-s54-nick-confesses-on-guesthouse-porch-portrait.png",
+      "sha256": "c95624ac23c501ff8f5f062a75472a729864996fec343e28cf1fde2446c48a9c",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

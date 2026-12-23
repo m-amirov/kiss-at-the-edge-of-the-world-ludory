@@ -2746,6 +2746,14 @@ export const presentationData = {
         "ru": "Друзья вместе смеются за вечерним столом",
         "en": "Friends laugh together at the evening table"
       }
+    },
+    "s54-nick-confesses-on-guesthouse-porch": {
+      "kind": "cg",
+      "src": "assets/vis-s54-nick-confesses-on-guesthouse-porch.png",
+      "alt": {
+        "ru": "Ник признаётся Алисе на крыльце гостевого дома",
+        "en": "Nick confesses to Alice on the guesthouse porch"
+      }
     }
   },
   "beats": {
@@ -26344,6 +26352,60 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s42-group-laughs-together-at-evening-table",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s54-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s54-nick-confesses-on-guesthouse-porch",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s54-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s54-nick-confesses-on-guesthouse-porch",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s54-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s54-nick-confesses-on-guesthouse-porch",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s54-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s54-nick-confesses-on-guesthouse-porch",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s54-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s54-nick-confesses-on-guesthouse-porch",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s54-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s54-nick-confesses-on-guesthouse-porch",
           "mode": "replace-stage"
         }
       }
