@@ -182,6 +182,10 @@
       "path": "assets/vis-s06-trailhead-thermos.png",
       "sha256": "dafa3e7154705cf7961a0b799d6969bd9de0624a1abb7c5abd14cff5ee73cec1"
     },
+    "s07-alice-eric-group-photo-review": {
+      "path": "assets/vis-s07-alice-eric-group-photo-review.png",
+      "sha256": "74cdb2085e21743e6ba4ce5419fba24706c08ea9d03ac8f48b27cc5a4db00702"
+    },
     "s07-alice-keeps-private-notebook": {
       "path": "assets/vis-s07-alice-keeps-private-notebook.png",
       "sha256": "8553e5978569fd9d4a65f4f76e1734bffd6eeaa83c8e76aa89fba324e008df0d"
@@ -2086,6 +2090,15 @@
       "desktopPath": "assets/vis-s07-nick-cropped-video-consent.png",
       "portraitPath": "assets/vis-s07-nick-cropped-video-consent-portrait.png",
       "sha256": "ed8095cd72518ad99b4a81225971ea6423945469e4e87237aead124626be16e5",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s07-alice-eric-group-photo-review-portrait": {
+      "desktopMediaId": "s07-alice-eric-group-photo-review",
+      "desktopPath": "assets/vis-s07-alice-eric-group-photo-review.png",
+      "portraitPath": "assets/vis-s07-alice-eric-group-photo-review-portrait.png",
+      "sha256": "56baea0d8f8e3473e4f6990d9ed64f4c29697bbbe2d9fd05be9b083387563f3b",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

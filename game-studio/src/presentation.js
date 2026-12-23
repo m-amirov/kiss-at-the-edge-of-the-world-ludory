@@ -1618,6 +1618,14 @@ export const presentationData = {
         "ru": "Ник показывает Алисе обрезанную запись и ждёт её решения",
         "en": "Nick shows Alice the cropped recording and waits for consent"
       }
+    },
+    "s07-alice-eric-group-photo-review": {
+      "kind": "cg",
+      "src": "assets/vis-s07-alice-eric-group-photo-review.png",
+      "alt": {
+        "ru": "Алиса показывает Эрику групповой снимок со смотровой площадки",
+        "en": "Alice shows Eric the group photograph from the lookout"
+      }
     }
   },
   "beats": {
@@ -22966,6 +22974,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s07-nick-cropped-video-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-camera-negotiated-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-alice-eric-group-photo-review",
           "mode": "replace-stage"
         }
       }
