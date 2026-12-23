@@ -2010,6 +2010,14 @@ export const presentationData = {
         "ru": "Алиса читает сообщение Марины и пишет неотправленный черновик на тропе",
         "en": "Alice reads Marina's message and writes an unsent draft on the trail"
       }
+    },
+    "s13-skaftafell-eric-checks-return-sign": {
+      "kind": "cg",
+      "src": "assets/vis-s13-skaftafell-eric-checks-return-sign.png",
+      "alt": {
+        "ru": "Эрик проверяет указатель обратного пути, Алиса подходит к нему у развилки",
+        "en": "Eric checks the return sign and Alice follows him to the trail fork"
+      }
     }
   },
   "beats": {
@@ -24213,6 +24221,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s13-skaftafell-alice-unsent-draft",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-common-b-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-eric-checks-return-sign",
           "mode": "replace-stage"
         }
       }

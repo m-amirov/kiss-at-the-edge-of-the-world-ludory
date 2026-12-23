@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s13-skaftafell-eric-checks-return-sign', 'vis-s13-skaftafell-eric-checks-return-sign-portrait.png'],
   ['s13-skaftafell-alice-unsent-draft', 'vis-s13-skaftafell-alice-unsent-draft-portrait.png'],
   ['s13-skaftafell-alice-nick-gravel-sound', 'vis-s13-skaftafell-alice-nick-gravel-sound-portrait.png'],
   ['s13-skaftafell-water-and-sound-coordination', 'vis-s13-skaftafell-water-and-sound-coordination-portrait.png'],
@@ -378,6 +379,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's13-skaftafell-eric-checks-return-sign': 'vis-s13-skaftafell-eric-checks-return-sign.png',
       's13-skaftafell-alice-unsent-draft': 'vis-s13-skaftafell-alice-unsent-draft.png',
       's13-skaftafell-alice-nick-gravel-sound': 'vis-s13-skaftafell-alice-nick-gravel-sound.png',
       's13-skaftafell-water-and-sound-coordination': 'vis-s13-skaftafell-water-and-sound-coordination.png',
