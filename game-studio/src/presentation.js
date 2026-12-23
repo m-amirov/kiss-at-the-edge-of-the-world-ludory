@@ -1762,6 +1762,14 @@ export const presentationData = {
         "ru": "Ник делает смешной шаг и предлагает Алисе танец, не касаясь её руки",
         "en": "Nick makes a playful solo step and offers Alice a dance without touching her hand"
       }
+    },
+    "s19-alice-private-reflections-photo": {
+      "kind": "cg",
+      "src": "assets/vis-s19-alice-private-reflections-photo.png",
+      "alt": {
+        "ru": "Алиса фотографирует отражения в стекле, Ник остаётся в стороне, яркая вывеска между ними",
+        "en": "Alice photographs their reflections in the pool lobby glass while Nick leaves space, a bright sign between the two silhouettes"
+      }
     }
   },
   "beats": {
@@ -23425,6 +23433,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-nick-offers-dance-before-contact",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-private-photo-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-alice-private-reflections-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-private-photo-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-alice-private-reflections-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-private-photo-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-alice-private-reflections-photo",
           "mode": "replace-stage"
         }
       }

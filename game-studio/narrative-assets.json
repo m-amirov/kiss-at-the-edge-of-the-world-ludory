@@ -434,6 +434,10 @@
       "path": "assets/vis-s18-hofn-room-morning.png",
       "sha256": "fc75aa2d8fbd96ae2ac78a0d47906b8f211680bebdff8bf1f2443894ce33f2ed"
     },
+    "s19-alice-private-reflections-photo": {
+      "path": "assets/vis-s19-alice-private-reflections-photo.png",
+      "sha256": "4378fcd00659da4cdc87c3446085b88c0c76536d8594469e372b780d5bca2451"
+    },
     "s19-hofn-nick-consensual-hug": {
       "path": "assets/vis-s19-hofn-nick-consensual-hug.png",
       "sha256": "f7ebe2c1ced3940fb94c8c7c8e2779e8ad67879b50a4b45febd0cabb5d08b4aa"
@@ -2321,6 +2325,15 @@
       "portraitPath": "assets/vis-s19-nick-offers-dance-before-contact-portrait.png",
       "sha256": "6c942bfc810a5f26d72341b5038b474d3d8254486557a1f94d333e0f41765f2b",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s19-alice-private-reflections-photo-portrait": {
+      "desktopMediaId": "s19-alice-private-reflections-photo",
+      "desktopPath": "assets/vis-s19-alice-private-reflections-photo.png",
+      "portraitPath": "assets/vis-s19-alice-private-reflections-photo-portrait.png",
+      "sha256": "c13d670e48efc226331f3c626bbd49e26d5ac30bac029853fb4e3744776686a7",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
