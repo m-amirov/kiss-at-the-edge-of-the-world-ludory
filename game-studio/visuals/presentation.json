@@ -1736,6 +1736,14 @@
         "ru": "Алиса одна на террасе, рядом с кружкой чая остаток сахара; Дамир ушёл на кухню",
         "en": "Alice alone on the quiet terrace, half-used sugar sachet beside her tea; Damir has gone indoors"
       }
+    },
+    "s66-damir-shows-three-friends-photo": {
+      "kind": "cg",
+      "src": "assets/vis-s66-damir-shows-three-friends-photo.png",
+      "alt": {
+        "ru": "Дамир показывает Алисе фотографию троих друзей с тремя велосипедами у мокрого кирпичного дома",
+        "en": "Damir shows Alice a photograph of exactly three friends and three bicycles beside a wet brick house"
+      }
     }
   },
   "beats": {
@@ -23363,6 +23371,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-alice-quiet-terrace-alone",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-damir-personal-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-damir-shows-three-friends-photo",
           "mode": "replace-stage"
         }
       }
