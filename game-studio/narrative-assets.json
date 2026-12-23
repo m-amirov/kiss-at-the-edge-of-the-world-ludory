@@ -346,6 +346,10 @@
       "path": "assets/vis-s12-vik-street-draft-conversation.png",
       "sha256": "edc199ec2cdd7dbd99f415f304a319727ee0e896b6b089b6a61ef7adeeedee28"
     },
+    "s13-skaftafell-alice-nick-gravel-sound": {
+      "path": "assets/vis-s13-skaftafell-alice-nick-gravel-sound.png",
+      "sha256": "723ff2a68f7f450a37d281f2c38e1a521188bb62290b5cbf65d881a26ee62088"
+    },
     "s13-skaftafell-damir-paper-map": {
       "path": "assets/vis-s13-skaftafell-damir-paper-map.png",
       "sha256": "ee315b2402a46e5792629b8aaf1d98b5d84972a987c3629d7f48d74208ab112b"
@@ -2698,6 +2702,15 @@
       "portraitPath": "assets/vis-s13-skaftafell-water-and-sound-coordination-portrait.png",
       "sha256": "e0d1643074a417f9a169381358c762c2ff7a2463db223cff5c2a6365d0e52b80",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s13-skaftafell-alice-nick-gravel-sound-portrait": {
+      "desktopMediaId": "s13-skaftafell-alice-nick-gravel-sound",
+      "desktopPath": "assets/vis-s13-skaftafell-alice-nick-gravel-sound.png",
+      "portraitPath": "assets/vis-s13-skaftafell-alice-nick-gravel-sound-portrait.png",
+      "sha256": "020836683236c05041f4f4ba41e7cc346feeaadfc005e4141acf6f3ff098bd2d",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

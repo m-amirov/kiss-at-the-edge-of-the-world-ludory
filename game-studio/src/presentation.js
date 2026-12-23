@@ -1994,6 +1994,14 @@ export const presentationData = {
         "ru": "Эрик показывает расширение тропы, Ник готовит диктофон, Дамир перекладывает воду",
         "en": "Eric indicates the trail pullout, Nick prepares his recorder and Damir transfers water"
       }
+    },
+    "s13-skaftafell-alice-nick-gravel-sound": {
+      "kind": "cg",
+      "src": "assets/vis-s13-skaftafell-alice-nick-gravel-sound.png",
+      "alt": {
+        "ru": "Алиса и Ник записывают звук шагов на гравии, уступая тропу прохожим",
+        "en": "Alice and Nick record gravel footsteps while leaving the trail clear for hikers"
+      }
     }
   },
   "beats": {
@@ -24170,6 +24178,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s13-skaftafell-water-and-sound-coordination",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-common-a-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-alice-nick-gravel-sound",
           "mode": "replace-stage"
         }
       }
