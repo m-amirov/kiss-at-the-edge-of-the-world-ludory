@@ -2722,6 +2722,14 @@ export const presentationData = {
         "ru": "Алиса спокойно говорит, что пока не хочет обещать следующую встречу",
         "en": "Alice calmly declines to promise the next meeting yet"
       }
+    },
+    "s42-alice-gives-honest-ending-answer": {
+      "kind": "cg",
+      "src": "assets/vis-s42-alice-gives-honest-ending-answer.png",
+      "alt": {
+        "ru": "Алиса честно говорит, что не будет продолжать роман",
+        "en": "Alice honestly says she will not continue the romance"
+      }
     }
   },
   "beats": {
@@ -26293,6 +26301,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s42-alice-declines-to-promise-next-meeting",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s42-c1-c-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s42-alice-gives-honest-ending-answer",
           "mode": "replace-stage"
         }
       }
