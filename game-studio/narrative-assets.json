@@ -438,6 +438,10 @@
       "path": "assets/vis-s19-alice-finds-locker-wristband.png",
       "sha256": "e9ac004c4a26776b967618a5e5ec3b58e49658b3d3e3caa38e2742c8b8fad356"
     },
+    "s19-alice-nick-choose-cafe-by-bread": {
+      "path": "assets/vis-s19-alice-nick-choose-cafe-by-bread.png",
+      "sha256": "fc3925b1eed764b2b4ad2a5169c3167c131ea13ca8313f7d6b1842508745a0b9"
+    },
     "s19-alice-nick-guesthouse-threshold": {
       "path": "assets/vis-s19-alice-nick-guesthouse-threshold.png",
       "sha256": "f8740e5332b18439217d6b9471e9e4ba96078c92aab715df8d97128735bce60c"
@@ -2477,6 +2481,15 @@
       "portraitPath": "assets/vis-s19-group-breakfast-ordinary-conversation-portrait.png",
       "sha256": "6c175782dbd59c81047b0fc86feae8d2417ed9047317d332dfcc0961364c428d",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s19-alice-nick-choose-cafe-by-bread-portrait": {
+      "desktopMediaId": "s19-alice-nick-choose-cafe-by-bread",
+      "desktopPath": "assets/vis-s19-alice-nick-choose-cafe-by-bread.png",
+      "portraitPath": "assets/vis-s19-alice-nick-choose-cafe-by-bread-portrait.png",
+      "sha256": "aca2f7dd35e9bb91f85db68d62c878e6c5713bab28e1e2864487827f83e4b59b",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

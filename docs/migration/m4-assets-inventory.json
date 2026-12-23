@@ -9931,6 +9931,51 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s19-alice-nick-choose-cafe-by-bread",
+      "role": "cg",
+      "path": "assets/vis-s19-alice-nick-choose-cafe-by-bread.png",
+      "targetPath": "assets/vis-s19-alice-nick-choose-cafe-by-bread.png",
+      "sourceBlobSha": null,
+      "sha256": "fc3925b1eed764b2b4ad2a5169c3167c131ea13ca8313f7d6b1842508745a0b9",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s19-alice-nick-choose-cafe-by-bread.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "fc3925b1eed764b2b4ad2a5169c3167c131ea13ca8313f7d6b1842508745a0b9"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s19-alice-nick-choose-cafe-by-bread.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s19-hofn-street-neutral-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "d073c2f2113cb15e9d3588da8412bdc323b2a904fb196451b44c657fc72774df"
+        },
+        {
+          "path": "assets/vis-s05-bakery-bread-order-counter.png",
+          "sourceBlobSha": null,
+          "sha256": "a4d47d0dec5afb97ac64611449ae261d99543e7d6ac0a3dfbd9c12f9fac1bcec"
+        },
+        {
+          "path": "assets/vis-s19-alice-nick-guesthouse-threshold-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "614328e76df7c743226dadbdea6a7d987ef4cd1d2669204ea7ab6403cc0370cb"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

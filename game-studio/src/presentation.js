@@ -1858,6 +1858,14 @@ export const presentationData = {
         "ru": "Общий завтрак: Ник говорит со всеми о хлебе, погоде и ложке, не превращая личный вечер в шутку",
         "en": "The four travelers share an ordinary breakfast conversation without Nick turning their private evening into a group joke"
       }
+    },
+    "s19-alice-nick-choose-cafe-by-bread": {
+      "kind": "cg",
+      "src": "assets/vis-s19-alice-nick-choose-cafe-by-bread.png",
+      "alt": {
+        "ru": "Алиса предлагает зайти в маленькое кафе по запаху хлеба, Ник опускает телефон с отзывами",
+        "en": "Alice chooses the small cafe by its fresh bread while Nick lowers the phone with reviews"
+      }
     }
   },
   "beats": {
@@ -23665,6 +23673,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-group-breakfast-ordinary-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-breakfast-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-alice-nick-choose-cafe-by-bread",
           "mode": "replace-stage"
         }
       }

@@ -7113,6 +7113,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s19-alice-nick-choose-cafe-by-bread-portrait",
+      "desktopMediaId": "s19-alice-nick-choose-cafe-by-bread",
+      "desktopPath": "assets/vis-s19-alice-nick-choose-cafe-by-bread.png",
+      "portraitPath": "assets/vis-s19-alice-nick-choose-cafe-by-bread-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "aca2f7dd35e9bb91f85db68d62c878e6c5713bab28e1e2864487827f83e4b59b",
+      "dimensions": "941x1670",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "aca2f7dd35e9bb91f85db68d62c878e6c5713bab28e1e2864487827f83e4b59b"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s19-alice-nick-choose-cafe-by-bread.png",
+          "sourceBlobSha": null,
+          "sha256": "fc3925b1eed764b2b4ad2a5169c3167c131ea13ca8313f7d6b1842508745a0b9"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

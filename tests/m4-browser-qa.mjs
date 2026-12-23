@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s19-alice-nick-choose-cafe-by-bread', 'vis-s19-alice-nick-choose-cafe-by-bread-portrait.png'],
   ['s19-group-breakfast-ordinary-conversation', 'vis-s19-group-breakfast-ordinary-conversation-portrait.png'],
   ['s19-nick-offers-bread-not-recording', 'vis-s19-nick-offers-bread-not-recording-portrait.png'],
   ['s19-alice-nick-joke-unrecorded-film-title', 'vis-s19-alice-nick-joke-unrecorded-film-title-portrait.png'],
@@ -359,6 +360,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's19-alice-nick-choose-cafe-by-bread': 'vis-s19-alice-nick-choose-cafe-by-bread.png',
       's19-group-breakfast-ordinary-conversation': 'vis-s19-group-breakfast-ordinary-conversation.png',
       's19-nick-offers-bread-not-recording': 'vis-s19-nick-offers-bread-not-recording.png',
       's19-alice-nick-joke-unrecorded-film-title': 'vis-s19-alice-nick-joke-unrecorded-film-title.png',
