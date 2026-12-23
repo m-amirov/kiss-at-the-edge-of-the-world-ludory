@@ -798,6 +798,10 @@
       "path": "assets/vis-s65-midnight-eric-alice.png",
       "sha256": "424d53e4fba76bc490d22c399a6cd59304f28f60fe696bd2d719f3f2b30d17d5"
     },
+    "s66-alice-terrace-eric-phone-call": {
+      "path": "assets/vis-s66-alice-terrace-eric-phone-call.png",
+      "sha256": "b6b04fc657d63a95ab3a612dea1b6adc648ffe68f2d4d966df48df4c77c198e4"
+    },
     "s66-alice-writes-marina-first-lines": {
       "path": "assets/vis-s66-alice-writes-marina-first-lines.png",
       "sha256": "c398eb3bc2cc3af69498345cc77cfb43c60f11fa32ad88f426e72600529e3af9"
@@ -2190,6 +2194,15 @@
       "desktopPath": "assets/vis-s66-alice-writes-marina-first-lines.png",
       "portraitPath": "assets/vis-s66-alice-writes-marina-first-lines-portrait.png",
       "sha256": "d439f0f11f05624e87ba17ca4e1a091256afba7790032bf6b66cef9ec380180e",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s66-alice-terrace-eric-phone-call-portrait": {
+      "desktopMediaId": "s66-alice-terrace-eric-phone-call",
+      "desktopPath": "assets/vis-s66-alice-terrace-eric-phone-call.png",
+      "portraitPath": "assets/vis-s66-alice-terrace-eric-phone-call-portrait.png",
+      "sha256": "87c267aa0d6d7b087458772de66826bb657993c49f15d0120549a4de63c29a9e",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

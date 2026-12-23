@@ -1682,6 +1682,14 @@ export const presentationData = {
         "ru": "Алиса пишет в блокноте первые строки для Марины",
         "en": "Alice writes her first lines for Marina in her notebook"
       }
+    },
+    "s66-alice-terrace-eric-phone-call": {
+      "kind": "cg",
+      "src": "assets/vis-s66-alice-terrace-eric-phone-call.png",
+      "alt": {
+        "ru": "Алиса выходит на террасу, Эрик ещё говорит по телефону, Ник и Дамир на кухне",
+        "en": "Alice steps onto the terrace while Eric is still on the phone and Nick and Damir talk in the kitchen"
+      }
     }
   },
   "beats": {
@@ -23156,6 +23164,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-alice-writes-marina-first-lines",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-35": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-alice-terrace-eric-phone-call",
           "mode": "replace-stage"
         }
       }
