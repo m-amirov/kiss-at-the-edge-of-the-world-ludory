@@ -22865,6 +22865,42 @@ export const presentationData = {
           "mode": "replace-stage"
         }
       }
+    ],
+    "s66-intro-36": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-37": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-38": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-39": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
     ]
   }
 };
