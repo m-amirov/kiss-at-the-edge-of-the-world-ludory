@@ -950,6 +950,10 @@
       "path": "assets/vis-s38-alice-nick-ordinary-walk-after-choice.png",
       "sha256": "c33f5c347920eb881e68e5d05fb84b2e7775423c01ef62b526daa31a163d785a"
     },
+    "s38-alice-nick-respect-recording-boundary": {
+      "path": "assets/vis-s38-alice-nick-respect-recording-boundary.png",
+      "sha256": "0b463fbc6468c3c3877613aa6e1761d1b277be25bb497da0cd7e9f10a6ac7535"
+    },
     "s38-alice-reflects-on-ordinary-day": {
       "path": "assets/vis-s38-alice-reflects-on-ordinary-day.png",
       "sha256": "7be9efe401e60819f8a952d2b8ce8ee947e1ab02fcb1185f434820850e9b0d6d"
@@ -3672,6 +3676,15 @@
       "desktopPath": "assets/vis-s38-alice-nick-ordinary-walk-after-choice.png",
       "portraitPath": "assets/vis-s38-alice-nick-ordinary-walk-after-choice-portrait.png",
       "sha256": "fee50cdd4dea0ada4913d5d52751e0c41cad232b02f857366347f408b966af98",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s38-alice-nick-respect-recording-boundary-portrait": {
+      "desktopMediaId": "s38-alice-nick-respect-recording-boundary",
+      "desktopPath": "assets/vis-s38-alice-nick-respect-recording-boundary.png",
+      "portraitPath": "assets/vis-s38-alice-nick-respect-recording-boundary-portrait.png",
+      "sha256": "71e0489c62ebcf9a85e41f666945d2b2572748368e8ccc9ac7ea349953b31892",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

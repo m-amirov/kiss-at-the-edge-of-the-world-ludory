@@ -14761,6 +14761,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s38-alice-nick-respect-recording-boundary",
+      "role": "cg",
+      "path": "assets/vis-s38-alice-nick-respect-recording-boundary.png",
+      "targetPath": "assets/vis-s38-alice-nick-respect-recording-boundary.png",
+      "sourceBlobSha": null,
+      "sha256": "0b463fbc6468c3c3877613aa6e1761d1b277be25bb497da0cd7e9f10a6ac7535",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s38-alice-nick-respect-recording-boundary.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "0b463fbc6468c3c3877613aa6e1761d1b277be25bb497da0cd7e9f10a6ac7535"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s38-alice-nick-respect-recording-boundary.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/vis-s38-nick-offers-two-museum-tickets.png",
+          "sourceBlobSha": null,
+          "sha256": "e49da556caf1c6275e1a4fe1c9e3cc3f548a18f61f92d78e1c8d6d2a8c0584d0"
+        },
+        {
+          "path": "assets/vis-s38-alice-declines-weekend-promise.png",
+          "sourceBlobSha": null,
+          "sha256": "8708bd6dc8e1a03ecb02f4e85efd77d80cf057a9a1228234d540ff55b2c05236"
+        },
+        {
+          "path": "assets/vis-s38-alice-nick-coffee-weather-joke-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "c02a4b2e95a93d3b24f4de9e7e79ccc2ef4653341c8b62cd92b41c23e27439dc"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

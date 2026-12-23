@@ -2594,6 +2594,14 @@ export const presentationData = {
         "ru": "Алиса и Ник непринуждённо разговаривают на прогулке после выбора",
         "en": "Alice and Nick chat on an ordinary walk after either authored choice"
       }
+    },
+    "s38-alice-nick-respect-recording-boundary": {
+      "kind": "cg",
+      "src": "assets/vis-s38-alice-nick-respect-recording-boundary.png",
+      "alt": {
+        "ru": "Алиса и Ник спокойно разговаривают о границах записи, без устройств",
+        "en": "Alice and Nick quietly discuss recording boundaries without using devices"
+      }
     }
   },
   "beats": {
@@ -25877,6 +25885,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s38-alice-nick-ordinary-walk-after-choice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-s33-c90-echo-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-nick-respect-recording-boundary",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-s33-c90-echo-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-nick-respect-recording-boundary",
           "mode": "replace-stage"
         }
       }
