@@ -2634,6 +2634,14 @@ export const presentationData = {
         "ru": "Дамир снимает перчатки и предлагает Алисе выбрать музыку",
         "en": "Damir removes his gloves and asks Alice to choose music"
       }
+    },
+    "s55-group-reunites-at-farm-gates": {
+      "kind": "cg",
+      "src": "assets/vis-s55-group-reunites-at-farm-gates.png",
+      "alt": {
+        "ru": "Группа встречается у ворот фермы, Ник и Эрик приехали за кофе",
+        "en": "The group reunites at the farm gates with Nick and Eric carrying coffee"
+      }
     }
   },
   "beats": {
@@ -26025,6 +26033,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s55-damir-removes-gloves-and-asks-music",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-group-reunites-at-farm-gates",
           "mode": "replace-stage"
         }
       }
