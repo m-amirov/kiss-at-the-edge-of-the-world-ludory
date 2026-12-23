@@ -978,6 +978,10 @@
       "path": "assets/vis-s58-seydisfjordur-group-grocery-walk.png",
       "sha256": "ac3b2e51e6182e7e5f0c3c204856ba96093c9ff5413a3b9426de8d7cef118110"
     },
+    "s61-alice-browses-used-book-shelf": {
+      "path": "assets/vis-s61-alice-browses-used-book-shelf.png",
+      "sha256": "b63d7f35d90c224d2922e6cc73e7ff38591e386ba2fb2ae2bb3fed5da4390e3b"
+    },
     "s61-alice-eats-bun-alone-on-bench": {
       "path": "assets/vis-s61-alice-eats-bun-alone-on-bench.png",
       "sha256": "bbde738617f78f52745d2477dd7d363ec634ff1b074a45c620c3c11910a27fa9"
@@ -3140,6 +3144,15 @@
       "portraitPath": "assets/vis-s61-alice-eats-bun-alone-on-bench-portrait.png",
       "sha256": "d23ed92494b3286785907a1c39641c4c88d3165c5c2eb78cf1b86a92907d4860",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s61-alice-browses-used-book-shelf-portrait": {
+      "desktopMediaId": "s61-alice-browses-used-book-shelf",
+      "desktopPath": "assets/vis-s61-alice-browses-used-book-shelf.png",
+      "portraitPath": "assets/vis-s61-alice-browses-used-book-shelf-portrait.png",
+      "sha256": "15b47e56d61b27c0311bea977bc1c6d59d977666d5e2c404e86e11189319159d",
+      "dimensions": "940x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

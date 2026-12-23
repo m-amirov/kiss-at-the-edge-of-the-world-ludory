@@ -2266,6 +2266,14 @@ export const presentationData = {
         "ru": "Алиса ест булочку одна на скамейке у освещённой улицы без заметок",
         "en": "Alice eats her bun alone on a bench by the lit street without taking notes"
       }
+    },
+    "s61-alice-browses-used-book-shelf": {
+      "kind": "cg",
+      "src": "assets/vis-s61-alice-browses-used-book-shelf.png",
+      "alt": {
+        "ru": "Алиса задерживается у полки подержанных книг",
+        "en": "Alice spends a little longer browsing the secondhand book shelf"
+      }
     }
   },
   "beats": {
@@ -24910,6 +24918,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s61-alice-eats-bun-alone-on-bench",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-bookstore-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-alice-browses-used-book-shelf",
           "mode": "replace-stage"
         }
       }
