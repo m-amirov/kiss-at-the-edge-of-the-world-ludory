@@ -638,6 +638,10 @@
       "path": "assets/vis-s30-alice-damir-clinic-interview-letter.png",
       "sha256": "4fa54c57a8048abb5cd0af15ab9ecd9230b71c8c706ed6ed6b6ddc762cb28750"
     },
+    "s30-alice-damir-leave-cafe-no-new-agreement": {
+      "path": "assets/vis-s30-alice-damir-leave-cafe-no-new-agreement.png",
+      "sha256": "2b78ff03b59bde15b59d017c70e82c3154a5a9f8125b83907bc1256b1d6a4a98"
+    },
     "s30-alice-damir-lunch-no-premature-promise": {
       "path": "assets/vis-s30-alice-damir-lunch-no-premature-promise.png",
       "sha256": "1daffa4c481771a0ecf343447b312e1a1af4080979e1df4a48f2af8fb7b47636"
@@ -2568,6 +2572,15 @@
       "portraitPath": "assets/vis-s30-alice-damir-lunch-no-premature-promise-portrait.png",
       "sha256": "92cf840fe0395dd03aeaa7439a760efa3e1e1c4bebb89a319ffa03b3b50e3b56",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s30-alice-damir-leave-cafe-no-new-agreement-portrait": {
+      "desktopMediaId": "s30-alice-damir-leave-cafe-no-new-agreement",
+      "desktopPath": "assets/vis-s30-alice-damir-leave-cafe-no-new-agreement.png",
+      "portraitPath": "assets/vis-s30-alice-damir-leave-cafe-no-new-agreement-portrait.png",
+      "sha256": "643b4a838d8ea4bea01c22a2438878e05e11f7ae3e34702e3d10edebcf7e46b7",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

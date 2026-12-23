@@ -1914,6 +1914,14 @@ export const presentationData = {
         "ru": "Дамир и Алиса возвращаются к обычному обеду, Ник и Эрик разговаривают за окном; без прикосновения и обещания",
         "en": "Alice and Damir return to ordinary lunch conversation, Nick and Eric talk outside, before any promise or touch"
       }
+    },
+    "s30-alice-damir-leave-cafe-no-new-agreement": {
+      "kind": "cg",
+      "src": "assets/vis-s30-alice-damir-leave-cafe-no-new-agreement.png",
+      "alt": {
+        "ru": "Алиса и Дамир выходят из кафе после обеда без новой договорённости",
+        "en": "Alice and Damir leave the cafe after lunch without making a new agreement"
+      }
     }
   },
   "beats": {
@@ -23892,6 +23900,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s30-alice-damir-lunch-no-premature-promise",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-c1-b-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-leave-cafe-no-new-agreement",
           "mode": "replace-stage"
         }
       }

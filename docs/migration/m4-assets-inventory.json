@@ -10231,6 +10231,46 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s30-alice-damir-leave-cafe-no-new-agreement",
+      "role": "cg",
+      "path": "assets/vis-s30-alice-damir-leave-cafe-no-new-agreement.png",
+      "targetPath": "assets/vis-s30-alice-damir-leave-cafe-no-new-agreement.png",
+      "sourceBlobSha": null,
+      "sha256": "2b78ff03b59bde15b59d017c70e82c3154a5a9f8125b83907bc1256b1d6a4a98",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s30-alice-damir-leave-cafe-no-new-agreement.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "2b78ff03b59bde15b59d017c70e82c3154a5a9f8125b83907bc1256b1d6a4a98"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s30-alice-damir-leave-cafe-no-new-agreement.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s30-alice-damir-lunch-no-premature-promise.png",
+          "sourceBlobSha": null,
+          "sha256": "1daffa4c481771a0ecf343447b312e1a1af4080979e1df4a48f2af8fb7b47636"
+        },
+        {
+          "path": "assets/vis-s19-alice-nick-guesthouse-threshold-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "614328e76df7c743226dadbdea6a7d987ef4cd1d2669204ea7ab6403cc0370cb"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

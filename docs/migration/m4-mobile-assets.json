@@ -7354,6 +7354,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s30-alice-damir-leave-cafe-no-new-agreement-portrait",
+      "desktopMediaId": "s30-alice-damir-leave-cafe-no-new-agreement",
+      "desktopPath": "assets/vis-s30-alice-damir-leave-cafe-no-new-agreement.png",
+      "portraitPath": "assets/vis-s30-alice-damir-leave-cafe-no-new-agreement-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "643b4a838d8ea4bea01c22a2438878e05e11f7ae3e34702e3d10edebcf7e46b7",
+      "dimensions": "941x1670",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "643b4a838d8ea4bea01c22a2438878e05e11f7ae3e34702e3d10edebcf7e46b7"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s30-alice-damir-leave-cafe-no-new-agreement.png",
+          "sourceBlobSha": null,
+          "sha256": "2b78ff03b59bde15b59d017c70e82c3154a5a9f8125b83907bc1256b1d6a4a98"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
