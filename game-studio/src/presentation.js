@@ -2322,6 +2322,14 @@ export const presentationData = {
         "ru": "Группа разговаривает с пожилой женщиной у перенесённой остановки",
         "en": "The group talks with an elderly woman at the relocated bus stop"
       }
+    },
+    "s11-nick-front-seat-and-alice-note": {
+      "kind": "cg",
+      "src": "assets/vis-s11-nick-front-seat-and-alice-note.png",
+      "alt": {
+        "ru": "Эрик предлагает Нику переднее сиденье, Алиса записывает наблюдение",
+        "en": "Eric offers Nick the front passenger seat while Alice writes her observation"
+      }
     }
   },
   "beats": {
@@ -25083,6 +25091,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s11-group-walks-woman-to-bus-stop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s11-common-b-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s11-nick-front-seat-and-alice-note",
           "mode": "replace-stage"
         }
       }
