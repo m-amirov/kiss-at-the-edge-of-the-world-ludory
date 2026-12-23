@@ -2170,6 +2170,14 @@ export const presentationData = {
         "ru": "Ник спрашивает Эрика о разрешении использовать запись, Эрик просит дать послушать до публикации",
         "en": "Nick asks Eric about using the audio and Eric requests a listen before publication"
       }
+    },
+    "s15-alice-closes-private-draft-in-van": {
+      "kind": "cg",
+      "src": "assets/vis-s15-alice-closes-private-draft-in-van.png",
+      "alt": {
+        "ru": "Алиса закрывает личный черновик в машине, Ник смотрит в окно",
+        "en": "Alice closes her private draft in the van while Nick looks out the window"
+      }
     }
   },
   "beats": {
@@ -24670,6 +24678,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s15-van-nick-asks-eric-audio-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-b-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-alice-closes-private-draft-in-van",
           "mode": "replace-stage"
         }
       }
