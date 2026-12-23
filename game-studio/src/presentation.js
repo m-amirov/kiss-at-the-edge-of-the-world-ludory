@@ -1714,6 +1714,14 @@ export const presentationData = {
         "ru": "Алиса замечает сложенный листок, появившийся под закрытой дверью",
         "en": "Alice notices a folded note slip under her closed door"
       }
+    },
+    "s66-alice-clips-hat-scarf-note": {
+      "kind": "cg",
+      "src": "assets/vis-s66-alice-clips-hat-scarf-note.png",
+      "alt": {
+        "ru": "Алиса прикрепляет к блокноту записку с рисунком жёлтой шапки и словами «Шарф не забудь»",
+        "en": "Alice clips the note with a yellow hat drawing and the scarf reminder into her notebook"
+      }
     }
   },
   "beats": {
@@ -23233,6 +23241,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-folded-note-under-door",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-common-b-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-alice-clips-hat-scarf-note",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-common-b-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-alice-clips-hat-scarf-note",
           "mode": "replace-stage"
         }
       }

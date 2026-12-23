@@ -798,6 +798,10 @@
       "path": "assets/vis-s65-midnight-eric-alice.png",
       "sha256": "424d53e4fba76bc490d22c399a6cd59304f28f60fe696bd2d719f3f2b30d17d5"
     },
+    "s66-alice-clips-hat-scarf-note": {
+      "path": "assets/vis-s66-alice-clips-hat-scarf-note.png",
+      "sha256": "558e14e71a476e82717e52377b715d3fb3af0aaf9f22b90f9b1f99aa1173ba0d"
+    },
     "s66-alice-saves-ace-notebook": {
       "path": "assets/vis-s66-alice-saves-ace-notebook.png",
       "sha256": "e92532381114ef1533bc1e8152436e3da48463140633b379671c8af2cde405eb"
@@ -2243,6 +2247,15 @@
       "portraitPath": "assets/vis-s66-folded-note-under-door-portrait.png",
       "sha256": "9a1fe5bfa48499beab6015b4cffe9e181eb311b8c85306ab7015214eb78d4cef",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s66-alice-clips-hat-scarf-note-portrait": {
+      "desktopMediaId": "s66-alice-clips-hat-scarf-note",
+      "desktopPath": "assets/vis-s66-alice-clips-hat-scarf-note.png",
+      "portraitPath": "assets/vis-s66-alice-clips-hat-scarf-note-portrait.png",
+      "sha256": "a2034703c830104949e373f9261073989b58b2bb436a314db50b250680d9eea1",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
