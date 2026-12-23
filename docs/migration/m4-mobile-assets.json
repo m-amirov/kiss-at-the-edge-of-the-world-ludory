@@ -11299,6 +11299,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s59-group-sings-childhood-tunes-portrait",
+      "desktopMediaId": "s59-group-sings-childhood-tunes",
+      "desktopPath": "assets/vis-s59-group-sings-childhood-tunes.png",
+      "portraitPath": "assets/vis-s59-group-sings-childhood-tunes-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "50d0148570af40ae8e2638822262d47080e5fd40f97e36bf257ea7e3da1ec866",
+      "dimensions": "941x1671",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "50d0148570af40ae8e2638822262d47080e5fd40f97e36bf257ea7e3da1ec866"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s59-group-sings-childhood-tunes.png",
+          "sourceBlobSha": null,
+          "sha256": "7a806dbe239433bc7b53a93f8ec83870d7c083a844376e1d38581851b9caf166"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

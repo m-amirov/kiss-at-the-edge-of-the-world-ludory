@@ -2674,6 +2674,14 @@ export const presentationData = {
         "ru": "Группа обсуждает песню для дороги, Эрик показывает ключи",
         "en": "The group debates a road song while Eric holds the keys"
       }
+    },
+    "s59-group-sings-childhood-tunes": {
+      "kind": "cg",
+      "src": "assets/vis-s59-group-sings-childhood-tunes.png",
+      "alt": {
+        "ru": "Группа поёт старые мелодии и смеётся, Эрик доедает бутерброд",
+        "en": "The group sings childhood tunes and laughs while Eric finishes his sandwich"
+      }
     }
   },
   "beats": {
@@ -26137,6 +26145,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s59-group-debates-road-song-with-keys",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s59-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s59-group-sings-childhood-tunes",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s59-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s59-group-sings-childhood-tunes",
           "mode": "replace-stage"
         }
       }
