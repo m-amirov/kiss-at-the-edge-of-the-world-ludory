@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s38-alice-declines-weekend-promise', 'vis-s38-alice-declines-weekend-promise-portrait.png'],
   ['s38-alice-invites-nick-ordinary-weekend', 'vis-s38-alice-invites-nick-ordinary-weekend-portrait.png'],
   ['s38-alice-reflects-on-ordinary-day', 'vis-s38-alice-reflects-on-ordinary-day-portrait.png'],
   ['s26-damir-lets-alice-enter-first', 'vis-s26-damir-lets-alice-enter-first-portrait.png'],
@@ -446,6 +447,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's38-alice-declines-weekend-promise': 'vis-s38-alice-declines-weekend-promise.png',
       's38-alice-invites-nick-ordinary-weekend': 'vis-s38-alice-invites-nick-ordinary-weekend.png',
       's38-alice-reflects-on-ordinary-day': 'vis-s38-alice-reflects-on-ordinary-day.png',
       's26-damir-lets-alice-enter-first': 'vis-s26-damir-lets-alice-enter-first.png',

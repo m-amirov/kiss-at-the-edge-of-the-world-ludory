@@ -922,6 +922,10 @@
       "path": "assets/vis-s37-snaefellsnes-guesthouse-day.png",
       "sha256": "eaef888cc0f4d38058c4f8c58eba13818903dc1e26a264ae65fabd28050f60df"
     },
+    "s38-alice-declines-weekend-promise": {
+      "path": "assets/vis-s38-alice-declines-weekend-promise.png",
+      "sha256": "8708bd6dc8e1a03ecb02f4e85efd77d80cf057a9a1228234d540ff55b2c05236"
+    },
     "s38-alice-invites-nick-ordinary-weekend": {
       "path": "assets/vis-s38-alice-invites-nick-ordinary-weekend.png",
       "sha256": "fa33db950d1b85d2780f021b6c29102824369889c3cab3404a5c06a2a9e22795"
@@ -3607,6 +3611,15 @@
       "desktopPath": "assets/vis-s38-alice-invites-nick-ordinary-weekend.png",
       "portraitPath": "assets/vis-s38-alice-invites-nick-ordinary-weekend-portrait.png",
       "sha256": "3475e10ed04b34ec656bce9e9770f5f2193161688e1539f85f96d7353000cbc3",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s38-alice-declines-weekend-promise-portrait": {
+      "desktopMediaId": "s38-alice-declines-weekend-promise",
+      "desktopPath": "assets/vis-s38-alice-declines-weekend-promise.png",
+      "portraitPath": "assets/vis-s38-alice-declines-weekend-promise-portrait.png",
+      "sha256": "dc71e955eb331d7e6dcf0cf05683c5024c33afd05d7206fd5f247585f5dc7e63",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

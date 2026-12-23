@@ -2554,6 +2554,14 @@ export const presentationData = {
         "ru": "Алиса предлагает Нику обычные выходные без обязательной съёмки",
         "en": "Alice invites Nick to an ordinary weekend without obligatory filming"
       }
+    },
+    "s38-alice-declines-weekend-promise": {
+      "kind": "cg",
+      "src": "assets/vis-s38-alice-declines-weekend-promise.png",
+      "alt": {
+        "ru": "Алиса не обещает выходные, Ник предлагает пройти до почты",
+        "en": "Alice declines to promise a weekend and Nick suggests walking to the post office"
+      }
     }
   },
   "beats": {
@@ -25774,6 +25782,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s38-alice-invites-nick-ordinary-weekend",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-declines-weekend-promise",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-c1-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-declines-weekend-promise",
           "mode": "replace-stage"
         }
       }
