@@ -478,6 +478,10 @@
       "path": "assets/vis-s15-evening-alice-eric-bird-field-guide.png",
       "sha256": "334d0483b74e4e8d91e32a3472a6015a453958765a5872d97890391f4700702e"
     },
+    "s15-evening-alice-eric-walk-to-lamp": {
+      "path": "assets/vis-s15-evening-alice-eric-walk-to-lamp.png",
+      "sha256": "a52d4becdd850d943f1f79fea1bc593251ad2ad110c9739847e39b25ee571333"
+    },
     "s15-jokulsarlon-lagoon": {
       "path": "assets/vis-s15-jokulsarlon-lagoon.webp",
       "sha256": "0721cc3745cc93d3e44d04672130fab45b20bd5a843c7417a1853c270dfcd406"
@@ -3010,6 +3014,15 @@
       "portraitPath": "assets/vis-s15-evening-alice-eric-bird-field-guide-portrait.png",
       "sha256": "2c897aa7331400f1a3d23ceb1e4beee798b49ec725abed9513b111e40644a3d4",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s15-evening-alice-eric-walk-to-lamp-portrait": {
+      "desktopMediaId": "s15-evening-alice-eric-walk-to-lamp",
+      "desktopPath": "assets/vis-s15-evening-alice-eric-walk-to-lamp.png",
+      "portraitPath": "assets/vis-s15-evening-alice-eric-walk-to-lamp-portrait.png",
+      "sha256": "0b9770099a7485e6f71d8523761b8baa312ad5844f72601a1cfa2df20b90fd4f",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
