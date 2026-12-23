@@ -2466,6 +2466,14 @@ export const presentationData = {
         "ru": "Эрик предлагает Алисе сухую салфетку для блокнота",
         "en": "Eric offers Alice a dry napkin for her notebook"
       }
+    },
+    "s26-alice-crosses-out-opening-line": {
+      "kind": "cg",
+      "src": "assets/vis-s26-alice-crosses-out-opening-line.png",
+      "alt": {
+        "ru": "Алиса вычёркивает фразу из блокнота у подоконника до решения",
+        "en": "Alice crosses out the opening line in her notebook before her decision"
+      }
     }
   },
   "beats": {
@@ -25506,6 +25514,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-eric-offers-dry-napkin",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-crosses-out-opening-line",
           "mode": "replace-stage"
         }
       }

@@ -13901,6 +13901,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s26-alice-crosses-out-opening-line",
+      "role": "cg",
+      "path": "assets/vis-s26-alice-crosses-out-opening-line.png",
+      "targetPath": "assets/vis-s26-alice-crosses-out-opening-line.png",
+      "sourceBlobSha": null,
+      "sha256": "b86f361a9b0f0d2d77089a1564c655cd8098f89e79db31e09625ac2d82bb43e5",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s26-alice-crosses-out-opening-line.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "b86f361a9b0f0d2d77089a1564c655cd8098f89e79db31e09625ac2d82bb43e5"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s26-alice-crosses-out-opening-line.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/cg/s26-alice-choice.png",
+          "sourceBlobSha": "e253a64ce4b2d6a76146b57880b76102247431ee",
+          "sha256": "d6b566b4ec753e88603d0eb16822ea4bf9fb1d9415615fad7d4e0c96829cef4f"
+        },
+        {
+          "path": "assets/backgrounds/s26-eastfjords-guesthouse-courtyard.png",
+          "sourceBlobSha": "492c74eb7830870a612d57d145b5ba134bacbefb",
+          "sha256": "f165bd26a68f0c9c1ab1d4ec73d6fc6d28780fe9004fd5f965e781bc71ed9431"
+        },
+        {
+          "path": "assets/vis-s65-alice-midnight-stair-descent.png",
+          "sourceBlobSha": null,
+          "sha256": "81ab0c91fa96b3417c4750fa1c811e3516939e6e9d600b45403a94aca9b47da8"
+        },
+        {
+          "path": "assets/vis-s65-alice-revises-private-notebook-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "5a3af36ecc6f0672a1444e43db769a229cdd99b5b68cb587ee94a6ab52192dc1"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

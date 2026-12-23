@@ -778,6 +778,10 @@
       "path": "assets/vis-s26-alice-choice.png",
       "sha256": "d6b566b4ec753e88603d0eb16822ea4bf9fb1d9415615fad7d4e0c96829cef4f"
     },
+    "s26-alice-crosses-out-opening-line": {
+      "path": "assets/vis-s26-alice-crosses-out-opening-line.png",
+      "sha256": "b86f361a9b0f0d2d77089a1564c655cd8098f89e79db31e09625ac2d82bb43e5"
+    },
     "s26-alice-group-decision": {
       "path": "assets/vis-s26-alice-group-decision.png",
       "sha256": "c004c5d51f0bd0abfb792c75a878f0fba2d318b4b63076f79d11d3257bac13e3"
@@ -3465,6 +3469,15 @@
       "portraitPath": "assets/vis-s09-eric-offers-dry-napkin-portrait.png",
       "sha256": "b2eeaaec465e3343a89a028424be355f9e0933ce1cb322dbcd7af02aacf39916",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s26-alice-crosses-out-opening-line-portrait": {
+      "desktopMediaId": "s26-alice-crosses-out-opening-line",
+      "desktopPath": "assets/vis-s26-alice-crosses-out-opening-line.png",
+      "portraitPath": "assets/vis-s26-alice-crosses-out-opening-line-portrait.png",
+      "sha256": "0930d95e59c8df2b9f51216ee55b386b461348d2fe81d0c249a4d2949560181b",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
