@@ -23297,6 +23297,33 @@ export const presentationData = {
           "mode": "replace-stage"
         }
       }
+    ],
+    "s10-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
     ]
   }
 };

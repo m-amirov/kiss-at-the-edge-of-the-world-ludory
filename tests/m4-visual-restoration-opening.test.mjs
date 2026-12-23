@@ -672,3 +672,12 @@ test('new source-bound CG s66-alice-clips-hat-scarf-note',()=>{
 test('new source-bound CG s66-alice-joins-doorway-planning',()=>{
  const row={"id": "s66-alice-joins-doorway-planning", "sha": "7cb22925fb5914182dd394ea58dbb640ab22b6319eb0d008e954f9150cb32aa2", "portrait_sha": "22f6cb001cee9c56db62b5b106c1bd87172d0fa8c99b26e3daa295f74c3b1d52", "beats": ["s66-common-b-05", "s66-common-b-06", "s66-common-b-07"], "boundaries": ["s66-common-b-04", "s66-common-a-01", "s66-damir-neutral-01"]};const m=presentationData.media[row.id];assert.equal(m?.kind,'cg');const b=readFileSync(asset(m.src));const p=readFileSync(asset('assets/vis-'+row.id+'-portrait.png'));assert.equal(createHash('sha256').update(b).digest('hex'),row.sha);assert.equal(createHash('sha256').update(p).digest('hex'),row.portrait_sha);assert.deepEqual([b.readUInt32BE(16),b.readUInt32BE(20)],[1672, 941]);assert.deepEqual([p.readUInt32BE(16),p.readUInt32BE(20)],[941, 1672]);for(const beat of row.beats)assert.deepEqual(presentationData.beats[beat]?.[0]?.cg,{mediaId:row.id,mode:'replace-stage'},beat);for(const beat of row.boundaries)assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,row.id,beat);assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
 });
+
+
+test('S10 roadside song conversation preserves the author positioned CG across three adjacent lines',()=>{
+ const media='s10-vik-road-song', image=readFileSync(asset(presentationData.media[media].src)), portrait=readFileSync(asset('assets/vis-s10-vik-road-song-portrait.png'));
+ assert.equal(createHash('sha256').update(image).digest('hex'),'df56b1a22cbb3a94868c4e9a5815fe60fbe8a574375d5c3a5c89ae135f1acc93');
+ assert.equal(createHash('sha256').update(portrait).digest('hex'),'19fac68e95c05b60102651bc5019ff5039a5326d1bde4a6e5ffa05b8896cd0f8');
+ for(const beat of ['s10-intro-01','s10-intro-02','s10-intro-03','s10-intro-04','s10-intro-05'])assert.equal(presentationData.beats[beat]?.[0]?.cg?.mediaId,media,beat);
+ assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
+});
