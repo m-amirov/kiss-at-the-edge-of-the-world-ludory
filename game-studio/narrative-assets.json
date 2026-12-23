@@ -430,6 +430,10 @@
       "path": "assets/vis-s14-lagoon-road.png",
       "sha256": "17c88d319dff19d82022a8369f51c0614b369391a1282f1422f07392108eb2a9"
     },
+    "s14-nick-shows-sound-notes-at-van": {
+      "path": "assets/vis-s14-nick-shows-sound-notes-at-van.png",
+      "sha256": "bc0121b462b653d086067502573996f14f12f6856bdab52c61d206bfeadadcfd"
+    },
     "s14-skaftafell-chosen-walking-pace": {
       "path": "assets/vis-s14-skaftafell-chosen-walking-pace.png",
       "sha256": "a2e261aab8c9b782e72d3a3bdfe497a6d2ea6437bdb73821efdc10c90adb0854"
@@ -2853,6 +2857,15 @@
       "desktopPath": "assets/vis-s14-skaftafell-sunlight-overlook-chosen-pace.png",
       "portraitPath": "assets/vis-s14-skaftafell-sunlight-overlook-chosen-pace-portrait.png",
       "sha256": "90451ea876a1869197ebbf4e2f558457a8528095ab6acf9e0861661ba4db5bd8",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s14-nick-shows-sound-notes-at-van-portrait": {
+      "desktopMediaId": "s14-nick-shows-sound-notes-at-van",
+      "desktopPath": "assets/vis-s14-nick-shows-sound-notes-at-van.png",
+      "portraitPath": "assets/vis-s14-nick-shows-sound-notes-at-van-portrait.png",
+      "sha256": "f1cce246e65b2cbb30d3233c74ad8341114b3c0d9bf35831db59ccdf39e01d1a",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

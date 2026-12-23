@@ -2090,6 +2090,14 @@ export const presentationData = {
         "ru": "Алиса и Эрик идут в выбранном ею темпе и видят солнечный просвет над долиной",
         "en": "Alice and Eric walk at her chosen pace and see sunlight crossing the valley"
       }
+    },
+    "s14-nick-shows-sound-notes-at-van": {
+      "kind": "cg",
+      "src": "assets/vis-s14-nick-shows-sound-notes-at-van.png",
+      "alt": {
+        "ru": "Ник показывает Алисе свои звуковые заметки у машины",
+        "en": "Nick shows Alice his sound notes beside the van"
+      }
     }
   },
   "beats": {
@@ -24437,6 +24445,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s14-skaftafell-sunlight-overlook-chosen-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-nick-shows-sound-notes-at-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-b-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-nick-shows-sound-notes-at-van",
           "mode": "replace-stage"
         }
       }
