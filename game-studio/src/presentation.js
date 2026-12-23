@@ -1842,6 +1842,14 @@ export const presentationData = {
         "ru": "Алиса путает слова названия неснятого фильма, Ник смеётся, ничего не записывая",
         "en": "Alice deliberately mixes up the unrecorded film title and Nick laughs without recording anything"
       }
+    },
+    "s19-nick-offers-bread-not-recording": {
+      "kind": "cg",
+      "src": "assets/vis-s19-nick-offers-bread-not-recording.png",
+      "alt": {
+        "ru": "Алиса не хочет снимать сегодня, Ник спокойно пододвигает тарелку с хлебом",
+        "en": "Alice declines recording today and Nick calmly slides a plate of bread toward her"
+      }
     }
   },
   "beats": {
@@ -23631,6 +23639,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-alice-nick-joke-unrecorded-film-title",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-p-c-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-nick-offers-bread-not-recording",
           "mode": "replace-stage"
         }
       }

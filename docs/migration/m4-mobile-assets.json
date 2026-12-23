@@ -7027,6 +7027,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s19-nick-offers-bread-not-recording-portrait",
+      "desktopMediaId": "s19-nick-offers-bread-not-recording",
+      "desktopPath": "assets/vis-s19-nick-offers-bread-not-recording.png",
+      "portraitPath": "assets/vis-s19-nick-offers-bread-not-recording-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "9fce979db5d4b0d1aaf82ccd50479e6a33b346498a2df7ded66376273ecdef8b",
+      "dimensions": "941x1671",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "9fce979db5d4b0d1aaf82ccd50479e6a33b346498a2df7ded66376273ecdef8b"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s19-nick-offers-bread-not-recording.png",
+          "sourceBlobSha": null,
+          "sha256": "ca1b839d3f48c712d9b1a94cd35a8cdfe4b8671628d166c33725609aa1ef1811"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

@@ -486,6 +486,10 @@
       "path": "assets/vis-s19-hofn-street-neutral-conversation.png",
       "sha256": "d073c2f2113cb15e9d3588da8412bdc323b2a904fb196451b44c657fc72774df"
     },
+    "s19-nick-offers-bread-not-recording": {
+      "path": "assets/vis-s19-nick-offers-bread-not-recording.png",
+      "sha256": "ca1b839d3f48c712d9b1a94cd35a8cdfe4b8671628d166c33725609aa1ef1811"
+    },
     "s19-nick-offers-dance-before-contact": {
       "path": "assets/vis-s19-nick-offers-dance-before-contact.png",
       "sha256": "48d5d2b7549e1746f4834d9e365249be7ae3a56f14516591fd6e82130c17ad95"
@@ -2451,6 +2455,15 @@
       "portraitPath": "assets/vis-s19-alice-nick-joke-unrecorded-film-title-portrait.png",
       "sha256": "2fc3a837fd677fd6bf2262cab3497632105bf477aa1d2caa9dd959e46d42e33b",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s19-nick-offers-bread-not-recording-portrait": {
+      "desktopMediaId": "s19-nick-offers-bread-not-recording",
+      "desktopPath": "assets/vis-s19-nick-offers-bread-not-recording.png",
+      "portraitPath": "assets/vis-s19-nick-offers-bread-not-recording-portrait.png",
+      "sha256": "9fce979db5d4b0d1aaf82ccd50479e6a33b346498a2df7ded66376273ecdef8b",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
