@@ -2570,6 +2570,14 @@ export const presentationData = {
         "ru": "Ник отправил перчатку, Алиса кладёт почтовую квитанцию в книгу",
         "en": "Nick has mailed the glove and Alice keeps the postal receipt in her book"
       }
+    },
+    "s38-alice-nick-coffee-weather-joke": {
+      "kind": "cg",
+      "src": "assets/vis-s38-alice-nick-coffee-weather-joke.png",
+      "alt": {
+        "ru": "Алиса и Ник пьют кофе, Ник смеётся над своей шуткой о погоде",
+        "en": "Alice and Nick share coffee and Nick laughs at his own weather joke"
+      }
     }
   },
   "beats": {
@@ -25817,6 +25825,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s38-nick-posts-glove-alice-keeps-receipt",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-c2-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-nick-coffee-weather-joke",
           "mode": "replace-stage"
         }
       }
