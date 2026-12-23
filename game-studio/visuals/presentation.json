@@ -23322,6 +23322,33 @@
           "mode": "replace-stage"
         }
       }
+    ],
+    "s12-common-c-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-c-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-c-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
     ]
   }
 }

@@ -681,3 +681,14 @@ test('S10 roadside song conversation preserves the author positioned CG across t
  for(const beat of ['s10-intro-01','s10-intro-02','s10-intro-03','s10-intro-04','s10-intro-05'])assert.equal(presentationData.beats[beat]?.[0]?.cg?.mediaId,media,beat);
  assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
 });
+
+
+test('S12 exterior shop-window conversation uses the exact street pair without crossing into the shop',()=>{
+ const media='s12-vik-street-draft-conversation', image=readFileSync(asset(presentationData.media[media].src)), portrait=readFileSync(asset('assets/vis-s12-vik-street-draft-conversation-portrait.png'));
+ assert.equal(createHash('sha256').update(image).digest('hex'),'edc199ec2cdd7dbd99f415f304a319727ee0e896b6b089b6a61ef7adeeedee28');
+ assert.equal(createHash('sha256').update(portrait).digest('hex'),'3cef5aa81f19f0d016dd45c2da134d3589dc3e41e8ea2df7f91c0b88e5daad8f');
+ assert.equal(presentationData.beats['s12-common-c-01']?.[0]?.background,'s12-vik-street-day');
+ for(const beat of ['s12-common-c-02','s12-common-c-03','s12-common-c-04','s12-common-c-12'])assert.equal(presentationData.beats[beat]?.[0]?.cg?.mediaId,media,beat);
+ assert.equal(presentationData.beats['s12-common-c-05']?.[0]?.cg?.mediaId,'s12-vik-stationery-notebook');
+ assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
+});
