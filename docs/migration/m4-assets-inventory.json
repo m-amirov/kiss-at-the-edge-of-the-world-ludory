@@ -8836,6 +8836,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s66-eric-offers-two-wipes",
+      "role": "cg",
+      "path": "assets/vis-s66-eric-offers-two-wipes.png",
+      "targetPath": "assets/vis-s66-eric-offers-two-wipes.png",
+      "sourceBlobSha": null,
+      "sha256": "47382a348222d7f105abc9de146c496d683ee77e6ff583f3c2782772a0de1d1a",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s66-eric-offers-two-wipes.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "47382a348222d7f105abc9de146c496d683ee77e6ff583f3c2782772a0de1d1a"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s66-eric-offers-two-wipes.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s66-damir-returns-scarf.png",
+          "sourceBlobSha": null,
+          "sha256": "8daf3cff1537c02c68db2b3fec5bd836defbc99598abd0387f3f7cf6db4e5cc6"
+        },
+        {
+          "path": "assets/vis-s04-guesthouse-parking-wait.png",
+          "sourceBlobSha": null,
+          "sha256": "21cf5431c6b105bd6e9c93caa86b32f1033c4de78c84975f3af82abe4e9bc3ed"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

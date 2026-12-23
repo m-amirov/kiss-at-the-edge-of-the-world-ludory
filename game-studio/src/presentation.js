@@ -1666,6 +1666,14 @@ export const presentationData = {
         "ru": "На дорожке у теплицы Дамир возвращает Алисе забытый шарф",
         "en": "On the greenhouse path Damir returns Alice's forgotten scarf"
       }
+    },
+    "s66-eric-offers-two-wipes": {
+      "kind": "cg",
+      "src": "assets/vis-s66-eric-offers-two-wipes.png",
+      "alt": {
+        "ru": "У машины Эрик предлагает Алисе салфетку от полоски земли на пальце и держит вторую",
+        "en": "At the van Eric offers Alice a wipe for the dirt on her finger and keeps the second"
+      }
     }
   },
   "beats": {
@@ -23104,6 +23112,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-damir-returns-scarf",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-27": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-eric-offers-two-wipes",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-28": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-eric-offers-two-wipes",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-29": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-eric-offers-two-wipes",
           "mode": "replace-stage"
         }
       }
