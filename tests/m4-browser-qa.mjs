@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s55-damir-removes-gloves-and-asks-music', 'vis-s55-damir-removes-gloves-and-asks-music-portrait.png'],
   ['s55-alice-shows-damir-shum-photo', 'vis-s55-alice-shows-damir-shum-photo-portrait.png'],
   ['s55-damir-adjusts-shum-saddle', 'vis-s55-damir-adjusts-shum-saddle-portrait.png'],
   ['s55-alice-damir-water-pause-after-riding', 'vis-s55-alice-damir-water-pause-after-riding-portrait.png'],
@@ -455,6 +456,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's55-damir-removes-gloves-and-asks-music': 'vis-s55-damir-removes-gloves-and-asks-music.png',
       's55-alice-shows-damir-shum-photo': 'vis-s55-alice-shows-damir-shum-photo.png',
       's55-damir-adjusts-shum-saddle': 'vis-s55-damir-adjusts-shum-saddle.png',
       's55-alice-damir-water-pause-after-riding': 'vis-s55-alice-damir-water-pause-after-riding.png',

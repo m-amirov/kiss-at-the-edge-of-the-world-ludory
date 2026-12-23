@@ -1070,6 +1070,10 @@
       "path": "assets/vis-s55-damir-adjusts-shum-saddle.png",
       "sha256": "3a5659b3043f108833295e89682b28b5c216f500ce19fe00a4f74a89e1c55065"
     },
+    "s55-damir-removes-gloves-and-asks-music": {
+      "path": "assets/vis-s55-damir-removes-gloves-and-asks-music.png",
+      "sha256": "259fc682a75bb7472ab4b6fb032e67dd0e4c7221af34234517201985af5381a9"
+    },
     "s55-shum-first-step-corrected": {
       "path": "assets/vis-s55-shum-first-step-corrected.png",
       "sha256": "6114dcf8ea8a3a2ea676a4ef4fb08acecca5a8475c46a151f088034fdb1a3348"
@@ -3724,6 +3728,15 @@
       "desktopPath": "assets/vis-s55-alice-shows-damir-shum-photo.png",
       "portraitPath": "assets/vis-s55-alice-shows-damir-shum-photo-portrait.png",
       "sha256": "90606c60f861296d01947df6d1b488cf6d4862577afc0fae6e54979a4a8b61eb",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s55-damir-removes-gloves-and-asks-music-portrait": {
+      "desktopMediaId": "s55-damir-removes-gloves-and-asks-music",
+      "desktopPath": "assets/vis-s55-damir-removes-gloves-and-asks-music.png",
+      "portraitPath": "assets/vis-s55-damir-removes-gloves-and-asks-music-portrait.png",
+      "sha256": "10b4b04f54620363ca22211d759cb6f54aca7fb4ab0eb5761d4b8b8a30562439",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

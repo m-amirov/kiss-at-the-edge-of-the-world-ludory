@@ -14976,6 +14976,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s55-damir-removes-gloves-and-asks-music",
+      "role": "cg",
+      "path": "assets/vis-s55-damir-removes-gloves-and-asks-music.png",
+      "targetPath": "assets/vis-s55-damir-removes-gloves-and-asks-music.png",
+      "sourceBlobSha": null,
+      "sha256": "259fc682a75bb7472ab4b6fb032e67dd0e4c7221af34234517201985af5381a9",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s55-damir-removes-gloves-and-asks-music.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "259fc682a75bb7472ab4b6fb032e67dd0e4c7221af34234517201985af5381a9"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s55-damir-removes-gloves-and-asks-music.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s55-alice-damir-water-pause-after-riding.png",
+          "sourceBlobSha": null,
+          "sha256": "4b79d1d366b445292449ac7166f24a0b7c773c24f856418c2bb09c7974482ba4"
+        },
+        {
+          "path": "assets/vis-s55-damir-adjusts-shum-saddle.png",
+          "sourceBlobSha": null,
+          "sha256": "3a5659b3043f108833295e89682b28b5c216f500ce19fe00a4f74a89e1c55065"
+        },
+        {
+          "path": "assets/vis-s55-alice-shows-damir-shum-photo-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "90606c60f861296d01947df6d1b488cf6d4862577afc0fae6e54979a4a8b61eb"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

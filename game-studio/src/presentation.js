@@ -2626,6 +2626,14 @@ export const presentationData = {
         "ru": "Алиса показывает Дамиру снимок Шума",
         "en": "Alice shows Damir the photograph of Shum"
       }
+    },
+    "s55-damir-removes-gloves-and-asks-music": {
+      "kind": "cg",
+      "src": "assets/vis-s55-damir-removes-gloves-and-asks-music.png",
+      "alt": {
+        "ru": "Дамир снимает перчатки и предлагает Алисе выбрать музыку",
+        "en": "Damir removes his gloves and asks Alice to choose music"
+      }
     }
   },
   "beats": {
@@ -25999,6 +26007,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s55-alice-shows-damir-shum-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-damir-removes-gloves-and-asks-music",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-c1-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-damir-removes-gloves-and-asks-music",
           "mode": "replace-stage"
         }
       }
