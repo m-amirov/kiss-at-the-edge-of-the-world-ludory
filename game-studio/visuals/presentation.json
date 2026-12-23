@@ -2616,6 +2616,14 @@
         "ru": "Дамир поправляет седло Шума по просьбе инструктора",
         "en": "Damir adjusts Shum's saddle under the instructor's supervision"
       }
+    },
+    "s55-alice-shows-damir-shum-photo": {
+      "kind": "cg",
+      "src": "assets/vis-s55-alice-shows-damir-shum-photo.png",
+      "alt": {
+        "ru": "Алиса показывает Дамиру снимок Шума",
+        "en": "Alice shows Damir the photograph of Shum"
+      }
     }
   },
   "beats": {
@@ -25980,6 +25988,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s55-damir-adjusts-shum-saddle",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-alice-shows-damir-shum-photo",
           "mode": "replace-stage"
         }
       }
