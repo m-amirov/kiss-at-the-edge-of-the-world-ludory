@@ -2418,6 +2418,14 @@ export const presentationData = {
         "ru": "Мать завязывает ребёнку шнурок, Ник слушает водопад без камеры",
         "en": "A mother ties her child's shoelace while Nick listens without filming"
       }
+    },
+    "s09-alice-pauses-midway-on-stairs": {
+      "kind": "cg",
+      "src": "assets/vis-s09-alice-pauses-midway-on-stairs.png",
+      "alt": {
+        "ru": "Алиса останавливается посередине подъёма, трое идут в своём темпе",
+        "en": "Alice pauses halfway up the stairs while the others keep their own pace"
+      }
     }
   },
   "beats": {
@@ -25377,6 +25385,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-mother-ties-child-shoelace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-20": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-alice-pauses-midway-on-stairs",
           "mode": "replace-stage"
         }
       }
