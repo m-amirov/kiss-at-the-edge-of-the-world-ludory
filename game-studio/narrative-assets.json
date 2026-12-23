@@ -278,6 +278,10 @@
       "path": "assets/vis-s09-alice-pauses-midway-on-stairs.png",
       "sha256": "5c05eed45faab8da8c8941c6504c53fa69dda76c3602933c00cb4b0607b47c51"
     },
+    "s09-alice-records-different-observations": {
+      "path": "assets/vis-s09-alice-records-different-observations.png",
+      "sha256": "011d02e33bd87205cad1761866a2da6611ff0bea0803d5579f9d6a02d4c5eb5f"
+    },
     "s09-boy-recovers-mitten-and-waves": {
       "path": "assets/vis-s09-boy-recovers-mitten-and-waves.png",
       "sha256": "6c663fffbaa944e00108a4c9faf5b14f58b10944b2e71f150728aeeb39fb075c"
@@ -3413,6 +3417,15 @@
       "portraitPath": "assets/vis-s09-boy-recovers-mitten-and-waves-portrait.png",
       "sha256": "c75c1b8f2594e80ae97723502eb6b7c7b49260b9a3783a07a230e03cb44eba2b",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s09-alice-records-different-observations-portrait": {
+      "desktopMediaId": "s09-alice-records-different-observations",
+      "desktopPath": "assets/vis-s09-alice-records-different-observations.png",
+      "portraitPath": "assets/vis-s09-alice-records-different-observations-portrait.png",
+      "sha256": "92ca1c0710e28bf046355b9c21465fb247da71cd4e2c6f32b08fd2463246f104",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

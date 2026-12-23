@@ -2434,6 +2434,14 @@ export const presentationData = {
         "ru": "Мальчик получает варежку и машет Дамиру",
         "en": "The boy recovers his mitten and waves to Damir"
       }
+    },
+    "s09-alice-records-different-observations": {
+      "kind": "cg",
+      "src": "assets/vis-s09-alice-records-different-observations.png",
+      "alt": {
+        "ru": "Алиса пишет в блокноте, трое смотрят в разные стороны",
+        "en": "Alice writes a note as the three companions look in different directions"
+      }
     }
   },
   "beats": {
@@ -25411,6 +25419,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-boy-recovers-mitten-and-waves",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-25": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-alice-records-different-observations",
           "mode": "replace-stage"
         }
       }
