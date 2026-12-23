@@ -182,6 +182,10 @@
       "path": "assets/vis-s06-trailhead-thermos.png",
       "sha256": "dafa3e7154705cf7961a0b799d6969bd9de0624a1abb7c5abd14cff5ee73cec1"
     },
+    "s07-alice-keeps-private-notebook": {
+      "path": "assets/vis-s07-alice-keeps-private-notebook.png",
+      "sha256": "8553e5978569fd9d4a65f4f76e1734bffd6eeaa83c8e76aa89fba324e008df0d"
+    },
     "s07-alice-own-photo-choice": {
       "path": "assets/vis-s07-alice-own-photo-choice.png",
       "sha256": "b4561134a23ca9fc79c63579915d4303e085b7a6329b7b9f82306e30066b03f7"
@@ -2060,6 +2064,15 @@
       "desktopPath": "assets/vis-s07-private-photo-exchange-nick.png",
       "portraitPath": "assets/vis-s07-private-photo-exchange-nick-portrait.png",
       "sha256": "ec172844fe3e4616bcbdfa600326815489936d8ce7b3d0d909faa877081de58d",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s07-alice-keeps-private-notebook-portrait": {
+      "desktopMediaId": "s07-alice-keeps-private-notebook",
+      "desktopPath": "assets/vis-s07-alice-keeps-private-notebook.png",
+      "portraitPath": "assets/vis-s07-alice-keeps-private-notebook-portrait.png",
+      "sha256": "a0a1a7aec6f05765691dd74a7d7fecc79163cb966c1ce268fc829caf5c24f6f7",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

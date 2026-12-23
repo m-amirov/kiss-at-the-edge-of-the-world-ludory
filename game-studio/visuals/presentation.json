@@ -1600,6 +1600,14 @@
         "ru": "Алиса отправляет снимок только Нику, каждый смотрит в свой телефон",
         "en": "Alice shares the photograph privately with Nick, each checking their own phone"
       }
+    },
+    "s07-alice-keeps-private-notebook": {
+      "kind": "cg",
+      "src": "assets/vis-s07-alice-keeps-private-notebook.png",
+      "alt": {
+        "ru": "Алиса откладывает телефон и пишет одну личную строку в блокноте, Ник спокойно слушает",
+        "en": "Alice puts her phone aside and writes a private line in her notebook while Nick quietly acknowledges"
+      }
     }
   },
   "beats": {
@@ -22930,6 +22938,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s07-private-photo-exchange-nick",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-archive-private-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-alice-keeps-private-notebook",
           "mode": "replace-stage"
         }
       }
