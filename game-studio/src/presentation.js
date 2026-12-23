@@ -2530,6 +2530,14 @@ export const presentationData = {
         "ru": "Дамир уходит в дом, придерживая дверь хозяйке",
         "en": "Damir enters the house while holding the door for the hostess"
       }
+    },
+    "s26-damir-lets-alice-enter-first": {
+      "kind": "cg",
+      "src": "assets/vis-s26-damir-lets-alice-enter-first.png",
+      "alt": {
+        "ru": "Дамир пропускает Алису в дом первой, сам остаётся снаружи",
+        "en": "Damir lets Alice enter first and remains outside"
+      }
     }
   },
   "beats": {
@@ -25696,6 +25704,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s26-damir-holds-door-for-hostess",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-callback-nick-damir-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-damir-lets-alice-enter-first",
           "mode": "replace-stage"
         }
       }

@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s26-damir-lets-alice-enter-first', 'vis-s26-damir-lets-alice-enter-first-portrait.png'],
   ['s26-damir-holds-door-for-hostess', 'vis-s26-damir-holds-door-for-hostess-portrait.png'],
   ['s26-alice-returns-house-eric-stays-car', 'vis-s26-alice-returns-house-eric-stays-car-portrait.png'],
   ['s26-alice-damir-cups-and-separate-rooms', 'vis-s26-alice-damir-cups-and-separate-rooms-portrait.png'],
@@ -443,6 +444,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's26-damir-lets-alice-enter-first': 'vis-s26-damir-lets-alice-enter-first.png',
       's26-damir-holds-door-for-hostess': 'vis-s26-damir-holds-door-for-hostess.png',
       's26-alice-returns-house-eric-stays-car': 'vis-s26-alice-returns-house-eric-stays-car.png',
       's26-alice-damir-cups-and-separate-rooms': 'vis-s26-alice-damir-cups-and-separate-rooms.png',

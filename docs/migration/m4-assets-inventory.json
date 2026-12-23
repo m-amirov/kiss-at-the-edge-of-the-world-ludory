@@ -14331,6 +14331,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s26-damir-lets-alice-enter-first",
+      "role": "cg",
+      "path": "assets/vis-s26-damir-lets-alice-enter-first.png",
+      "targetPath": "assets/vis-s26-damir-lets-alice-enter-first.png",
+      "sourceBlobSha": null,
+      "sha256": "f10fa4a5dc3ae9c3b7becd7afddd56ebe0975a03f81051625cb92d925c832e11",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s26-damir-lets-alice-enter-first.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "f10fa4a5dc3ae9c3b7becd7afddd56ebe0975a03f81051625cb92d925c832e11"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s26-damir-lets-alice-enter-first.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s26-damir-entrance-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "185ca942ad3dfc3c4b44d0fd9f9057027ac798aff2488d82ab28d2d88f443b60"
+        },
+        {
+          "path": "assets/vis-s26-damir-holds-door-for-hostess.png",
+          "sourceBlobSha": null,
+          "sha256": "32f206813f75c99d3b401db5dfcd1d6ca6ea883958387ed8c435e88191fa0ebc"
+        },
+        {
+          "path": "assets/vis-s26-damir-holds-door-for-hostess-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "3efdbe6ca2cbb97cae79e3faf178271b70ff7b22dcd09dbd326b9f4997f2927b"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
