@@ -12396,6 +12396,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s61-alice-pauses-at-guesthouse-choice",
+      "role": "cg",
+      "path": "assets/vis-s61-alice-pauses-at-guesthouse-choice.png",
+      "targetPath": "assets/vis-s61-alice-pauses-at-guesthouse-choice.png",
+      "sourceBlobSha": null,
+      "sha256": "8a697206ff0d6b82332cdd47d085ad8a7406939e6dd4dcb5d112424894665830",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s61-alice-pauses-at-guesthouse-choice.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "8a697206ff0d6b82332cdd47d085ad8a7406939e6dd4dcb5d112424894665830"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s61-alice-pauses-at-guesthouse-choice.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s19-alice-nick-guesthouse-threshold.png",
+          "sourceBlobSha": null,
+          "sha256": "f8740e5332b18439217d6b9471e9e4ba96078c92aab715df8d97128735bce60c"
+        },
+        {
+          "path": "assets/vis-s61-alice-rejoins-group-with-cup-parcel.png",
+          "sourceBlobSha": null,
+          "sha256": "74752697afdfd711b98e90f9875a659a5e3ca634319d5a8eac92ca28d4b240d6"
+        },
+        {
+          "path": "assets/vis-s61-hofn-marina-phone-call.png",
+          "sourceBlobSha": null,
+          "sha256": "9805991a8f786264f04494f05cf614d43e4ef7cbe1d9ede7a8d300340cedf0e9"
+        },
+        {
+          "path": "assets/vis-s19-alice-nick-guesthouse-threshold-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "614328e76df7c743226dadbdea6a7d987ef4cd1d2669204ea7ab6403cc0370cb"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

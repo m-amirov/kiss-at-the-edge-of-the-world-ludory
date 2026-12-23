@@ -2242,6 +2242,14 @@ export const presentationData = {
         "ru": "Алиса подбирает у стены кафе вырванный ветром лист правки",
         "en": "Alice recovers the windblown editing page beside the café wall"
       }
+    },
+    "s61-alice-pauses-at-guesthouse-choice": {
+      "kind": "cg",
+      "src": "assets/vis-s61-alice-pauses-at-guesthouse-choice.png",
+      "alt": {
+        "ru": "Алиса слышит друзей у входа и решает, вернуться ли в группу или ещё погулять",
+        "en": "Alice pauses at the guesthouse, deciding whether to rejoin her friends or walk a little longer"
+      }
     }
   },
   "beats": {
@@ -24859,6 +24867,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s61-alice-recovers-windblown-edit-page",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-common-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-alice-pauses-at-guesthouse-choice",
           "mode": "replace-stage"
         }
       }
