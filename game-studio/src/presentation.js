@@ -1554,6 +1554,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир молча переходят улицу на зелёный сигнал",
         "en": "Alice and Damir cross the road silently at the green pedestrian signal"
       }
+    },
+    "s07-nick-wet-sleeve-footage": {
+      "kind": "cg",
+      "src": "assets/vis-s07-nick-wet-sleeve-footage.png",
+      "alt": {
+        "ru": "Ник показывает Алисе запись мокрых рукавов и своих рук на телефоне перед кухней",
+        "en": "Nick shows Alice his wet-sleeve footage on his phone outside the kitchen"
+      }
     }
   },
   "beats": {
@@ -22740,6 +22748,42 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s03-alice-damir-silent-green-crossing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-weather-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-nick-wet-sleeve-footage",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-weather-nick-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-nick-wet-sleeve-footage",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-weather-nick-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-nick-wet-sleeve-footage",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-weather-nick-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-nick-wet-sleeve-footage",
           "mode": "replace-stage"
         }
       }

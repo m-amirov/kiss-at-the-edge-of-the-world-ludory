@@ -190,6 +190,10 @@
       "path": "assets/vis-s07-kitchen-pasta.png",
       "sha256": "452ab108a997fd6371dd338635ddfe94bdbcf7b85a39fb552ae00fbcde3dd6df"
     },
+    "s07-nick-wet-sleeve-footage": {
+      "path": "assets/vis-s07-nick-wet-sleeve-footage.png",
+      "sha256": "68f35b8d0fd8b2e490a0a8ce4a5004fde43eddf07cc9f6f54a5dd8f79e6b2e97"
+    },
     "s08-corridor-interview-invitation": {
       "path": "assets/vis-s08-corridor-interview-invitation.png",
       "sha256": "b134b2292c831dfb24cc0f1917e546f18ef233f68c223698329ab965db45f4e3"
@@ -1982,6 +1986,15 @@
       "desktopPath": "assets/vis-s03-alice-damir-silent-green-crossing.png",
       "portraitPath": "assets/vis-s03-alice-damir-silent-green-crossing-portrait.png",
       "sha256": "79565dd7f32d52fc385cd45f3e78e919b90752b45f7001b16fb24eee91bcb5f6",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s07-nick-wet-sleeve-footage-portrait": {
+      "desktopMediaId": "s07-nick-wet-sleeve-footage",
+      "desktopPath": "assets/vis-s07-nick-wet-sleeve-footage.png",
+      "portraitPath": "assets/vis-s07-nick-wet-sleeve-footage-portrait.png",
+      "sha256": "6be97cfd531673785a554a06b535f3f65809034c11e1f4dca61fdc0eeb1febe0",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
