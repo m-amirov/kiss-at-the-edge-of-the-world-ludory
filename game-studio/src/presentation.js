@@ -2650,6 +2650,14 @@ export const presentationData = {
         "ru": "Дамир насвистывает знакомую мелодию у ворот фермы",
         "en": "Damir whistles the familiar melody at the farm gates"
       }
+    },
+    "s55-horse-postcard-and-sheep-socks-callback": {
+      "kind": "cg",
+      "src": "assets/vis-s55-horse-postcard-and-sheep-socks-callback.png",
+      "alt": {
+        "ru": "Дамир показывает открытку с лошадью, Алиса достаёт носки с овцами",
+        "en": "Damir shows the horse postcard and Alice takes out the sheep socks"
+      }
     }
   },
   "beats": {
@@ -26059,6 +26067,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s55-damir-whistles-familiar-melody-at-gates",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-callback-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-horse-postcard-and-sheep-socks-callback",
           "mode": "replace-stage"
         }
       }

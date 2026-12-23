@@ -1082,6 +1082,10 @@
       "path": "assets/vis-s55-group-reunites-at-farm-gates.png",
       "sha256": "480ecb3f69d56cacaf6faeaac373fb8a08dfddeba17d125aabee4bc9cf42921b"
     },
+    "s55-horse-postcard-and-sheep-socks-callback": {
+      "path": "assets/vis-s55-horse-postcard-and-sheep-socks-callback.png",
+      "sha256": "2820c8a5296698b6f21ad3c7e342d89e6650ec657507d7fd684c40223a72ffd0"
+    },
     "s55-shum-first-step-corrected": {
       "path": "assets/vis-s55-shum-first-step-corrected.png",
       "sha256": "6114dcf8ea8a3a2ea676a4ef4fb08acecca5a8475c46a151f088034fdb1a3348"
@@ -3763,6 +3767,15 @@
       "desktopPath": "assets/vis-s55-damir-whistles-familiar-melody-at-gates.png",
       "portraitPath": "assets/vis-s55-damir-whistles-familiar-melody-at-gates-portrait.png",
       "sha256": "428959c193490080bcc0fe8be5ae8c894caa4c9a1da0c798da878cf57ae2f93f",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s55-horse-postcard-and-sheep-socks-callback-portrait": {
+      "desktopMediaId": "s55-horse-postcard-and-sheep-socks-callback",
+      "desktopPath": "assets/vis-s55-horse-postcard-and-sheep-socks-callback.png",
+      "portraitPath": "assets/vis-s55-horse-postcard-and-sheep-socks-callback-portrait.png",
+      "sha256": "dbdcb6da933070f263ae0b7c33880656cb093994e5af4570bc19f0ad01935a25",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
