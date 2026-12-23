@@ -1866,6 +1866,14 @@ export const presentationData = {
         "ru": "Алиса предлагает зайти в маленькое кафе по запаху хлеба, Ник опускает телефон с отзывами",
         "en": "Alice chooses the small cafe by its fresh bread while Nick lowers the phone with reviews"
       }
+    },
+    "s19-nick-packs-camera-before-bakery": {
+      "kind": "cg",
+      "src": "assets/vis-s19-nick-packs-camera-before-bakery.png",
+      "alt": {
+        "ru": "Ник убирает камеру в сумку, прежде чем пойти с Алисой в пекарню",
+        "en": "Nick packs his camera into his bag before going to a bakery with Alice"
+      }
     }
   },
   "beats": {
@@ -23682,6 +23690,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-alice-nick-choose-cafe-by-bread",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-camera-free-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-nick-packs-camera-before-bakery",
           "mode": "replace-stage"
         }
       }

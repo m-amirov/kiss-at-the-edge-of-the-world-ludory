@@ -7146,6 +7146,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s19-nick-packs-camera-before-bakery-portrait",
+      "desktopMediaId": "s19-nick-packs-camera-before-bakery",
+      "desktopPath": "assets/vis-s19-nick-packs-camera-before-bakery.png",
+      "portraitPath": "assets/vis-s19-nick-packs-camera-before-bakery-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "299c37321d67b7c44189eff90bc89610a7683491807c27cd7a887a3d17fb9792",
+      "dimensions": "942x1670",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "299c37321d67b7c44189eff90bc89610a7683491807c27cd7a887a3d17fb9792"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s19-nick-packs-camera-before-bakery.png",
+          "sourceBlobSha": null,
+          "sha256": "41129a19937a9d32227938caa5bd55224a65a100b6821c678d087a1a87f1f7e4"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

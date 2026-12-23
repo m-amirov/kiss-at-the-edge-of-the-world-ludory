@@ -506,6 +506,10 @@
       "path": "assets/vis-s19-nick-offers-tea-laptop-closed.png",
       "sha256": "256f164ddd9ba068c87325fa027a37f1c88a89382ac93e2abf4f78d89229fe58"
     },
+    "s19-nick-packs-camera-before-bakery": {
+      "path": "assets/vis-s19-nick-packs-camera-before-bakery.png",
+      "sha256": "41129a19937a9d32227938caa5bd55224a65a100b6821c678d087a1a87f1f7e4"
+    },
     "s19-nick-saves-empty-trail-edit": {
       "path": "assets/vis-s19-nick-saves-empty-trail-edit.png",
       "sha256": "c9e87a11a4d10e650c9c7f6789fbc8bfa547fd669389865f2aa582689ad02de8"
@@ -2490,6 +2494,15 @@
       "portraitPath": "assets/vis-s19-alice-nick-choose-cafe-by-bread-portrait.png",
       "sha256": "aca2f7dd35e9bb91f85db68d62c878e6c5713bab28e1e2864487827f83e4b59b",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s19-nick-packs-camera-before-bakery-portrait": {
+      "desktopMediaId": "s19-nick-packs-camera-before-bakery",
+      "desktopPath": "assets/vis-s19-nick-packs-camera-before-bakery.png",
+      "portraitPath": "assets/vis-s19-nick-packs-camera-before-bakery-portrait.png",
+      "sha256": "299c37321d67b7c44189eff90bc89610a7683491807c27cd7a887a3d17fb9792",
+      "dimensions": "942x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
