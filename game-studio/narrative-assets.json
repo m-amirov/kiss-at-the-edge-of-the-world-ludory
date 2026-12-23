@@ -198,6 +198,10 @@
       "path": "assets/vis-s07-nick-yellow-hat-on-hook.png",
       "sha256": "a8c43debf5ee43edd7b5ccf2be69b3c67c8c9abc3c0031004004dfa97483a209"
     },
+    "s07-yellow-hat-signal-equipment": {
+      "path": "assets/vis-s07-yellow-hat-signal-equipment.png",
+      "sha256": "9ce7aac2e90a7b95cb2cef3337d790c05374718eed3b177641e69d08cbb95060"
+    },
     "s08-corridor-interview-invitation": {
       "path": "assets/vis-s08-corridor-interview-invitation.png",
       "sha256": "b134b2292c831dfb24cc0f1917e546f18ef233f68c223698329ab965db45f4e3"
@@ -2008,6 +2012,15 @@
       "desktopPath": "assets/vis-s07-nick-yellow-hat-on-hook.png",
       "portraitPath": "assets/vis-s07-nick-yellow-hat-on-hook-portrait.png",
       "sha256": "f7e726d635b75a5a32582c3b33ccdf201ccf6ba0523f40e43f89a301409b2bca",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s07-yellow-hat-signal-equipment-portrait": {
+      "desktopMediaId": "s07-yellow-hat-signal-equipment",
+      "desktopPath": "assets/vis-s07-yellow-hat-signal-equipment.png",
+      "portraitPath": "assets/vis-s07-yellow-hat-signal-equipment-portrait.png",
+      "sha256": "47cf36286530df11109ba4884c091b153c689b9d5a1b8765c2b9d9135e943f3f",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

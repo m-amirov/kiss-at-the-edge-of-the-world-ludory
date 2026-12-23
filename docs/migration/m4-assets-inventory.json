@@ -8236,6 +8236,46 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s07-yellow-hat-signal-equipment",
+      "role": "cg",
+      "path": "assets/vis-s07-yellow-hat-signal-equipment.png",
+      "targetPath": "assets/vis-s07-yellow-hat-signal-equipment.png",
+      "sourceBlobSha": null,
+      "sha256": "9ce7aac2e90a7b95cb2cef3337d790c05374718eed3b177641e69d08cbb95060",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s07-yellow-hat-signal-equipment.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "9ce7aac2e90a7b95cb2cef3337d790c05374718eed3b177641e69d08cbb95060"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s07-yellow-hat-signal-equipment.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s07-nick-yellow-hat-on-hook.png",
+          "sourceBlobSha": null,
+          "sha256": "a8c43debf5ee43edd7b5ccf2be69b3c67c8c9abc3c0031004004dfa97483a209"
+        },
+        {
+          "path": "assets/backgrounds/road-trip-van-interior-rain.webp",
+          "sourceBlobSha": "7053040d378ddc3bff62966ca5397854421c7b8a",
+          "sha256": "84cf38930c45d7cadb49dc0f64ad0eb7fbbf256a2e61a11e27ee1b323e646dcd"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

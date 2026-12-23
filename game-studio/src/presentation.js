@@ -1570,6 +1570,14 @@ export const presentationData = {
         "ru": "Ник возвращает жёлтую вязаную шапку на крючок, Алиса шутит о завтрашней поездке",
         "en": "Nick hangs the yellow knitted hat on its hook while Alice jokes about tomorrow"
       }
+    },
+    "s07-yellow-hat-signal-equipment": {
+      "kind": "cg",
+      "src": "assets/vis-s07-yellow-hat-signal-equipment.png",
+      "alt": {
+        "ru": "На пассажирском сиденье утром лежит жёлтая шапка и записка «Сигнальное оборудование»",
+        "en": "In the morning the yellow hat lies on the passenger seat with the note 'Signal equipment'"
+      }
     }
   },
   "beats": {
@@ -22819,6 +22827,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s07-nick-yellow-hat-on-hook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-b-12": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-yellow-hat-signal-equipment",
           "mode": "replace-stage"
         }
       }
