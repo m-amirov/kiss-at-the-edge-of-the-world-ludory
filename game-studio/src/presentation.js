@@ -23463,6 +23463,15 @@ export const presentationData = {
           "mode": "replace-stage"
         }
       }
+    ],
+    "s19-private-photo-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
     ]
   }
 };

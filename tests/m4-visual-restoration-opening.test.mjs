@@ -712,3 +712,13 @@ test('new source-bound CG s19-nick-offers-dance-before-contact',()=>{
 test('new source-bound CG s19-alice-private-reflections-photo',()=>{
  const row={"id": "s19-alice-private-reflections-photo", "sha": "4378fcd00659da4cdc87c3446085b88c0c76536d8594469e372b780d5bca2451", "portrait_sha": "c13d670e48efc226331f3c626bbd49e26d5ac30bac029853fb4e3744776686a7", "beats": ["s19-private-photo-03", "s19-private-photo-04", "s19-private-photo-05"], "boundaries": ["s19-private-photo-02", "s19-private-photo-06", "s19-no-photo-05"]};const m=presentationData.media[row.id];assert.equal(m?.kind,'cg');const b=readFileSync(asset(m.src));const p=readFileSync(asset('assets/vis-'+row.id+'-portrait.png'));assert.equal(createHash('sha256').update(b).digest('hex'),row.sha);assert.equal(createHash('sha256').update(p).digest('hex'),row.portrait_sha);assert.deepEqual([b.readUInt32BE(16),b.readUInt32BE(20)],[1672, 941]);assert.deepEqual([p.readUInt32BE(16),p.readUInt32BE(20)],[941, 1672]);for(const beat of row.beats)assert.deepEqual(presentationData.beats[beat]?.[0]?.cg,{mediaId:row.id,mode:'replace-stage'},beat);for(const beat of row.boundaries)assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,row.id,beat);assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
 });
+
+
+test('S19 private photo stays private and the phone-free lobby frame returns only after capture',()=>{
+ const media='s19-pool-lobby-reflections', image=readFileSync(asset(presentationData.media[media].src)), portrait=readFileSync(asset('assets/vis-s19-pool-lobby-reflections-portrait.png'));
+ assert.equal(createHash('sha256').update(image).digest('hex'),'aaa04da8cdddb8360ed112784fa6b8c6455aa1131148ca2d3d48a4c52e517302');
+ assert.equal(createHash('sha256').update(portrait).digest('hex'),'99f9b7c4d32456324a6adb62fa57902f7e8590db4ac3412da01d7572ca7cb861');
+ for(const beat of ['s19-private-photo-02','s19-private-photo-06','s19-no-photo-05'])assert.equal(presentationData.beats[beat]?.[0]?.cg?.mediaId,media,beat);
+ for(const beat of ['s19-private-photo-03','s19-private-photo-04','s19-private-photo-05'])assert.equal(presentationData.beats[beat]?.[0]?.cg?.mediaId,'s19-alice-private-reflections-photo',beat);
+ assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
+});
