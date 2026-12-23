@@ -2338,6 +2338,14 @@ export const presentationData = {
         "ru": "Эрик ждёт Алису у двери с двумя термосами",
         "en": "Eric waits by the door with two closed thermoses"
       }
+    },
+    "s18-alice-takes-second-thermos": {
+      "kind": "cg",
+      "src": "assets/vis-s18-alice-takes-second-thermos.png",
+      "alt": {
+        "ru": "Алиса берёт второй термос, они смеются перед прогулкой",
+        "en": "Alice takes the second thermos and exchanges a joke with Eric"
+      }
     }
   },
   "beats": {
@@ -25126,6 +25134,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s18-eric-brings-two-thermoses",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s18-alice-takes-second-thermos",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s18-alice-takes-second-thermos",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s18-alice-takes-second-thermos",
           "mode": "replace-stage"
         }
       }

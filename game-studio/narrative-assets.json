@@ -558,6 +558,10 @@
       "path": "assets/vis-s17-hofn-guesthouse.png",
       "sha256": "385b4795f708736ac0caa56d860eff9f1c4090f094f5a8c5af8cb342ca2dcc37"
     },
+    "s18-alice-takes-second-thermos": {
+      "path": "assets/vis-s18-alice-takes-second-thermos.png",
+      "sha256": "60f97b07e0d4a72cd5fab1da4deba78fe39c370b1682c407f1ff42ab9a6b7207"
+    },
     "s18-eric-brings-two-thermoses": {
       "path": "assets/vis-s18-eric-brings-two-thermoses.png",
       "sha256": "701d203397eb3b6b40131d015a2b432c10038e85b8169fa8a316550a5c169379"
@@ -3256,6 +3260,15 @@
       "desktopPath": "assets/vis-s18-eric-brings-two-thermoses.png",
       "portraitPath": "assets/vis-s18-eric-brings-two-thermoses-portrait.png",
       "sha256": "4b3c5e7b792ead0c5af356d8a6f8d46f14fbf7380a431ac0ac5d518f5d0c883d",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s18-alice-takes-second-thermos-portrait": {
+      "desktopMediaId": "s18-alice-takes-second-thermos",
+      "desktopPath": "assets/vis-s18-alice-takes-second-thermos.png",
+      "portraitPath": "assets/vis-s18-alice-takes-second-thermos-portrait.png",
+      "sha256": "6de6aa743bdb7064795bf8e5cd32e39bdfdc404efddcfc8f32bdbeaa7d274327",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
