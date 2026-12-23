@@ -1754,6 +1754,14 @@ export const presentationData = {
         "ru": "Дамир поставил рядом две чистые кружки, Алиса и Дамир улыбнулись друг другу на кухне",
         "en": "Damir places two clean coffee mugs together and shares a quiet smile with Alice in the kitchen"
       }
+    },
+    "s19-nick-offers-dance-before-contact": {
+      "kind": "cg",
+      "src": "assets/vis-s19-nick-offers-dance-before-contact.png",
+      "alt": {
+        "ru": "Ник делает смешной шаг и предлагает Алисе танец, не касаясь её руки",
+        "en": "Nick makes a playful solo step and offers Alice a dance without touching her hand"
+      }
     }
   },
   "beats": {
@@ -23399,6 +23407,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-damir-alice-two-clean-mugs",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-common-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-nick-offers-dance-before-contact",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-common-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-nick-offers-dance-before-contact",
           "mode": "replace-stage"
         }
       }

@@ -9381,6 +9381,46 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s19-nick-offers-dance-before-contact",
+      "role": "cg",
+      "path": "assets/vis-s19-nick-offers-dance-before-contact.png",
+      "targetPath": "assets/vis-s19-nick-offers-dance-before-contact.png",
+      "sourceBlobSha": null,
+      "sha256": "48d5d2b7549e1746f4834d9e365249be7ae3a56f14516591fd6e82130c17ad95",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s19-nick-offers-dance-before-contact.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "48d5d2b7549e1746f4834d9e365249be7ae3a56f14516591fd6e82130c17ad95"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s19-nick-offers-dance-before-contact.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s19-hofn-nick-playful-street-dance.png",
+          "sourceBlobSha": null,
+          "sha256": "a516b5a99b57db40e18d88db6f0063a08fe6399b539d57ee3ab1f197f7154df9"
+        },
+        {
+          "path": "assets/vis-s19-hofn-nick-playful-street-dance-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "d18abad335424c59021975661e1fe50ee17a9f381426fd8e0006e110080f9f4b"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

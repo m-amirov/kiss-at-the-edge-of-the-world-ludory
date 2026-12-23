@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s19-nick-offers-dance-before-contact', 'vis-s19-nick-offers-dance-before-contact-portrait.png'],
   ['s66-damir-alice-two-clean-mugs', 'vis-s66-damir-alice-two-clean-mugs-portrait.png'],
   ['s66-damir-shows-three-friends-photo', 'vis-s66-damir-shows-three-friends-photo-portrait.png'],
   ['s66-alice-quiet-terrace-alone', 'vis-s66-alice-quiet-terrace-alone-portrait.png'],
@@ -346,6 +347,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's19-nick-offers-dance-before-contact': 'vis-s19-nick-offers-dance-before-contact.png',
       's66-damir-alice-two-clean-mugs': 'vis-s66-damir-alice-two-clean-mugs.png',
       's66-damir-shows-three-friends-photo': 'vis-s66-damir-shows-three-friends-photo.png',
       's66-alice-quiet-terrace-alone': 'vis-s66-alice-quiet-terrace-alone.png',
