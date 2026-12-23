@@ -798,6 +798,10 @@
       "path": "assets/vis-s65-midnight-eric-alice.png",
       "sha256": "424d53e4fba76bc490d22c399a6cd59304f28f60fe696bd2d719f3f2b30d17d5"
     },
+    "s66-damir-returns-scarf": {
+      "path": "assets/vis-s66-damir-returns-scarf.png",
+      "sha256": "8daf3cff1537c02c68db2b3fec5bd836defbc99598abd0387f3f7cf6db4e5cc6"
+    },
     "s66-greenhouse-team": {
       "path": "assets/vis-s66-greenhouse-team.png",
       "sha256": "9baed4f4ddee0e917814bf2114195576a884cab16099431ab00d49df3dce7f8d"
@@ -2151,6 +2155,15 @@
       "desktopPath": "assets/vis-s07-nick-makes-space-at-stove.png",
       "portraitPath": "assets/vis-s07-nick-makes-space-at-stove-portrait.png",
       "sha256": "bd53d3b757ab69fa92e7ca003b0057f5797a439ab1164d095534b391c77e4eba",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s66-damir-returns-scarf-portrait": {
+      "desktopMediaId": "s66-damir-returns-scarf",
+      "desktopPath": "assets/vis-s66-damir-returns-scarf.png",
+      "portraitPath": "assets/vis-s66-damir-returns-scarf-portrait.png",
+      "sha256": "bdc42d807cb15f7013002c863066eef747aae4807a122c86ba3854862153cc3f",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

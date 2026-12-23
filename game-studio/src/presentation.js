@@ -1658,6 +1658,14 @@ export const presentationData = {
         "ru": "Ник молча освобождает Алисе место у плиты",
         "en": "Nick quietly makes room for Alice at the stove"
       }
+    },
+    "s66-damir-returns-scarf": {
+      "kind": "cg",
+      "src": "assets/vis-s66-damir-returns-scarf.png",
+      "alt": {
+        "ru": "На дорожке у теплицы Дамир возвращает Алисе забытый шарф",
+        "en": "On the greenhouse path Damir returns Alice's forgotten scarf"
+      }
     }
   },
   "beats": {
@@ -23060,6 +23068,42 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s07-nick-makes-space-at-stove",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-23": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-damir-returns-scarf",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-24": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-damir-returns-scarf",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-25": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-damir-returns-scarf",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-26": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-damir-returns-scarf",
           "mode": "replace-stage"
         }
       }

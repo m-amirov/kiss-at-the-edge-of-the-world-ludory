@@ -24,6 +24,7 @@ export function originalSaveAvailableFromRuntimeStatus(status, previous = false)
 }
 
 const ORIGINAL_CG_RESPONSIVE_SOURCES = Object.freeze({
+  'vis-s66-damir-returns-scarf.png': Object.freeze({ portrait: 'vis-s66-damir-returns-scarf-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s07-nick-makes-space-at-stove.png': Object.freeze({ portrait: 'vis-s07-nick-makes-space-at-stove-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s07-nick-announces-pasta.png': Object.freeze({ portrait: 'vis-s07-nick-announces-pasta-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s07-eric-nick-kitchen-callback.png': Object.freeze({ portrait: 'vis-s07-eric-nick-kitchen-callback-portrait.png', composition: 'a1-portrait-original' }),
