@@ -1690,6 +1690,14 @@ export const presentationData = {
         "ru": "Алиса выходит на террасу, Эрик ещё говорит по телефону, Ник и Дамир на кухне",
         "en": "Alice steps onto the terrace while Eric is still on the phone and Nick and Damir talk in the kitchen"
       }
+    },
+    "s66-alice-sugar-nick-yellow-hat": {
+      "kind": "cg",
+      "src": "assets/vis-s66-alice-sugar-nick-yellow-hat.png",
+      "alt": {
+        "ru": "Ник достаёт жёлтую шапку, Алиса добавляет часть сахара в чай",
+        "en": "Nick takes out the yellow hat while Alice adds part of the sugar to tea"
+      }
     }
   },
   "beats": {
@@ -23173,6 +23181,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-alice-terrace-eric-phone-call",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-89": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-alice-sugar-nick-yellow-hat",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-90": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-alice-sugar-nick-yellow-hat",
           "mode": "replace-stage"
         }
       }
