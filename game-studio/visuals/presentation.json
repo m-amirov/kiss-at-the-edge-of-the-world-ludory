@@ -1576,6 +1576,14 @@
         "ru": "На пассажирском сиденье утром лежит жёлтая шапка и записка «Сигнальное оборудование»",
         "en": "In the morning the yellow hat lies on the passenger seat with the note 'Signal equipment'"
       }
+    },
+    "s07-alice-own-photo-choice": {
+      "kind": "cg",
+      "src": "assets/vis-s07-alice-own-photo-choice.png",
+      "alt": {
+        "ru": "Алиса сама поднимает телефон, Ник удивлён, свою камеру не достаёт",
+        "en": "Alice raises her own phone while Nick looks surprised and keeps his camera stowed"
+      }
     }
   },
   "beats": {
@@ -22834,6 +22842,24 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s07-yellow-hat-signal-equipment",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-camera-declined-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-alice-own-photo-choice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-camera-declined-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-alice-own-photo-choice",
           "mode": "replace-stage"
         }
       }
