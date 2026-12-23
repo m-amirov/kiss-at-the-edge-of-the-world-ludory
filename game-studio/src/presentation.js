@@ -2546,6 +2546,14 @@ export const presentationData = {
         "ru": "Алиса спокойно размышляет об обычном дне",
         "en": "Alice quietly reflects on an ordinary day"
       }
+    },
+    "s38-alice-invites-nick-ordinary-weekend": {
+      "kind": "cg",
+      "src": "assets/vis-s38-alice-invites-nick-ordinary-weekend.png",
+      "alt": {
+        "ru": "Алиса предлагает Нику обычные выходные без обязательной съёмки",
+        "en": "Alice invites Nick to an ordinary weekend without obligatory filming"
+      }
     }
   },
   "beats": {
@@ -25748,6 +25756,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s38-alice-reflects-on-ordinary-day",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-invites-nick-ordinary-weekend",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-c1-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-invites-nick-ordinary-weekend",
           "mode": "replace-stage"
         }
       }
