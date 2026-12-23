@@ -2306,6 +2306,14 @@ export const presentationData = {
         "ru": "Дамир задерживается у двери, тихо говорит Алисе доброе слово и уходит",
         "en": "Damir pauses by the door, says a kind word to Alice and leaves"
       }
+    },
+    "s65-alice-revises-private-notebook": {
+      "kind": "cg",
+      "src": "assets/vis-s65-alice-revises-private-notebook.png",
+      "alt": {
+        "ru": "Алиса в комнате зачёркивает фразу и пишет новую в блокноте",
+        "en": "Alice crosses out a line and writes another in her private notebook"
+      }
     }
   },
   "beats": {
@@ -25013,6 +25021,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s65-damir-kind-word-at-doorway",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-104": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-alice-revises-private-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-105": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-alice-revises-private-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-106": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-alice-revises-private-notebook",
           "mode": "replace-stage"
         }
       }

@@ -12811,6 +12811,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s65-alice-revises-private-notebook",
+      "role": "cg",
+      "path": "assets/vis-s65-alice-revises-private-notebook.png",
+      "targetPath": "assets/vis-s65-alice-revises-private-notebook.png",
+      "sourceBlobSha": null,
+      "sha256": "555886abbaff51a1b7dca767283e0bac3000a2a982137d14b7e25553bb034caa",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s65-alice-revises-private-notebook.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "555886abbaff51a1b7dca767283e0bac3000a2a982137d14b7e25553bb034caa"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s65-alice-revises-private-notebook.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s65-damir-kind-word-at-doorway.png",
+          "sourceBlobSha": null,
+          "sha256": "757943516ff4f4e8706813e8d1d582cd67f944d122650acccf70bc396da9a2e5"
+        },
+        {
+          "path": "assets/vis-s04-alice-guesthouse-empty-draft.png",
+          "sourceBlobSha": null,
+          "sha256": "98ea1913b40abe35ed9b41b2ebdd7c2b60db7e7b0eb95cc82a29f67e79bd4873"
+        },
+        {
+          "path": "assets/vis-s04-alice-guesthouse-empty-draft-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "9350cfbc8a7dc77e1fb21b971fb753f59fd192be05263059f9cdac1740d865fc"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
