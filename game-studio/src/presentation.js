@@ -1706,6 +1706,14 @@ export const presentationData = {
         "ru": "Алиса кладёт сохранённого туза между страницами записей о теплице",
         "en": "Alice places the saved ace between her greenhouse notebook pages"
       }
+    },
+    "s66-folded-note-under-door": {
+      "kind": "cg",
+      "src": "assets/vis-s66-folded-note-under-door.png",
+      "alt": {
+        "ru": "Алиса замечает сложенный листок, появившийся под закрытой дверью",
+        "en": "Alice notices a folded note slip under her closed door"
+      }
     }
   },
   "beats": {
@@ -23216,6 +23224,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-alice-saves-ace-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-common-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-folded-note-under-door",
           "mode": "replace-stage"
         }
       }
