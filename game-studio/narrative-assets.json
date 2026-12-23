@@ -298,6 +298,10 @@
       "path": "assets/vis-s09-damir-notices-van-before-tea.png",
       "sha256": "2247136e71a0e9c977858e72421631dcb3b3da94abaef8af580e5e46de7c53e6"
     },
+    "s09-eric-offers-dry-napkin": {
+      "path": "assets/vis-s09-eric-offers-dry-napkin.png",
+      "sha256": "60bc8b221da20e4d4e0f5f47f99738465bcfac58cc8f8e371a935b05f1141360"
+    },
     "s09-group-approaches-wind-shelter": {
       "path": "assets/vis-s09-group-approaches-wind-shelter.png",
       "sha256": "b1d8cb420e12889fddb926455375357655ceed027c55e25d6fa688453fe403c8"
@@ -3451,6 +3455,15 @@
       "desktopPath": "assets/vis-s09-alice-phone-away-road-to-vik.png",
       "portraitPath": "assets/vis-s09-alice-phone-away-road-to-vik-portrait.png",
       "sha256": "95b2567c1ee9f10e2417db12d6b2952eb62c3b895ca397a82bd025683cbee1e3",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s09-eric-offers-dry-napkin-portrait": {
+      "desktopMediaId": "s09-eric-offers-dry-napkin",
+      "desktopPath": "assets/vis-s09-eric-offers-dry-napkin.png",
+      "portraitPath": "assets/vis-s09-eric-offers-dry-napkin-portrait.png",
+      "sha256": "b2eeaaec465e3343a89a028424be355f9e0933ce1cb322dbcd7af02aacf39916",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

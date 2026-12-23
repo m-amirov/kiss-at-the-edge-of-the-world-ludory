@@ -2458,6 +2458,14 @@ export const presentationData = {
         "ru": "Алиса убирает телефон и смотрит на дорогу к Vík",
         "en": "Alice puts her phone away and gazes at the road to Vik"
       }
+    },
+    "s09-eric-offers-dry-napkin": {
+      "kind": "cg",
+      "src": "assets/vis-s09-eric-offers-dry-napkin.png",
+      "alt": {
+        "ru": "Эрик предлагает Алисе сухую салфетку для блокнота",
+        "en": "Eric offers Alice a dry napkin for her notebook"
+      }
     }
   },
   "beats": {
@@ -25489,6 +25497,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-alice-phone-away-road-to-vik",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-eric-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-eric-offers-dry-napkin",
           "mode": "replace-stage"
         }
       }
