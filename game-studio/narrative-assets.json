@@ -910,6 +910,10 @@
       "path": "assets/vis-s48-guesthouse-exit-morning.png",
       "sha256": "9548fc8a82ac62142694d65d182f7a6f6b799efffc0e564f8ebf8175c1ff2d37"
     },
+    "s49-eric-invites-alice-before-dance": {
+      "path": "assets/vis-s49-eric-invites-alice-before-dance.png",
+      "sha256": "7d3b76e71cc87b2950f322ab0c3e26fee8df35ebc35e2067df3bb0b7063166dc"
+    },
     "s49-reykjahlid-window-dance": {
       "path": "assets/vis-s49-reykjahlid-window-dance.png",
       "sha256": "35c546c606ed7d11be5ae5e3fad8bf737f52feae9e92e9fd334abe556c38b34f"
@@ -3269,6 +3273,15 @@
       "desktopPath": "assets/vis-s18-alice-takes-second-thermos.png",
       "portraitPath": "assets/vis-s18-alice-takes-second-thermos-portrait.png",
       "sha256": "6de6aa743bdb7064795bf8e5cd32e39bdfdc404efddcfc8f32bdbeaa7d274327",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s49-eric-invites-alice-before-dance-portrait": {
+      "desktopMediaId": "s49-eric-invites-alice-before-dance",
+      "desktopPath": "assets/vis-s49-eric-invites-alice-before-dance.png",
+      "portraitPath": "assets/vis-s49-eric-invites-alice-before-dance-portrait.png",
+      "sha256": "da6006c697ad635eabb548f880f7b7f247289c98edc8110e29e4d7d88afbcbf3",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

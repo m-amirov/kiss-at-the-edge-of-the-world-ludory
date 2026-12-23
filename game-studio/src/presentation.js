@@ -2346,6 +2346,14 @@ export const presentationData = {
         "ru": "Алиса берёт второй термос, они смеются перед прогулкой",
         "en": "Alice takes the second thermos and exchanges a joke with Eric"
       }
+    },
+    "s49-eric-invites-alice-before-dance": {
+      "kind": "cg",
+      "src": "assets/vis-s49-eric-invites-alice-before-dance.png",
+      "alt": {
+        "ru": "Эрик протягивает Алисе руку, приглашая на танец, до начала танца",
+        "en": "Eric offers Alice his hand before the dance begins"
+      }
     }
   },
   "beats": {
@@ -25161,6 +25169,42 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s18-alice-takes-second-thermos",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s49-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s49-eric-invites-alice-before-dance",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s49-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s49-eric-invites-alice-before-dance",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s49-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s49-eric-invites-alice-before-dance",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s49-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s49-eric-invites-alice-before-dance",
           "mode": "replace-stage"
         }
       }
