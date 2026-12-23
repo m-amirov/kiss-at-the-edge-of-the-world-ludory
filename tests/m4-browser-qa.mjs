@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s38-alice-nick-exchange-two-used-books', 'vis-s38-alice-nick-exchange-two-used-books-portrait.png'],
   ['s38-alice-nick-coffee-weather-joke', 'vis-s38-alice-nick-coffee-weather-joke-portrait.png'],
   ['s38-nick-posts-glove-alice-keeps-receipt', 'vis-s38-nick-posts-glove-alice-keeps-receipt-portrait.png'],
   ['s38-alice-declines-weekend-promise', 'vis-s38-alice-declines-weekend-promise-portrait.png'],
@@ -449,6 +450,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's38-alice-nick-exchange-two-used-books': 'vis-s38-alice-nick-exchange-two-used-books.png',
       's38-alice-nick-coffee-weather-joke': 'vis-s38-alice-nick-coffee-weather-joke.png',
       's38-nick-posts-glove-alice-keeps-receipt': 'vis-s38-nick-posts-glove-alice-keeps-receipt.png',
       's38-alice-declines-weekend-promise': 'vis-s38-alice-declines-weekend-promise.png',

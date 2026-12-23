@@ -2578,6 +2578,14 @@ export const presentationData = {
         "ru": "Алиса и Ник пьют кофе, Ник смеётся над своей шуткой о погоде",
         "en": "Alice and Nick share coffee and Nick laughs at his own weather joke"
       }
+    },
+    "s38-alice-nick-exchange-two-used-books": {
+      "kind": "cg",
+      "src": "assets/vis-s38-alice-nick-exchange-two-used-books.png",
+      "alt": {
+        "ru": "Алиса и Ник обмениваются двумя подержанными книгами",
+        "en": "Alice and Nick exchange two used books"
+      }
     }
   },
   "beats": {
@@ -25834,6 +25842,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s38-alice-nick-coffee-weather-joke",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-c2-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-nick-exchange-two-used-books",
           "mode": "replace-stage"
         }
       }

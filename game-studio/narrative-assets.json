@@ -934,6 +934,10 @@
       "path": "assets/vis-s38-alice-nick-coffee-weather-joke.png",
       "sha256": "0fdcd5ec2597fe8f0b77d4f6f100e541860cdad80992cc53450b29f771c9a80c"
     },
+    "s38-alice-nick-exchange-two-used-books": {
+      "path": "assets/vis-s38-alice-nick-exchange-two-used-books.png",
+      "sha256": "3de8dd0a6456a36c98bdf57917621c08efcea9a571d92822d015d06b85ce7da8"
+    },
     "s38-alice-nick-museum-family-photo": {
       "path": "assets/vis-s38-alice-nick-museum-family-photo.png",
       "sha256": "146319dc5078a68c253afa48410b5ca7ddef44a300b9129832d8819d464254f5"
@@ -3646,6 +3650,15 @@
       "desktopPath": "assets/vis-s38-alice-nick-coffee-weather-joke.png",
       "portraitPath": "assets/vis-s38-alice-nick-coffee-weather-joke-portrait.png",
       "sha256": "c02a4b2e95a93d3b24f4de9e7e79ccc2ef4653341c8b62cd92b41c23e27439dc",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s38-alice-nick-exchange-two-used-books-portrait": {
+      "desktopMediaId": "s38-alice-nick-exchange-two-used-books",
+      "desktopPath": "assets/vis-s38-alice-nick-exchange-two-used-books.png",
+      "portraitPath": "assets/vis-s38-alice-nick-exchange-two-used-books-portrait.png",
+      "sha256": "18c71d3b327d1ac19ce0e9612e94af1c437887452affb25edc80eaf47f4eff07",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
