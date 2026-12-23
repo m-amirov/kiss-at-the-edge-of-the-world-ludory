@@ -2370,6 +2370,14 @@ export const presentationData = {
         "ru": "Ник подписывает конверт для возвращённой перчатки в небольшом магазине",
         "en": "Nick addresses the envelope for the recovered glove in a small shop"
       }
+    },
+    "s65-alice-midnight-stair-descent": {
+      "kind": "cg",
+      "src": "assets/vis-s65-alice-midnight-stair-descent.png",
+      "alt": {
+        "ru": "Алиса одна спускается по лестнице гостевого дома в полночь",
+        "en": "Alice descends the guesthouse stairs alone at midnight"
+      }
     }
   },
   "beats": {
@@ -25248,6 +25256,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s38-nick-addresses-glove-envelope",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-55": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-alice-midnight-stair-descent",
           "mode": "replace-stage"
         }
       }
