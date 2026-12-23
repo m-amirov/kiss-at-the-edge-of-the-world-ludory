@@ -1882,6 +1882,14 @@ export const presentationData = {
         "ru": "Алиса уже сидит на кухне, Ник с порога спрашивает, можно ли войти",
         "en": "Alice is already seated in the kitchen while Nick asks permission to enter from the doorway"
       }
+    },
+    "s19-alice-keeps-impossible-film-title-note": {
+      "kind": "cg",
+      "src": "assets/vis-s19-alice-keeps-impossible-film-title-note.png",
+      "alt": {
+        "ru": "Алиса убирает в блокнот бумажку с названием неснятого фильма, оставленную Ником возле чашки",
+        "en": "Alice tucks Nick's folded impossible film title note into her notebook"
+      }
     }
   },
   "beats": {
@@ -23716,6 +23724,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-nick-asks-to-enter-kitchen",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-h-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-alice-keeps-impossible-film-title-note",
           "mode": "replace-stage"
         }
       }

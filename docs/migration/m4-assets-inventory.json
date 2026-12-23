@@ -10061,6 +10061,46 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s19-alice-keeps-impossible-film-title-note",
+      "role": "cg",
+      "path": "assets/vis-s19-alice-keeps-impossible-film-title-note.png",
+      "targetPath": "assets/vis-s19-alice-keeps-impossible-film-title-note.png",
+      "sourceBlobSha": null,
+      "sha256": "50fd09dbb77c7f9644de8dd7025c7a17e4d5c1816aceeda2d5c8075bd5448719",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s19-alice-keeps-impossible-film-title-note.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "50fd09dbb77c7f9644de8dd7025c7a17e4d5c1816aceeda2d5c8075bd5448719"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s19-alice-keeps-impossible-film-title-note.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s19-alice-nick-joke-unrecorded-film-title.png",
+          "sourceBlobSha": null,
+          "sha256": "df040442cfbaebcee4762cd21b9d53ff000a253ae86397d7647b61c1a7c433fa"
+        },
+        {
+          "path": "assets/vis-s19-nick-saves-empty-trail-edit-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "f38976f7e30363cc70a95bbd206801dfcadde0e74e116a7e51eedfdf129ec71f"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
