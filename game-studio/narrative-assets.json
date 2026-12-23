@@ -846,6 +846,10 @@
       "path": "assets/vis-s37-snaefellsnes-guesthouse-day.png",
       "sha256": "eaef888cc0f4d38058c4f8c58eba13818903dc1e26a264ae65fabd28050f60df"
     },
+    "s38-alice-nick-museum-family-photo": {
+      "path": "assets/vis-s38-alice-nick-museum-family-photo.png",
+      "sha256": "146319dc5078a68c253afa48410b5ca7ddef44a300b9129832d8819d464254f5"
+    },
     "s38-alice-nick-ordinary-day": {
       "path": "assets/vis-s38-alice-nick-ordinary-day.png",
       "sha256": "c67f933507fe2e560fe805b15105eacdde757e419b0bdbded50eb4b553e6b935"
@@ -3282,6 +3286,15 @@
       "desktopPath": "assets/vis-s49-eric-invites-alice-before-dance.png",
       "portraitPath": "assets/vis-s49-eric-invites-alice-before-dance-portrait.png",
       "sha256": "da6006c697ad635eabb548f880f7b7f247289c98edc8110e29e4d7d88afbcbf3",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s38-alice-nick-museum-family-photo-portrait": {
+      "desktopMediaId": "s38-alice-nick-museum-family-photo",
+      "desktopPath": "assets/vis-s38-alice-nick-museum-family-photo.png",
+      "portraitPath": "assets/vis-s38-alice-nick-museum-family-photo-portrait.png",
+      "sha256": "6eceb4956e3807efd711cfbd2b140f3ec82d03c8ccc151b0222b6746303b8981",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

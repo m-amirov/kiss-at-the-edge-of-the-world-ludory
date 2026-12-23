@@ -2354,6 +2354,14 @@ export const presentationData = {
         "ru": "Эрик протягивает Алисе руку, приглашая на танец, до начала танца",
         "en": "Eric offers Alice his hand before the dance begins"
       }
+    },
+    "s38-alice-nick-museum-family-photo": {
+      "kind": "cg",
+      "src": "assets/vis-s38-alice-nick-museum-family-photo.png",
+      "alt": {
+        "ru": "Алиса и Ник рассматривают семейную фотографию в музее без камеры",
+        "en": "Alice and Nick discuss an old family photograph in the museum without a camera"
+      }
     }
   },
   "beats": {
@@ -25205,6 +25213,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s49-eric-invites-alice-before-dance",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-active-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-nick-museum-family-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-active-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-nick-museum-family-photo",
           "mode": "replace-stage"
         }
       }
