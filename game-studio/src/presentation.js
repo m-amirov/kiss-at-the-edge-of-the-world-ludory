@@ -1818,6 +1818,14 @@ export const presentationData = {
         "ru": "Ник сохраняет монтаж с пустой тропой после удаления кадра Алисы по её просьбе",
         "en": "Nick saves the edit with an empty trail after deleting Alice's footage at her request"
       }
+    },
+    "s19-nick-offers-tea-laptop-closed": {
+      "kind": "cg",
+      "src": "assets/vis-s19-nick-offers-tea-laptop-closed.png",
+      "alt": {
+        "ru": "Вечером Алиса входит на кухню, ноутбук уже закрыт, Ник предлагает чай",
+        "en": "Alice enters the kitchen in the evening, Nick offers tea with his laptop already closed"
+      }
     }
   },
   "beats": {
@@ -23580,6 +23588,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-nick-saves-empty-trail-edit",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-day10-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-nick-offers-tea-laptop-closed",
           "mode": "replace-stage"
         }
       }

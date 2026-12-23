@@ -6928,6 +6928,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s19-nick-offers-tea-laptop-closed-portrait",
+      "desktopMediaId": "s19-nick-offers-tea-laptop-closed",
+      "desktopPath": "assets/vis-s19-nick-offers-tea-laptop-closed.png",
+      "portraitPath": "assets/vis-s19-nick-offers-tea-laptop-closed-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "37984688c5868e6396c00f9c1435679864399acb408c8ef8823e0f941c6a67ab",
+      "dimensions": "941x1671",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "37984688c5868e6396c00f9c1435679864399acb408c8ef8823e0f941c6a67ab"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s19-nick-offers-tea-laptop-closed.png",
+          "sourceBlobSha": null,
+          "sha256": "256f164ddd9ba068c87325fa027a37f1c88a89382ac93e2abf4f78d89229fe58"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

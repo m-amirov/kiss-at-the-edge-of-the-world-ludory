@@ -9706,6 +9706,46 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s19-nick-offers-tea-laptop-closed",
+      "role": "cg",
+      "path": "assets/vis-s19-nick-offers-tea-laptop-closed.png",
+      "targetPath": "assets/vis-s19-nick-offers-tea-laptop-closed.png",
+      "sourceBlobSha": null,
+      "sha256": "256f164ddd9ba068c87325fa027a37f1c88a89382ac93e2abf4f78d89229fe58",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s19-nick-offers-tea-laptop-closed.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "256f164ddd9ba068c87325fa027a37f1c88a89382ac93e2abf4f78d89229fe58"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s19-nick-offers-tea-laptop-closed.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s19-nick-saves-empty-trail-edit.png",
+          "sourceBlobSha": null,
+          "sha256": "c9e87a11a4d10e650c9c7f6789fbc8bfa547fd669389865f2aa582689ad02de8"
+        },
+        {
+          "path": "assets/vis-s19-nick-saves-empty-trail-edit-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "f38976f7e30363cc70a95bbd206801dfcadde0e74e116a7e51eedfdf129ec71f"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
