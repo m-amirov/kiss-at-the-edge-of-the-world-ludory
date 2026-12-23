@@ -2330,6 +2330,14 @@ export const presentationData = {
         "ru": "Эрик предлагает Нику переднее сиденье, Алиса записывает наблюдение",
         "en": "Eric offers Nick the front passenger seat while Alice writes her observation"
       }
+    },
+    "s18-eric-brings-two-thermoses": {
+      "kind": "cg",
+      "src": "assets/vis-s18-eric-brings-two-thermoses.png",
+      "alt": {
+        "ru": "Эрик ждёт Алису у двери с двумя термосами",
+        "en": "Eric waits by the door with two closed thermoses"
+      }
     }
   },
   "beats": {
@@ -25100,6 +25108,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s11-nick-front-seat-and-alice-note",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s18-eric-brings-two-thermoses",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s18-eric-brings-two-thermoses",
           "mode": "replace-stage"
         }
       }

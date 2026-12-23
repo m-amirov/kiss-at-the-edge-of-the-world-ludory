@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s18-eric-brings-two-thermoses', 'vis-s18-eric-brings-two-thermoses-portrait.png'],
   ['s11-nick-front-seat-and-alice-note', 'vis-s11-nick-front-seat-and-alice-note-portrait.png'],
   ['s11-group-walks-woman-to-bus-stop', 'vis-s11-group-walks-woman-to-bus-stop-portrait.png'],
   ['s65-alice-revises-private-notebook', 'vis-s65-alice-revises-private-notebook-portrait.png'],
@@ -418,6 +419,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's18-eric-brings-two-thermoses': 'vis-s18-eric-brings-two-thermoses.png',
       's11-nick-front-seat-and-alice-note': 'vis-s11-nick-front-seat-and-alice-note.png',
       's11-group-walks-woman-to-bus-stop': 'vis-s11-group-walks-woman-to-bus-stop.png',
       's65-alice-revises-private-notebook': 'vis-s65-alice-revises-private-notebook.png',
