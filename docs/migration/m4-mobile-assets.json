@@ -7420,6 +7420,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s30-alice-damir-share-earbuds-new-song-portrait",
+      "desktopMediaId": "s30-alice-damir-share-earbuds-new-song",
+      "desktopPath": "assets/vis-s30-alice-damir-share-earbuds-new-song.png",
+      "portraitPath": "assets/vis-s30-alice-damir-share-earbuds-new-song-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "b61943debecef9d597f7dc4a6830158e7ca0d6577074626af564f60b17c414bc",
+      "dimensions": "942x1670",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "b61943debecef9d597f7dc4a6830158e7ca0d6577074626af564f60b17c414bc"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s30-alice-damir-share-earbuds-new-song.png",
+          "sourceBlobSha": null,
+          "sha256": "d54d89ff52d515e9030f0f1fd92a3d2122c533bce63398427e49f50a9b4950ac"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

@@ -10316,6 +10316,46 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s30-alice-damir-share-earbuds-new-song",
+      "role": "cg",
+      "path": "assets/vis-s30-alice-damir-share-earbuds-new-song.png",
+      "targetPath": "assets/vis-s30-alice-damir-share-earbuds-new-song.png",
+      "sourceBlobSha": null,
+      "sha256": "d54d89ff52d515e9030f0f1fd92a3d2122c533bce63398427e49f50a9b4950ac",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s30-alice-damir-share-earbuds-new-song.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "d54d89ff52d515e9030f0f1fd92a3d2122c533bce63398427e49f50a9b4950ac"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s30-alice-damir-share-earbuds-new-song.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s30-alice-damir-leave-cafe-no-new-agreement.png",
+          "sourceBlobSha": null,
+          "sha256": "2b78ff03b59bde15b59d017c70e82c3154a5a9f8125b83907bc1256b1d6a4a98"
+        },
+        {
+          "path": "assets/vis-s30-alice-damir-leave-cafe-no-new-agreement-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "643b4a838d8ea4bea01c22a2438878e05e11f7ae3e34702e3d10edebcf7e46b7"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

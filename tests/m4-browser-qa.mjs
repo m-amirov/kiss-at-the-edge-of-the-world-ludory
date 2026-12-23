@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s30-alice-damir-share-earbuds-new-song', 'vis-s30-alice-damir-share-earbuds-new-song-portrait.png'],
   ['s30-damir-corrects-chocolate-filling', 'vis-s30-damir-corrects-chocolate-filling-portrait.png'],
   ['s30-alice-damir-leave-cafe-no-new-agreement', 'vis-s30-alice-damir-leave-cafe-no-new-agreement-portrait.png'],
   ['s30-alice-damir-lunch-no-premature-promise', 'vis-s30-alice-damir-lunch-no-premature-promise-portrait.png'],
@@ -368,6 +369,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's30-alice-damir-share-earbuds-new-song': 'vis-s30-alice-damir-share-earbuds-new-song.png',
       's30-damir-corrects-chocolate-filling': 'vis-s30-damir-corrects-chocolate-filling.png',
       's30-alice-damir-leave-cafe-no-new-agreement': 'vis-s30-alice-damir-leave-cafe-no-new-agreement.png',
       's30-alice-damir-lunch-no-premature-promise': 'vis-s30-alice-damir-lunch-no-premature-promise.png',

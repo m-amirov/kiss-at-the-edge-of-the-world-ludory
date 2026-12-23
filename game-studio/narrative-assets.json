@@ -646,6 +646,10 @@
       "path": "assets/vis-s30-alice-damir-lunch-no-premature-promise.png",
       "sha256": "1daffa4c481771a0ecf343447b312e1a1af4080979e1df4a48f2af8fb7b47636"
     },
+    "s30-alice-damir-share-earbuds-new-song": {
+      "path": "assets/vis-s30-alice-damir-share-earbuds-new-song.png",
+      "sha256": "d54d89ff52d515e9030f0f1fd92a3d2122c533bce63398427e49f50a9b4950ac"
+    },
     "s30-damir-corrects-chocolate-filling": {
       "path": "assets/vis-s30-damir-corrects-chocolate-filling.png",
       "sha256": "1c6c7a092f68f39476018f9725cafee9aecca673ecbc388026c8b67ddced5e39"
@@ -2594,6 +2598,15 @@
       "portraitPath": "assets/vis-s30-damir-corrects-chocolate-filling-portrait.png",
       "sha256": "2e4850df546df9835a2c097ce857a9b9a1ea00b737a1ab62602bcb2f72ff5fc2",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s30-alice-damir-share-earbuds-new-song-portrait": {
+      "desktopMediaId": "s30-alice-damir-share-earbuds-new-song",
+      "desktopPath": "assets/vis-s30-alice-damir-share-earbuds-new-song.png",
+      "portraitPath": "assets/vis-s30-alice-damir-share-earbuds-new-song-portrait.png",
+      "sha256": "b61943debecef9d597f7dc4a6830158e7ca0d6577074626af564f60b17c414bc",
+      "dimensions": "942x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
