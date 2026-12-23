@@ -478,6 +478,10 @@
       "path": "assets/vis-s15-lagoon-nick-talk.png",
       "sha256": "a04ff607ddfff54eaf70e079b54fd750a7ad137c8aa55e53fb611202876c166e"
     },
+    "s15-nick-wants-to-walk-before-recording": {
+      "path": "assets/vis-s15-nick-wants-to-walk-before-recording.png",
+      "sha256": "612b8d7b7a3ff1826d2621d5eb82e237a067315f5cae79d8388ac1f111554b09"
+    },
     "s16-damir-guesthouse-quiet-request": {
       "path": "assets/vis-s16-damir-guesthouse-quiet-request.png",
       "sha256": "9c4aa2bcf2c7ddd9431495f8d1bd26bc6f1567cd32bae72ab8d223fa8c014178"
@@ -2931,6 +2935,15 @@
       "desktopPath": "assets/vis-s14-alice-initiates-unplanned-evening-walk.png",
       "portraitPath": "assets/vis-s14-alice-initiates-unplanned-evening-walk-portrait.png",
       "sha256": "d889ac546ec4f01a564aeff5caedcc095bc1e2ba131e1ac746d80f03fecc3074",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s15-nick-wants-to-walk-before-recording-portrait": {
+      "desktopMediaId": "s15-nick-wants-to-walk-before-recording",
+      "desktopPath": "assets/vis-s15-nick-wants-to-walk-before-recording.png",
+      "portraitPath": "assets/vis-s15-nick-wants-to-walk-before-recording-portrait.png",
+      "sha256": "13e6befdbf0ef44c17cfe10b1e1fc36aa45440ee7e6347332748686941ab6b05",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

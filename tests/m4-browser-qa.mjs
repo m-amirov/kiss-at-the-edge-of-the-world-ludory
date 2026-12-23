@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s15-nick-wants-to-walk-before-recording', 'vis-s15-nick-wants-to-walk-before-recording-portrait.png'],
   ['s14-alice-initiates-unplanned-evening-walk', 'vis-s14-alice-initiates-unplanned-evening-walk-portrait.png'],
   ['s14-alice-shows-eric-bird-tracks-photo', 'vis-s14-alice-shows-eric-bird-tracks-photo-portrait.png'],
   ['s14-short-route-listen-to-stream-not-record', 'vis-s14-short-route-listen-to-stream-not-record-portrait.png'],
@@ -394,6 +395,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's15-nick-wants-to-walk-before-recording': 'vis-s15-nick-wants-to-walk-before-recording.png',
       's14-alice-initiates-unplanned-evening-walk': 'vis-s14-alice-initiates-unplanned-evening-walk.png',
       's14-alice-shows-eric-bird-tracks-photo': 'vis-s14-alice-shows-eric-bird-tracks-photo.png',
       's14-short-route-listen-to-stream-not-record': 'vis-s14-short-route-listen-to-stream-not-record.png',

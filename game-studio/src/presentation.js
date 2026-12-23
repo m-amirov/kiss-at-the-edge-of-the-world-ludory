@@ -2138,6 +2138,14 @@ export const presentationData = {
         "ru": "Алиса сама предлагает Эрику короткую прогулку после ужина",
         "en": "Alice proposes a short unplanned walk after dinner to Eric"
       }
+    },
+    "s15-nick-wants-to-walk-before-recording": {
+      "kind": "cg",
+      "src": "assets/vis-s15-nick-wants-to-walk-before-recording.png",
+      "alt": {
+        "ru": "Ник предлагает сначала просто пройтись, Алиса соглашается сначала посмотреть",
+        "en": "Nick suggests walking first and Alice agrees to simply look"
+      }
     }
   },
   "beats": {
@@ -24557,6 +24565,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s14-alice-initiates-unplanned-evening-walk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-nick-wants-to-walk-before-recording",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-nick-wants-to-walk-before-recording",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-nick-wants-to-walk-before-recording",
           "mode": "replace-stage"
         }
       }
