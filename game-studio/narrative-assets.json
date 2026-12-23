@@ -458,6 +458,10 @@
       "path": "assets/vis-s19-alice-nick-leave-pool-reflections.png",
       "sha256": "bb392589fec8bdfb971de74fc46085ac89ea31a774651e8ad065f69b011a38b7"
     },
+    "s19-alice-nick-sincere-tea-across-table": {
+      "path": "assets/vis-s19-alice-nick-sincere-tea-across-table.png",
+      "sha256": "723d874875358787c9c1b2f33fe06e0497bed85e966d1073c9291d4657cb3725"
+    },
     "s19-alice-nick-water-no-photo": {
       "path": "assets/vis-s19-alice-nick-water-no-photo.png",
       "sha256": "fc239565a9b3572210d6ca65ca536800f58fa959d8583e051d72a695261ba915"
@@ -2529,6 +2533,15 @@
       "portraitPath": "assets/vis-s19-alice-keeps-impossible-film-title-note-portrait.png",
       "sha256": "3649f552b3922e21f2d8283c81d867226516b6cc6416b253c73d818cf99521fc",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s19-alice-nick-sincere-tea-across-table-portrait": {
+      "desktopMediaId": "s19-alice-nick-sincere-tea-across-table",
+      "desktopPath": "assets/vis-s19-alice-nick-sincere-tea-across-table.png",
+      "portraitPath": "assets/vis-s19-alice-nick-sincere-tea-across-table-portrait.png",
+      "sha256": "d9338ca80b1a912282bc6e024a743bd113ffc55dd0216b3074caab7efa297bea",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

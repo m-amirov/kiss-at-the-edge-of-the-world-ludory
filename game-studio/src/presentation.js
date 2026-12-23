@@ -1890,6 +1890,14 @@ export const presentationData = {
         "ru": "Алиса убирает в блокнот бумажку с названием неснятого фильма, оставленную Ником возле чашки",
         "en": "Alice tucks Nick's folded impossible film title note into her notebook"
       }
+    },
+    "s19-alice-nick-sincere-tea-across-table": {
+      "kind": "cg",
+      "src": "assets/vis-s19-alice-nick-sincere-tea-across-table.png",
+      "alt": {
+        "ru": "Ник ставит чай на стол, садится напротив Алисы, они серьёзно разговаривают",
+        "en": "Nick places tea on the table and sits opposite Alice for a sincere conversation"
+      }
     }
   },
   "beats": {
@@ -23733,6 +23741,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-alice-keeps-impossible-film-title-note",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-k-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-alice-nick-sincere-tea-across-table",
           "mode": "replace-stage"
         }
       }
