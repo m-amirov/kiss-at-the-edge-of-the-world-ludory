@@ -2514,6 +2514,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир ставят чашки рядом и расходятся по комнатам",
         "en": "Alice and Damir leave their cups together and go to separate rooms"
       }
+    },
+    "s26-alice-returns-house-eric-stays-car": {
+      "kind": "cg",
+      "src": "assets/vis-s26-alice-returns-house-eric-stays-car.png",
+      "alt": {
+        "ru": "Алиса возвращается к дому, Эрик остаётся у машины",
+        "en": "Alice returns to the house while Eric remains by the car"
+      }
     }
   },
   "beats": {
@@ -25662,6 +25670,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s26-alice-damir-cups-and-separate-rooms",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-callback-damir-eric-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-returns-house-eric-stays-car",
           "mode": "replace-stage"
         }
       }

@@ -10434,6 +10434,49 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s26-alice-returns-house-eric-stays-car-portrait",
+      "desktopMediaId": "s26-alice-returns-house-eric-stays-car",
+      "desktopPath": "assets/vis-s26-alice-returns-house-eric-stays-car.png",
+      "portraitPath": "assets/vis-s26-alice-returns-house-eric-stays-car-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "f01e02c94bbc51f0fb46ede42b364dc50b03c5f0eb2483722640e39ab059ae33",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "f01e02c94bbc51f0fb46ede42b364dc50b03c5f0eb2483722640e39ab059ae33"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s26-alice-returns-house-eric-stays-car.png",
+          "sourceBlobSha": null,
+          "sha256": "2b64d75b68d67ca6905abaec8f03b1e66b9402c60a66bcf6a1953b8d49b98399"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
