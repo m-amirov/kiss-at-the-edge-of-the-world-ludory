@@ -2130,6 +2130,14 @@ export const presentationData = {
         "ru": "Алиса показывает Эрику фотографию маленьких птичьих следов",
         "en": "Alice shows Eric her photo of small bird tracks"
       }
+    },
+    "s14-alice-initiates-unplanned-evening-walk": {
+      "kind": "cg",
+      "src": "assets/vis-s14-alice-initiates-unplanned-evening-walk.png",
+      "alt": {
+        "ru": "Алиса сама предлагает Эрику короткую прогулку после ужина",
+        "en": "Alice proposes a short unplanned walk after dinner to Eric"
+      }
     }
   },
   "beats": {
@@ -24540,6 +24548,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s14-alice-shows-eric-bird-tracks-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-gesture-walk-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-alice-initiates-unplanned-evening-walk",
           "mode": "replace-stage"
         }
       }

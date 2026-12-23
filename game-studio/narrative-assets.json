@@ -418,6 +418,10 @@
       "path": "assets/vis-s14-alice-helps-eric-wet-glove-sleeve.png",
       "sha256": "f440ddbd2613c147cfaed7b4eed6f693d72cff2a8c206ee9d9097aba6cb0edfb"
     },
+    "s14-alice-initiates-unplanned-evening-walk": {
+      "path": "assets/vis-s14-alice-initiates-unplanned-evening-walk.png",
+      "sha256": "84e25de816e0876009b1a295ad75c8b07afcdce3b3b0895c18f5b00c3ddaf3d9"
+    },
     "s14-alice-shows-eric-bird-tracks-photo": {
       "path": "assets/vis-s14-alice-shows-eric-bird-tracks-photo.png",
       "sha256": "2df4fd8521a53a2bb5c696f27e195961d55bc31cb22e634914525706b04f46d2"
@@ -2918,6 +2922,15 @@
       "desktopPath": "assets/vis-s14-alice-shows-eric-bird-tracks-photo.png",
       "portraitPath": "assets/vis-s14-alice-shows-eric-bird-tracks-photo-portrait.png",
       "sha256": "1d4f2cdb89bc3c4187d684981751b5ef8a1f4e4e6af530434af8a9bcc31668be",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s14-alice-initiates-unplanned-evening-walk-portrait": {
+      "desktopMediaId": "s14-alice-initiates-unplanned-evening-walk",
+      "desktopPath": "assets/vis-s14-alice-initiates-unplanned-evening-walk.png",
+      "portraitPath": "assets/vis-s14-alice-initiates-unplanned-evening-walk-portrait.png",
+      "sha256": "d889ac546ec4f01a564aeff5caedcc095bc1e2ba131e1ac746d80f03fecc3074",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
