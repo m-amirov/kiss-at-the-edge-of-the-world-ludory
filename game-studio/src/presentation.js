@@ -2730,6 +2730,14 @@ export const presentationData = {
         "ru": "Алиса честно говорит, что не будет продолжать роман",
         "en": "Alice honestly says she will not continue the romance"
       }
+    },
+    "s42-alice-leaves-cafe-after-honest-answer": {
+      "kind": "cg",
+      "src": "assets/vis-s42-alice-leaves-cafe-after-honest-answer.png",
+      "alt": {
+        "ru": "Алиса выходит из кафе после честного разговора",
+        "en": "Alice leaves the cafe after the honest conversation"
+      }
     }
   },
   "beats": {
@@ -26310,6 +26318,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s42-alice-gives-honest-ending-answer",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s42-c1-c-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s42-alice-leaves-cafe-after-honest-answer",
           "mode": "replace-stage"
         }
       }

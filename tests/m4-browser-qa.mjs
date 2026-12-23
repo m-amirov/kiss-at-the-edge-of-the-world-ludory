@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s42-alice-leaves-cafe-after-honest-answer', 'vis-s42-alice-leaves-cafe-after-honest-answer-portrait.png'],
   ['s42-alice-gives-honest-ending-answer', 'vis-s42-alice-gives-honest-ending-answer-portrait.png'],
   ['s42-alice-declines-to-promise-next-meeting', 'vis-s42-alice-declines-to-promise-next-meeting-portrait.png'],
   ['s42-alice-tentatively-plans-meeting', 'vis-s42-alice-tentatively-plans-meeting-portrait.png'],
@@ -468,6 +469,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's42-alice-leaves-cafe-after-honest-answer': 'vis-s42-alice-leaves-cafe-after-honest-answer.png',
       's42-alice-gives-honest-ending-answer': 'vis-s42-alice-gives-honest-ending-answer.png',
       's42-alice-declines-to-promise-next-meeting': 'vis-s42-alice-declines-to-promise-next-meeting.png',
       's42-alice-tentatively-plans-meeting': 'vis-s42-alice-tentatively-plans-meeting.png',
