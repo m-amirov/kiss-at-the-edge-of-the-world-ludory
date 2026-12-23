@@ -1642,6 +1642,14 @@ export const presentationData = {
         "ru": "Эрик тихо напоминает Алисе о совместном моменте, Ник спрашивает подробности у входа в кухню",
         "en": "Eric recalls a shared memory to Alice while Nick asks a followup in the kitchen doorway"
       }
+    },
+    "s07-nick-announces-pasta": {
+      "kind": "cg",
+      "src": "assets/vis-s07-nick-announces-pasta.png",
+      "alt": {
+        "ru": "После прибытия в гостевой дом Ник объявляет, что приготовит пасту",
+        "en": "After arriving at the guesthouse Nick announces he will cook pasta"
+      }
     }
   },
   "beats": {
@@ -23026,6 +23034,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s07-eric-nick-kitchen-callback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-nick-announces-pasta",
           "mode": "replace-stage"
         }
       }

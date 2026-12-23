@@ -210,6 +210,10 @@
       "path": "assets/vis-s07-kitchen-pasta.png",
       "sha256": "452ab108a997fd6371dd338635ddfe94bdbcf7b85a39fb552ae00fbcde3dd6df"
     },
+    "s07-nick-announces-pasta": {
+      "path": "assets/vis-s07-nick-announces-pasta.png",
+      "sha256": "61dfa965643f7d0bc86b1e6e9f6de5d99dbcc356fc4b91d08255c4cbd93f96bf"
+    },
     "s07-nick-asks-before-camera": {
       "path": "assets/vis-s07-nick-asks-before-camera.png",
       "sha256": "45d30286ee62f7df8d80d21fd84ca2f5ade5e128f2ba452d8ce078392785f14a"
@@ -2125,6 +2129,15 @@
       "desktopPath": "assets/vis-s07-eric-nick-kitchen-callback.png",
       "portraitPath": "assets/vis-s07-eric-nick-kitchen-callback-portrait.png",
       "sha256": "879cf9c98bedd18f29ef548ef71ef1c84b776aafc88647f9e8c2a3298fbffd12",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s07-nick-announces-pasta-portrait": {
+      "desktopMediaId": "s07-nick-announces-pasta",
+      "desktopPath": "assets/vis-s07-nick-announces-pasta.png",
+      "portraitPath": "assets/vis-s07-nick-announces-pasta-portrait.png",
+      "sha256": "1aea21b0ced0fc236de4fbe6b26a57c5a1182124af33edb0abcad71714a865b4",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
