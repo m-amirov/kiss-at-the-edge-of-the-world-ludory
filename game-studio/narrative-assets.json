@@ -502,6 +502,10 @@
       "path": "assets/vis-s15-nick-wants-to-walk-before-recording.png",
       "sha256": "612b8d7b7a3ff1826d2621d5eb82e237a067315f5cae79d8388ac1f111554b09"
     },
+    "s15-observed-alice-shows-notebook-line": {
+      "path": "assets/vis-s15-observed-alice-shows-notebook-line.png",
+      "sha256": "8509c59f237217fb0031a0c55f97f570b1b16a489753018d72ccb051032950c5"
+    },
     "s15-van-nick-asks-eric-audio-consent": {
       "path": "assets/vis-s15-van-nick-asks-eric-audio-consent.png",
       "sha256": "6176a424a91999d14415201a23a87af94f34e81c3033b98347721c93122d1ef7"
@@ -3022,6 +3026,15 @@
       "desktopPath": "assets/vis-s15-evening-alice-eric-walk-to-lamp.png",
       "portraitPath": "assets/vis-s15-evening-alice-eric-walk-to-lamp-portrait.png",
       "sha256": "0b9770099a7485e6f71d8523761b8baa312ad5844f72601a1cfa2df20b90fd4f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s15-observed-alice-shows-notebook-line-portrait": {
+      "desktopMediaId": "s15-observed-alice-shows-notebook-line",
+      "desktopPath": "assets/vis-s15-observed-alice-shows-notebook-line.png",
+      "portraitPath": "assets/vis-s15-observed-alice-shows-notebook-line-portrait.png",
+      "sha256": "73bba694b74a58ffe518e8197ffe8188bf3f39e0f9d1df79f7127474d38b874e",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

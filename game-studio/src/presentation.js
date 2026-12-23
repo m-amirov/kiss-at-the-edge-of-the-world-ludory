@@ -2194,6 +2194,14 @@ export const presentationData = {
         "ru": "Алиса и Эрик совершают короткую вечернюю прогулку до фонаря и обратно",
         "en": "Alice and Eric take their short evening walk to the lamp and back"
       }
+    },
+    "s15-observed-alice-shows-notebook-line": {
+      "kind": "cg",
+      "src": "assets/vis-s15-observed-alice-shows-notebook-line.png",
+      "alt": {
+        "ru": "Алиса показывает Нику строку «Спросил. Опустил камеру» у машины",
+        "en": "Alice shows Nick the notebook line Asked. Lowered the camera, near the van"
+      }
     }
   },
   "beats": {
@@ -24721,6 +24729,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s15-evening-alice-eric-walk-to-lamp",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-observed-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-observed-alice-shows-notebook-line",
           "mode": "replace-stage"
         }
       }
