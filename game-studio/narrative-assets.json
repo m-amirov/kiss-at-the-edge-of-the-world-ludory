@@ -782,6 +782,10 @@
       "path": "assets/vis-s26-alice-crosses-out-opening-line.png",
       "sha256": "b86f361a9b0f0d2d77089a1564c655cd8098f89e79db31e09625ac2d82bb43e5"
     },
+    "s26-alice-eric-honest-doorframe-answer": {
+      "path": "assets/vis-s26-alice-eric-honest-doorframe-answer.png",
+      "sha256": "d7f17cc8138c6b573c1988f36617d01fb3feeb69605a274e374e89b387a5be83"
+    },
     "s26-alice-group-decision": {
       "path": "assets/vis-s26-alice-group-decision.png",
       "sha256": "c004c5d51f0bd0abfb792c75a878f0fba2d318b4b63076f79d11d3257bac13e3"
@@ -3477,6 +3481,15 @@
       "desktopPath": "assets/vis-s26-alice-crosses-out-opening-line.png",
       "portraitPath": "assets/vis-s26-alice-crosses-out-opening-line-portrait.png",
       "sha256": "0930d95e59c8df2b9f51216ee55b386b461348d2fe81d0c249a4d2949560181b",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s26-alice-eric-honest-doorframe-answer-portrait": {
+      "desktopMediaId": "s26-alice-eric-honest-doorframe-answer",
+      "desktopPath": "assets/vis-s26-alice-eric-honest-doorframe-answer.png",
+      "portraitPath": "assets/vis-s26-alice-eric-honest-doorframe-answer-portrait.png",
+      "sha256": "4e5209921a55b6f4d4e94b232d61318de82fadeaa8736a31f8d6e588248c989e",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

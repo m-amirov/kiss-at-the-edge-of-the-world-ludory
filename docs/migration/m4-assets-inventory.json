@@ -13956,6 +13956,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s26-alice-eric-honest-doorframe-answer",
+      "role": "cg",
+      "path": "assets/vis-s26-alice-eric-honest-doorframe-answer.png",
+      "targetPath": "assets/vis-s26-alice-eric-honest-doorframe-answer.png",
+      "sourceBlobSha": null,
+      "sha256": "d7f17cc8138c6b573c1988f36617d01fb3feeb69605a274e374e89b387a5be83",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s26-alice-eric-honest-doorframe-answer.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "d7f17cc8138c6b573c1988f36617d01fb3feeb69605a274e374e89b387a5be83"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s26-alice-eric-honest-doorframe-answer.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s26-alice-crosses-out-opening-line.png",
+          "sourceBlobSha": null,
+          "sha256": "b86f361a9b0f0d2d77089a1564c655cd8098f89e79db31e09625ac2d82bb43e5"
+        },
+        {
+          "path": "assets/vis-s26-eric-car-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "1b97da66e6ef367595ccae1f45653faaaf1bcbf7d8dd6b24a53b6d7dd75d6869"
+        },
+        {
+          "path": "assets/vis-s18-eric-brings-two-thermoses-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "4b3c5e7b792ead0c5af356d8a6f8d46f14fbf7380a431ac0ac5d518f5d0c883d"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

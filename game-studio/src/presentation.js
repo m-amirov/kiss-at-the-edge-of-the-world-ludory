@@ -2474,6 +2474,14 @@ export const presentationData = {
         "ru": "Алиса вычёркивает фразу из блокнота у подоконника до решения",
         "en": "Alice crosses out the opening line in her notebook before her decision"
       }
+    },
+    "s26-alice-eric-honest-doorframe-answer": {
+      "kind": "cg",
+      "src": "assets/vis-s26-alice-eric-honest-doorframe-answer.png",
+      "alt": {
+        "ru": "Алиса честно отвечает Эрику у дверного косяка",
+        "en": "Alice gives Eric her honest answer at the doorframe"
+      }
     }
   },
   "beats": {
@@ -25523,6 +25531,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s26-alice-crosses-out-opening-line",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-callback-alice-eric-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-eric-honest-doorframe-answer",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-callback-alice-eric-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-eric-honest-doorframe-answer",
           "mode": "replace-stage"
         }
       }
