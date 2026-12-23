@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s61-eric-passes-bread-damir-clears-table', 'vis-s61-eric-passes-bread-damir-clears-table-portrait.png'],
   ['s61-alice-rejoins-group-with-cup-parcel', 'vis-s61-alice-rejoins-group-with-cup-parcel-portrait.png'],
   ['s15-shared-file-nick-trims-alice-receipt', 'vis-s15-shared-file-nick-trims-alice-receipt-portrait.png'],
   ['s15-privacy-alice-carries-case-nick-notebook', 'vis-s15-privacy-alice-carries-case-nick-notebook-portrait.png'],
@@ -405,6 +406,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's61-eric-passes-bread-damir-clears-table': 'vis-s61-eric-passes-bread-damir-clears-table.png',
       's61-alice-rejoins-group-with-cup-parcel': 'vis-s61-alice-rejoins-group-with-cup-parcel.png',
       's15-shared-file-nick-trims-alice-receipt': 'vis-s15-shared-file-nick-trims-alice-receipt.png',
       's15-privacy-alice-carries-case-nick-notebook': 'vis-s15-privacy-alice-carries-case-nick-notebook.png',

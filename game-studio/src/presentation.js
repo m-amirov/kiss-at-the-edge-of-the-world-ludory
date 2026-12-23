@@ -2226,6 +2226,14 @@ export const presentationData = {
         "ru": "Алиса возвращается к друзьям с бумажным свёртком чашки и рассказывает о покупке",
         "en": "Alice rejoins her friends with her wrapped cup and tells them about the purchase"
       }
+    },
+    "s61-eric-passes-bread-damir-clears-table": {
+      "kind": "cg",
+      "src": "assets/vis-s61-eric-passes-bread-damir-clears-table.png",
+      "alt": {
+        "ru": "Эрик передаёт Алисе хлеб, Дамир освобождает место на столе",
+        "en": "Eric passes Alice bread while Damir clears space on the table"
+      }
     }
   },
   "beats": {
@@ -24825,6 +24833,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s61-alice-rejoins-group-with-cup-parcel",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-rejoin-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-eric-passes-bread-damir-clears-table",
           "mode": "replace-stage"
         }
       }

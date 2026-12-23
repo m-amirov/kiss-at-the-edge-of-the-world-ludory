@@ -12291,6 +12291,51 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s61-eric-passes-bread-damir-clears-table",
+      "role": "cg",
+      "path": "assets/vis-s61-eric-passes-bread-damir-clears-table.png",
+      "targetPath": "assets/vis-s61-eric-passes-bread-damir-clears-table.png",
+      "sourceBlobSha": null,
+      "sha256": "6337b50db27dae132c75da0c0d9c126bb6aa3cc39a0c383fed72e892ae9b38da",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s61-eric-passes-bread-damir-clears-table.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "6337b50db27dae132c75da0c0d9c126bb6aa3cc39a0c383fed72e892ae9b38da"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s61-eric-passes-bread-damir-clears-table.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s61-alice-rejoins-group-with-cup-parcel.png",
+          "sourceBlobSha": null,
+          "sha256": "74752697afdfd711b98e90f9875a659a5e3ca634319d5a8eac92ca28d4b240d6"
+        },
+        {
+          "path": "assets/vis-s19-group-breakfast-ordinary-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "fecdb8f3f7ab2ffcb022d14b9e164943804849f766a37543fd97d310dbbf0ff6"
+        },
+        {
+          "path": "assets/vis-s61-alice-rejoins-group-with-cup-parcel-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "a825797ad1a60e8eda4cec2e01b1ce8e58d8168670ee162bfbee1b57bd4a7a1b"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

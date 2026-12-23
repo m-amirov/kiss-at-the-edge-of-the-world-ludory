@@ -8916,6 +8916,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s61-eric-passes-bread-damir-clears-table-portrait",
+      "desktopMediaId": "s61-eric-passes-bread-damir-clears-table",
+      "desktopPath": "assets/vis-s61-eric-passes-bread-damir-clears-table.png",
+      "portraitPath": "assets/vis-s61-eric-passes-bread-damir-clears-table-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "053d5e6a6c0d66f688ebd842574641ae1be1a0e33ab8c4922b65ad9624eca348",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "053d5e6a6c0d66f688ebd842574641ae1be1a0e33ab8c4922b65ad9624eca348"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s61-eric-passes-bread-damir-clears-table.png",
+          "sourceBlobSha": null,
+          "sha256": "6337b50db27dae132c75da0c0d9c126bb6aa3cc39a0c383fed72e892ae9b38da"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
