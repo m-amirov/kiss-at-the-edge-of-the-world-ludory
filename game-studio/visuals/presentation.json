@@ -2080,6 +2080,14 @@
         "ru": "Эрик показывает короткий путь, Ник ставит напоминание, Дамир подтверждает время у скамьи",
         "en": "Eric shows the short return route, Nick sets a reminder and Damir confirms at the bench"
       }
+    },
+    "s14-skaftafell-sunlight-overlook-chosen-pace": {
+      "kind": "cg",
+      "src": "assets/vis-s14-skaftafell-sunlight-overlook-chosen-pace.png",
+      "alt": {
+        "ru": "Алиса и Эрик идут в выбранном ею темпе и видят солнечный просвет над долиной",
+        "en": "Alice and Eric walk at her chosen pace and see sunlight crossing the valley"
+      }
     }
   },
   "beats": {
@@ -24391,6 +24399,42 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s14-group-agrees-return-time-at-bench",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-pace-slow-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-sunlight-overlook-chosen-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-pace-slow-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-sunlight-overlook-chosen-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-pace-slow-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-sunlight-overlook-chosen-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-pace-slow-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-skaftafell-sunlight-overlook-chosen-pace",
           "mode": "replace-stage"
         }
       }
