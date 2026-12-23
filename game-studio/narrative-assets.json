@@ -282,6 +282,10 @@
       "path": "assets/vis-s09-guesthouse-to-skogafoss-morning.png",
       "sha256": "f47a9a30b9668d4c50e466d914e2612dc45c61bfc4ba46b85a29ea686df91a49"
     },
+    "s09-nick-jokes-about-failed-view": {
+      "path": "assets/vis-s09-nick-jokes-about-failed-view.png",
+      "sha256": "898a66aa4a79ddae4660fd6b0cfbc40bc928b94eeeb8d037b264c381a8e92000"
+    },
     "s09-skogafoss-damir-tea": {
       "path": "assets/vis-s09-skogafoss-damir-tea.png",
       "sha256": "ae9a53c4c32b014264348ae0e447276e83f8f5099ba1b7a8104f99d392fca9a6"
@@ -3347,6 +3351,15 @@
       "desktopPath": "assets/vis-s09-damir-notices-van-before-tea.png",
       "portraitPath": "assets/vis-s09-damir-notices-van-before-tea-portrait.png",
       "sha256": "676eacfea7cb38e543078529a74a9dcd9d6d8e14d13fb6616b13a47deb06a729",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s09-nick-jokes-about-failed-view-portrait": {
+      "desktopMediaId": "s09-nick-jokes-about-failed-view",
+      "desktopPath": "assets/vis-s09-nick-jokes-about-failed-view.png",
+      "portraitPath": "assets/vis-s09-nick-jokes-about-failed-view-portrait.png",
+      "sha256": "78a05c17cacbd7460f712c508f760565939d73506e107aaacb3707c164ede854",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

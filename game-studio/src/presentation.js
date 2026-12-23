@@ -2394,6 +2394,14 @@ export const presentationData = {
         "ru": "Дамир замечает машину в долине до предложения чая",
         "en": "Damir notices the van in the valley before offering tea"
       }
+    },
+    "s09-nick-jokes-about-failed-view": {
+      "kind": "cg",
+      "src": "assets/vis-s09-nick-jokes-about-failed-view.png",
+      "alt": {
+        "ru": "Ник шутит о проваленном задании у водопада",
+        "en": "Nick jokes about failing to find a different view at the waterfall"
+      }
     }
   },
   "beats": {
@@ -25317,6 +25325,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-damir-notices-van-before-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-nick-jokes-about-failed-view",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-nick-jokes-about-failed-view",
           "mode": "replace-stage"
         }
       }
