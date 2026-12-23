@@ -722,3 +722,7 @@ test('S19 private photo stays private and the phone-free lobby frame returns onl
  for(const beat of ['s19-private-photo-03','s19-private-photo-04','s19-private-photo-05'])assert.equal(presentationData.beats[beat]?.[0]?.cg?.mediaId,'s19-alice-private-reflections-photo',beat);
  assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
 });
+
+test('new source-bound CG s19-alice-nick-water-no-photo',()=>{
+ const row={"id": "s19-alice-nick-water-no-photo", "sha": "fc239565a9b3572210d6ca65ca536800f58fa959d8583e051d72a695261ba915", "portrait_sha": "8b0fefaed8aab7ee4080671c28c56812de5d478b6cdd0470d7a66e05d8d91251", "beats": ["s19-no-photo-06"], "boundaries": ["s19-no-photo-05", "s19-private-photo-05", "s19-private-photo-06"]};const m=presentationData.media[row.id];assert.equal(m?.kind,'cg');const b=readFileSync(asset(m.src));const p=readFileSync(asset('assets/vis-'+row.id+'-portrait.png'));assert.equal(createHash('sha256').update(b).digest('hex'),row.sha);assert.equal(createHash('sha256').update(p).digest('hex'),row.portrait_sha);assert.deepEqual([b.readUInt32BE(16),b.readUInt32BE(20)],[1672, 941]);assert.deepEqual([p.readUInt32BE(16),p.readUInt32BE(20)],[941, 1671]);for(const beat of row.beats)assert.deepEqual(presentationData.beats[beat]?.[0]?.cg,{mediaId:row.id,mode:'replace-stage'},beat);for(const beat of row.boundaries)assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,row.id,beat);assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
+});

@@ -434,6 +434,10 @@
       "path": "assets/vis-s18-hofn-room-morning.png",
       "sha256": "fc75aa2d8fbd96ae2ac78a0d47906b8f211680bebdff8bf1f2443894ce33f2ed"
     },
+    "s19-alice-nick-water-no-photo": {
+      "path": "assets/vis-s19-alice-nick-water-no-photo.png",
+      "sha256": "fc239565a9b3572210d6ca65ca536800f58fa959d8583e051d72a695261ba915"
+    },
     "s19-alice-private-reflections-photo": {
       "path": "assets/vis-s19-alice-private-reflections-photo.png",
       "sha256": "4378fcd00659da4cdc87c3446085b88c0c76536d8594469e372b780d5bca2451"
@@ -2334,6 +2338,15 @@
       "portraitPath": "assets/vis-s19-alice-private-reflections-photo-portrait.png",
       "sha256": "c13d670e48efc226331f3c626bbd49e26d5ac30bac029853fb4e3744776686a7",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s19-alice-nick-water-no-photo-portrait": {
+      "desktopMediaId": "s19-alice-nick-water-no-photo",
+      "desktopPath": "assets/vis-s19-alice-nick-water-no-photo.png",
+      "portraitPath": "assets/vis-s19-alice-nick-water-no-photo-portrait.png",
+      "sha256": "8b0fefaed8aab7ee4080671c28c56812de5d478b6cdd0470d7a66e05d8d91251",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

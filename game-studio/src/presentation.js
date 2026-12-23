@@ -1770,6 +1770,14 @@ export const presentationData = {
         "ru": "Алиса фотографирует отражения в стекле, Ник остаётся в стороне, яркая вывеска между ними",
         "en": "Alice photographs their reflections in the pool lobby glass while Nick leaves space, a bright sign between the two silhouettes"
       }
+    },
+    "s19-alice-nick-water-no-photo": {
+      "kind": "cg",
+      "src": "assets/vis-s19-alice-nick-water-no-photo.png",
+      "alt": {
+        "ru": "Алиса и Ник пьют воду в холле бассейна и смотрят на отражения без фотографии",
+        "en": "Alice and Nick each hold a glass of water in the pool lobby and watch reflections without taking a photo"
+      }
     }
   },
   "beats": {
@@ -23469,6 +23477,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-no-photo-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-alice-nick-water-no-photo",
           "mode": "replace-stage"
         }
       }
