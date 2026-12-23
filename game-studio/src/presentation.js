@@ -1834,6 +1834,14 @@ export const presentationData = {
         "ru": "Алиса показывает Нику личный снимок на своём телефоне, не передавая ему устройство или копию",
         "en": "Alice shows Nick the private reflection photo while keeping her own phone in her hands"
       }
+    },
+    "s19-alice-nick-joke-unrecorded-film-title": {
+      "kind": "cg",
+      "src": "assets/vis-s19-alice-nick-joke-unrecorded-film-title.png",
+      "alt": {
+        "ru": "Алиса путает слова названия неснятого фильма, Ник смеётся, ничего не записывая",
+        "en": "Alice deliberately mixes up the unrecorded film title and Nick laughs without recording anything"
+      }
     }
   },
   "beats": {
@@ -23614,6 +23622,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-alice-shows-private-photo-in-own-hands",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-p-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-alice-nick-joke-unrecorded-film-title",
           "mode": "replace-stage"
         }
       }

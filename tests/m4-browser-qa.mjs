@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s19-alice-nick-joke-unrecorded-film-title', 'vis-s19-alice-nick-joke-unrecorded-film-title-portrait.png'],
   ['s19-alice-shows-private-photo-in-own-hands', 'vis-s19-alice-shows-private-photo-in-own-hands-portrait.png'],
   ['s19-nick-offers-tea-laptop-closed', 'vis-s19-nick-offers-tea-laptop-closed-portrait.png'],
   ['s19-nick-saves-empty-trail-edit', 'vis-s19-nick-saves-empty-trail-edit-portrait.png'],
@@ -356,6 +357,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's19-alice-nick-joke-unrecorded-film-title': 'vis-s19-alice-nick-joke-unrecorded-film-title.png',
       's19-alice-shows-private-photo-in-own-hands': 'vis-s19-alice-shows-private-photo-in-own-hands.png',
       's19-nick-offers-tea-laptop-closed': 'vis-s19-nick-offers-tea-laptop-closed.png',
       's19-nick-saves-empty-trail-edit': 'vis-s19-nick-saves-empty-trail-edit.png',

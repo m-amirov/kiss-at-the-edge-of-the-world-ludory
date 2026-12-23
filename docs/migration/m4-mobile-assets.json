@@ -6994,6 +6994,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s19-alice-nick-joke-unrecorded-film-title-portrait",
+      "desktopMediaId": "s19-alice-nick-joke-unrecorded-film-title",
+      "desktopPath": "assets/vis-s19-alice-nick-joke-unrecorded-film-title.png",
+      "portraitPath": "assets/vis-s19-alice-nick-joke-unrecorded-film-title-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "2fc3a837fd677fd6bf2262cab3497632105bf477aa1d2caa9dd959e46d42e33b",
+      "dimensions": "941x1670",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "2fc3a837fd677fd6bf2262cab3497632105bf477aa1d2caa9dd959e46d42e33b"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s19-alice-nick-joke-unrecorded-film-title.png",
+          "sourceBlobSha": null,
+          "sha256": "df040442cfbaebcee4762cd21b9d53ff000a253ae86397d7647b61c1a7c433fa"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

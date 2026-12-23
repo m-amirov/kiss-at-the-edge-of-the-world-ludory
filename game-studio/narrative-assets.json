@@ -442,6 +442,10 @@
       "path": "assets/vis-s19-alice-nick-guesthouse-threshold.png",
       "sha256": "f8740e5332b18439217d6b9471e9e4ba96078c92aab715df8d97128735bce60c"
     },
+    "s19-alice-nick-joke-unrecorded-film-title": {
+      "path": "assets/vis-s19-alice-nick-joke-unrecorded-film-title.png",
+      "sha256": "df040442cfbaebcee4762cd21b9d53ff000a253ae86397d7647b61c1a7c433fa"
+    },
     "s19-alice-nick-leave-pool-reflections": {
       "path": "assets/vis-s19-alice-nick-leave-pool-reflections.png",
       "sha256": "bb392589fec8bdfb971de74fc46085ac89ea31a774651e8ad065f69b011a38b7"
@@ -2437,6 +2441,15 @@
       "desktopPath": "assets/vis-s19-alice-shows-private-photo-in-own-hands.png",
       "portraitPath": "assets/vis-s19-alice-shows-private-photo-in-own-hands-portrait.png",
       "sha256": "2546d80ccfd511bf8a45a44dfd2a9147f49f16834ffbf102d1456f152e5e9ca9",
+      "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s19-alice-nick-joke-unrecorded-film-title-portrait": {
+      "desktopMediaId": "s19-alice-nick-joke-unrecorded-film-title",
+      "desktopPath": "assets/vis-s19-alice-nick-joke-unrecorded-film-title.png",
+      "portraitPath": "assets/vis-s19-alice-nick-joke-unrecorded-film-title-portrait.png",
+      "sha256": "2fc3a837fd677fd6bf2262cab3497632105bf477aa1d2caa9dd959e46d42e33b",
       "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
