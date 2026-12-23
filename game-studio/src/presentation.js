@@ -2122,6 +2122,14 @@ export const presentationData = {
         "ru": "На коротком обратном пути Алиса и Эрик слушают ручей без записи",
         "en": "On the short return route Alice and Eric listen to the stream without recording"
       }
+    },
+    "s14-alice-shows-eric-bird-tracks-photo": {
+      "kind": "cg",
+      "src": "assets/vis-s14-alice-shows-eric-bird-tracks-photo.png",
+      "alt": {
+        "ru": "Алиса показывает Эрику фотографию маленьких птичьих следов",
+        "en": "Alice shows Eric her photo of small bird tracks"
+      }
     }
   },
   "beats": {
@@ -24523,6 +24531,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s14-short-route-listen-to-stream-not-record",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-gesture-photo-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-alice-shows-eric-bird-tracks-photo",
           "mode": "replace-stage"
         }
       }
