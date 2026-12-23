@@ -2002,6 +2002,14 @@ export const presentationData = {
         "ru": "Алиса и Ник записывают звук шагов на гравии, уступая тропу прохожим",
         "en": "Alice and Nick record gravel footsteps while leaving the trail clear for hikers"
       }
+    },
+    "s13-skaftafell-alice-unsent-draft": {
+      "kind": "cg",
+      "src": "assets/vis-s13-skaftafell-alice-unsent-draft.png",
+      "alt": {
+        "ru": "Алиса читает сообщение Марины и пишет неотправленный черновик на тропе",
+        "en": "Alice reads Marina's message and writes an unsent draft on the trail"
+      }
     }
   },
   "beats": {
@@ -24187,6 +24195,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s13-skaftafell-alice-nick-gravel-sound",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-common-a-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-alice-unsent-draft",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-common-a-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-alice-unsent-draft",
           "mode": "replace-stage"
         }
       }

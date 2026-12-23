@@ -350,6 +350,10 @@
       "path": "assets/vis-s13-skaftafell-alice-nick-gravel-sound.png",
       "sha256": "723ff2a68f7f450a37d281f2c38e1a521188bb62290b5cbf65d881a26ee62088"
     },
+    "s13-skaftafell-alice-unsent-draft": {
+      "path": "assets/vis-s13-skaftafell-alice-unsent-draft.png",
+      "sha256": "00433a726a662144ca51507d4ebf99d33362ef5fa65e365f72e905af339eff2c"
+    },
     "s13-skaftafell-damir-paper-map": {
       "path": "assets/vis-s13-skaftafell-damir-paper-map.png",
       "sha256": "ee315b2402a46e5792629b8aaf1d98b5d84972a987c3629d7f48d74208ab112b"
@@ -2711,6 +2715,15 @@
       "portraitPath": "assets/vis-s13-skaftafell-alice-nick-gravel-sound-portrait.png",
       "sha256": "020836683236c05041f4f4ba41e7cc346feeaadfc005e4141acf6f3ff098bd2d",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s13-skaftafell-alice-unsent-draft-portrait": {
+      "desktopMediaId": "s13-skaftafell-alice-unsent-draft",
+      "desktopPath": "assets/vis-s13-skaftafell-alice-unsent-draft.png",
+      "portraitPath": "assets/vis-s13-skaftafell-alice-unsent-draft-portrait.png",
+      "sha256": "281dd4c97b0314eabd1ae9dae3b09e96845278c7156a49598af094efdde4a8ee",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

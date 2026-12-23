@@ -10731,6 +10731,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s13-skaftafell-alice-unsent-draft",
+      "role": "cg",
+      "path": "assets/vis-s13-skaftafell-alice-unsent-draft.png",
+      "targetPath": "assets/vis-s13-skaftafell-alice-unsent-draft.png",
+      "sourceBlobSha": null,
+      "sha256": "00433a726a662144ca51507d4ebf99d33362ef5fa65e365f72e905af339eff2c",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s13-skaftafell-alice-unsent-draft.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "00433a726a662144ca51507d4ebf99d33362ef5fa65e365f72e905af339eff2c"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s13-skaftafell-alice-unsent-draft.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s13-skaftafell-water-and-sound-coordination.png",
+          "sourceBlobSha": null,
+          "sha256": "0ce3a027637d1b2f62621bd5c2d5df55e13f89f2b766d8ad7c0e2ed31fa02d38"
+        },
+        {
+          "path": "assets/vis-s12-vik-street-draft-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "edc199ec2cdd7dbd99f415f304a319727ee0e896b6b089b6a61ef7adeeedee28"
+        },
+        {
+          "path": "assets/vis-s13-skaftafell-water-and-sound-coordination-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "e0d1643074a417f9a169381358c762c2ff7a2463db223cff5c2a6365d0e52b80"
+        },
+        {
+          "path": "assets/vis-s12-vik-street-draft-conversation-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "3cef5aa81f19f0d016dd45c2da134d3589dc3e41e8ea2df7f91c0b88e5daad8f"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
