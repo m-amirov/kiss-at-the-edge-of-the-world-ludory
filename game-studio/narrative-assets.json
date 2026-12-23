@@ -794,6 +794,10 @@
       "path": "assets/vis-s26-alice-nick-honest-sink-answer.png",
       "sha256": "6b09d12bac7f17b53181e170b244b75fb7957ee145daa4fb9440c8c267cf8689"
     },
+    "s26-alice-reflects-on-own-principle": {
+      "path": "assets/vis-s26-alice-reflects-on-own-principle.png",
+      "sha256": "94f6239a7036b0f51814832313b94b1e2a21457d2ece4c9f8d55ff695fa67f00"
+    },
     "s26-damir-choice": {
       "path": "assets/vis-s26-damir-choice.png",
       "sha256": "16ec16e047283ab0fc858c6a52d7b54d6932c0037d04395cbd7a7835447cc206"
@@ -3516,6 +3520,15 @@
       "desktopPath": "assets/vis-s26-alice-nick-honest-sink-answer.png",
       "portraitPath": "assets/vis-s26-alice-nick-honest-sink-answer-portrait.png",
       "sha256": "8e0adce621b628a95cbc65f364aac58e3b83fff414e638facb0b4c1c36a52367",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s26-alice-reflects-on-own-principle-portrait": {
+      "desktopMediaId": "s26-alice-reflects-on-own-principle",
+      "desktopPath": "assets/vis-s26-alice-reflects-on-own-principle.png",
+      "portraitPath": "assets/vis-s26-alice-reflects-on-own-principle-portrait.png",
+      "sha256": "feb9c619dbc9b11a14132e5ee959ac8dde7f3d88017d1b48aee70e351759f791",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -14116,6 +14116,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s26-alice-reflects-on-own-principle",
+      "role": "cg",
+      "path": "assets/vis-s26-alice-reflects-on-own-principle.png",
+      "targetPath": "assets/vis-s26-alice-reflects-on-own-principle.png",
+      "sourceBlobSha": null,
+      "sha256": "94f6239a7036b0f51814832313b94b1e2a21457d2ece4c9f8d55ff695fa67f00",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s26-alice-reflects-on-own-principle.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "94f6239a7036b0f51814832313b94b1e2a21457d2ece4c9f8d55ff695fa67f00"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s26-alice-reflects-on-own-principle.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s26-alice-crosses-out-opening-line.png",
+          "sourceBlobSha": null,
+          "sha256": "b86f361a9b0f0d2d77089a1564c655cd8098f89e79db31e09625ac2d82bb43e5"
+        },
+        {
+          "path": "assets/vis-s26-alice-eric-honest-doorframe-answer.png",
+          "sourceBlobSha": null,
+          "sha256": "d7f17cc8138c6b573c1988f36617d01fb3feeb69605a274e374e89b387a5be83"
+        },
+        {
+          "path": "assets/vis-s09-alice-phone-away-road-to-vik-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "95b2567c1ee9f10e2417db12d6b2952eb62c3b895ca397a82bd025683cbee1e3"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

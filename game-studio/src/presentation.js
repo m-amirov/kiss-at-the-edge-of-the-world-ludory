@@ -2498,6 +2498,14 @@ export const presentationData = {
         "ru": "Алиса честно отвечает Нику у раковины, он оставляет кружку немытой",
         "en": "Alice gives Nick her honest answer at the sink, leaving his mug unwashed"
       }
+    },
+    "s26-alice-reflects-on-own-principle": {
+      "kind": "cg",
+      "src": "assets/vis-s26-alice-reflects-on-own-principle.png",
+      "alt": {
+        "ru": "Алиса спокойно размышляет о собственном решении без привязки к выбранной ветке",
+        "en": "Alice reflects on her own decision without implying a particular route"
+      }
     }
   },
   "beats": {
@@ -25601,6 +25609,42 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s26-alice-nick-honest-sink-answer",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-callback-alice-self-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-reflects-on-own-principle",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-c91-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-reflects-on-own-principle",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-c91-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-reflects-on-own-principle",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-c91-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-reflects-on-own-principle",
           "mode": "replace-stage"
         }
       }
