@@ -2402,6 +2402,14 @@ export const presentationData = {
         "ru": "Ник шутит о проваленном задании у водопада",
         "en": "Nick jokes about failing to find a different view at the waterfall"
       }
+    },
+    "s09-group-approaches-wind-shelter": {
+      "kind": "cg",
+      "src": "assets/vis-s09-group-approaches-wind-shelter.png",
+      "alt": {
+        "ru": "Группа идёт к укрытию от ветра у Skogafoss",
+        "en": "The group approaches wind shelter at Skogafoss"
+      }
     }
   },
   "beats": {
@@ -25343,6 +25351,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-nick-jokes-about-failed-view",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-12": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-group-approaches-wind-shelter",
           "mode": "replace-stage"
         }
       }
