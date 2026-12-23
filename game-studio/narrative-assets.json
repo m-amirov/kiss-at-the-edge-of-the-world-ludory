@@ -806,6 +806,10 @@
       "path": "assets/vis-s66-alice-joins-doorway-planning.png",
       "sha256": "7cb22925fb5914182dd394ea58dbb640ab22b6319eb0d008e954f9150cb32aa2"
     },
+    "s66-alice-quiet-terrace-alone": {
+      "path": "assets/vis-s66-alice-quiet-terrace-alone.png",
+      "sha256": "dae4c1e05102c7a173b90e6b8c7d47f46bf66a51f789e9a71484698f8e6b1269"
+    },
     "s66-alice-saves-ace-notebook": {
       "path": "assets/vis-s66-alice-saves-ace-notebook.png",
       "sha256": "e92532381114ef1533bc1e8152436e3da48463140633b379671c8af2cde405eb"
@@ -2269,6 +2273,15 @@
       "portraitPath": "assets/vis-s66-alice-joins-doorway-planning-portrait.png",
       "sha256": "22f6cb001cee9c56db62b5b106c1bd87172d0fa8c99b26e3daa295f74c3b1d52",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s66-alice-quiet-terrace-alone-portrait": {
+      "desktopMediaId": "s66-alice-quiet-terrace-alone",
+      "desktopPath": "assets/vis-s66-alice-quiet-terrace-alone.png",
+      "portraitPath": "assets/vis-s66-alice-quiet-terrace-alone-portrait.png",
+      "sha256": "0f930d0ff3df1b79ed99f0b70af378414661018141f6875343499522e14d0277",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

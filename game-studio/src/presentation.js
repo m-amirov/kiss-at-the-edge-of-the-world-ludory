@@ -1730,6 +1730,14 @@ export const presentationData = {
         "ru": "Алиса открывает дверь и присоединяется к общему обсуждению завтрашнего водопада",
         "en": "Alice opens her door and joins the friends planning the waterfall visit"
       }
+    },
+    "s66-alice-quiet-terrace-alone": {
+      "kind": "cg",
+      "src": "assets/vis-s66-alice-quiet-terrace-alone.png",
+      "alt": {
+        "ru": "Алиса одна на террасе, рядом с кружкой чая остаток сахара; Дамир ушёл на кухню",
+        "en": "Alice alone on the quiet terrace, half-used sugar sachet beside her tea; Damir has gone indoors"
+      }
     }
   },
   "beats": {
@@ -23348,6 +23356,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s12-vik-street-draft-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-damir-neutral-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-alice-quiet-terrace-alone",
           "mode": "replace-stage"
         }
       }
