@@ -1954,6 +1954,14 @@ export const presentationData = {
         "ru": "Алиса показывает Эрику открытку с водопадом и карандашной надписью «пробная печать» в магазине перед Vík",
         "en": "Alice shows Eric the waterfall postcard marked proof print in a roadside shop before Vik"
       }
+    },
+    "s10-eric-returns-erased-waterfall-postcard": {
+      "kind": "cg",
+      "src": "assets/vis-s10-eric-returns-erased-waterfall-postcard.png",
+      "alt": {
+        "ru": "Эрик возвращает открытку с серым следом стёртой надписи в коробку",
+        "en": "Eric returns the waterfall postcard with the faint gray erased pencil mark to its box"
+      }
     }
   },
   "beats": {
@@ -24004,6 +24012,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s10-alice-eric-waterfall-proof-postcard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-30": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s10-eric-returns-erased-waterfall-postcard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-31": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s10-eric-returns-erased-waterfall-postcard",
           "mode": "replace-stage"
         }
       }

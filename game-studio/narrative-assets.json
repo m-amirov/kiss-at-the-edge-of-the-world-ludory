@@ -310,6 +310,10 @@
       "path": "assets/vis-s10-alice-eric-waterfall-proof-postcard.png",
       "sha256": "460b782f4d4508d6a44f23a32d54123ba338a32bb992cf4285800295b7ac886a"
     },
+    "s10-eric-returns-erased-waterfall-postcard": {
+      "path": "assets/vis-s10-eric-returns-erased-waterfall-postcard.png",
+      "sha256": "c6664cfd0606ff8044760309d4223b85d66ec25aceee63c02b1a247ee592827f"
+    },
     "s10-vik-guesthouse-arrival": {
       "path": "assets/vis-s10-vik-guesthouse-arrival.png",
       "sha256": "94356b1e97aa3ed8559b6864d4d948de03e96df4a07872b3f82dedbf98ddb894"
@@ -2632,6 +2636,15 @@
       "desktopPath": "assets/vis-s10-alice-eric-waterfall-proof-postcard.png",
       "portraitPath": "assets/vis-s10-alice-eric-waterfall-proof-postcard-portrait.png",
       "sha256": "f47f6d5083e7cdf3474d3fbf0a3483c1ad1b86cafed6e6d7f6558a1eaf63333d",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s10-eric-returns-erased-waterfall-postcard-portrait": {
+      "desktopMediaId": "s10-eric-returns-erased-waterfall-postcard",
+      "desktopPath": "assets/vis-s10-eric-returns-erased-waterfall-postcard.png",
+      "portraitPath": "assets/vis-s10-eric-returns-erased-waterfall-postcard-portrait.png",
+      "sha256": "cc96b0f8beda6ffba73c7cf28191d8380010d975b4f91c10c6e6c1ee828d8af3",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -7524,6 +7524,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s10-eric-returns-erased-waterfall-postcard-portrait",
+      "desktopMediaId": "s10-eric-returns-erased-waterfall-postcard",
+      "desktopPath": "assets/vis-s10-eric-returns-erased-waterfall-postcard.png",
+      "portraitPath": "assets/vis-s10-eric-returns-erased-waterfall-postcard-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "cc96b0f8beda6ffba73c7cf28191d8380010d975b4f91c10c6e6c1ee828d8af3",
+      "dimensions": "941x1671",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "cc96b0f8beda6ffba73c7cf28191d8380010d975b4f91c10c6e6c1ee828d8af3"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s10-eric-returns-erased-waterfall-postcard.png",
+          "sourceBlobSha": null,
+          "sha256": "c6664cfd0606ff8044760309d4223b85d66ec25aceee63c02b1a247ee592827f"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
