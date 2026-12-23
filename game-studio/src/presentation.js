@@ -2290,6 +2290,14 @@ export const presentationData = {
         "ru": "Алиса улыбается утреннему ответу подруги на прогулке",
         "en": "Alice smiles at her friend's morning reply as she walks independently"
       }
+    },
+    "s61-alice-bun-at-cafe-window": {
+      "kind": "cg",
+      "src": "assets/vis-s61-alice-bun-at-cafe-window.png",
+      "alt": {
+        "ru": "Алиса одна у окна кафе с булочкой",
+        "en": "Alice sits alone with a bun at the cafe window"
+      }
     }
   },
   "beats": {
@@ -24961,6 +24969,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s61-alice-morning-friend-reply",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-alice-bun-at-cafe-window",
           "mode": "replace-stage"
         }
       }
