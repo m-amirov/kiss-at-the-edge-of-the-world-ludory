@@ -2538,6 +2538,14 @@ export const presentationData = {
         "ru": "Дамир пропускает Алису в дом первой, сам остаётся снаружи",
         "en": "Damir lets Alice enter first and remains outside"
       }
+    },
+    "s38-alice-reflects-on-ordinary-day": {
+      "kind": "cg",
+      "src": "assets/vis-s38-alice-reflects-on-ordinary-day.png",
+      "alt": {
+        "ru": "Алиса спокойно размышляет об обычном дне",
+        "en": "Alice quietly reflects on an ordinary day"
+      }
     }
   },
   "beats": {
@@ -25713,6 +25721,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s26-damir-lets-alice-enter-first",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-reflects-on-ordinary-day",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-reflects-on-ordinary-day",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-reflects-on-ordinary-day",
           "mode": "replace-stage"
         }
       }

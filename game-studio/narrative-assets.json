@@ -930,6 +930,10 @@
       "path": "assets/vis-s38-alice-nick-ordinary-day.png",
       "sha256": "c67f933507fe2e560fe805b15105eacdde757e419b0bdbded50eb4b553e6b935"
     },
+    "s38-alice-reflects-on-ordinary-day": {
+      "path": "assets/vis-s38-alice-reflects-on-ordinary-day.png",
+      "sha256": "7be9efe401e60819f8a952d2b8ce8ee947e1ab02fcb1185f434820850e9b0d6d"
+    },
     "s38-nick-addresses-glove-envelope": {
       "path": "assets/vis-s38-nick-addresses-glove-envelope.png",
       "sha256": "dafffdcb9fc1ea092008e0b89676a2199e526c1019e77420cfd0b4ea9ca574af"
@@ -3581,6 +3585,15 @@
       "desktopPath": "assets/vis-s26-damir-lets-alice-enter-first.png",
       "portraitPath": "assets/vis-s26-damir-lets-alice-enter-first-portrait.png",
       "sha256": "2051f4331e8fd066a3f8c89f82cbbb164633ef44cd347ee479fc566ff627092f",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s38-alice-reflects-on-ordinary-day-portrait": {
+      "desktopMediaId": "s38-alice-reflects-on-ordinary-day",
+      "desktopPath": "assets/vis-s38-alice-reflects-on-ordinary-day.png",
+      "portraitPath": "assets/vis-s38-alice-reflects-on-ordinary-day-portrait.png",
+      "sha256": "86386bc736fbadbd0a26f6ac738b24d6c85c38798d8ce1607c3d6d471561ed28",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
