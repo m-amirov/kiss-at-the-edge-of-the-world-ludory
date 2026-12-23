@@ -9541,6 +9541,46 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s19-alice-nick-guesthouse-threshold",
+      "role": "cg",
+      "path": "assets/vis-s19-alice-nick-guesthouse-threshold.png",
+      "targetPath": "assets/vis-s19-alice-nick-guesthouse-threshold.png",
+      "sourceBlobSha": null,
+      "sha256": "f8740e5332b18439217d6b9471e9e4ba96078c92aab715df8d97128735bce60c",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s19-alice-nick-guesthouse-threshold.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "f8740e5332b18439217d6b9471e9e4ba96078c92aab715df8d97128735bce60c"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s19-alice-nick-guesthouse-threshold.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s19-hofn-street-neutral-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "d073c2f2113cb15e9d3588da8412bdc323b2a904fb196451b44c657fc72774df"
+        },
+        {
+          "path": "assets/vis-s19-hofn-street-neutral-conversation-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "2a52dd0d428361bb5c1e3785b2cd2bc4e079a540b9c5c01395334cff9c3a835f"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

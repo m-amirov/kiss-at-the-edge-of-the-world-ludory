@@ -6796,6 +6796,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s19-alice-nick-guesthouse-threshold-portrait",
+      "desktopMediaId": "s19-alice-nick-guesthouse-threshold",
+      "desktopPath": "assets/vis-s19-alice-nick-guesthouse-threshold.png",
+      "portraitPath": "assets/vis-s19-alice-nick-guesthouse-threshold-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "614328e76df7c743226dadbdea6a7d987ef4cd1d2669204ea7ab6403cc0370cb",
+      "dimensions": "941x1671",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "614328e76df7c743226dadbdea6a7d987ef4cd1d2669204ea7ab6403cc0370cb"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s19-alice-nick-guesthouse-threshold.png",
+          "sourceBlobSha": null,
+          "sha256": "f8740e5332b18439217d6b9471e9e4ba96078c92aab715df8d97128735bce60c"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

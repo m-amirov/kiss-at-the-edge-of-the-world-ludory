@@ -1786,6 +1786,14 @@ export const presentationData = {
         "ru": "Алиса находит браслет от шкафчика под полотенцем, Ник не берёт камеру",
         "en": "Alice finds the lost locker wristband under a folded towel, while Nick keeps his hands empty"
       }
+    },
+    "s19-alice-nick-guesthouse-threshold": {
+      "kind": "cg",
+      "src": "assets/vis-s19-alice-nick-guesthouse-threshold.png",
+      "alt": {
+        "ru": "Алиса у двери гостевого дома, Ник остаётся в шаге на улице; без продолжения объятия или поцелуя",
+        "en": "Alice at the guesthouse doorway with Nick remaining a respectful pace away after the separate hug or kiss route"
+      }
     }
   },
   "beats": {
@@ -23503,6 +23511,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-alice-finds-locker-wristband",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-hug-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-alice-nick-guesthouse-threshold",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-kiss-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-alice-nick-guesthouse-threshold",
           "mode": "replace-stage"
         }
       }
