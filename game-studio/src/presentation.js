@@ -2506,6 +2506,14 @@ export const presentationData = {
         "ru": "Алиса спокойно размышляет о собственном решении без привязки к выбранной ветке",
         "en": "Alice reflects on her own decision without implying a particular route"
       }
+    },
+    "s26-alice-damir-cups-and-separate-rooms": {
+      "kind": "cg",
+      "src": "assets/vis-s26-alice-damir-cups-and-separate-rooms.png",
+      "alt": {
+        "ru": "Алиса и Дамир ставят чашки рядом и расходятся по комнатам",
+        "en": "Alice and Damir leave their cups together and go to separate rooms"
+      }
     }
   },
   "beats": {
@@ -25645,6 +25653,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s26-alice-reflects-on-own-principle",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-callback-alice-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-damir-cups-and-separate-rooms",
           "mode": "replace-stage"
         }
       }

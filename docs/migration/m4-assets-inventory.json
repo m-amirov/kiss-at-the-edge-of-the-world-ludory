@@ -14166,6 +14166,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s26-alice-damir-cups-and-separate-rooms",
+      "role": "cg",
+      "path": "assets/vis-s26-alice-damir-cups-and-separate-rooms.png",
+      "targetPath": "assets/vis-s26-alice-damir-cups-and-separate-rooms.png",
+      "sourceBlobSha": null,
+      "sha256": "711ca7bb44315b4baf40fad0c4db0007eded37be9038ed6ab1419a9c379ab319",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s26-alice-damir-cups-and-separate-rooms.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "711ca7bb44315b4baf40fad0c4db0007eded37be9038ed6ab1419a9c379ab319"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s26-alice-damir-cups-and-separate-rooms.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s26-alice-group-decision.png",
+          "sourceBlobSha": null,
+          "sha256": "c004c5d51f0bd0abfb792c75a878f0fba2d318b4b63076f79d11d3257bac13e3"
+        },
+        {
+          "path": "assets/vis-s26-alice-nick-honest-sink-answer.png",
+          "sourceBlobSha": null,
+          "sha256": "6b09d12bac7f17b53181e170b244b75fb7957ee145daa4fb9440c8c267cf8689"
+        },
+        {
+          "path": "assets/vis-s26-alice-nick-honest-sink-answer-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "8e0adce621b628a95cbc65f364aac58e3b83fff414e638facb0b4c1c36a52367"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
