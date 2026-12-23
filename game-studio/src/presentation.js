@@ -2738,6 +2738,14 @@ export const presentationData = {
         "ru": "Алиса выходит из кафе после честного разговора",
         "en": "Alice leaves the cafe after the honest conversation"
       }
+    },
+    "s42-group-laughs-together-at-evening-table": {
+      "kind": "cg",
+      "src": "assets/vis-s42-group-laughs-together-at-evening-table.png",
+      "alt": {
+        "ru": "Друзья вместе смеются за вечерним столом",
+        "en": "Friends laugh together at the evening table"
+      }
     }
   },
   "beats": {
@@ -26327,6 +26335,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s42-alice-leaves-cafe-after-honest-answer",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s42-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s42-group-laughs-together-at-evening-table",
           "mode": "replace-stage"
         }
       }
