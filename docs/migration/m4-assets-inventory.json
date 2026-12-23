@@ -12116,6 +12116,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s15-privacy-alice-carries-case-nick-notebook",
+      "role": "cg",
+      "path": "assets/vis-s15-privacy-alice-carries-case-nick-notebook.png",
+      "targetPath": "assets/vis-s15-privacy-alice-carries-case-nick-notebook.png",
+      "sourceBlobSha": null,
+      "sha256": "a62f886fd3da041da22023535422f9ae127584acc334eefae11d5e25fc1225db",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s15-privacy-alice-carries-case-nick-notebook.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "a62f886fd3da041da22023535422f9ae127584acc334eefae11d5e25fc1225db"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s15-privacy-alice-carries-case-nick-notebook.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/vis-s15-nick-wants-to-walk-before-recording.png",
+          "sourceBlobSha": null,
+          "sha256": "612b8d7b7a3ff1826d2621d5eb82e237a067315f5cae79d8388ac1f111554b09"
+        },
+        {
+          "path": "assets/vis-s15-observed-alice-shows-notebook-line.png",
+          "sourceBlobSha": null,
+          "sha256": "8509c59f237217fb0031a0c55f97f570b1b16a489753018d72ccb051032950c5"
+        },
+        {
+          "path": "assets/vis-s15-nick-wants-to-walk-before-recording-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "13e6befdbf0ef44c17cfe10b1e1fc36aa45440ee7e6347332748686941ab6b05"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

@@ -2202,6 +2202,14 @@ export const presentationData = {
         "ru": "Алиса показывает Нику строку «Спросил. Опустил камеру» у машины",
         "en": "Alice shows Nick the notebook line Asked. Lowered the camera, near the van"
       }
+    },
+    "s15-privacy-alice-carries-case-nick-notebook": {
+      "kind": "cg",
+      "src": "assets/vis-s15-privacy-alice-carries-case-nick-notebook.png",
+      "alt": {
+        "ru": "Ник несёт закрытый блокнот Алисы, она несёт его чехол камеры",
+        "en": "Nick carries Alice's closed notebook and she carries his camera case"
+      }
     }
   },
   "beats": {
@@ -24738,6 +24746,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s15-observed-alice-shows-notebook-line",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-privacy-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-privacy-alice-carries-case-nick-notebook",
           "mode": "replace-stage"
         }
       }
