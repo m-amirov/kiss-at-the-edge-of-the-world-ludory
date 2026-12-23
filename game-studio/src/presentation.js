@@ -2610,6 +2610,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир отдыхают после верховой езды, сняв шлемы",
         "en": "Alice and Damir take a water break after riding, their helmets removed"
       }
+    },
+    "s55-damir-adjusts-shum-saddle": {
+      "kind": "cg",
+      "src": "assets/vis-s55-damir-adjusts-shum-saddle.png",
+      "alt": {
+        "ru": "Дамир поправляет седло Шума по просьбе инструктора",
+        "en": "Damir adjusts Shum's saddle under the instructor's supervision"
+      }
     }
   },
   "beats": {
@@ -25965,6 +25973,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s55-alice-damir-water-pause-after-riding",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-damir-adjusts-shum-saddle",
           "mode": "replace-stage"
         }
       }
