@@ -11066,6 +11066,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s13-damir-holds-notebook-page-at-alice-request",
+      "role": "cg",
+      "path": "assets/vis-s13-damir-holds-notebook-page-at-alice-request.png",
+      "targetPath": "assets/vis-s13-damir-holds-notebook-page-at-alice-request.png",
+      "sourceBlobSha": null,
+      "sha256": "63d35f1fd47b88a124d17772fcc00b22e72791ad6ed32e8b2978a621aa46559b",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s13-damir-holds-notebook-page-at-alice-request.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "63d35f1fd47b88a124d17772fcc00b22e72791ad6ed32e8b2978a621aa46559b"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s13-damir-holds-notebook-page-at-alice-request.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s13-skaftafell-damir-paper-map.png",
+          "sourceBlobSha": null,
+          "sha256": "ee315b2402a46e5792629b8aaf1d98b5d84972a987c3629d7f48d74208ab112b"
+        },
+        {
+          "path": "assets/vis-s13-skaftafell-notebook-remembered-voices.png",
+          "sourceBlobSha": null,
+          "sha256": "5ac8c542fe54a62342a962d46212c8c40c256adcde01d01ecaac88063f1e49d1"
+        },
+        {
+          "path": "assets/vis-s13-skaftafell-damir-paper-map-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "d6c927ffa4462dac3650491ae670b31de87b1b98af7c52f3282cf85b52165585"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

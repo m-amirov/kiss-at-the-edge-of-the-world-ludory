@@ -346,6 +346,10 @@
       "path": "assets/vis-s12-vik-street-draft-conversation.png",
       "sha256": "edc199ec2cdd7dbd99f415f304a319727ee0e896b6b089b6a61ef7adeeedee28"
     },
+    "s13-damir-holds-notebook-page-at-alice-request": {
+      "path": "assets/vis-s13-damir-holds-notebook-page-at-alice-request.png",
+      "sha256": "63d35f1fd47b88a124d17772fcc00b22e72791ad6ed32e8b2978a621aa46559b"
+    },
     "s13-eric-alice-closes-private-notebook": {
       "path": "assets/vis-s13-eric-alice-closes-private-notebook.png",
       "sha256": "50b5d2c9a7ba05cb676a66ef0aae8700d5d9493b2ba1810275d18ea9c949f232"
@@ -2788,6 +2792,15 @@
       "desktopPath": "assets/vis-s13-nick-waves-to-child-camera-capped.png",
       "portraitPath": "assets/vis-s13-nick-waves-to-child-camera-capped-portrait.png",
       "sha256": "1c362995b8a40b9a4a1486443c97f5ee9c88037a76c2f5e180adfc6c3e64cc4c",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s13-damir-holds-notebook-page-at-alice-request-portrait": {
+      "desktopMediaId": "s13-damir-holds-notebook-page-at-alice-request",
+      "desktopPath": "assets/vis-s13-damir-holds-notebook-page-at-alice-request.png",
+      "portraitPath": "assets/vis-s13-damir-holds-notebook-page-at-alice-request-portrait.png",
+      "sha256": "ce59bf9254ada7021746cda74a9bd8e431640c2d75f70d50e9bebbf794331976",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

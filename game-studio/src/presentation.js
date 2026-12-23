@@ -2050,6 +2050,14 @@ export const presentationData = {
         "ru": "Ник машет ребёнку у скамейки, камера остаётся на ремне",
         "en": "Nick waves to the child by the bench and leaves his camera on its strap"
       }
+    },
+    "s13-damir-holds-notebook-page-at-alice-request": {
+      "kind": "cg",
+      "src": "assets/vis-s13-damir-holds-notebook-page-at-alice-request.png",
+      "alt": {
+        "ru": "Дамир придерживает край страницы по просьбе Алисы, она сама пишет",
+        "en": "Damir steadies one notebook page at Alice's request while she writes"
+      }
     }
   },
   "beats": {
@@ -24298,6 +24306,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s13-nick-waves-to-child-camera-capped",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-editor-12": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-damir-holds-notebook-page-at-alice-request",
           "mode": "replace-stage"
         }
       }
