@@ -1634,6 +1634,14 @@ export const presentationData = {
         "ru": "На следующее утро Ник спрашивает разрешение, не поднимая камеру",
         "en": "The next morning Nick asks permission before raising the camera"
       }
+    },
+    "s07-eric-nick-kitchen-callback": {
+      "kind": "cg",
+      "src": "assets/vis-s07-eric-nick-kitchen-callback.png",
+      "alt": {
+        "ru": "Эрик тихо напоминает Алисе о совместном моменте, Ник спрашивает подробности у входа в кухню",
+        "en": "Eric recalls a shared memory to Alice while Nick asks a followup in the kitchen doorway"
+      }
     }
   },
   "beats": {
@@ -23000,6 +23008,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s07-nick-asks-before-camera",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-eric-favorite-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-eric-nick-kitchen-callback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-eric-music-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-eric-nick-kitchen-callback",
           "mode": "replace-stage"
         }
       }

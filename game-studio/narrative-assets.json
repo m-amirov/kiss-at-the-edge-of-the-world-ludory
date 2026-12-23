@@ -194,6 +194,10 @@
       "path": "assets/vis-s07-alice-own-photo-choice.png",
       "sha256": "b4561134a23ca9fc79c63579915d4303e085b7a6329b7b9f82306e30066b03f7"
     },
+    "s07-eric-nick-kitchen-callback": {
+      "path": "assets/vis-s07-eric-nick-kitchen-callback.png",
+      "sha256": "e19b3fbcfa4054c89082190a2a9f27274f82715f5e5482a26fe44f329e526d49"
+    },
     "s07-group-self-timer-photo": {
       "path": "assets/vis-s07-group-self-timer-photo.png",
       "sha256": "7f55ad149a0fb990a2827b95e8113a03b20812da43cc04b974bfe62421b6d3ab"
@@ -2112,6 +2116,15 @@
       "desktopPath": "assets/vis-s07-nick-asks-before-camera.png",
       "portraitPath": "assets/vis-s07-nick-asks-before-camera-portrait.png",
       "sha256": "ea2315f0a903a9183ecb8d1806bfc59870f5d639d497f4a1babd78cfe2d14b95",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s07-eric-nick-kitchen-callback-portrait": {
+      "desktopMediaId": "s07-eric-nick-kitchen-callback",
+      "desktopPath": "assets/vis-s07-eric-nick-kitchen-callback.png",
+      "portraitPath": "assets/vis-s07-eric-nick-kitchen-callback-portrait.png",
+      "sha256": "879cf9c98bedd18f29ef548ef71ef1c84b776aafc88647f9e8c2a3298fbffd12",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
