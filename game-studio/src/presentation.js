@@ -2218,6 +2218,14 @@ export const presentationData = {
         "ru": "Ник обрезает начало звукового файла, Алиса пишет две строки на обороте чека",
         "en": "Nick trims the audio file while Alice writes two lines on the back of a receipt"
       }
+    },
+    "s61-alice-rejoins-group-with-cup-parcel": {
+      "kind": "cg",
+      "src": "assets/vis-s61-alice-rejoins-group-with-cup-parcel.png",
+      "alt": {
+        "ru": "Алиса возвращается к друзьям с бумажным свёртком чашки и рассказывает о покупке",
+        "en": "Alice rejoins her friends with her wrapped cup and tells them about the purchase"
+      }
     }
   },
   "beats": {
@@ -24772,6 +24780,51 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s15-shared-file-nick-trims-alice-receipt",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-rejoin-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-alice-rejoins-group-with-cup-parcel",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-rejoin-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-alice-rejoins-group-with-cup-parcel",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-rejoin-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-alice-rejoins-group-with-cup-parcel",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-rejoin-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-alice-rejoins-group-with-cup-parcel",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-rejoin-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-alice-rejoins-group-with-cup-parcel",
           "mode": "replace-stage"
         }
       }

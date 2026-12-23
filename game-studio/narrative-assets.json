@@ -978,6 +978,10 @@
       "path": "assets/vis-s58-seydisfjordur-group-grocery-walk.png",
       "sha256": "ac3b2e51e6182e7e5f0c3c204856ba96093c9ff5413a3b9426de8d7cef118110"
     },
+    "s61-alice-rejoins-group-with-cup-parcel": {
+      "path": "assets/vis-s61-alice-rejoins-group-with-cup-parcel.png",
+      "sha256": "74752697afdfd711b98e90f9875a659a5e3ca634319d5a8eac92ca28d4b240d6"
+    },
     "s61-hofn-alice-ceramic-cup": {
       "path": "assets/vis-s61-hofn-alice-ceramic-cup.png",
       "sha256": "8f19a6a238acef1b08d9790c4bfbba9498a75f5b1fe1fa5efe580ea230541221"
@@ -3061,6 +3065,15 @@
       "desktopPath": "assets/vis-s15-shared-file-nick-trims-alice-receipt.png",
       "portraitPath": "assets/vis-s15-shared-file-nick-trims-alice-receipt-portrait.png",
       "sha256": "ca470095a328e8daad2109e468fcebf37ba822d5a1a044f5a208436ee4dfd76f",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s61-alice-rejoins-group-with-cup-parcel-portrait": {
+      "desktopMediaId": "s61-alice-rejoins-group-with-cup-parcel",
+      "desktopPath": "assets/vis-s61-alice-rejoins-group-with-cup-parcel.png",
+      "portraitPath": "assets/vis-s61-alice-rejoins-group-with-cup-parcel-portrait.png",
+      "sha256": "a825797ad1a60e8eda4cec2e01b1ce8e58d8168670ee162bfbee1b57bd4a7a1b",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
