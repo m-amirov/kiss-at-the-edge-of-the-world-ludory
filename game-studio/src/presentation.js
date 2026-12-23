@@ -2314,6 +2314,14 @@ export const presentationData = {
         "ru": "Алиса в комнате зачёркивает фразу и пишет новую в блокноте",
         "en": "Alice crosses out a line and writes another in her private notebook"
       }
+    },
+    "s11-group-walks-woman-to-bus-stop": {
+      "kind": "cg",
+      "src": "assets/vis-s11-group-walks-woman-to-bus-stop.png",
+      "alt": {
+        "ru": "Группа разговаривает с пожилой женщиной у перенесённой остановки",
+        "en": "The group talks with an elderly woman at the relocated bus stop"
+      }
     }
   },
   "beats": {
@@ -25048,6 +25056,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s65-alice-revises-private-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s11-common-b-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s11-group-walks-woman-to-bus-stop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s11-common-b-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s11-group-walks-woman-to-bus-stop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s11-common-b-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s11-group-walks-woman-to-bus-stop",
           "mode": "replace-stage"
         }
       }

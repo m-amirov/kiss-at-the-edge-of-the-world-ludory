@@ -326,6 +326,10 @@
       "path": "assets/vis-s10-vik-road-song.png",
       "sha256": "df56b1a22cbb3a94868c4e9a5815fe60fbe8a574375d5c3a5c89ae135f1acc93"
     },
+    "s11-group-walks-woman-to-bus-stop": {
+      "path": "assets/vis-s11-group-walks-woman-to-bus-stop.png",
+      "sha256": "55618ec19d96670f5a9d4629d55c09bdd8ec44a810ac858fe4ff95d7d9eaac91"
+    },
     "s12-vik-cafe-damir": {
       "path": "assets/vis-s12-vik-cafe-damir.png",
       "sha256": "7344fdda79eea8bf02bc3fb49e79bb94df78e93e387bd2a198a610cd648be99e"
@@ -3217,6 +3221,15 @@
       "desktopPath": "assets/vis-s65-alice-revises-private-notebook.png",
       "portraitPath": "assets/vis-s65-alice-revises-private-notebook-portrait.png",
       "sha256": "5a3af36ecc6f0672a1444e43db769a229cdd99b5b68cb587ee94a6ab52192dc1",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s11-group-walks-woman-to-bus-stop-portrait": {
+      "desktopMediaId": "s11-group-walks-woman-to-bus-stop",
+      "desktopPath": "assets/vis-s11-group-walks-woman-to-bus-stop.png",
+      "portraitPath": "assets/vis-s11-group-walks-woman-to-bus-stop-portrait.png",
+      "sha256": "647dd2810325cab59e0697b19a5e2cb721b01cdba2761d69f5b7a7d8f19cf5d0",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
