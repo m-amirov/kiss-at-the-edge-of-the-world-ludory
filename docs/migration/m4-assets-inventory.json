@@ -9501,6 +9501,46 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s19-alice-finds-locker-wristband",
+      "role": "cg",
+      "path": "assets/vis-s19-alice-finds-locker-wristband.png",
+      "targetPath": "assets/vis-s19-alice-finds-locker-wristband.png",
+      "sourceBlobSha": null,
+      "sha256": "e9ac004c4a26776b967618a5e5ec3b58e49658b3d3e3caa38e2742c8b8fad356",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s19-alice-finds-locker-wristband.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "e9ac004c4a26776b967618a5e5ec3b58e49658b3d3e3caa38e2742c8b8fad356"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s19-alice-finds-locker-wristband.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s19-pool-lobby-reflections.png",
+          "sourceBlobSha": null,
+          "sha256": "aaa04da8cdddb8360ed112784fa6b8c6455aa1131148ca2d3d48a4c52e517302"
+        },
+        {
+          "path": "assets/vis-s19-pool-lobby-reflections-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "99f9b7c4d32456324a6adb62fa57902f7e8590db4ac3412da01d7572ca7cb861"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

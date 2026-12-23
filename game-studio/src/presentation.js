@@ -1778,6 +1778,14 @@ export const presentationData = {
         "ru": "Алиса и Ник пьют воду в холле бассейна и смотрят на отражения без фотографии",
         "en": "Alice and Nick each hold a glass of water in the pool lobby and watch reflections without taking a photo"
       }
+    },
+    "s19-alice-finds-locker-wristband": {
+      "kind": "cg",
+      "src": "assets/vis-s19-alice-finds-locker-wristband.png",
+      "alt": {
+        "ru": "Алиса находит браслет от шкафчика под полотенцем, Ник не берёт камеру",
+        "en": "Alice finds the lost locker wristband under a folded towel, while Nick keeps his hands empty"
+      }
     }
   },
   "beats": {
@@ -23486,6 +23494,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-alice-nick-water-no-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-intro-37": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-alice-finds-locker-wristband",
           "mode": "replace-stage"
         }
       }
