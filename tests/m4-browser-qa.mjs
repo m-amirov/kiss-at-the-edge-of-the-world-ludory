@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s19-alice-nick-leave-pool-reflections', 'vis-s19-alice-nick-leave-pool-reflections-portrait.png'],
   ['s19-nick-stops-at-corner-alice-walks-alone', 'vis-s19-nick-stops-at-corner-alice-walks-alone-portrait.png'],
   ['s19-alice-nick-guesthouse-threshold', 'vis-s19-alice-nick-guesthouse-threshold-portrait.png'],
   ['s19-alice-finds-locker-wristband', 'vis-s19-alice-finds-locker-wristband-portrait.png'],
@@ -352,6 +353,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's19-alice-nick-leave-pool-reflections': 'vis-s19-alice-nick-leave-pool-reflections.png',
       's19-nick-stops-at-corner-alice-walks-alone': 'vis-s19-nick-stops-at-corner-alice-walks-alone.png',
       's19-alice-nick-guesthouse-threshold': 'vis-s19-alice-nick-guesthouse-threshold.png',
       's19-alice-finds-locker-wristband': 'vis-s19-alice-finds-locker-wristband.png',

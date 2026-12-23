@@ -442,6 +442,10 @@
       "path": "assets/vis-s19-alice-nick-guesthouse-threshold.png",
       "sha256": "f8740e5332b18439217d6b9471e9e4ba96078c92aab715df8d97128735bce60c"
     },
+    "s19-alice-nick-leave-pool-reflections": {
+      "path": "assets/vis-s19-alice-nick-leave-pool-reflections.png",
+      "sha256": "bb392589fec8bdfb971de74fc46085ac89ea31a774651e8ad065f69b011a38b7"
+    },
     "s19-alice-nick-water-no-photo": {
       "path": "assets/vis-s19-alice-nick-water-no-photo.png",
       "sha256": "fc239565a9b3572210d6ca65ca536800f58fa959d8583e051d72a695261ba915"
@@ -2385,6 +2389,15 @@
       "desktopPath": "assets/vis-s19-nick-stops-at-corner-alice-walks-alone.png",
       "portraitPath": "assets/vis-s19-nick-stops-at-corner-alice-walks-alone-portrait.png",
       "sha256": "f1448dddaa669e4ed93b2277dec3e3fc7ab33fb2b017607dceed1aabcfb9392f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s19-alice-nick-leave-pool-reflections-portrait": {
+      "desktopMediaId": "s19-alice-nick-leave-pool-reflections",
+      "desktopPath": "assets/vis-s19-alice-nick-leave-pool-reflections.png",
+      "portraitPath": "assets/vis-s19-alice-nick-leave-pool-reflections-portrait.png",
+      "sha256": "76d4bfea3e2921a7c2e48d293a0c884da2725875d4f2232dc5520ca773f8bdd0",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

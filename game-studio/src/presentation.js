@@ -1802,6 +1802,14 @@ export const presentationData = {
         "ru": "Алиса уходит одна, Ник останавливается у угла здания и не следует за ней",
         "en": "Alice walks ahead alone while Nick stops at the building corner and does not follow"
       }
+    },
+    "s19-alice-nick-leave-pool-reflections": {
+      "kind": "cg",
+      "src": "assets/vis-s19-alice-nick-leave-pool-reflections.png",
+      "alt": {
+        "ru": "Алиса и Ник выходят из холла бассейна, оставляя отражения на мокром стекле",
+        "en": "Alice and Nick leave the pool lobby after the unresolved tomorrow question, their reflections remaining in the wet glass"
+      }
     }
   },
   "beats": {
@@ -23546,6 +23554,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-nick-stops-at-corner-alice-walks-alone",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-ask-tomorrow-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-alice-nick-leave-pool-reflections",
           "mode": "replace-stage"
         }
       }
