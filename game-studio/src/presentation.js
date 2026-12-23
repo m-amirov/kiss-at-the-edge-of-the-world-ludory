@@ -2378,6 +2378,14 @@ export const presentationData = {
         "ru": "Алиса одна спускается по лестнице гостевого дома в полночь",
         "en": "Alice descends the guesthouse stairs alone at midnight"
       }
+    },
+    "s38-nick-offers-two-museum-tickets": {
+      "kind": "cg",
+      "src": "assets/vis-s38-nick-offers-two-museum-tickets.png",
+      "alt": {
+        "ru": "Ник предлагает Алисе два музейных билета у двери без камеры",
+        "en": "Nick brings two museum tickets to Alice's doorway without a camera"
+      }
     }
   },
   "beats": {
@@ -25265,6 +25273,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s65-alice-midnight-stair-descent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-active-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-nick-offers-two-museum-tickets",
           "mode": "replace-stage"
         }
       }

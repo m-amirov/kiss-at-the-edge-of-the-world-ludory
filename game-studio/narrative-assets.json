@@ -858,6 +858,10 @@
       "path": "assets/vis-s38-nick-addresses-glove-envelope.png",
       "sha256": "dafffdcb9fc1ea092008e0b89676a2199e526c1019e77420cfd0b4ea9ca574af"
     },
+    "s38-nick-offers-two-museum-tickets": {
+      "path": "assets/vis-s38-nick-offers-two-museum-tickets.png",
+      "sha256": "e49da556caf1c6275e1a4fe1c9e3cc3f548a18f61f92d78e1c8d6d2a8c0584d0"
+    },
     "s39-alice-damir-cafe": {
       "path": "assets/vis-s39-alice-damir-cafe.png",
       "sha256": "ac78f268a1d82832a34df2f930e98416c29a26e3454b750d6b15742e05899397"
@@ -3322,6 +3326,15 @@
       "portraitPath": "assets/vis-s65-alice-midnight-stair-descent-portrait.png",
       "sha256": "d7899db43400c2c02491fdfe13fffd52ec9390ac48879f5f306aca432d31d19c",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s38-nick-offers-two-museum-tickets-portrait": {
+      "desktopMediaId": "s38-nick-offers-two-museum-tickets",
+      "desktopPath": "assets/vis-s38-nick-offers-two-museum-tickets.png",
+      "portraitPath": "assets/vis-s38-nick-offers-two-museum-tickets-portrait.png",
+      "sha256": "fe0bcfa1d6bee1acd67802af6fa58ca1fb8d684870101f60c86ad00f6ee198f6",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

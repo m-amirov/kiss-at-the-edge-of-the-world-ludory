@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s38-nick-offers-two-museum-tickets', 'vis-s38-nick-offers-two-museum-tickets-portrait.png'],
   ['s65-alice-midnight-stair-descent', 'vis-s65-alice-midnight-stair-descent-portrait.png'],
   ['s38-nick-addresses-glove-envelope', 'vis-s38-nick-addresses-glove-envelope-portrait.png'],
   ['s38-alice-nick-museum-family-photo', 'vis-s38-alice-nick-museum-family-photo-portrait.png'],
@@ -424,6 +425,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's38-nick-offers-two-museum-tickets': 'vis-s38-nick-offers-two-museum-tickets.png',
       's65-alice-midnight-stair-descent': 'vis-s65-alice-midnight-stair-descent.png',
       's38-nick-addresses-glove-envelope': 'vis-s38-nick-addresses-glove-envelope.png',
       's38-alice-nick-museum-family-photo': 'vis-s38-alice-nick-museum-family-photo.png',
