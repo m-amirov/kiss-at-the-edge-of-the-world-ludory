@@ -1794,6 +1794,14 @@ export const presentationData = {
         "ru": "Алиса у двери гостевого дома, Ник остаётся в шаге на улице; без продолжения объятия или поцелуя",
         "en": "Alice at the guesthouse doorway with Nick remaining a respectful pace away after the separate hug or kiss route"
       }
+    },
+    "s19-nick-stops-at-corner-alice-walks-alone": {
+      "kind": "cg",
+      "src": "assets/vis-s19-nick-stops-at-corner-alice-walks-alone.png",
+      "alt": {
+        "ru": "Алиса уходит одна, Ник останавливается у угла здания и не следует за ней",
+        "en": "Alice walks ahead alone while Nick stops at the building corner and does not follow"
+      }
     }
   },
   "beats": {
@@ -23529,6 +23537,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-alice-nick-guesthouse-threshold",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-distance-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-nick-stops-at-corner-alice-walks-alone",
           "mode": "replace-stage"
         }
       }

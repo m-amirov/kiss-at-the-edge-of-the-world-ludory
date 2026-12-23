@@ -6829,6 +6829,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s19-nick-stops-at-corner-alice-walks-alone-portrait",
+      "desktopMediaId": "s19-nick-stops-at-corner-alice-walks-alone",
+      "desktopPath": "assets/vis-s19-nick-stops-at-corner-alice-walks-alone.png",
+      "portraitPath": "assets/vis-s19-nick-stops-at-corner-alice-walks-alone-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "f1448dddaa669e4ed93b2277dec3e3fc7ab33fb2b017607dceed1aabcfb9392f",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "f1448dddaa669e4ed93b2277dec3e3fc7ab33fb2b017607dceed1aabcfb9392f"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s19-nick-stops-at-corner-alice-walks-alone.png",
+          "sourceBlobSha": null,
+          "sha256": "f9dd02af706217bfa93b1b66093c3de45b00e8fcc30ac6160e990cab7903b123"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
