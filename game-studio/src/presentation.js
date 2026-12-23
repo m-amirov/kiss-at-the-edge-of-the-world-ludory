@@ -2714,6 +2714,14 @@ export const presentationData = {
         "ru": "Алиса предлагает возможную встречу и сверяет дату",
         "en": "Alice proposes a possible meeting and checks a tentative date"
       }
+    },
+    "s42-alice-declines-to-promise-next-meeting": {
+      "kind": "cg",
+      "src": "assets/vis-s42-alice-declines-to-promise-next-meeting.png",
+      "alt": {
+        "ru": "Алиса спокойно говорит, что пока не хочет обещать следующую встречу",
+        "en": "Alice calmly declines to promise the next meeting yet"
+      }
     }
   },
   "beats": {
@@ -26267,6 +26275,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s42-alice-tentatively-plans-meeting",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s42-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s42-alice-declines-to-promise-next-meeting",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s42-c1-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s42-alice-declines-to-promise-next-meeting",
           "mode": "replace-stage"
         }
       }
