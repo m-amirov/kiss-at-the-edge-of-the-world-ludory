@@ -1848,6 +1848,14 @@
         "ru": "Алиса не хочет снимать сегодня, Ник спокойно пододвигает тарелку с хлебом",
         "en": "Alice declines recording today and Nick calmly slides a plate of bread toward her"
       }
+    },
+    "s19-group-breakfast-ordinary-conversation": {
+      "kind": "cg",
+      "src": "assets/vis-s19-group-breakfast-ordinary-conversation.png",
+      "alt": {
+        "ru": "Общий завтрак: Ник говорит со всеми о хлебе, погоде и ложке, не превращая личный вечер в шутку",
+        "en": "The four travelers share an ordinary breakfast conversation without Nick turning their private evening into a group joke"
+      }
     }
   },
   "beats": {
@@ -23646,6 +23654,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-nick-offers-bread-not-recording",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-common-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-group-breakfast-ordinary-conversation",
           "mode": "replace-stage"
         }
       }

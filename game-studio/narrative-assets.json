@@ -462,6 +462,10 @@
       "path": "assets/vis-s19-alice-shows-private-photo-in-own-hands.png",
       "sha256": "87cf9ccec9baa41219bae235c3db38092db1c50b7b37e783a524ead07ebf55df"
     },
+    "s19-group-breakfast-ordinary-conversation": {
+      "path": "assets/vis-s19-group-breakfast-ordinary-conversation.png",
+      "sha256": "fecdb8f3f7ab2ffcb022d14b9e164943804849f766a37543fd97d310dbbf0ff6"
+    },
     "s19-hofn-nick-consensual-hug": {
       "path": "assets/vis-s19-hofn-nick-consensual-hug.png",
       "sha256": "f7ebe2c1ced3940fb94c8c7c8e2779e8ad67879b50a4b45febd0cabb5d08b4aa"
@@ -2464,6 +2468,15 @@
       "portraitPath": "assets/vis-s19-nick-offers-bread-not-recording-portrait.png",
       "sha256": "9fce979db5d4b0d1aaf82ccd50479e6a33b346498a2df7ded66376273ecdef8b",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s19-group-breakfast-ordinary-conversation-portrait": {
+      "desktopMediaId": "s19-group-breakfast-ordinary-conversation",
+      "desktopPath": "assets/vis-s19-group-breakfast-ordinary-conversation.png",
+      "portraitPath": "assets/vis-s19-group-breakfast-ordinary-conversation-portrait.png",
+      "sha256": "6c175782dbd59c81047b0fc86feae8d2417ed9047317d332dfcc0961364c428d",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
