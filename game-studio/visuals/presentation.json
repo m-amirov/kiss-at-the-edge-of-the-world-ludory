@@ -2448,6 +2448,14 @@
         "ru": "Алиса пишет личный черновик редактору в машине во всех трёх сюжетных вариантах",
         "en": "Alice writes her private editorial draft in the van in all three authored alternatives"
       }
+    },
+    "s09-alice-phone-away-road-to-vik": {
+      "kind": "cg",
+      "src": "assets/vis-s09-alice-phone-away-road-to-vik.png",
+      "alt": {
+        "ru": "Алиса убирает телефон и смотрит на дорогу к Vík",
+        "en": "Alice puts her phone away and gazes at the road to Vik"
+      }
     }
   },
   "beats": {
@@ -25470,6 +25478,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-alice-writes-editor-draft-in-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-common-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-alice-phone-away-road-to-vik",
           "mode": "replace-stage"
         }
       }

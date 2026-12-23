@@ -10105,6 +10105,44 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s09-alice-phone-away-road-to-vik-portrait",
+      "desktopMediaId": "s09-alice-phone-away-road-to-vik",
+      "desktopPath": "assets/vis-s09-alice-phone-away-road-to-vik.png",
+      "portraitPath": "assets/vis-s09-alice-phone-away-road-to-vik-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "95b2567c1ee9f10e2417db12d6b2952eb62c3b895ca397a82bd025683cbee1e3",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "95b2567c1ee9f10e2417db12d6b2952eb62c3b895ca397a82bd025683cbee1e3"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s09-alice-phone-away-road-to-vik.png",
+          "sourceBlobSha": null,
+          "sha256": "d93cd0d1fef684f78eeb0a2fac52f026350a6d49ab6cb88c854bc75cd7e06854"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
