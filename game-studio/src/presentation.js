@@ -2034,6 +2034,14 @@ export const presentationData = {
         "ru": "Дамир ставит перед Алисой кружку горячего шоколада, она смеётся",
         "en": "Damir sets a mug of hot chocolate before Alice and she laughs"
       }
+    },
+    "s13-eric-alice-closes-private-notebook": {
+      "kind": "cg",
+      "src": "assets/vis-s13-eric-alice-closes-private-notebook.png",
+      "alt": {
+        "ru": "Алиса закрывает блокнот при Эрике, оставляя незаполненную строку личной",
+        "en": "Alice closes her notebook beside Eric, keeping the unfinished line private"
+      }
     }
   },
   "beats": {
@@ -24264,6 +24272,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s13-return-damir-offers-chocolate",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-voice-eric-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-eric-alice-closes-private-notebook",
           "mode": "replace-stage"
         }
       }

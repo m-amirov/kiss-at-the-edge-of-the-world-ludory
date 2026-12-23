@@ -10956,6 +10956,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s13-eric-alice-closes-private-notebook",
+      "role": "cg",
+      "path": "assets/vis-s13-eric-alice-closes-private-notebook.png",
+      "targetPath": "assets/vis-s13-eric-alice-closes-private-notebook.png",
+      "sourceBlobSha": null,
+      "sha256": "50b5d2c9a7ba05cb676a66ef0aae8700d5d9493b2ba1810275d18ea9c949f232",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s13-eric-alice-closes-private-notebook.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "50b5d2c9a7ba05cb676a66ef0aae8700d5d9493b2ba1810275d18ea9c949f232"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s13-eric-alice-closes-private-notebook.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s13-skaftafell-notebook-remembered-voices.png",
+          "sourceBlobSha": null,
+          "sha256": "5ac8c542fe54a62342a962d46212c8c40c256adcde01d01ecaac88063f1e49d1"
+        },
+        {
+          "path": "assets/vis-s13-skaftafell-eric-checks-return-sign.png",
+          "sourceBlobSha": null,
+          "sha256": "fa1e3099e5361b520905c643dfa8ddd96b198689425c158aa95ef453b6ef2dad"
+        },
+        {
+          "path": "assets/vis-s13-skaftafell-notebook-remembered-voices-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "75bb122ca5885b71c701aca0425473eb398bd684dc820210ad363283a92c5c19"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s13-eric-alice-closes-private-notebook', 'vis-s13-eric-alice-closes-private-notebook-portrait.png'],
   ['s13-return-damir-offers-chocolate', 'vis-s13-return-damir-offers-chocolate-portrait.png'],
   ['s13-return-alice-damir-nick-grocery-sorting', 'vis-s13-return-alice-damir-nick-grocery-sorting-portrait.png'],
   ['s13-skaftafell-eric-checks-return-sign', 'vis-s13-skaftafell-eric-checks-return-sign-portrait.png'],
@@ -381,6 +382,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's13-eric-alice-closes-private-notebook': 'vis-s13-eric-alice-closes-private-notebook.png',
       's13-return-damir-offers-chocolate': 'vis-s13-return-damir-offers-chocolate.png',
       's13-return-alice-damir-nick-grocery-sorting': 'vis-s13-return-alice-damir-nick-grocery-sorting.png',
       's13-skaftafell-eric-checks-return-sign': 'vis-s13-skaftafell-eric-checks-return-sign.png',
