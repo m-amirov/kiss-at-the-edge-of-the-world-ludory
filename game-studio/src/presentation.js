@@ -2362,6 +2362,14 @@ export const presentationData = {
         "ru": "Алиса и Ник рассматривают семейную фотографию в музее без камеры",
         "en": "Alice and Nick discuss an old family photograph in the museum without a camera"
       }
+    },
+    "s38-nick-addresses-glove-envelope": {
+      "kind": "cg",
+      "src": "assets/vis-s38-nick-addresses-glove-envelope.png",
+      "alt": {
+        "ru": "Ник подписывает конверт для возвращённой перчатки в небольшом магазине",
+        "en": "Nick addresses the envelope for the recovered glove in a small shop"
+      }
     }
   },
   "beats": {
@@ -25231,6 +25239,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s38-alice-nick-museum-family-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-active-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-nick-addresses-glove-envelope",
           "mode": "replace-stage"
         }
       }
