@@ -2162,6 +2162,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир делят булочку пополам перед отъездом от лагуны",
         "en": "Alice and Damir share the two halves of a bun before leaving the lagoon"
       }
+    },
+    "s15-van-nick-asks-eric-audio-consent": {
+      "kind": "cg",
+      "src": "assets/vis-s15-van-nick-asks-eric-audio-consent.png",
+      "alt": {
+        "ru": "Ник спрашивает Эрика о разрешении использовать запись, Эрик просит дать послушать до публикации",
+        "en": "Nick asks Eric about using the audio and Eric requests a listen before publication"
+      }
     }
   },
   "beats": {
@@ -24626,6 +24634,42 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s15-damir-alice-share-bun-halves-at-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-van-nick-asks-eric-audio-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-b-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-van-nick-asks-eric-audio-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-b-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-van-nick-asks-eric-audio-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-b-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-van-nick-asks-eric-audio-consent",
           "mode": "replace-stage"
         }
       }

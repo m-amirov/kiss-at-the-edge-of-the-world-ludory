@@ -11836,6 +11836,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1671x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s15-van-nick-asks-eric-audio-consent",
+      "role": "cg",
+      "path": "assets/vis-s15-van-nick-asks-eric-audio-consent.png",
+      "targetPath": "assets/vis-s15-van-nick-asks-eric-audio-consent.png",
+      "sourceBlobSha": null,
+      "sha256": "6176a424a91999d14415201a23a87af94f34e81c3033b98347721c93122d1ef7",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s15-van-nick-asks-eric-audio-consent.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "6176a424a91999d14415201a23a87af94f34e81c3033b98347721c93122d1ef7"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s15-van-nick-asks-eric-audio-consent.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook.png",
+          "sourceBlobSha": null,
+          "sha256": "555a174fd66afa4a8ac524bd0186d942ab0e19d338adcc420489fee051d54d34"
+        },
+        {
+          "path": "assets/vis-s15-nick-wants-to-walk-before-recording.png",
+          "sourceBlobSha": null,
+          "sha256": "612b8d7b7a3ff1826d2621d5eb82e237a067315f5cae79d8388ac1f111554b09"
+        },
+        {
+          "path": "assets/vis-s14-group-water-check-at-van.png",
+          "sourceBlobSha": null,
+          "sha256": "ac9f6e6e09d324acc9da0d8abbf81c565a6199b728f8865981be2aeaae2902e7"
+        },
+        {
+          "path": "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "f2b96ce9d1f51d562f223573538c470a641aec3107fee7cdc3e549887c4a01a4"
+        },
+        {
+          "path": "assets/vis-s14-group-water-check-at-van-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "6427e38b3ca0462844821d3487b6618429632785fdefe9593992a7a659dc88d8"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

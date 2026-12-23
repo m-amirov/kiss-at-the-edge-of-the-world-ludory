@@ -8582,6 +8582,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s15-van-nick-asks-eric-audio-consent-portrait",
+      "desktopMediaId": "s15-van-nick-asks-eric-audio-consent",
+      "desktopPath": "assets/vis-s15-van-nick-asks-eric-audio-consent.png",
+      "portraitPath": "assets/vis-s15-van-nick-asks-eric-audio-consent-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "fcaa1b4e33f5db434e0b7d34011034ecc44f429a7cf153f0d66e654526c0c1a0",
+      "dimensions": "941x1670",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "fcaa1b4e33f5db434e0b7d34011034ecc44f429a7cf153f0d66e654526c0c1a0"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s15-van-nick-asks-eric-audio-consent.png",
+          "sourceBlobSha": null,
+          "sha256": "6176a424a91999d14415201a23a87af94f34e81c3033b98347721c93122d1ef7"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
