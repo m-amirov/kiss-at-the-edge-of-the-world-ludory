@@ -2698,6 +2698,14 @@ export const presentationData = {
         "ru": "Алиса и Ник разговаривают в простой пекарне, телефон убран",
         "en": "Alice and Nick talk in an ordinary bakery with the phone put away"
       }
+    },
+    "s42-alice-reflects-before-future-decision": {
+      "kind": "cg",
+      "src": "assets/vis-s42-alice-reflects-before-future-decision.png",
+      "alt": {
+        "ru": "Алиса размышляет о возвращении домой до окончательного решения",
+        "en": "Alice reflects on returning home before deciding the future"
+      }
     }
   },
   "beats": {
@@ -26206,6 +26214,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s42-nick-bakery-phone-put-away",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s42-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s42-alice-reflects-before-future-decision",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s42-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s42-alice-reflects-before-future-decision",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s42-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s42-alice-reflects-before-future-decision",
           "mode": "replace-stage"
         }
       }
