@@ -986,6 +986,10 @@
       "path": "assets/vis-s40-alice-room-laptop-window.png",
       "sha256": "7687839e21f6c71266779e7b2da273beec93b45985be7357fb3cc14399529a48"
     },
+    "s42-nick-bakery-phone-put-away": {
+      "path": "assets/vis-s42-nick-bakery-phone-put-away.png",
+      "sha256": "a4af3b36252a8acf8ddeb5b4c0db0845acc356cfb1af3552fba34082e81e67d3"
+    },
     "s44-eric-epilogue-month-later": {
       "path": "assets/vis-s44-eric-epilogue-month-later.png",
       "sha256": "d1987ead5dac9fd26c74694c8d64dadf73c6a79066c8c1c829f426cbf520a03b"
@@ -3828,6 +3832,15 @@
       "desktopPath": "assets/vis-s59-alice-saves-inga-repaired-boardwalk-photo.png",
       "portraitPath": "assets/vis-s59-alice-saves-inga-repaired-boardwalk-photo-portrait.png",
       "sha256": "53bf35f7a128f7e40de7922036460f49e9be6b379e352d738b7bfc8eab9f568f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s42-nick-bakery-phone-put-away-portrait": {
+      "desktopMediaId": "s42-nick-bakery-phone-put-away",
+      "desktopPath": "assets/vis-s42-nick-bakery-phone-put-away.png",
+      "portraitPath": "assets/vis-s42-nick-bakery-phone-put-away-portrait.png",
+      "sha256": "9b02e4232abceae16d69347c41936159a777d560227eb48ebe5c574a9b138d71",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

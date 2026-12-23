@@ -2690,6 +2690,14 @@ export const presentationData = {
         "ru": "Алиса сохраняет присланную Ингой фотографию починенного настила",
         "en": "Alice saves Inga's photograph of the repaired boardwalk"
       }
+    },
+    "s42-nick-bakery-phone-put-away": {
+      "kind": "cg",
+      "src": "assets/vis-s42-nick-bakery-phone-put-away.png",
+      "alt": {
+        "ru": "Алиса и Ник разговаривают в простой пекарне, телефон убран",
+        "en": "Alice and Nick talk in an ordinary bakery with the phone put away"
+      }
     }
   },
   "beats": {
@@ -26180,6 +26188,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s59-alice-saves-inga-repaired-boardwalk-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s42-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s42-nick-bakery-phone-put-away",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s42-nick-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s42-nick-bakery-phone-put-away",
           "mode": "replace-stage"
         }
       }
