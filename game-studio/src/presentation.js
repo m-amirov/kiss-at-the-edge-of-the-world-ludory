@@ -2298,6 +2298,14 @@ export const presentationData = {
         "ru": "Алиса одна у окна кафе с булочкой",
         "en": "Alice sits alone with a bun at the cafe window"
       }
+    },
+    "s65-damir-kind-word-at-doorway": {
+      "kind": "cg",
+      "src": "assets/vis-s65-damir-kind-word-at-doorway.png",
+      "alt": {
+        "ru": "Дамир задерживается у двери, тихо говорит Алисе доброе слово и уходит",
+        "en": "Damir pauses by the door, says a kind word to Alice and leaves"
+      }
     }
   },
   "beats": {
@@ -24978,6 +24986,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s61-alice-bun-at-cafe-window",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-101": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-damir-kind-word-at-doorway",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-102": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-damir-kind-word-at-doorway",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s65-guesthouse-103": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s65-damir-kind-word-at-doorway",
           "mode": "replace-stage"
         }
       }

@@ -1058,6 +1058,10 @@
       "path": "assets/vis-s65-corridor-improvised-dinner.png",
       "sha256": "a7ef30c51d4376e926f5597d1ea62f85d295e13efceed3a22e18babbd5d9dc78"
     },
+    "s65-damir-kind-word-at-doorway": {
+      "path": "assets/vis-s65-damir-kind-word-at-doorway.png",
+      "sha256": "757943516ff4f4e8706813e8d1d582cd67f944d122650acccf70bc396da9a2e5"
+    },
     "s65-first-grocery-shop": {
       "path": "assets/vis-s65-first-grocery-shop.png",
       "sha256": "627370b9a02074fd29db4ed9113eef8dbd743ca762f11c423e8df3b7c444b7c1"
@@ -3192,6 +3196,15 @@
       "portraitPath": "assets/vis-s61-alice-bun-at-cafe-window-portrait.png",
       "sha256": "86217716dcebb6b0406f3b733a18f8c8c5548c941cd63bb66e87e54427aaffb7",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s65-damir-kind-word-at-doorway-portrait": {
+      "desktopMediaId": "s65-damir-kind-word-at-doorway",
+      "desktopPath": "assets/vis-s65-damir-kind-word-at-doorway.png",
+      "portraitPath": "assets/vis-s65-damir-kind-word-at-doorway-portrait.png",
+      "sha256": "1a64ebfd20319cbb681e9c91479ee5e4405c4cee15e58041967940c975c5e278",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

@@ -12756,6 +12756,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s65-damir-kind-word-at-doorway",
+      "role": "cg",
+      "path": "assets/vis-s65-damir-kind-word-at-doorway.png",
+      "targetPath": "assets/vis-s65-damir-kind-word-at-doorway.png",
+      "sourceBlobSha": null,
+      "sha256": "757943516ff4f4e8706813e8d1d582cd67f944d122650acccf70bc396da9a2e5",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s65-damir-kind-word-at-doorway.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "757943516ff4f4e8706813e8d1d582cd67f944d122650acccf70bc396da9a2e5"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s65-damir-kind-word-at-doorway.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/backgrounds/guesthouse-common-kitchen-evening.png",
+          "sourceBlobSha": "328a53070a5b2e9fd23075964d2a6c9fc16511e0",
+          "sha256": "f6c3e566baf906961a9540d927f73477dcd1734cd8850051a1abce31af9e2fb8"
+        },
+        {
+          "path": "assets/vis-s65-midnight-eric-alice.png",
+          "sourceBlobSha": null,
+          "sha256": "424d53e4fba76bc490d22c399a6cd59304f28f60fe696bd2d719f3f2b30d17d5"
+        },
+        {
+          "path": "assets/vis-s65-midnight-eric-alice-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "e80966ab81eccdce926e2403f6ecfac1080697e4efbd202cde414dcf8e1474f7"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
