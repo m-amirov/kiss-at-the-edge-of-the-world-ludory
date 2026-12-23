@@ -1904,6 +1904,14 @@
         "ru": "Дамир показывает Алисе письмо о возможном собеседовании за супом, до её решения и прикосновения к рукаву",
         "en": "Damir discusses the clinic's possible interview email with Alice over soup, before the choice or sleeve touch"
       }
+    },
+    "s30-alice-damir-lunch-no-premature-promise": {
+      "kind": "cg",
+      "src": "assets/vis-s30-alice-damir-lunch-no-premature-promise.png",
+      "alt": {
+        "ru": "Дамир и Алиса возвращаются к обычному обеду, Ник и Эрик разговаривают за окном; без прикосновения и обещания",
+        "en": "Alice and Damir return to ordinary lunch conversation, Nick and Eric talk outside, before any promise or touch"
+      }
     }
   },
   "beats": {
@@ -23846,6 +23854,42 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s30-alice-damir-clinic-interview-letter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-intro-08": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-lunch-no-premature-promise",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-lunch-no-premature-promise",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-lunch-no-premature-promise",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-c1-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-lunch-no-premature-promise",
           "mode": "replace-stage"
         }
       }

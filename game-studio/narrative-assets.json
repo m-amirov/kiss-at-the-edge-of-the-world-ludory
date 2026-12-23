@@ -638,6 +638,10 @@
       "path": "assets/vis-s30-alice-damir-clinic-interview-letter.png",
       "sha256": "4fa54c57a8048abb5cd0af15ab9ecd9230b71c8c706ed6ed6b6ddc762cb28750"
     },
+    "s30-alice-damir-lunch-no-premature-promise": {
+      "path": "assets/vis-s30-alice-damir-lunch-no-premature-promise.png",
+      "sha256": "1daffa4c481771a0ecf343447b312e1a1af4080979e1df4a48f2af8fb7b47636"
+    },
     "s30-damir-sleeve-promise-original": {
       "path": "assets/vis-s30-damir-sleeve-promise-original.webp",
       "sha256": "93ba01e53165a74f7b1f67c50de7d2a7435c29058f8936700302486c1d3011b5"
@@ -2555,6 +2559,15 @@
       "portraitPath": "assets/vis-s30-alice-damir-clinic-interview-letter-portrait.png",
       "sha256": "f1eb3fbfcec674bdfa64787878a98f4f9ff101b61d97b6ec9c813a250d060e6a",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s30-alice-damir-lunch-no-premature-promise-portrait": {
+      "desktopMediaId": "s30-alice-damir-lunch-no-premature-promise",
+      "desktopPath": "assets/vis-s30-alice-damir-lunch-no-premature-promise.png",
+      "portraitPath": "assets/vis-s30-alice-damir-lunch-no-premature-promise-portrait.png",
+      "sha256": "92cf840fe0395dd03aeaa7439a760efa3e1e1c4bebb89a319ffa03b3b50e3b56",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
