@@ -46,7 +46,7 @@ test('S07 entire cooking and card-game sequences retain their CG on every author
   const expected=match&&Number(match[1])<=42?'s07-kitchen-pasta':'s07-kitchen-cards';
   const visual=presentationData.beats[b.id]?.[0];assert.equal(visual?.cg?.mediaId,expected,b.id);assert.equal(visual?.portraits,undefined,b.id);
  }
- assert.equal(presentationData.beats['s07-common-b-09']?.[0]?.cg,undefined,'leaving the kitchen must not retain card-game CG');
+ assert.equal(presentationData.beats['s07-common-b-09']?.[0]?.cg?.mediaId,'s07-nick-yellow-hat-on-hook','leaving the kitchen must show the hallway hat, not card-game CG');
  assert.equal(presentationData.beats['s07-common-b-12']?.[0]?.cg,undefined,'next morning is a different shot');
 });
 test('reviewed scene shots continue only within matching cast, location and action',()=>{
@@ -580,4 +580,8 @@ test('new source-bound CG s03-alice-damir-silent-green-crossing',()=>{
 
 test('new source-bound CG s07-nick-wet-sleeve-footage',()=>{
  const row={"id": "s07-nick-wet-sleeve-footage", "sha": "68f35b8d0fd8b2e490a0a8ce4a5004fde43eddf07cc9f6f54a5dd8f79e6b2e97", "portrait_sha": "6be97cfd531673785a554a06b535f3f65809034c11e1f4dca61fdc0eeb1febe0", "beats": ["s07-weather-nick-01", "s07-weather-nick-02", "s07-weather-nick-03", "s07-weather-nick-04"], "boundaries": ["s07-camera-accepted-01", "s07-camera-declined-01", "s07-archive-private-01"]};const m=presentationData.media[row.id];assert.equal(m?.kind,'cg');const b=readFileSync(asset(m.src));const p=readFileSync(asset('assets/vis-'+row.id+'-portrait.png'));assert.equal(createHash('sha256').update(b).digest('hex'),row.sha);assert.equal(createHash('sha256').update(p).digest('hex'),row.portrait_sha);assert.deepEqual([p.readUInt32BE(16),p.readUInt32BE(20)],[941,1672]);for(const beat of row.beats)assert.deepEqual(presentationData.beats[beat]?.[0]?.cg,{mediaId:row.id,mode:'replace-stage'},beat);for(const beat of row.boundaries)assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,row.id,beat);assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
+});
+
+test('new source-bound CG s07-nick-yellow-hat-on-hook',()=>{
+ const row={"id": "s07-nick-yellow-hat-on-hook", "sha": "a8c43debf5ee43edd7b5ccf2be69b3c67c8c9abc3c0031004004dfa97483a209", "portrait_sha": "f7e726d635b75a5a32582c3b33ccdf201ccf6ba0523f40e43f89a301409b2bca", "beats": ["s07-common-b-09", "s07-common-b-10", "s07-common-b-11"], "boundaries": ["s07-common-b-08", "s07-common-b-12"]};const m=presentationData.media[row.id];assert.equal(m?.kind,'cg');const b=readFileSync(asset(m.src));const p=readFileSync(asset('assets/vis-'+row.id+'-portrait.png'));assert.equal(createHash('sha256').update(b).digest('hex'),row.sha);assert.equal(createHash('sha256').update(p).digest('hex'),row.portrait_sha);assert.deepEqual([p.readUInt32BE(16),p.readUInt32BE(20)],[941,1672]);for(const beat of row.beats)assert.deepEqual(presentationData.beats[beat]?.[0]?.cg,{mediaId:row.id,mode:'replace-stage'},beat);for(const beat of row.boundaries)assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,row.id,beat);assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
 });

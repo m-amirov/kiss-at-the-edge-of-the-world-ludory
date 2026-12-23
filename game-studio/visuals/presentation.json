@@ -1560,6 +1560,14 @@
         "ru": "Ник показывает Алисе запись мокрых рукавов и своих рук на телефоне перед кухней",
         "en": "Nick shows Alice his wet-sleeve footage on his phone outside the kitchen"
       }
+    },
+    "s07-nick-yellow-hat-on-hook": {
+      "kind": "cg",
+      "src": "assets/vis-s07-nick-yellow-hat-on-hook.png",
+      "alt": {
+        "ru": "Ник возвращает жёлтую вязаную шапку на крючок, Алиса шутит о завтрашней поездке",
+        "en": "Nick hangs the yellow knitted hat on its hook while Alice jokes about tomorrow"
+      }
     }
   },
   "beats": {
@@ -22782,6 +22790,33 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s07-nick-wet-sleeve-footage",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-b-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-nick-yellow-hat-on-hook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-b-10": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-nick-yellow-hat-on-hook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-b-11": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-nick-yellow-hat-on-hook",
           "mode": "replace-stage"
         }
       }
