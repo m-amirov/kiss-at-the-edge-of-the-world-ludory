@@ -450,6 +450,10 @@
       "path": "assets/vis-s14-skaftafell-sunlight-overlook-chosen-pace.png",
       "sha256": "97865b7a6b568e08411e9876f24ac588dbfaf1236c4ea52e269153dcaea3dd16"
     },
+    "s14-van-damir-front-nick-headphones-alice-notebook": {
+      "path": "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook.png",
+      "sha256": "555a174fd66afa4a8ac524bd0186d942ab0e19d338adcc420489fee051d54d34"
+    },
     "s15-jokulsarlon-lagoon": {
       "path": "assets/vis-s15-jokulsarlon-lagoon.webp",
       "sha256": "0721cc3745cc93d3e44d04672130fab45b20bd5a843c7417a1853c270dfcd406"
@@ -2879,6 +2883,15 @@
       "desktopPath": "assets/vis-s14-group-water-check-at-van.png",
       "portraitPath": "assets/vis-s14-group-water-check-at-van-portrait.png",
       "sha256": "6427e38b3ca0462844821d3487b6618429632785fdefe9593992a7a659dc88d8",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s14-van-damir-front-nick-headphones-alice-notebook-portrait": {
+      "desktopMediaId": "s14-van-damir-front-nick-headphones-alice-notebook",
+      "desktopPath": "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook.png",
+      "portraitPath": "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook-portrait.png",
+      "sha256": "f2b96ce9d1f51d562f223573538c470a641aec3107fee7cdc3e549887c4a01a4",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

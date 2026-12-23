@@ -11451,6 +11451,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s14-van-damir-front-nick-headphones-alice-notebook",
+      "role": "cg",
+      "path": "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook.png",
+      "targetPath": "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook.png",
+      "sourceBlobSha": null,
+      "sha256": "555a174fd66afa4a8ac524bd0186d942ab0e19d338adcc420489fee051d54d34",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "555a174fd66afa4a8ac524bd0186d942ab0e19d338adcc420489fee051d54d34"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s09-van-morning-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "a8a77932fc198c87d8380f7b3980fa62c0d8199443de9e97204fe1b6bfc74071"
+        },
+        {
+          "path": "assets/vis-s14-group-water-check-at-van.png",
+          "sourceBlobSha": null,
+          "sha256": "ac9f6e6e09d324acc9da0d8abbf81c565a6199b728f8865981be2aeaae2902e7"
+        },
+        {
+          "path": "assets/vis-s13-skaftafell-alice-unsent-draft.png",
+          "sourceBlobSha": null,
+          "sha256": "00433a726a662144ca51507d4ebf99d33362ef5fa65e365f72e905af339eff2c"
+        },
+        {
+          "path": "assets/vis-s09-van-morning-conversation-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "4d34a9bf059a139e84d5fdf5a953ba331687d34f95ccfd55786f8899638a9d01"
+        },
+        {
+          "path": "assets/vis-s14-group-water-check-at-van-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "6427e38b3ca0462844821d3487b6618429632785fdefe9593992a7a659dc88d8"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

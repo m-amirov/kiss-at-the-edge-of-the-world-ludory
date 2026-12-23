@@ -2106,6 +2106,14 @@ export const presentationData = {
         "ru": "Эрик спрашивает, достаточно ли воды у каждого, Алиса отвечает сама",
         "en": "Eric checks everyone has enough water and Alice answers for herself"
       }
+    },
+    "s14-van-damir-front-nick-headphones-alice-notebook": {
+      "kind": "cg",
+      "src": "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook.png",
+      "alt": {
+        "ru": "Дамир впереди, Эрик за рулём, Ник слушает запись, Алиса пишет в блокноте",
+        "en": "Damir in front, Eric drives, Nick reviews audio and Alice writes in her notebook"
+      }
     }
   },
   "beats": {
@@ -24489,6 +24497,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s14-group-water-check-at-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-b-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-van-damir-front-nick-headphones-alice-notebook",
           "mode": "replace-stage"
         }
       }

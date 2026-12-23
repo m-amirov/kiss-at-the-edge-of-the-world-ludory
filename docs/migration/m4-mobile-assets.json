@@ -8291,6 +8291,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s14-van-damir-front-nick-headphones-alice-notebook-portrait",
+      "desktopMediaId": "s14-van-damir-front-nick-headphones-alice-notebook",
+      "desktopPath": "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook.png",
+      "portraitPath": "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "f2b96ce9d1f51d562f223573538c470a641aec3107fee7cdc3e549887c4a01a4",
+      "dimensions": "941x1671",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "f2b96ce9d1f51d562f223573538c470a641aec3107fee7cdc3e549887c4a01a4"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook.png",
+          "sourceBlobSha": null,
+          "sha256": "555a174fd66afa4a8ac524bd0186d942ab0e19d338adcc420489fee051d54d34"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
