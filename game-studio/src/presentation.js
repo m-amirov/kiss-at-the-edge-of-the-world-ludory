@@ -1674,6 +1674,14 @@ export const presentationData = {
         "ru": "У машины Эрик предлагает Алисе салфетку от полоски земли на пальце и держит вторую",
         "en": "At the van Eric offers Alice a wipe for the dirt on her finger and keeps the second"
       }
+    },
+    "s66-alice-writes-marina-first-lines": {
+      "kind": "cg",
+      "src": "assets/vis-s66-alice-writes-marina-first-lines.png",
+      "alt": {
+        "ru": "Алиса пишет в блокноте первые строки для Марины",
+        "en": "Alice writes her first lines for Marina in her notebook"
+      }
     }
   },
   "beats": {
@@ -23139,6 +23147,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-eric-offers-two-wipes",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-intro-34": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-alice-writes-marina-first-lines",
           "mode": "replace-stage"
         }
       }
