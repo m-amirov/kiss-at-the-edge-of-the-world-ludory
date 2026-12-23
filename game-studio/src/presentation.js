@@ -1898,6 +1898,14 @@ export const presentationData = {
         "ru": "Ник ставит чай на стол, садится напротив Алисы, они серьёзно разговаривают",
         "en": "Nick places tea on the table and sits opposite Alice for a sincere conversation"
       }
+    },
+    "s30-alice-damir-clinic-interview-letter": {
+      "kind": "cg",
+      "src": "assets/vis-s30-alice-damir-clinic-interview-letter.png",
+      "alt": {
+        "ru": "Дамир показывает Алисе письмо о возможном собеседовании за супом, до её решения и прикосновения к рукаву",
+        "en": "Damir discusses the clinic's possible interview email with Alice over soup, before the choice or sleeve touch"
+      }
     }
   },
   "beats": {
@@ -23750,6 +23758,96 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-alice-nick-sincere-tea-across-table",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-clinic-interview-letter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-clinic-interview-letter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-clinic-interview-letter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-clinic-interview-letter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-clinic-interview-letter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-intro-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-clinic-interview-letter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-clinic-interview-letter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-clinic-interview-letter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-clinic-interview-letter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-clinic-interview-letter",
           "mode": "replace-stage"
         }
       }

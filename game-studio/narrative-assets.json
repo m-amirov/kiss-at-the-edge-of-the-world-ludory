@@ -634,6 +634,10 @@
       "path": "assets/vis-s29-nick-playback.webp",
       "sha256": "6de857f94b82cfca1ded40a9ea859b59ffe66408b734d7d97105b50e4a1b3d1b"
     },
+    "s30-alice-damir-clinic-interview-letter": {
+      "path": "assets/vis-s30-alice-damir-clinic-interview-letter.png",
+      "sha256": "4fa54c57a8048abb5cd0af15ab9ecd9230b71c8c706ed6ed6b6ddc762cb28750"
+    },
     "s30-damir-sleeve-promise-original": {
       "path": "assets/vis-s30-damir-sleeve-promise-original.webp",
       "sha256": "93ba01e53165a74f7b1f67c50de7d2a7435c29058f8936700302486c1d3011b5"
@@ -2542,6 +2546,15 @@
       "portraitPath": "assets/vis-s19-alice-nick-sincere-tea-across-table-portrait.png",
       "sha256": "d9338ca80b1a912282bc6e024a743bd113ffc55dd0216b3074caab7efa297bea",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s30-alice-damir-clinic-interview-letter-portrait": {
+      "desktopMediaId": "s30-alice-damir-clinic-interview-letter",
+      "desktopPath": "assets/vis-s30-alice-damir-clinic-interview-letter.png",
+      "portraitPath": "assets/vis-s30-alice-damir-clinic-interview-letter-portrait.png",
+      "sha256": "f1eb3fbfcec674bdfa64787878a98f4f9ff101b61d97b6ec9c813a250d060e6a",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

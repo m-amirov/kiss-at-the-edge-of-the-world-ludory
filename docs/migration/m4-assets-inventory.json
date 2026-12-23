@@ -10141,6 +10141,46 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s30-alice-damir-clinic-interview-letter",
+      "role": "cg",
+      "path": "assets/vis-s30-alice-damir-clinic-interview-letter.png",
+      "targetPath": "assets/vis-s30-alice-damir-clinic-interview-letter.png",
+      "sourceBlobSha": null,
+      "sha256": "4fa54c57a8048abb5cd0af15ab9ecd9230b71c8c706ed6ed6b6ddc762cb28750",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s30-alice-damir-clinic-interview-letter.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "4fa54c57a8048abb5cd0af15ab9ecd9230b71c8c706ed6ed6b6ddc762cb28750"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s30-alice-damir-clinic-interview-letter.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/cg/s30-damir-sleeve-promise.webp",
+          "sourceBlobSha": "10e4ed4f1347cea34af1606dfd2a9a89daf64674",
+          "sha256": "93ba01e53165a74f7b1f67c50de7d2a7435c29058f8936700302486c1d3011b5"
+        },
+        {
+          "path": "assets/vis-s66-damir-alice-two-clean-mugs-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "fc6cc86d20aff20ca6632ba2f3fb94d5e1ff3871fb6c501fdb07fd05a5997436"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
