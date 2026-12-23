@@ -2386,6 +2386,14 @@ export const presentationData = {
         "ru": "Ник предлагает Алисе два музейных билета у двери без камеры",
         "en": "Nick brings two museum tickets to Alice's doorway without a camera"
       }
+    },
+    "s09-damir-notices-van-before-tea": {
+      "kind": "cg",
+      "src": "assets/vis-s09-damir-notices-van-before-tea.png",
+      "alt": {
+        "ru": "Дамир замечает машину в долине до предложения чая",
+        "en": "Damir notices the van in the valley before offering tea"
+      }
     }
   },
   "beats": {
@@ -25282,6 +25290,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s38-nick-offers-two-museum-tickets",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-damir-notices-van-before-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-damir-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-damir-notices-van-before-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-damir-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-damir-notices-van-before-tea",
           "mode": "replace-stage"
         }
       }

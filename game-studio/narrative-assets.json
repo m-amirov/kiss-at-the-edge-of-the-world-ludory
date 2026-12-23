@@ -274,6 +274,10 @@
       "path": "assets/vis-s08-roadside-object-interviews.png",
       "sha256": "91b76aef059d68adabbaaae9039203cb342cff8775e5d298ef25e403d671a8fb"
     },
+    "s09-damir-notices-van-before-tea": {
+      "path": "assets/vis-s09-damir-notices-van-before-tea.png",
+      "sha256": "2247136e71a0e9c977858e72421631dcb3b3da94abaef8af580e5e46de7c53e6"
+    },
     "s09-guesthouse-to-skogafoss-morning": {
       "path": "assets/vis-s09-guesthouse-to-skogafoss-morning.png",
       "sha256": "f47a9a30b9668d4c50e466d914e2612dc45c61bfc4ba46b85a29ea686df91a49"
@@ -3334,6 +3338,15 @@
       "desktopPath": "assets/vis-s38-nick-offers-two-museum-tickets.png",
       "portraitPath": "assets/vis-s38-nick-offers-two-museum-tickets-portrait.png",
       "sha256": "fe0bcfa1d6bee1acd67802af6fa58ca1fb8d684870101f60c86ad00f6ee198f6",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s09-damir-notices-van-before-tea-portrait": {
+      "desktopMediaId": "s09-damir-notices-van-before-tea",
+      "desktopPath": "assets/vis-s09-damir-notices-van-before-tea.png",
+      "portraitPath": "assets/vis-s09-damir-notices-van-before-tea-portrait.png",
+      "sha256": "676eacfea7cb38e543078529a74a9dcd9d6d8e14d13fb6616b13a47deb06a729",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -13346,6 +13346,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s09-damir-notices-van-before-tea",
+      "role": "cg",
+      "path": "assets/vis-s09-damir-notices-van-before-tea.png",
+      "targetPath": "assets/vis-s09-damir-notices-van-before-tea.png",
+      "sourceBlobSha": null,
+      "sha256": "2247136e71a0e9c977858e72421631dcb3b3da94abaef8af580e5e46de7c53e6",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s09-damir-notices-van-before-tea.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "2247136e71a0e9c977858e72421631dcb3b3da94abaef8af580e5e46de7c53e6"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s09-damir-notices-van-before-tea.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s09-skogafoss-damir-tea.png",
+          "sourceBlobSha": null,
+          "sha256": "ae9a53c4c32b014264348ae0e447276e83f8f5099ba1b7a8104f99d392fca9a6"
+        },
+        {
+          "path": "assets/vis-s09-skogafoss-damir-tea-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "b1d917a9b407e6045bda73e1715c44e0eb1d0db226977ca7b3da9233a3832434"
+        },
+        {
+          "path": "assets/vis-s09-skogafoss-eric-remembered-road.png",
+          "sourceBlobSha": null,
+          "sha256": "f143aa2a09cdfeb2c4915f5385c1b54064f3ea9d45a50c105de07d8292c8ba43"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
