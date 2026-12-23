@@ -414,6 +414,10 @@
       "path": "assets/vis-s13-vik-nick-packs-camera-before-trail.png",
       "sha256": "cdd3871fd173a45f4be9fed78608c40766e3bc73d0c61a212256a47faf790a3b"
     },
+    "s14-eric-wet-glove-humor-before-contact": {
+      "path": "assets/vis-s14-eric-wet-glove-humor-before-contact.png",
+      "sha256": "38d11c127200cbf5664ccb41a263bfd3aafc62f32f7a618bff04068a83a77f11"
+    },
     "s14-lagoon-road": {
       "path": "assets/vis-s14-lagoon-road.png",
       "sha256": "17c88d319dff19d82022a8369f51c0614b369391a1282f1422f07392108eb2a9"
@@ -2801,6 +2805,15 @@
       "desktopPath": "assets/vis-s13-damir-holds-notebook-page-at-alice-request.png",
       "portraitPath": "assets/vis-s13-damir-holds-notebook-page-at-alice-request-portrait.png",
       "sha256": "ce59bf9254ada7021746cda74a9bd8e431640c2d75f70d50e9bebbf794331976",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s14-eric-wet-glove-humor-before-contact-portrait": {
+      "desktopMediaId": "s14-eric-wet-glove-humor-before-contact",
+      "desktopPath": "assets/vis-s14-eric-wet-glove-humor-before-contact.png",
+      "portraitPath": "assets/vis-s14-eric-wet-glove-humor-before-contact-portrait.png",
+      "sha256": "3bdf29b619ecc5b63831ea7dbac8bfb848250ada6268a49af4c908ab03f29569",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

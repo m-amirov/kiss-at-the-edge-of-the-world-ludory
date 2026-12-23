@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s14-eric-wet-glove-humor-before-contact', 'vis-s14-eric-wet-glove-humor-before-contact-portrait.png'],
   ['s13-damir-holds-notebook-page-at-alice-request', 'vis-s13-damir-holds-notebook-page-at-alice-request-portrait.png'],
   ['s13-nick-waves-to-child-camera-capped', 'vis-s13-nick-waves-to-child-camera-capped-portrait.png'],
   ['s13-eric-alice-closes-private-notebook', 'vis-s13-eric-alice-closes-private-notebook-portrait.png'],
@@ -384,6 +385,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's14-eric-wet-glove-humor-before-contact': 'vis-s14-eric-wet-glove-humor-before-contact.png',
       's13-damir-holds-notebook-page-at-alice-request': 'vis-s13-damir-holds-notebook-page-at-alice-request.png',
       's13-nick-waves-to-child-camera-capped': 'vis-s13-nick-waves-to-child-camera-capped.png',
       's13-eric-alice-closes-private-notebook': 'vis-s13-eric-alice-closes-private-notebook.png',

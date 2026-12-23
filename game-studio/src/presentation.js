@@ -2058,6 +2058,14 @@ export const presentationData = {
         "ru": "Дамир придерживает край страницы по просьбе Алисы, она сама пишет",
         "en": "Damir steadies one notebook page at Alice's request while she writes"
       }
+    },
+    "s14-eric-wet-glove-humor-before-contact": {
+      "kind": "cg",
+      "src": "assets/vis-s14-eric-wet-glove-humor-before-contact.png",
+      "alt": {
+        "ru": "Эрик борется с мокрой перчаткой, Алиса шутит до того, как помогает",
+        "en": "Eric struggles with his wet glove while Alice jokes before helping"
+      }
     }
   },
   "beats": {
@@ -24315,6 +24323,42 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s13-damir-holds-notebook-page-at-alice-request",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-eric-wet-glove-humor-before-contact",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-eric-wet-glove-humor-before-contact",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-eric-wet-glove-humor-before-contact",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-eric-wet-glove-humor-before-contact",
           "mode": "replace-stage"
         }
       }
