@@ -1720,6 +1720,14 @@
         "ru": "Алиса прикрепляет к блокноту записку с рисунком жёлтой шапки и словами «Шарф не забудь»",
         "en": "Alice clips the note with a yellow hat drawing and the scarf reminder into her notebook"
       }
+    },
+    "s66-alice-joins-doorway-planning": {
+      "kind": "cg",
+      "src": "assets/vis-s66-alice-joins-doorway-planning.png",
+      "alt": {
+        "ru": "Алиса открывает дверь и присоединяется к общему обсуждению завтрашнего водопада",
+        "en": "Alice opens her door and joins the friends planning the waterfall visit"
+      }
     }
   },
   "beats": {
@@ -23257,6 +23265,33 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-alice-clips-hat-scarf-note",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-common-b-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-alice-joins-doorway-planning",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-common-b-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-alice-joins-doorway-planning",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-common-b-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-alice-joins-doorway-planning",
           "mode": "replace-stage"
         }
       }

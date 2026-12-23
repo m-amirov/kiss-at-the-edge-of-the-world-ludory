@@ -802,6 +802,10 @@
       "path": "assets/vis-s66-alice-clips-hat-scarf-note.png",
       "sha256": "558e14e71a476e82717e52377b715d3fb3af0aaf9f22b90f9b1f99aa1173ba0d"
     },
+    "s66-alice-joins-doorway-planning": {
+      "path": "assets/vis-s66-alice-joins-doorway-planning.png",
+      "sha256": "7cb22925fb5914182dd394ea58dbb640ab22b6319eb0d008e954f9150cb32aa2"
+    },
     "s66-alice-saves-ace-notebook": {
       "path": "assets/vis-s66-alice-saves-ace-notebook.png",
       "sha256": "e92532381114ef1533bc1e8152436e3da48463140633b379671c8af2cde405eb"
@@ -2255,6 +2259,15 @@
       "desktopPath": "assets/vis-s66-alice-clips-hat-scarf-note.png",
       "portraitPath": "assets/vis-s66-alice-clips-hat-scarf-note-portrait.png",
       "sha256": "a2034703c830104949e373f9261073989b58b2bb436a314db50b250680d9eea1",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s66-alice-joins-doorway-planning-portrait": {
+      "desktopMediaId": "s66-alice-joins-doorway-planning",
+      "desktopPath": "assets/vis-s66-alice-joins-doorway-planning.png",
+      "portraitPath": "assets/vis-s66-alice-joins-doorway-planning-portrait.png",
+      "sha256": "22f6cb001cee9c56db62b5b106c1bd87172d0fa8c99b26e3daa295f74c3b1d52",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
