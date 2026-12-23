@@ -2154,6 +2154,14 @@ export const presentationData = {
         "ru": "Ник выбирает аккумулятор, оставляя закрытую камеру на ограждении",
         "en": "Nick chooses the battery and leaves his capped camera on the railing"
       }
+    },
+    "s15-damir-alice-share-bun-halves-at-van": {
+      "kind": "cg",
+      "src": "assets/vis-s15-damir-alice-share-bun-halves-at-van.png",
+      "alt": {
+        "ru": "Алиса и Дамир делят булочку пополам перед отъездом от лагуны",
+        "en": "Alice and Damir share the two halves of a bun before leaving the lagoon"
+      }
     }
   },
   "beats": {
@@ -24609,6 +24617,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s15-nick-chooses-battery-camera-on-rail",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-common-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-damir-alice-share-bun-halves-at-van",
           "mode": "replace-stage"
         }
       }

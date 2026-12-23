@@ -11781,6 +11781,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s15-damir-alice-share-bun-halves-at-van",
+      "role": "cg",
+      "path": "assets/vis-s15-damir-alice-share-bun-halves-at-van.png",
+      "targetPath": "assets/vis-s15-damir-alice-share-bun-halves-at-van.png",
+      "sourceBlobSha": null,
+      "sha256": "b2e45fb9840775066aef088ef597394cefe444fa243aa33607163441efe68dd0",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s15-damir-alice-share-bun-halves-at-van.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "b2e45fb9840775066aef088ef597394cefe444fa243aa33607163441efe68dd0"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s15-damir-alice-share-bun-halves-at-van.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s14-group-water-check-at-van.png",
+          "sourceBlobSha": null,
+          "sha256": "ac9f6e6e09d324acc9da0d8abbf81c565a6199b728f8865981be2aeaae2902e7"
+        },
+        {
+          "path": "assets/vis-s15-nick-wants-to-walk-before-recording.png",
+          "sourceBlobSha": null,
+          "sha256": "612b8d7b7a3ff1826d2621d5eb82e237a067315f5cae79d8388ac1f111554b09"
+        },
+        {
+          "path": "assets/vis-s14-group-water-check-at-van-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "6427e38b3ca0462844821d3487b6618429632785fdefe9593992a7a659dc88d8"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1671x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

@@ -466,6 +466,10 @@
       "path": "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook.png",
       "sha256": "555a174fd66afa4a8ac524bd0186d942ab0e19d338adcc420489fee051d54d34"
     },
+    "s15-damir-alice-share-bun-halves-at-van": {
+      "path": "assets/vis-s15-damir-alice-share-bun-halves-at-van.png",
+      "sha256": "b2e45fb9840775066aef088ef597394cefe444fa243aa33607163441efe68dd0"
+    },
     "s15-jokulsarlon-lagoon": {
       "path": "assets/vis-s15-jokulsarlon-lagoon.webp",
       "sha256": "0721cc3745cc93d3e44d04672130fab45b20bd5a843c7417a1853c270dfcd406"
@@ -2958,6 +2962,15 @@
       "portraitPath": "assets/vis-s15-nick-chooses-battery-camera-on-rail-portrait.png",
       "sha256": "993ab3ed4f72b2d42f6e14390feaed52333aa6e4f2c23cfe79d8d3940925e7a9",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s15-damir-alice-share-bun-halves-at-van-portrait": {
+      "desktopMediaId": "s15-damir-alice-share-bun-halves-at-van",
+      "desktopPath": "assets/vis-s15-damir-alice-share-bun-halves-at-van.png",
+      "portraitPath": "assets/vis-s15-damir-alice-share-bun-halves-at-van-portrait.png",
+      "sha256": "acdb2902a18b9dea85e76c53143f474bd92748a4bc1c7cc07114494aafa317fe",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
