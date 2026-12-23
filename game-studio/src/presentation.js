@@ -2098,6 +2098,14 @@ export const presentationData = {
         "ru": "Ник показывает Алисе свои звуковые заметки у машины",
         "en": "Nick shows Alice his sound notes beside the van"
       }
+    },
+    "s14-group-water-check-at-van": {
+      "kind": "cg",
+      "src": "assets/vis-s14-group-water-check-at-van.png",
+      "alt": {
+        "ru": "Эрик спрашивает, достаточно ли воды у каждого, Алиса отвечает сама",
+        "en": "Eric checks everyone has enough water and Alice answers for herself"
+      }
     }
   },
   "beats": {
@@ -24463,6 +24471,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s14-nick-shows-sound-notes-at-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-b-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-group-water-check-at-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-common-b-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-group-water-check-at-van",
           "mode": "replace-stage"
         }
       }

@@ -426,6 +426,10 @@
       "path": "assets/vis-s14-group-agrees-return-time-at-bench.png",
       "sha256": "bdc2fbab89e30a4eee03d497c5d5b174cc42a760918b5deb9e8cdac6faad99b7"
     },
+    "s14-group-water-check-at-van": {
+      "path": "assets/vis-s14-group-water-check-at-van.png",
+      "sha256": "ac9f6e6e09d324acc9da0d8abbf81c565a6199b728f8865981be2aeaae2902e7"
+    },
     "s14-lagoon-road": {
       "path": "assets/vis-s14-lagoon-road.png",
       "sha256": "17c88d319dff19d82022a8369f51c0614b369391a1282f1422f07392108eb2a9"
@@ -2867,6 +2871,15 @@
       "portraitPath": "assets/vis-s14-nick-shows-sound-notes-at-van-portrait.png",
       "sha256": "f1cce246e65b2cbb30d3233c74ad8341114b3c0d9bf35831db59ccdf39e01d1a",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s14-group-water-check-at-van-portrait": {
+      "desktopMediaId": "s14-group-water-check-at-van",
+      "desktopPath": "assets/vis-s14-group-water-check-at-van.png",
+      "portraitPath": "assets/vis-s14-group-water-check-at-van-portrait.png",
+      "sha256": "6427e38b3ca0462844821d3487b6618429632785fdefe9593992a7a659dc88d8",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
