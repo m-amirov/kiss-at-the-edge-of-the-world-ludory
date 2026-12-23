@@ -2490,6 +2490,14 @@ export const presentationData = {
         "ru": "Эрик первым уходит, Алиса остаётся у двери",
         "en": "Eric leaves first and Alice remains by the doorway"
       }
+    },
+    "s26-alice-nick-honest-sink-answer": {
+      "kind": "cg",
+      "src": "assets/vis-s26-alice-nick-honest-sink-answer.png",
+      "alt": {
+        "ru": "Алиса честно отвечает Нику у раковины, он оставляет кружку немытой",
+        "en": "Alice gives Nick her honest answer at the sink, leaving his mug unwashed"
+      }
     }
   },
   "beats": {
@@ -25566,6 +25574,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s26-eric-leaves-first-after-answer",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-callback-alice-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-nick-honest-sink-answer",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-callback-alice-nick-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-nick-honest-sink-answer",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-callback-alice-nick-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-nick-honest-sink-answer",
           "mode": "replace-stage"
         }
       }
