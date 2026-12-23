@@ -2018,6 +2018,14 @@ export const presentationData = {
         "ru": "Эрик проверяет указатель обратного пути, Алиса подходит к нему у развилки",
         "en": "Eric checks the return sign and Alice follows him to the trail fork"
       }
+    },
+    "s13-return-alice-damir-nick-grocery-sorting": {
+      "kind": "cg",
+      "src": "assets/vis-s13-return-alice-damir-nick-grocery-sorting.png",
+      "alt": {
+        "ru": "Алиса и Дамир раскладывают продукты и в один голос отвечают Нику",
+        "en": "Alice and Damir unpack groceries and answer Nick in unison"
+      }
     }
   },
   "beats": {
@@ -24230,6 +24238,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s13-skaftafell-eric-checks-return-sign",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-return-alone-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-return-alice-damir-nick-grocery-sorting",
           "mode": "replace-stage"
         }
       }
