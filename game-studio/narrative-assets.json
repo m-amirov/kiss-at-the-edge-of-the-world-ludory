@@ -206,6 +206,10 @@
       "path": "assets/vis-s07-kitchen-pasta.png",
       "sha256": "452ab108a997fd6371dd338635ddfe94bdbcf7b85a39fb552ae00fbcde3dd6df"
     },
+    "s07-nick-asks-before-camera": {
+      "path": "assets/vis-s07-nick-asks-before-camera.png",
+      "sha256": "45d30286ee62f7df8d80d21fd84ca2f5ade5e128f2ba452d8ce078392785f14a"
+    },
     "s07-nick-cropped-video-consent": {
       "path": "assets/vis-s07-nick-cropped-video-consent.png",
       "sha256": "3908105de562eee92373a90be493d9ab759d800297abbfd3e6a91d3a256b37e3"
@@ -2099,6 +2103,15 @@
       "desktopPath": "assets/vis-s07-alice-eric-group-photo-review.png",
       "portraitPath": "assets/vis-s07-alice-eric-group-photo-review-portrait.png",
       "sha256": "56baea0d8f8e3473e4f6990d9ed64f4c29697bbbe2d9fd05be9b083387563f3b",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s07-nick-asks-before-camera-portrait": {
+      "desktopMediaId": "s07-nick-asks-before-camera",
+      "desktopPath": "assets/vis-s07-nick-asks-before-camera.png",
+      "portraitPath": "assets/vis-s07-nick-asks-before-camera-portrait.png",
+      "sha256": "ea2315f0a903a9183ecb8d1806bfc59870f5d639d497f4a1babd78cfe2d14b95",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -1626,6 +1626,14 @@ export const presentationData = {
         "ru": "Алиса показывает Эрику групповой снимок со смотровой площадки",
         "en": "Alice shows Eric the group photograph from the lookout"
       }
+    },
+    "s07-nick-asks-before-camera": {
+      "kind": "cg",
+      "src": "assets/vis-s07-nick-asks-before-camera.png",
+      "alt": {
+        "ru": "На следующее утро Ник спрашивает разрешение, не поднимая камеру",
+        "en": "The next morning Nick asks permission before raising the camera"
+      }
     }
   },
   "beats": {
@@ -22983,6 +22991,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s07-alice-eric-group-photo-review",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-common-c-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-nick-asks-before-camera",
           "mode": "replace-stage"
         }
       }
