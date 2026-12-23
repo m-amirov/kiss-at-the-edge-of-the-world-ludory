@@ -978,6 +978,10 @@
       "path": "assets/vis-s58-seydisfjordur-group-grocery-walk.png",
       "sha256": "ac3b2e51e6182e7e5f0c3c204856ba96093c9ff5413a3b9426de8d7cef118110"
     },
+    "s61-alice-messages-group-before-solo-walk": {
+      "path": "assets/vis-s61-alice-messages-group-before-solo-walk.png",
+      "sha256": "3a9cc364075c027aef7dd2300c24f24ae0abb64e68b4ffcbd4203fa26aa69b1c"
+    },
     "s61-alice-pauses-at-guesthouse-choice": {
       "path": "assets/vis-s61-alice-pauses-at-guesthouse-choice.png",
       "sha256": "8a697206ff0d6b82332cdd47d085ad8a7406939e6dd4dcb5d112424894665830"
@@ -3114,6 +3118,15 @@
       "portraitPath": "assets/vis-s61-alice-pauses-at-guesthouse-choice-portrait.png",
       "sha256": "34837e3d21a0a36f4d4dc94cb259c4038d3b32c3980052eef50940d6b6e716c6",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s61-alice-messages-group-before-solo-walk-portrait": {
+      "desktopMediaId": "s61-alice-messages-group-before-solo-walk",
+      "desktopPath": "assets/vis-s61-alice-messages-group-before-solo-walk.png",
+      "portraitPath": "assets/vis-s61-alice-messages-group-before-solo-walk-portrait.png",
+      "sha256": "74470805e606e26c56810a9818a0438023d2beaefd0884b318a70bfedc5f166a",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

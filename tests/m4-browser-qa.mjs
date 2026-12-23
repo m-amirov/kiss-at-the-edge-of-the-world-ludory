@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s61-alice-messages-group-before-solo-walk', 'vis-s61-alice-messages-group-before-solo-walk-portrait.png'],
   ['s61-alice-pauses-at-guesthouse-choice', 'vis-s61-alice-pauses-at-guesthouse-choice-portrait.png'],
   ['s61-alice-recovers-windblown-edit-page', 'vis-s61-alice-recovers-windblown-edit-page-portrait.png'],
   ['s61-eric-passes-bread-damir-clears-table', 'vis-s61-eric-passes-bread-damir-clears-table-portrait.png'],
@@ -408,6 +409,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's61-alice-messages-group-before-solo-walk': 'vis-s61-alice-messages-group-before-solo-walk.png',
       's61-alice-pauses-at-guesthouse-choice': 'vis-s61-alice-pauses-at-guesthouse-choice.png',
       's61-alice-recovers-windblown-edit-page': 'vis-s61-alice-recovers-windblown-edit-page.png',
       's61-eric-passes-bread-damir-clears-table': 'vis-s61-eric-passes-bread-damir-clears-table.png',

@@ -12451,6 +12451,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s61-alice-messages-group-before-solo-walk",
+      "role": "cg",
+      "path": "assets/vis-s61-alice-messages-group-before-solo-walk.png",
+      "targetPath": "assets/vis-s61-alice-messages-group-before-solo-walk.png",
+      "sourceBlobSha": null,
+      "sha256": "3a9cc364075c027aef7dd2300c24f24ae0abb64e68b4ffcbd4203fa26aa69b1c",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s61-alice-messages-group-before-solo-walk.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "3a9cc364075c027aef7dd2300c24f24ae0abb64e68b4ffcbd4203fa26aa69b1c"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s61-alice-messages-group-before-solo-walk.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s61-alice-pauses-at-guesthouse-choice.png",
+          "sourceBlobSha": null,
+          "sha256": "8a697206ff0d6b82332cdd47d085ad8a7406939e6dd4dcb5d112424894665830"
+        },
+        {
+          "path": "assets/vis-s61-hofn-marina-phone-call.png",
+          "sourceBlobSha": null,
+          "sha256": "9805991a8f786264f04494f05cf614d43e4ef7cbe1d9ede7a8d300340cedf0e9"
+        },
+        {
+          "path": "assets/vis-s61-alice-pauses-at-guesthouse-choice-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "34837e3d21a0a36f4d4dc94cb259c4038d3b32c3980052eef50940d6b6e716c6"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

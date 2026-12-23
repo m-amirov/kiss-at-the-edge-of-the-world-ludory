@@ -2250,6 +2250,14 @@ export const presentationData = {
         "ru": "Алиса слышит друзей у входа и решает, вернуться ли в группу или ещё погулять",
         "en": "Alice pauses at the guesthouse, deciding whether to rejoin her friends or walk a little longer"
       }
+    },
+    "s61-alice-messages-group-before-solo-walk": {
+      "kind": "cg",
+      "src": "assets/vis-s61-alice-messages-group-before-solo-walk.png",
+      "alt": {
+        "ru": "Алиса пишет друзьям, что ещё немного погуляет одна",
+        "en": "Alice messages the group that she will walk a little longer on her own"
+      }
     }
   },
   "beats": {
@@ -24876,6 +24884,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s61-alice-pauses-at-guesthouse-choice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-stay-alone-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-alice-messages-group-before-solo-walk",
           "mode": "replace-stage"
         }
       }
