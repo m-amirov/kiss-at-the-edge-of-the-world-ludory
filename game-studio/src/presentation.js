@@ -2258,6 +2258,14 @@ export const presentationData = {
         "ru": "Алиса пишет друзьям, что ещё немного погуляет одна",
         "en": "Alice messages the group that she will walk a little longer on her own"
       }
+    },
+    "s61-alice-eats-bun-alone-on-bench": {
+      "kind": "cg",
+      "src": "assets/vis-s61-alice-eats-bun-alone-on-bench.png",
+      "alt": {
+        "ru": "Алиса ест булочку одна на скамейке у освещённой улицы без заметок",
+        "en": "Alice eats her bun alone on a bench by the lit street without taking notes"
+      }
     }
   },
   "beats": {
@@ -24893,6 +24901,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s61-alice-messages-group-before-solo-walk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-stay-alone-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-alice-eats-bun-alone-on-bench",
           "mode": "replace-stage"
         }
       }
