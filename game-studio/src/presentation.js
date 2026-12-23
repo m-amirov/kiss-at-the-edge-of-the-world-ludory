@@ -2442,6 +2442,14 @@ export const presentationData = {
         "ru": "Алиса пишет в блокноте, трое смотрят в разные стороны",
         "en": "Alice writes a note as the three companions look in different directions"
       }
+    },
+    "s09-alice-writes-editor-draft-in-van": {
+      "kind": "cg",
+      "src": "assets/vis-s09-alice-writes-editor-draft-in-van.png",
+      "alt": {
+        "ru": "Алиса пишет личный черновик редактору в машине во всех трёх сюжетных вариантах",
+        "en": "Alice writes her private editorial draft in the van in all three authored alternatives"
+      }
     }
   },
   "beats": {
@@ -25428,6 +25436,42 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-alice-records-different-observations",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-common-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-alice-writes-editor-draft-in-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-career-people-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-alice-writes-editor-draft-in-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-career-place-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-alice-writes-editor-draft-in-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-career-own-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-alice-writes-editor-draft-in-van",
           "mode": "replace-stage"
         }
       }

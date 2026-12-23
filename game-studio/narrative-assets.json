@@ -282,6 +282,10 @@
       "path": "assets/vis-s09-alice-records-different-observations.png",
       "sha256": "011d02e33bd87205cad1761866a2da6611ff0bea0803d5579f9d6a02d4c5eb5f"
     },
+    "s09-alice-writes-editor-draft-in-van": {
+      "path": "assets/vis-s09-alice-writes-editor-draft-in-van.png",
+      "sha256": "9b144ecdaa6ed54e2ebe74d5a090c51370a62862e70c537ffbfbb66596f152d1"
+    },
     "s09-boy-recovers-mitten-and-waves": {
       "path": "assets/vis-s09-boy-recovers-mitten-and-waves.png",
       "sha256": "6c663fffbaa944e00108a4c9faf5b14f58b10944b2e71f150728aeeb39fb075c"
@@ -3425,6 +3429,15 @@
       "desktopPath": "assets/vis-s09-alice-records-different-observations.png",
       "portraitPath": "assets/vis-s09-alice-records-different-observations-portrait.png",
       "sha256": "92ca1c0710e28bf046355b9c21465fb247da71cd4e2c6f32b08fd2463246f104",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s09-alice-writes-editor-draft-in-van-portrait": {
+      "desktopMediaId": "s09-alice-writes-editor-draft-in-van",
+      "desktopPath": "assets/vis-s09-alice-writes-editor-draft-in-van.png",
+      "portraitPath": "assets/vis-s09-alice-writes-editor-draft-in-van-portrait.png",
+      "sha256": "d982ec109704311b7dd993e02616e1ba0cbc2f3fb3f0c5e81ff2e80f0385bc5d",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
