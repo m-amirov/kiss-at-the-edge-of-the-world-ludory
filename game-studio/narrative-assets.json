@@ -286,6 +286,10 @@
       "path": "assets/vis-s09-guesthouse-to-skogafoss-morning.png",
       "sha256": "f47a9a30b9668d4c50e466d914e2612dc45c61bfc4ba46b85a29ea686df91a49"
     },
+    "s09-mother-ties-child-shoelace": {
+      "path": "assets/vis-s09-mother-ties-child-shoelace.png",
+      "sha256": "ce4eaa7d60ae98ad66f5c080eea82715b2624294faadf9deed4ba3edbd05008b"
+    },
     "s09-nick-jokes-about-failed-view": {
       "path": "assets/vis-s09-nick-jokes-about-failed-view.png",
       "sha256": "898a66aa4a79ddae4660fd6b0cfbc40bc928b94eeeb8d037b264c381a8e92000"
@@ -3373,6 +3377,15 @@
       "desktopPath": "assets/vis-s09-group-approaches-wind-shelter.png",
       "portraitPath": "assets/vis-s09-group-approaches-wind-shelter-portrait.png",
       "sha256": "ac5b13c0aafb3dbc83d4807ea9b8c19d30e40300c4f2e5fada730de6be774294",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s09-mother-ties-child-shoelace-portrait": {
+      "desktopMediaId": "s09-mother-ties-child-shoelace",
+      "desktopPath": "assets/vis-s09-mother-ties-child-shoelace.png",
+      "portraitPath": "assets/vis-s09-mother-ties-child-shoelace-portrait.png",
+      "sha256": "321dad9246e7810a91809a4b3ebc4fe6ba81ef220b2e7043e036df449fae6519",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

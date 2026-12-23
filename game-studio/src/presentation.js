@@ -2410,6 +2410,14 @@ export const presentationData = {
         "ru": "Группа идёт к укрытию от ветра у Skogafoss",
         "en": "The group approaches wind shelter at Skogafoss"
       }
+    },
+    "s09-mother-ties-child-shoelace": {
+      "kind": "cg",
+      "src": "assets/vis-s09-mother-ties-child-shoelace.png",
+      "alt": {
+        "ru": "Мать завязывает ребёнку шнурок, Ник слушает водопад без камеры",
+        "en": "A mother ties her child's shoelace while Nick listens without filming"
+      }
     }
   },
   "beats": {
@@ -25360,6 +25368,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s09-group-approaches-wind-shelter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-intro-16": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-mother-ties-child-shoelace",
           "mode": "replace-stage"
         }
       }
