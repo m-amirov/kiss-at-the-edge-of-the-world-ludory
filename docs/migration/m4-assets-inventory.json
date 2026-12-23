@@ -10521,6 +10521,51 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s13-vik-group-road-sandwich-breakfast",
+      "role": "cg",
+      "path": "assets/vis-s13-vik-group-road-sandwich-breakfast.png",
+      "targetPath": "assets/vis-s13-vik-group-road-sandwich-breakfast.png",
+      "sourceBlobSha": null,
+      "sha256": "48222d31960e67218a2c93c100898fa8b74c883f185329e684ba4c5f80d14028",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s13-vik-group-road-sandwich-breakfast.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "48222d31960e67218a2c93c100898fa8b74c883f185329e684ba4c5f80d14028"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s13-vik-group-road-sandwich-breakfast.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s12-vik-guesthouse-towel-game.png",
+          "sourceBlobSha": null,
+          "sha256": "ac80a706608e60be0721ace52dadb2c466ab516fc2820f6ebf73589b61feb8d1"
+        },
+        {
+          "path": "assets/vis-s19-group-breakfast-ordinary-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "fecdb8f3f7ab2ffcb022d14b9e164943804849f766a37543fd97d310dbbf0ff6"
+        },
+        {
+          "path": "assets/vis-s12-vik-guesthouse-towel-game-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "33eb819615ac50853dc50c1cc649d3147eed4fa21b8958ec228d6b9e65e59bad"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

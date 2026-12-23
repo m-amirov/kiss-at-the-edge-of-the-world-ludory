@@ -370,6 +370,10 @@
       "path": "assets/vis-s13-trail-team-discussion.png",
       "sha256": "4fb06fcda1961c96f2ca1cc3c5cdf1ab75d824ed1b4d41caef33f3c4724068fb"
     },
+    "s13-vik-group-road-sandwich-breakfast": {
+      "path": "assets/vis-s13-vik-group-road-sandwich-breakfast.png",
+      "sha256": "48222d31960e67218a2c93c100898fa8b74c883f185329e684ba4c5f80d14028"
+    },
     "s14-lagoon-road": {
       "path": "assets/vis-s14-lagoon-road.png",
       "sha256": "17c88d319dff19d82022a8369f51c0614b369391a1282f1422f07392108eb2a9"
@@ -2659,6 +2663,15 @@
       "portraitPath": "assets/vis-s10-alice-eric-road-song-unsalted-nuts-portrait.png",
       "sha256": "bdad473f3193d0e62d6743b110ae57bd12a532f78712fa77d99ef763bb8ba8fe",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s13-vik-group-road-sandwich-breakfast-portrait": {
+      "desktopMediaId": "s13-vik-group-road-sandwich-breakfast",
+      "desktopPath": "assets/vis-s13-vik-group-road-sandwich-breakfast.png",
+      "portraitPath": "assets/vis-s13-vik-group-road-sandwich-breakfast-portrait.png",
+      "sha256": "049b4cf89cb8f1a9422200296cff583e47273e6bdf5f146a7f72fbc3ef3667c5",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

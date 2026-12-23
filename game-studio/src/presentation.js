@@ -1970,6 +1970,14 @@ export const presentationData = {
         "ru": "Алиса предлагает Эрику орехи к дорожной песне, он выбирает пакет без соли",
         "en": "Alice offers Eric a road-song snack and he chooses the unsalted nut packet"
       }
+    },
+    "s13-vik-group-road-sandwich-breakfast": {
+      "kind": "cg",
+      "src": "assets/vis-s13-vik-group-road-sandwich-breakfast.png",
+      "alt": {
+        "ru": "Утром в Вике четверо друзей собирают сэндвичи в дорогу",
+        "en": "In Vík the four friends prepare road sandwiches at breakfast"
+      }
     }
   },
   "beats": {
@@ -24083,6 +24091,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s10-alice-eric-road-song-unsalted-nuts",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-vik-group-road-sandwich-breakfast",
           "mode": "replace-stage"
         }
       }
