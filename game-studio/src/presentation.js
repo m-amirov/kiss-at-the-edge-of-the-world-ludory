@@ -2642,6 +2642,14 @@ export const presentationData = {
         "ru": "Группа встречается у ворот фермы, Ник и Эрик приехали за кофе",
         "en": "The group reunites at the farm gates with Nick and Eric carrying coffee"
       }
+    },
+    "s55-damir-whistles-familiar-melody-at-gates": {
+      "kind": "cg",
+      "src": "assets/vis-s55-damir-whistles-familiar-melody-at-gates.png",
+      "alt": {
+        "ru": "Дамир насвистывает знакомую мелодию у ворот фермы",
+        "en": "Damir whistles the familiar melody at the farm gates"
+      }
     }
   },
   "beats": {
@@ -26042,6 +26050,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s55-group-reunites-at-farm-gates",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-callback-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-damir-whistles-familiar-melody-at-gates",
           "mode": "replace-stage"
         }
       }

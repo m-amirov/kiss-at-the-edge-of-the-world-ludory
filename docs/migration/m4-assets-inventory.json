@@ -15091,6 +15091,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s55-damir-whistles-familiar-melody-at-gates",
+      "role": "cg",
+      "path": "assets/vis-s55-damir-whistles-familiar-melody-at-gates.png",
+      "targetPath": "assets/vis-s55-damir-whistles-familiar-melody-at-gates.png",
+      "sourceBlobSha": null,
+      "sha256": "7cd95a9e09fb6c046a22b3efa5feb465609473ea5ad479656b7d8902fb259f57",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s55-damir-whistles-familiar-melody-at-gates.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "7cd95a9e09fb6c046a22b3efa5feb465609473ea5ad479656b7d8902fb259f57"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s55-damir-whistles-familiar-melody-at-gates.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s55-damir-removes-gloves-and-asks-music.png",
+          "sourceBlobSha": null,
+          "sha256": "259fc682a75bb7472ab4b6fb032e67dd0e4c7221af34234517201985af5381a9"
+        },
+        {
+          "path": "assets/vis-s55-damir-removes-gloves-and-asks-music-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "10b4b04f54620363ca22211d759cb6f54aca7fb4ab0eb5761d4b8b8a30562439"
+        },
+        {
+          "path": "assets/vis-s55-group-reunites-at-farm-gates.png",
+          "sourceBlobSha": null,
+          "sha256": "480ecb3f69d56cacaf6faeaac373fb8a08dfddeba17d125aabee4bc9cf42921b"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
