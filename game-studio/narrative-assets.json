@@ -1146,6 +1146,10 @@
       "path": "assets/vis-s58-seydisfjordur-group-grocery-walk.png",
       "sha256": "ac3b2e51e6182e7e5f0c3c204856ba96093c9ff5413a3b9426de8d7cef118110"
     },
+    "s59-group-sandwiches-and-napkins-in-van": {
+      "path": "assets/vis-s59-group-sandwiches-and-napkins-in-van.png",
+      "sha256": "5fb648ac73c1d235e2453f1e55c6b28f2302e6cbfdfb77fe8ff630d6cce26980"
+    },
     "s61-alice-browses-used-book-shelf": {
       "path": "assets/vis-s61-alice-browses-used-book-shelf.png",
       "sha256": "b63d7f35d90c224d2922e6cc73e7ff38591e386ba2fb2ae2bb3fed5da4390e3b"
@@ -3777,6 +3781,15 @@
       "portraitPath": "assets/vis-s55-horse-postcard-and-sheep-socks-callback-portrait.png",
       "sha256": "dbdcb6da933070f263ae0b7c33880656cb093994e5af4570bc19f0ad01935a25",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s59-group-sandwiches-and-napkins-in-van-portrait": {
+      "desktopMediaId": "s59-group-sandwiches-and-napkins-in-van",
+      "desktopPath": "assets/vis-s59-group-sandwiches-and-napkins-in-van.png",
+      "portraitPath": "assets/vis-s59-group-sandwiches-and-napkins-in-van-portrait.png",
+      "sha256": "99d38243877b7d64ba10975d7a33b72515b277e80779514defa22be61b28def0",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

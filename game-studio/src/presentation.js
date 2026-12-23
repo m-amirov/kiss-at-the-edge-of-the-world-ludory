@@ -2658,6 +2658,14 @@ export const presentationData = {
         "ru": "Дамир показывает открытку с лошадью, Алиса достаёт носки с овцами",
         "en": "Damir shows the horse postcard and Alice takes out the sheep socks"
       }
+    },
+    "s59-group-sandwiches-and-napkins-in-van": {
+      "kind": "cg",
+      "src": "assets/vis-s59-group-sandwiches-and-napkins-in-van.png",
+      "alt": {
+        "ru": "Эрик раскладывает бутерброды, Дамир раздаёт салфетки в машине",
+        "en": "Eric arranges sandwiches and Damir hands out napkins in the van"
+      }
     }
   },
   "beats": {
@@ -26076,6 +26084,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s55-horse-postcard-and-sheep-socks-callback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s59-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s59-group-sandwiches-and-napkins-in-van",
           "mode": "replace-stage"
         }
       }
