@@ -7453,6 +7453,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s30-alice-damir-exchange-horse-postcard-sheep-socks-portrait",
+      "desktopMediaId": "s30-alice-damir-exchange-horse-postcard-sheep-socks",
+      "desktopPath": "assets/vis-s30-alice-damir-exchange-horse-postcard-sheep-socks.png",
+      "portraitPath": "assets/vis-s30-alice-damir-exchange-horse-postcard-sheep-socks-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "917a778f43200967e8e80ab029d9d6ba33b23fd2d71d5f4e37dfe43d4bb0a9ef",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "917a778f43200967e8e80ab029d9d6ba33b23fd2d71d5f4e37dfe43d4bb0a9ef"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s30-alice-damir-exchange-horse-postcard-sheep-socks.png",
+          "sourceBlobSha": null,
+          "sha256": "44d136c5a52960a2947920a53744bd0f440acac1e8a4eb5599517242afd590aa"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

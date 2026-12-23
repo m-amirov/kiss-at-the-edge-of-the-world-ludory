@@ -10356,6 +10356,46 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s30-alice-damir-exchange-horse-postcard-sheep-socks",
+      "role": "cg",
+      "path": "assets/vis-s30-alice-damir-exchange-horse-postcard-sheep-socks.png",
+      "targetPath": "assets/vis-s30-alice-damir-exchange-horse-postcard-sheep-socks.png",
+      "sourceBlobSha": null,
+      "sha256": "44d136c5a52960a2947920a53744bd0f440acac1e8a4eb5599517242afd590aa",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s30-alice-damir-exchange-horse-postcard-sheep-socks.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "44d136c5a52960a2947920a53744bd0f440acac1e8a4eb5599517242afd590aa"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s30-alice-damir-exchange-horse-postcard-sheep-socks.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s30-damir-corrects-chocolate-filling.png",
+          "sourceBlobSha": null,
+          "sha256": "1c6c7a092f68f39476018f9725cafee9aecca673ecbc388026c8b67ddced5e39"
+        },
+        {
+          "path": "assets/vis-s30-damir-corrects-chocolate-filling-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "2e4850df546df9835a2c097ce857a9b9a1ea00b737a1ab62602bcb2f72ff5fc2"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

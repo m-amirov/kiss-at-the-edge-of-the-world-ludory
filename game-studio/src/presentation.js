@@ -1938,6 +1938,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир идут к гостинице, слушая незнакомую ей мелодию через одну пару наушников",
         "en": "Alice and Damir walk toward the guesthouse sharing one pair of wired earbuds and a new song"
       }
+    },
+    "s30-alice-damir-exchange-horse-postcard-sheep-socks": {
+      "kind": "cg",
+      "src": "assets/vis-s30-alice-damir-exchange-horse-postcard-sheep-socks.png",
+      "alt": {
+        "ru": "Дамир показывает открытку с нелепой лошадью, Алиса предлагает носки с овцами, они обмениваются покупками",
+        "en": "Damir and Alice exchange the funny horse postcard and wool socks with a sheep motif"
+      }
     }
   },
   "beats": {
@@ -23943,6 +23951,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s30-alice-damir-share-earbuds-new-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-c2-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-exchange-horse-postcard-sheep-socks",
           "mode": "replace-stage"
         }
       }
