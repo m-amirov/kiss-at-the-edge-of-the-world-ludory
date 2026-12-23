@@ -366,6 +366,10 @@
       "path": "assets/vis-s13-skaftafell-visitor-parking.png",
       "sha256": "2b7425c0b1a6da2e03a78cd88ad07a5974c509530ea9cdacffa8c89674a782e7"
     },
+    "s13-skaftafell-water-and-sound-coordination": {
+      "path": "assets/vis-s13-skaftafell-water-and-sound-coordination.png",
+      "sha256": "0ce3a027637d1b2f62621bd5c2d5df55e13f89f2b766d8ad7c0e2ed31fa02d38"
+    },
     "s13-trail-team-discussion": {
       "path": "assets/vis-s13-trail-team-discussion.png",
       "sha256": "4fb06fcda1961c96f2ca1cc3c5cdf1ab75d824ed1b4d41caef33f3c4724068fb"
@@ -2685,6 +2689,15 @@
       "portraitPath": "assets/vis-s13-vik-nick-packs-camera-before-trail-portrait.png",
       "sha256": "d5b2a49390f9c8366c5ec544e630daaaee1abca04a529c53264564001499c8d6",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s13-skaftafell-water-and-sound-coordination-portrait": {
+      "desktopMediaId": "s13-skaftafell-water-and-sound-coordination",
+      "desktopPath": "assets/vis-s13-skaftafell-water-and-sound-coordination.png",
+      "portraitPath": "assets/vis-s13-skaftafell-water-and-sound-coordination-portrait.png",
+      "sha256": "e0d1643074a417f9a169381358c762c2ff7a2463db223cff5c2a6365d0e52b80",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

@@ -1986,6 +1986,14 @@ export const presentationData = {
         "ru": "Ник убирает камеру в чехол перед походом, Эрик объясняет границы",
         "en": "Nick packs his camera before the hike as Eric explains boundaries"
       }
+    },
+    "s13-skaftafell-water-and-sound-coordination": {
+      "kind": "cg",
+      "src": "assets/vis-s13-skaftafell-water-and-sound-coordination.png",
+      "alt": {
+        "ru": "Эрик показывает расширение тропы, Ник готовит диктофон, Дамир перекладывает воду",
+        "en": "Eric indicates the trail pullout, Nick prepares his recorder and Damir transfers water"
+      }
     }
   },
   "beats": {
@@ -24153,6 +24161,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s13-vik-nick-packs-camera-before-trail",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-common-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-water-and-sound-coordination",
           "mode": "replace-stage"
         }
       }

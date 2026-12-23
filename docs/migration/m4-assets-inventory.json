@@ -10621,6 +10621,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s13-skaftafell-water-and-sound-coordination",
+      "role": "cg",
+      "path": "assets/vis-s13-skaftafell-water-and-sound-coordination.png",
+      "targetPath": "assets/vis-s13-skaftafell-water-and-sound-coordination.png",
+      "sourceBlobSha": null,
+      "sha256": "0ce3a027637d1b2f62621bd5c2d5df55e13f89f2b766d8ad7c0e2ed31fa02d38",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s13-skaftafell-water-and-sound-coordination.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "0ce3a027637d1b2f62621bd5c2d5df55e13f89f2b766d8ad7c0e2ed31fa02d38"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s13-skaftafell-water-and-sound-coordination.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s13-skaftafell-trail-coordination.png",
+          "sourceBlobSha": null,
+          "sha256": "3529630049991d389c07d3284fb44c2b3d009fbda18d790b22b45ce3961f597d"
+        },
+        {
+          "path": "assets/cg/s13-skaftafell-travelers-portrait.png",
+          "sourceBlobSha": "d0fe561c254510a595605f6855d0087a2b665d8a",
+          "sha256": "0c299238e5d7c7668564a79370c21c3fd6b043b20f26a98570c0c85807889762"
+        },
+        {
+          "path": "assets/vis-s13-skaftafell-trail-coordination-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "1ca39bccc93ffe2651b5dcd7b0dd799db3a2c53918c13bab14d1c6e35fca9c04"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
