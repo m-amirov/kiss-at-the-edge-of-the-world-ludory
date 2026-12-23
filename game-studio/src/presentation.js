@@ -1874,6 +1874,14 @@ export const presentationData = {
         "ru": "Ник убирает камеру в сумку, прежде чем пойти с Алисой в пекарню",
         "en": "Nick packs his camera into his bag before going to a bakery with Alice"
       }
+    },
+    "s19-nick-asks-to-enter-kitchen": {
+      "kind": "cg",
+      "src": "assets/vis-s19-nick-asks-to-enter-kitchen.png",
+      "alt": {
+        "ru": "Алиса уже сидит на кухне, Ник с порога спрашивает, можно ли войти",
+        "en": "Alice is already seated in the kitchen while Nick asks permission to enter from the doorway"
+      }
     }
   },
   "beats": {
@@ -23699,6 +23707,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-nick-packs-camera-before-bakery",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-d-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-nick-asks-to-enter-kitchen",
           "mode": "replace-stage"
         }
       }
