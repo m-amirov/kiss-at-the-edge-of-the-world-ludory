@@ -2040,6 +2040,14 @@
         "ru": "Алиса закрывает блокнот при Эрике, оставляя незаполненную строку личной",
         "en": "Alice closes her notebook beside Eric, keeping the unfinished line private"
       }
+    },
+    "s13-nick-waves-to-child-camera-capped": {
+      "kind": "cg",
+      "src": "assets/vis-s13-nick-waves-to-child-camera-capped.png",
+      "alt": {
+        "ru": "Ник машет ребёнку у скамейки, камера остаётся на ремне",
+        "en": "Nick waves to the child by the bench and leaves his camera on its strap"
+      }
     }
   },
   "beats": {
@@ -24279,6 +24287,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s13-eric-alice-closes-private-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-voice-nick-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-nick-waves-to-child-camera-capped",
           "mode": "replace-stage"
         }
       }

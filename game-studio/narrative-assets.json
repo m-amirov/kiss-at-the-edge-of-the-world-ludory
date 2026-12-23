@@ -350,6 +350,10 @@
       "path": "assets/vis-s13-eric-alice-closes-private-notebook.png",
       "sha256": "50b5d2c9a7ba05cb676a66ef0aae8700d5d9493b2ba1810275d18ea9c949f232"
     },
+    "s13-nick-waves-to-child-camera-capped": {
+      "path": "assets/vis-s13-nick-waves-to-child-camera-capped.png",
+      "sha256": "b33256c5b251858eb21a273cae1cdfa768613d5b3a4ba9f98a70e378e8cc5e3c"
+    },
     "s13-return-alice-damir-nick-grocery-sorting": {
       "path": "assets/vis-s13-return-alice-damir-nick-grocery-sorting.png",
       "sha256": "3a41f45725d3b68e3589e13900504f3336529232a045a3ba8b3db91558e3d408"
@@ -2775,6 +2779,15 @@
       "desktopPath": "assets/vis-s13-eric-alice-closes-private-notebook.png",
       "portraitPath": "assets/vis-s13-eric-alice-closes-private-notebook-portrait.png",
       "sha256": "2cab515d6b9e1cb9d1a4a0d1c9b700ece770b17a5715845038ce8c0f81c06cdc",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s13-nick-waves-to-child-camera-capped-portrait": {
+      "desktopMediaId": "s13-nick-waves-to-child-camera-capped",
+      "desktopPath": "assets/vis-s13-nick-waves-to-child-camera-capped.png",
+      "portraitPath": "assets/vis-s13-nick-waves-to-child-camera-capped-portrait.png",
+      "sha256": "1c362995b8a40b9a4a1486443c97f5ee9c88037a76c2f5e180adfc6c3e64cc4c",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
