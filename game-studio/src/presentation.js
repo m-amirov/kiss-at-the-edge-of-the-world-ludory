@@ -1962,6 +1962,14 @@ export const presentationData = {
         "ru": "Эрик возвращает открытку с серым следом стёртой надписи в коробку",
         "en": "Eric returns the waterfall postcard with the faint gray erased pencil mark to its box"
       }
+    },
+    "s10-alice-eric-road-song-unsalted-nuts": {
+      "kind": "cg",
+      "src": "assets/vis-s10-alice-eric-road-song-unsalted-nuts.png",
+      "alt": {
+        "ru": "Алиса предлагает Эрику орехи к дорожной песне, он выбирает пакет без соли",
+        "en": "Alice offers Eric a road-song snack and he chooses the unsalted nut packet"
+      }
     }
   },
   "beats": {
@@ -24030,6 +24038,51 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s10-eric-returns-erased-waterfall-postcard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-32": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s10-alice-eric-road-song-unsalted-nuts",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-33": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s10-alice-eric-road-song-unsalted-nuts",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-34": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s10-alice-eric-road-song-unsalted-nuts",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-35": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s10-alice-eric-road-song-unsalted-nuts",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-intro-36": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s10-alice-eric-road-song-unsalted-nuts",
           "mode": "replace-stage"
         }
       }

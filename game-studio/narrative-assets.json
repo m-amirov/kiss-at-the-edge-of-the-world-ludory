@@ -306,6 +306,10 @@
       "path": "assets/vis-s09-van-morning-conversation.png",
       "sha256": "a8a77932fc198c87d8380f7b3980fa62c0d8199443de9e97204fe1b6bfc74071"
     },
+    "s10-alice-eric-road-song-unsalted-nuts": {
+      "path": "assets/vis-s10-alice-eric-road-song-unsalted-nuts.png",
+      "sha256": "9f08a7d5110187fc8ccf6d943ca5ed31afdb98f99a57dd5dc880b784e700c461"
+    },
     "s10-alice-eric-waterfall-proof-postcard": {
       "path": "assets/vis-s10-alice-eric-waterfall-proof-postcard.png",
       "sha256": "460b782f4d4508d6a44f23a32d54123ba338a32bb992cf4285800295b7ac886a"
@@ -2645,6 +2649,15 @@
       "desktopPath": "assets/vis-s10-eric-returns-erased-waterfall-postcard.png",
       "portraitPath": "assets/vis-s10-eric-returns-erased-waterfall-postcard-portrait.png",
       "sha256": "cc96b0f8beda6ffba73c7cf28191d8380010d975b4f91c10c6e6c1ee828d8af3",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s10-alice-eric-road-song-unsalted-nuts-portrait": {
+      "desktopMediaId": "s10-alice-eric-road-song-unsalted-nuts",
+      "desktopPath": "assets/vis-s10-alice-eric-road-song-unsalted-nuts.png",
+      "portraitPath": "assets/vis-s10-alice-eric-road-song-unsalted-nuts-portrait.png",
+      "sha256": "bdad473f3193d0e62d6743b110ae57bd12a532f78712fa77d99ef763bb8ba8fe",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

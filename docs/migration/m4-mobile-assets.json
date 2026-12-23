@@ -7557,6 +7557,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s10-alice-eric-road-song-unsalted-nuts-portrait",
+      "desktopMediaId": "s10-alice-eric-road-song-unsalted-nuts",
+      "desktopPath": "assets/vis-s10-alice-eric-road-song-unsalted-nuts.png",
+      "portraitPath": "assets/vis-s10-alice-eric-road-song-unsalted-nuts-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "bdad473f3193d0e62d6743b110ae57bd12a532f78712fa77d99ef763bb8ba8fe",
+      "dimensions": "941x1671",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "bdad473f3193d0e62d6743b110ae57bd12a532f78712fa77d99ef763bb8ba8fe"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s10-alice-eric-road-song-unsalted-nuts.png",
+          "sourceBlobSha": null,
+          "sha256": "9f08a7d5110187fc8ccf6d943ca5ed31afdb98f99a57dd5dc880b784e700c461"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
