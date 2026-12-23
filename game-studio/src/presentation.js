@@ -2762,6 +2762,14 @@ export const presentationData = {
         "ru": "Алиса принимает приглашение Ника без камеры",
         "en": "Alice accepts Nick's invitation without a camera"
       }
+    },
+    "s54-alice-sings-quietly-for-nick": {
+      "kind": "cg",
+      "src": "assets/vis-s54-alice-sings-quietly-for-nick.png",
+      "alt": {
+        "ru": "Алиса тихо поёт для Ника на крыльце",
+        "en": "Alice sings quietly to Nick on the porch"
+      }
     }
   },
   "beats": {
@@ -26432,6 +26440,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s54-alice-accepts-nick-invitation-camera-free",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s54-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s54-alice-sings-quietly-for-nick",
           "mode": "replace-stage"
         }
       }

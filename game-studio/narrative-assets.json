@@ -1090,6 +1090,10 @@
       "path": "assets/vis-s54-alice-nick-karaoke.png",
       "sha256": "c9327f345d06886001e2e60edd2e32e0dbed7526f3a7a033530412ef4d4fc26e"
     },
+    "s54-alice-sings-quietly-for-nick": {
+      "path": "assets/vis-s54-alice-sings-quietly-for-nick.png",
+      "sha256": "6e9206662fefa2387b2d0bb2403e0cbbd8c48201c42adeca6d7ffc1248bad2a6"
+    },
     "s54-nick-confesses-on-guesthouse-porch": {
       "path": "assets/vis-s54-nick-confesses-on-guesthouse-porch.png",
       "sha256": "0940065e5f7cccfc1d18e9abd9385de3fc262751c0aa6dcb5d1252e4577abd72"
@@ -3946,6 +3950,15 @@
       "portraitPath": "assets/vis-s54-alice-accepts-nick-invitation-camera-free-portrait.png",
       "sha256": "ce72f64e1da1fa419f19fc21ef110a5239d2a86447da5776da40247e1cc91d01",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s54-alice-sings-quietly-for-nick-portrait": {
+      "desktopMediaId": "s54-alice-sings-quietly-for-nick",
+      "desktopPath": "assets/vis-s54-alice-sings-quietly-for-nick.png",
+      "portraitPath": "assets/vis-s54-alice-sings-quietly-for-nick-portrait.png",
+      "sha256": "c1a4907288a5500d8ef02fe4fc616b94b6aa9a489629e8d92809db51850455d0",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
