@@ -2178,6 +2178,14 @@ export const presentationData = {
         "ru": "Алиса закрывает личный черновик в машине, Ник смотрит в окно",
         "en": "Alice closes her private draft in the van while Nick looks out the window"
       }
+    },
+    "s15-evening-alice-eric-bird-field-guide": {
+      "kind": "cg",
+      "src": "assets/vis-s15-evening-alice-eric-bird-field-guide.png",
+      "alt": {
+        "ru": "Эрик и Алиса вечером сверяют размер птицы по местному справочнику",
+        "en": "In the evening Eric and Alice compare bird sizes in the local field guide"
+      }
     }
   },
   "beats": {
@@ -24687,6 +24695,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s15-alice-closes-private-draft-in-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-evening-photo-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-evening-alice-eric-bird-field-guide",
           "mode": "replace-stage"
         }
       }
