@@ -1698,6 +1698,14 @@ export const presentationData = {
         "ru": "Ник достаёт жёлтую шапку, Алиса добавляет часть сахара в чай",
         "en": "Nick takes out the yellow hat while Alice adds part of the sugar to tea"
       }
+    },
+    "s66-alice-saves-ace-notebook": {
+      "kind": "cg",
+      "src": "assets/vis-s66-alice-saves-ace-notebook.png",
+      "alt": {
+        "ru": "Алиса кладёт сохранённого туза между страницами записей о теплице",
+        "en": "Alice places the saved ace between her greenhouse notebook pages"
+      }
     }
   },
   "beats": {
@@ -23199,6 +23207,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-alice-sugar-nick-yellow-hat",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-common-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-alice-saves-ace-notebook",
           "mode": "replace-stage"
         }
       }

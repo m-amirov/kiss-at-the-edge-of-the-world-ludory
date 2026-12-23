@@ -798,6 +798,10 @@
       "path": "assets/vis-s65-midnight-eric-alice.png",
       "sha256": "424d53e4fba76bc490d22c399a6cd59304f28f60fe696bd2d719f3f2b30d17d5"
     },
+    "s66-alice-saves-ace-notebook": {
+      "path": "assets/vis-s66-alice-saves-ace-notebook.png",
+      "sha256": "e92532381114ef1533bc1e8152436e3da48463140633b379671c8af2cde405eb"
+    },
     "s66-alice-sugar-nick-yellow-hat": {
       "path": "assets/vis-s66-alice-sugar-nick-yellow-hat.png",
       "sha256": "f4c687152ab196c9b35ef07263ad993f1cebc021fb664a568141e81ab5e09310"
@@ -2216,6 +2220,15 @@
       "desktopPath": "assets/vis-s66-alice-sugar-nick-yellow-hat.png",
       "portraitPath": "assets/vis-s66-alice-sugar-nick-yellow-hat-portrait.png",
       "sha256": "66db54f36486d62440b636043ceafe8a6e70103fc50716117d005a3eae953c06",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s66-alice-saves-ace-notebook-portrait": {
+      "desktopMediaId": "s66-alice-saves-ace-notebook",
+      "desktopPath": "assets/vis-s66-alice-saves-ace-notebook.png",
+      "portraitPath": "assets/vis-s66-alice-saves-ace-notebook-portrait.png",
+      "sha256": "1ece550428377bcb52ee24e7e7c1380038668af00ad25e0766b993da433b4a6c",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

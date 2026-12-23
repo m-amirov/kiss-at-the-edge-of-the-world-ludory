@@ -9041,6 +9041,51 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1671x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s66-alice-saves-ace-notebook",
+      "role": "cg",
+      "path": "assets/vis-s66-alice-saves-ace-notebook.png",
+      "targetPath": "assets/vis-s66-alice-saves-ace-notebook.png",
+      "sourceBlobSha": null,
+      "sha256": "e92532381114ef1533bc1e8152436e3da48463140633b379671c8af2cde405eb",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s66-alice-saves-ace-notebook.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "e92532381114ef1533bc1e8152436e3da48463140633b379671c8af2cde405eb"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s66-alice-saves-ace-notebook.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s66-alice-writes-marina-first-lines.png",
+          "sourceBlobSha": null,
+          "sha256": "c398eb3bc2cc3af69498345cc77cfb43c60f11fa32ad88f426e72600529e3af9"
+        },
+        {
+          "path": "assets/cg/s07-kitchen-cards.png",
+          "sourceBlobSha": "c018974b15f1caf9c21cf3c4fb1bbb95227ccf11",
+          "sha256": "ed50cfb8cad1615427df2b0e1802f32cc4c17f32b313cc6367403ebfeba73b8b"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
