@@ -2026,6 +2026,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир раскладывают продукты и в один голос отвечают Нику",
         "en": "Alice and Damir unpack groceries and answer Nick in unison"
       }
+    },
+    "s13-return-damir-offers-chocolate": {
+      "kind": "cg",
+      "src": "assets/vis-s13-return-damir-offers-chocolate.png",
+      "alt": {
+        "ru": "Дамир ставит перед Алисой кружку горячего шоколада, она смеётся",
+        "en": "Damir sets a mug of hot chocolate before Alice and she laughs"
+      }
     }
   },
   "beats": {
@@ -24247,6 +24255,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s13-return-alice-damir-nick-grocery-sorting",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-return-chocolate-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-return-damir-offers-chocolate",
           "mode": "replace-stage"
         }
       }

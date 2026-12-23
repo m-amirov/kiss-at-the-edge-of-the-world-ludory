@@ -350,6 +350,10 @@
       "path": "assets/vis-s13-return-alice-damir-nick-grocery-sorting.png",
       "sha256": "3a41f45725d3b68e3589e13900504f3336529232a045a3ba8b3db91558e3d408"
     },
+    "s13-return-damir-offers-chocolate": {
+      "path": "assets/vis-s13-return-damir-offers-chocolate.png",
+      "sha256": "f07314ecd43825c844064eb13dbbb7b05435f47167e4f06200abbcad725569ce"
+    },
     "s13-skaftafell-alice-nick-gravel-sound": {
       "path": "assets/vis-s13-skaftafell-alice-nick-gravel-sound.png",
       "sha256": "723ff2a68f7f450a37d281f2c38e1a521188bb62290b5cbf65d881a26ee62088"
@@ -2749,6 +2753,15 @@
       "desktopPath": "assets/vis-s13-return-alice-damir-nick-grocery-sorting.png",
       "portraitPath": "assets/vis-s13-return-alice-damir-nick-grocery-sorting-portrait.png",
       "sha256": "c0b2ebbb6900006196962df7319bbd4c6b7051783d4522c2a1b48cdd9661ac99",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s13-return-damir-offers-chocolate-portrait": {
+      "desktopMediaId": "s13-return-damir-offers-chocolate",
+      "desktopPath": "assets/vis-s13-return-damir-offers-chocolate.png",
+      "portraitPath": "assets/vis-s13-return-damir-offers-chocolate-portrait.png",
+      "sha256": "5b24657368de5452d5b63edd869ac6b22e35a4bd9fde3704327bf2f3cf1f70ee",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
