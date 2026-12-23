@@ -600,3 +600,7 @@ test('S66 terrace conversation begins only after Eric ends his call',()=>{
  for(const beat of ['s66-intro-36','s66-intro-37','s66-intro-38','s66-intro-39','s66-intro-40'])assert.equal(presentationData.beats[beat]?.[0]?.cg?.mediaId,media,beat);
  for(const beat of ['s66-intro-34','s66-intro-35','s66-intro-75'])assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,media,beat);
 });
+
+test('new source-bound CG s07-group-self-timer-photo',()=>{
+ const row={"id": "s07-group-self-timer-photo", "sha": "7f55ad149a0fb990a2827b95e8113a03b20812da43cc04b974bfe62421b6d3ab", "portrait_sha": "b58121abdd25c4e04086de6f58d6a5ca777ecb747cc7673837bad5e6dfa1fbc4", "beats": ["s07-archive-group-01"], "boundaries": ["s07-archive-nick-01", "s07-archive-private-01", "s07-camera-declined-02"]};const m=presentationData.media[row.id];assert.equal(m?.kind,'cg');const b=readFileSync(asset(m.src));const p=readFileSync(asset('assets/vis-'+row.id+'-portrait.png'));assert.equal(createHash('sha256').update(b).digest('hex'),row.sha);assert.equal(createHash('sha256').update(p).digest('hex'),row.portrait_sha);assert.deepEqual([p.readUInt32BE(16),p.readUInt32BE(20)],[941,1672]);for(const beat of row.beats)assert.deepEqual(presentationData.beats[beat]?.[0]?.cg,{mediaId:row.id,mode:'replace-stage'},beat);for(const beat of row.boundaries)assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,row.id,beat);assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
+});

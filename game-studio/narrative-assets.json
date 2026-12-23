@@ -186,6 +186,10 @@
       "path": "assets/vis-s07-alice-own-photo-choice.png",
       "sha256": "b4561134a23ca9fc79c63579915d4303e085b7a6329b7b9f82306e30066b03f7"
     },
+    "s07-group-self-timer-photo": {
+      "path": "assets/vis-s07-group-self-timer-photo.png",
+      "sha256": "7f55ad149a0fb990a2827b95e8113a03b20812da43cc04b974bfe62421b6d3ab"
+    },
     "s07-kitchen-cards": {
       "path": "assets/vis-s07-kitchen-cards.png",
       "sha256": "ed50cfb8cad1615427df2b0e1802f32cc4c17f32b313cc6367403ebfeba73b8b"
@@ -2034,6 +2038,15 @@
       "desktopPath": "assets/vis-s07-alice-own-photo-choice.png",
       "portraitPath": "assets/vis-s07-alice-own-photo-choice-portrait.png",
       "sha256": "6d0a3b23ebee0089866b130e0b9b711eb431bb3bf28cd2c5af31fb024be50435",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s07-group-self-timer-photo-portrait": {
+      "desktopMediaId": "s07-group-self-timer-photo",
+      "desktopPath": "assets/vis-s07-group-self-timer-photo.png",
+      "portraitPath": "assets/vis-s07-group-self-timer-photo-portrait.png",
+      "sha256": "b58121abdd25c4e04086de6f58d6a5ca777ecb747cc7673837bad5e6dfa1fbc4",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -1586,6 +1586,14 @@ export const presentationData = {
         "ru": "Алиса сама поднимает телефон, Ник удивлён, свою камеру не достаёт",
         "en": "Alice raises her own phone while Nick looks surprised and keeps his camera stowed"
       }
+    },
+    "s07-group-self-timer-photo": {
+      "kind": "cg",
+      "src": "assets/vis-s07-group-self-timer-photo.png",
+      "alt": {
+        "ru": "Четверо друзей готовятся к общему снимку, Ник ставит таймер на телефон",
+        "en": "Four friends prepare a consensual group picture, Nick sets the phone timer"
+      }
     }
   },
   "beats": {
@@ -22898,6 +22906,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s66-terrace-eric-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-archive-group-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-group-self-timer-photo",
           "mode": "replace-stage"
         }
       }
