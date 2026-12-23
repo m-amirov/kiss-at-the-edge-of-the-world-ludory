@@ -2282,6 +2282,14 @@ export const presentationData = {
         "ru": "Алиса укладывает синюю чашку между шарфом и свитером и отправляет Марине абзац",
         "en": "Alice packs her blue cup between scarf and sweater and sends Marina a paragraph"
       }
+    },
+    "s61-alice-morning-friend-reply": {
+      "kind": "cg",
+      "src": "assets/vis-s61-alice-morning-friend-reply.png",
+      "alt": {
+        "ru": "Алиса улыбается утреннему ответу подруги на прогулке",
+        "en": "Alice smiles at her friend's morning reply as she walks independently"
+      }
     }
   },
   "beats": {
@@ -24944,6 +24952,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s61-alice-packs-blue-cup-and-sends-paragraph",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-friend-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-alice-morning-friend-reply",
           "mode": "replace-stage"
         }
       }

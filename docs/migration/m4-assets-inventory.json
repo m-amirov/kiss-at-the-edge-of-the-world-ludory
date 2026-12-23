@@ -12656,6 +12656,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s61-alice-morning-friend-reply",
+      "role": "cg",
+      "path": "assets/vis-s61-alice-morning-friend-reply.png",
+      "targetPath": "assets/vis-s61-alice-morning-friend-reply.png",
+      "sourceBlobSha": null,
+      "sha256": "34d8feba6b9c4011af365773dcf657d5fd0daa0ea40d45cc84188bffa24bfa48",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s61-alice-morning-friend-reply.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "34d8feba6b9c4011af365773dcf657d5fd0daa0ea40d45cc84188bffa24bfa48"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s61-alice-morning-friend-reply.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/backgrounds/s61-hofn-streets.png",
+          "sourceBlobSha": "33df43ce2a5423c5f12c0d24b1845fb017939a5d",
+          "sha256": "dd24ec408fbd1770d27dc5d9c72d468df7e6760ff9b3ce13829f202c91dc6ec8"
+        },
+        {
+          "path": "assets/vis-s61-hofn-marina-phone-call.png",
+          "sourceBlobSha": null,
+          "sha256": "9805991a8f786264f04494f05cf614d43e4ef7cbe1d9ede7a8d300340cedf0e9"
+        },
+        {
+          "path": "assets/vis-s61-hofn-marina-phone-call-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "20899799e7374ef2737a3974c26d8b755279d9aa7cf8154d5fcf94675d3e165d"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
