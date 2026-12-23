@@ -1810,6 +1810,14 @@ export const presentationData = {
         "ru": "Алиса и Ник выходят из холла бассейна, оставляя отражения на мокром стекле",
         "en": "Alice and Nick leave the pool lobby after the unresolved tomorrow question, their reflections remaining in the wet glass"
       }
+    },
+    "s19-nick-saves-empty-trail-edit": {
+      "kind": "cg",
+      "src": "assets/vis-s19-nick-saves-empty-trail-edit.png",
+      "alt": {
+        "ru": "Ник сохраняет монтаж с пустой тропой после удаления кадра Алисы по её просьбе",
+        "en": "Nick saves the edit with an empty trail after deleting Alice's footage at her request"
+      }
     }
   },
   "beats": {
@@ -23563,6 +23571,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s19-alice-nick-leave-pool-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-day10-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-nick-saves-empty-trail-edit",
           "mode": "replace-stage"
         }
       }

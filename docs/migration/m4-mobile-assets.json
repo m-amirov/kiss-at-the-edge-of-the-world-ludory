@@ -6895,6 +6895,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s19-nick-saves-empty-trail-edit-portrait",
+      "desktopMediaId": "s19-nick-saves-empty-trail-edit",
+      "desktopPath": "assets/vis-s19-nick-saves-empty-trail-edit.png",
+      "portraitPath": "assets/vis-s19-nick-saves-empty-trail-edit-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "f38976f7e30363cc70a95bbd206801dfcadde0e74e116a7e51eedfdf129ec71f",
+      "dimensions": "941x1671",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "f38976f7e30363cc70a95bbd206801dfcadde0e74e116a7e51eedfdf129ec71f"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s19-nick-saves-empty-trail-edit.png",
+          "sourceBlobSha": null,
+          "sha256": "c9e87a11a4d10e650c9c7f6789fbc8bfa547fd669389865f2aa582689ad02de8"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

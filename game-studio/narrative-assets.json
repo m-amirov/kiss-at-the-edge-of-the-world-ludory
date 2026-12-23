@@ -482,6 +482,10 @@
       "path": "assets/vis-s19-nick-offers-dance-before-contact.png",
       "sha256": "48d5d2b7549e1746f4834d9e365249be7ae3a56f14516591fd6e82130c17ad95"
     },
+    "s19-nick-saves-empty-trail-edit": {
+      "path": "assets/vis-s19-nick-saves-empty-trail-edit.png",
+      "sha256": "c9e87a11a4d10e650c9c7f6789fbc8bfa547fd669389865f2aa582689ad02de8"
+    },
     "s19-nick-stops-at-corner-alice-walks-alone": {
       "path": "assets/vis-s19-nick-stops-at-corner-alice-walks-alone.png",
       "sha256": "f9dd02af706217bfa93b1b66093c3de45b00e8fcc30ac6160e990cab7903b123"
@@ -2399,6 +2403,15 @@
       "portraitPath": "assets/vis-s19-alice-nick-leave-pool-reflections-portrait.png",
       "sha256": "76d4bfea3e2921a7c2e48d293a0c884da2725875d4f2232dc5520ca773f8bdd0",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s19-nick-saves-empty-trail-edit-portrait": {
+      "desktopMediaId": "s19-nick-saves-empty-trail-edit",
+      "desktopPath": "assets/vis-s19-nick-saves-empty-trail-edit.png",
+      "portraitPath": "assets/vis-s19-nick-saves-empty-trail-edit-portrait.png",
+      "sha256": "f38976f7e30363cc70a95bbd206801dfcadde0e74e116a7e51eedfdf129ec71f",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

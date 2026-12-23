@@ -9661,6 +9661,51 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s19-nick-saves-empty-trail-edit",
+      "role": "cg",
+      "path": "assets/vis-s19-nick-saves-empty-trail-edit.png",
+      "targetPath": "assets/vis-s19-nick-saves-empty-trail-edit.png",
+      "sourceBlobSha": null,
+      "sha256": "c9e87a11a4d10e650c9c7f6789fbc8bfa547fd669389865f2aa582689ad02de8",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s19-nick-saves-empty-trail-edit.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "c9e87a11a4d10e650c9c7f6789fbc8bfa547fd669389865f2aa582689ad02de8"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s19-nick-saves-empty-trail-edit.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s04-guesthouse-group-playback.png",
+          "sourceBlobSha": null,
+          "sha256": "7acdecd114f59b25cc5daa1373998a4d486bd851ac1ed54d4595dd1ecd86e77d"
+        },
+        {
+          "path": "assets/cg/s18-hofn-breakfast-group.png",
+          "sourceBlobSha": "a41fc1cfe5a43a2b2d936560a93e64e7b3bef617",
+          "sha256": "163e828c7eefaf887fd7276da86e906941ebf9fee0acafcb90456ff2794cf2b4"
+        },
+        {
+          "path": "assets/vis-s04-guesthouse-group-playback-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "a32377f08ee15ef4ea78dcc27279fb2ef85b6a5c58a4e8835d8560d4bd107a13"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
