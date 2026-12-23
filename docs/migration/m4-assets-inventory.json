@@ -11231,6 +11231,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s14-group-agrees-return-time-at-bench",
+      "role": "cg",
+      "path": "assets/vis-s14-group-agrees-return-time-at-bench.png",
+      "targetPath": "assets/vis-s14-group-agrees-return-time-at-bench.png",
+      "sourceBlobSha": null,
+      "sha256": "bdc2fbab89e30a4eee03d497c5d5b174cc42a760918b5deb9e8cdac6faad99b7",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s14-group-agrees-return-time-at-bench.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "bdc2fbab89e30a4eee03d497c5d5b174cc42a760918b5deb9e8cdac6faad99b7"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s14-group-agrees-return-time-at-bench.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s13-skaftafell-water-and-sound-coordination.png",
+          "sourceBlobSha": null,
+          "sha256": "0ce3a027637d1b2f62621bd5c2d5df55e13f89f2b766d8ad7c0e2ed31fa02d38"
+        },
+        {
+          "path": "assets/vis-s13-nick-waves-to-child-camera-capped.png",
+          "sourceBlobSha": null,
+          "sha256": "b33256c5b251858eb21a273cae1cdfa768613d5b3a4ba9f98a70e378e8cc5e3c"
+        },
+        {
+          "path": "assets/vis-s14-eric-wet-glove-humor-before-contact.png",
+          "sourceBlobSha": null,
+          "sha256": "38d11c127200cbf5664ccb41a263bfd3aafc62f32f7a618bff04068a83a77f11"
+        },
+        {
+          "path": "assets/vis-s13-skaftafell-water-and-sound-coordination-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "e0d1643074a417f9a169381358c762c2ff7a2463db223cff5c2a6365d0e52b80"
+        },
+        {
+          "path": "assets/vis-s14-eric-wet-glove-humor-before-contact-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "3bdf29b619ecc5b63831ea7dbac8bfb848250ada6268a49af4c908ab03f29569"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

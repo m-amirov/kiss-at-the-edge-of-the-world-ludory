@@ -2074,6 +2074,14 @@ export const presentationData = {
         "ru": "Алиса придерживает рукав Эрика, пока он поправляет мокрую перчатку",
         "en": "Alice holds Eric's sleeve as he adjusts his wet glove"
       }
+    },
+    "s14-group-agrees-return-time-at-bench": {
+      "kind": "cg",
+      "src": "assets/vis-s14-group-agrees-return-time-at-bench.png",
+      "alt": {
+        "ru": "Эрик показывает короткий путь, Ник ставит напоминание, Дамир подтверждает время у скамьи",
+        "en": "Eric shows the short return route, Nick sets a reminder and Damir confirms at the bench"
+      }
     }
   },
   "beats": {
@@ -24376,6 +24384,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s14-alice-helps-eric-wet-glove-sleeve",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-intro-07": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-group-agrees-return-time-at-bench",
           "mode": "replace-stage"
         }
       }

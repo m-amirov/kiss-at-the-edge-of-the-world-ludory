@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s14-group-agrees-return-time-at-bench', 'vis-s14-group-agrees-return-time-at-bench-portrait.png'],
   ['s14-alice-helps-eric-wet-glove-sleeve', 'vis-s14-alice-helps-eric-wet-glove-sleeve-portrait.png'],
   ['s14-eric-wet-glove-humor-before-contact', 'vis-s14-eric-wet-glove-humor-before-contact-portrait.png'],
   ['s13-damir-holds-notebook-page-at-alice-request', 'vis-s13-damir-holds-notebook-page-at-alice-request-portrait.png'],
@@ -386,6 +387,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's14-group-agrees-return-time-at-bench': 'vis-s14-group-agrees-return-time-at-bench.png',
       's14-alice-helps-eric-wet-glove-sleeve': 'vis-s14-alice-helps-eric-wet-glove-sleeve.png',
       's14-eric-wet-glove-humor-before-contact': 'vis-s14-eric-wet-glove-humor-before-contact.png',
       's13-damir-holds-notebook-page-at-alice-request': 'vis-s13-damir-holds-notebook-page-at-alice-request.png',
