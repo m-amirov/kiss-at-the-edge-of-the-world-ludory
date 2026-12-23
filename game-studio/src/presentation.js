@@ -2770,6 +2770,14 @@ export const presentationData = {
         "ru": "Алиса тихо поёт для Ника на крыльце",
         "en": "Alice sings quietly to Nick on the porch"
       }
+    },
+    "s54-group-applauds-at-karaoke-table": {
+      "kind": "cg",
+      "src": "assets/vis-s54-group-applauds-at-karaoke-table.png",
+      "alt": {
+        "ru": "Друзья вместе аплодируют за столом в караоке",
+        "en": "Friends applaud together at the karaoke table"
+      }
     }
   },
   "beats": {
@@ -26449,6 +26457,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s54-alice-sings-quietly-for-nick",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s54-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s54-group-applauds-at-karaoke-table",
           "mode": "replace-stage"
         }
       }

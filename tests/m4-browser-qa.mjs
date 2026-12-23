@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s54-group-applauds-at-karaoke-table', 'vis-s54-group-applauds-at-karaoke-table-portrait.png'],
   ['s54-alice-sings-quietly-for-nick', 'vis-s54-alice-sings-quietly-for-nick-portrait.png'],
   ['s54-alice-accepts-nick-invitation-camera-free', 'vis-s54-alice-accepts-nick-invitation-camera-free-portrait.png'],
   ['s54-nick-confesses-on-guesthouse-porch', 'vis-s54-nick-confesses-on-guesthouse-porch-portrait.png'],
@@ -473,6 +474,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's54-group-applauds-at-karaoke-table': 'vis-s54-group-applauds-at-karaoke-table.png',
       's54-alice-sings-quietly-for-nick': 'vis-s54-alice-sings-quietly-for-nick.png',
       's54-alice-accepts-nick-invitation-camera-free': 'vis-s54-alice-accepts-nick-invitation-camera-free.png',
       's54-nick-confesses-on-guesthouse-porch': 'vis-s54-nick-confesses-on-guesthouse-porch.png',
