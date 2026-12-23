@@ -2522,6 +2522,14 @@ export const presentationData = {
         "ru": "Алиса возвращается к дому, Эрик остаётся у машины",
         "en": "Alice returns to the house while Eric remains by the car"
       }
+    },
+    "s26-damir-holds-door-for-hostess": {
+      "kind": "cg",
+      "src": "assets/vis-s26-damir-holds-door-for-hostess.png",
+      "alt": {
+        "ru": "Дамир уходит в дом, придерживая дверь хозяйке",
+        "en": "Damir enters the house while holding the door for the hostess"
+      }
     }
   },
   "beats": {
@@ -25679,6 +25687,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s26-alice-returns-house-eric-stays-car",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s26-callback-eric-damir-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-damir-holds-door-for-hostess",
           "mode": "replace-stage"
         }
       }

@@ -814,6 +814,10 @@
       "path": "assets/vis-s26-damir-entrance-conversation.png",
       "sha256": "185ca942ad3dfc3c4b44d0fd9f9057027ac798aff2488d82ab28d2d88f443b60"
     },
+    "s26-damir-holds-door-for-hostess": {
+      "path": "assets/vis-s26-damir-holds-door-for-hostess.png",
+      "sha256": "32f206813f75c99d3b401db5dfcd1d6ca6ea883958387ed8c435e88191fa0ebc"
+    },
     "s26-eastfjords-courtyard-group": {
       "path": "assets/vis-s26-eastfjords-courtyard-group.png",
       "sha256": "dff3a7f5738ef5ea7c6369fdefed6a81285dece3a3892a92146047144c0c05b9"
@@ -3555,6 +3559,15 @@
       "desktopPath": "assets/vis-s26-alice-returns-house-eric-stays-car.png",
       "portraitPath": "assets/vis-s26-alice-returns-house-eric-stays-car-portrait.png",
       "sha256": "f01e02c94bbc51f0fb46ede42b364dc50b03c5f0eb2483722640e39ab059ae33",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s26-damir-holds-door-for-hostess-portrait": {
+      "desktopMediaId": "s26-damir-holds-door-for-hostess",
+      "desktopPath": "assets/vis-s26-damir-holds-door-for-hostess.png",
+      "portraitPath": "assets/vis-s26-damir-holds-door-for-hostess-portrait.png",
+      "sha256": "3efdbe6ca2cbb97cae79e3faf178271b70ff7b22dcd09dbd326b9f4997f2927b",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
