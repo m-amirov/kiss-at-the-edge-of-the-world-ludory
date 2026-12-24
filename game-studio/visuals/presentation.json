@@ -2808,6 +2808,14 @@
         "ru": "Алиса осмысляет честный разговор",
         "en": "Alice reflects on the honest conversation"
       }
+    },
+    "s37-alice-eric-enter-separate-guesthouse-rooms": {
+      "kind": "cg",
+      "src": "assets/vis-s37-alice-eric-enter-separate-guesthouse-rooms.png",
+      "alt": {
+        "ru": "Алиса и Эрик расходятся по разным номерам",
+        "en": "Alice and Eric enter separate guesthouse rooms"
+      }
     }
   },
   "beats": {
@@ -26550,6 +26558,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s37-alice-reflects-after-honest-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-c1-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-alice-eric-enter-separate-guesthouse-rooms",
           "mode": "replace-stage"
         }
       }

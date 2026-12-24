@@ -914,6 +914,10 @@
       "path": "assets/vis-s36-snaefellsnes-drive.webp",
       "sha256": "6949555cabd32c01bb5c8e9ea9f87ee5e0bc5fc94b2b05589ca817bd50e102ce"
     },
+    "s37-alice-eric-enter-separate-guesthouse-rooms": {
+      "path": "assets/vis-s37-alice-eric-enter-separate-guesthouse-rooms.png",
+      "sha256": "ef2d01d46a0a0156150abaf97723b0e2f7648003e3eaf4368f2728cd9ced2765"
+    },
     "s37-alice-reflects-after-honest-conversation": {
       "path": "assets/vis-s37-alice-reflects-after-honest-conversation.png",
       "sha256": "c2f81bc67bbfb9604f044e45369bb4003d4f09cdb4b32d20b66e89cd2123dbfe"
@@ -4024,6 +4028,15 @@
       "portraitPath": "assets/vis-s37-alice-reflects-after-honest-conversation-portrait.png",
       "sha256": "a7f10c0b9aa42c68bb7542b0a81a173b0a69427048fc9b0c712403745fbce931",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s37-alice-eric-enter-separate-guesthouse-rooms-portrait": {
+      "desktopMediaId": "s37-alice-eric-enter-separate-guesthouse-rooms",
+      "desktopPath": "assets/vis-s37-alice-eric-enter-separate-guesthouse-rooms.png",
+      "portraitPath": "assets/vis-s37-alice-eric-enter-separate-guesthouse-rooms-portrait.png",
+      "sha256": "8d5c8b7a4c2d67f3cd8c15a0ec424392fbc9a7a97b3f455dd333f79593d39d07",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
