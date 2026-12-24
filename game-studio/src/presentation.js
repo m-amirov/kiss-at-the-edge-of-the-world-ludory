@@ -4122,6 +4122,14 @@ export const presentationData = {
         "ru": "Алиса узнаёт похожую открытку с тупиком, Ник предлагает отправить её",
         "en": "Alice recognizes the similar puffin postcard and Nick suggests sending one"
       }
+    },
+    "s52-nick-sees-small-empty-photo-frame-silent-film-callback": {
+      "kind": "cg",
+      "src": "assets/vis-s52-nick-sees-small-empty-photo-frame-silent-film-callback.png",
+      "alt": {
+        "ru": "Ник находит маленькую фоторамку, Алиса вспоминает его лицо в немом фильме",
+        "en": "Nick sees a small photo frame and Alice remembers his face in her silent film"
+      }
     }
   },
   "beats": {
@@ -29608,6 +29616,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s52-alice-recognizes-similar-puffin-postcard-callback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s52-callback-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s52-nick-sees-small-empty-photo-frame-silent-film-callback",
           "mode": "replace-stage"
         }
       }
