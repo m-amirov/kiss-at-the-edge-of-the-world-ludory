@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s34-damir-shares-clinic-date-and-own-decision', 'vis-s34-damir-shares-clinic-date-and-own-decision-portrait.png'],
   ['s34-alice-reads-marina-morning-letter-uneasy', 'vis-s34-alice-reads-marina-morning-letter-uneasy-portrait.png'],
   ['s12-alice-damir-chosen-ten-minute-hot-chocolate', 'vis-s12-alice-damir-chosen-ten-minute-hot-chocolate-portrait.png'],
   ['s12-alice-walks-back-to-guesthouse-alone', 'vis-s12-alice-walks-back-to-guesthouse-alone-portrait.png'],
@@ -590,6 +591,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's34-damir-shares-clinic-date-and-own-decision': 'vis-s34-damir-shares-clinic-date-and-own-decision.png',
       's34-alice-reads-marina-morning-letter-uneasy': 'vis-s34-alice-reads-marina-morning-letter-uneasy.png',
       's12-alice-damir-chosen-ten-minute-hot-chocolate': 'vis-s12-alice-damir-chosen-ten-minute-hot-chocolate.png',
       's12-alice-walks-back-to-guesthouse-alone': 'vis-s12-alice-walks-back-to-guesthouse-alone.png',

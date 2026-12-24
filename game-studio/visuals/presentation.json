@@ -3680,6 +3680,14 @@
         "ru": "Алиса читает утреннее письмо Марины и тревожится о будущем",
         "en": "Alice reads Marina's morning email and feels unsettled by memories"
       }
+    },
+    "s34-damir-shares-clinic-date-and-own-decision": {
+      "kind": "cg",
+      "src": "assets/vis-s34-damir-shares-clinic-date-and-own-decision.png",
+      "alt": {
+        "ru": "Дамир сообщает о дате собеседования и отдельном решении о работе",
+        "en": "Damir shares the clinic interview date and his independent career decision"
+      }
     }
   },
   "beats": {
@@ -28581,6 +28589,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s34-alice-reads-marina-morning-letter-uneasy",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-damir-shares-clinic-date-and-own-decision",
           "mode": "replace-stage"
         }
       }

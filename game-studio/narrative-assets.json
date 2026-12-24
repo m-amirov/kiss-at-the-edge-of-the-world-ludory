@@ -1054,6 +1054,10 @@
       "path": "assets/vis-s34-cancelled-evening.webp",
       "sha256": "7a3a2182aed85797e45d3268e590a88e7485017714cfdc38e5ef8f2fe1ee184b"
     },
+    "s34-damir-shares-clinic-date-and-own-decision": {
+      "path": "assets/vis-s34-damir-shares-clinic-date-and-own-decision.png",
+      "sha256": "f2f9f1fb6eedc929ff612b218bb32f0f8f5511351a788a6e904f774a7ccba4df"
+    },
     "s36-alice-puts-found-glove-in-van-door-pocket": {
       "path": "assets/vis-s36-alice-puts-found-glove-in-van-door-pocket.png",
       "sha256": "8e7b45d9fe6ffa1e3e55a733426d464fb8870820d87ff04231b849d1d516e5a8"
@@ -5441,6 +5445,15 @@
       "portraitPath": "assets/vis-s34-alice-reads-marina-morning-letter-uneasy-portrait.png",
       "sha256": "c41ad4fc26ffcb188ee7d573e3886463a3d3efaa17d30168349c74d7bc13c981",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s34-damir-shares-clinic-date-and-own-decision-portrait": {
+      "desktopMediaId": "s34-damir-shares-clinic-date-and-own-decision",
+      "desktopPath": "assets/vis-s34-damir-shares-clinic-date-and-own-decision.png",
+      "portraitPath": "assets/vis-s34-damir-shares-clinic-date-and-own-decision-portrait.png",
+      "sha256": "b5bb7753da7e8f0166e6cf8afe29a7c7bb767293b9e4319af1dbd0a7dfe73ce5",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
