@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s18-eric-asks-about-tomorrows-seat-without-pressure', 'vis-s18-eric-asks-about-tomorrows-seat-without-pressure-portrait.png'],
   ['s18-four-friends-pack-in-hall-before-morning-departure', 'vis-s18-four-friends-pack-in-hall-before-morning-departure-portrait.png'],
   ['s18-host-pins-alices-safe-detour-diagram', 'vis-s18-host-pins-alices-safe-detour-diagram-portrait.png'],
   ['s28-alice-eric-sit-quietly-beside-car', 'vis-s28-alice-eric-sit-quietly-beside-car-portrait.png'],
@@ -549,6 +550,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's18-eric-asks-about-tomorrows-seat-without-pressure': 'vis-s18-eric-asks-about-tomorrows-seat-without-pressure.png',
       's18-four-friends-pack-in-hall-before-morning-departure': 'vis-s18-four-friends-pack-in-hall-before-morning-departure.png',
       's18-host-pins-alices-safe-detour-diagram': 'vis-s18-host-pins-alices-safe-detour-diagram.png',
       's28-alice-eric-sit-quietly-beside-car': 'vis-s28-alice-eric-sit-quietly-beside-car.png',

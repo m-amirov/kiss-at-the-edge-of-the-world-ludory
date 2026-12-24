@@ -3354,6 +3354,14 @@ export const presentationData = {
         "ru": "Четверо друзей собирают вещи в коридоре к утреннему выезду",
         "en": "Four friends pack in the hallway for tomorrow morning's departure"
       }
+    },
+    "s18-eric-asks-about-tomorrows-seat-without-pressure": {
+      "kind": "cg",
+      "src": "assets/vis-s18-eric-asks-about-tomorrows-seat-without-pressure.png",
+      "alt": {
+        "ru": "Эрик спрашивает Алису о завтрашнем месте в машине без давления",
+        "en": "Eric asks Alice about tomorrow's seat without pressure"
+      }
     }
   },
   "beats": {
@@ -27831,6 +27839,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s18-four-friends-pack-in-hall-before-morning-departure",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-k-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s18-eric-asks-about-tomorrows-seat-without-pressure",
           "mode": "replace-stage"
         }
       }

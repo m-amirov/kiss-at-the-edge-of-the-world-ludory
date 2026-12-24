@@ -602,6 +602,10 @@
       "path": "assets/vis-s18-alice-takes-second-thermos.png",
       "sha256": "60f97b07e0d4a72cd5fab1da4deba78fe39c370b1682c407f1ff42ab9a6b7207"
     },
+    "s18-eric-asks-about-tomorrows-seat-without-pressure": {
+      "path": "assets/vis-s18-eric-asks-about-tomorrows-seat-without-pressure.png",
+      "sha256": "137d062e296fd5ff7283050091c909ce4fed41210868d283e9191ef3c296c0a8"
+    },
     "s18-eric-brings-two-thermoses": {
       "path": "assets/vis-s18-eric-brings-two-thermoses.png",
       "sha256": "701d203397eb3b6b40131d015a2b432c10038e85b8169fa8a316550a5c169379"
@@ -4907,6 +4911,15 @@
       "desktopPath": "assets/vis-s18-four-friends-pack-in-hall-before-morning-departure.png",
       "portraitPath": "assets/vis-s18-four-friends-pack-in-hall-before-morning-departure-portrait.png",
       "sha256": "c8a7bf739c989b19d8b2898ada06cbd1e686cab62259962645a11c8272a3a44a",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s18-eric-asks-about-tomorrows-seat-without-pressure-portrait": {
+      "desktopMediaId": "s18-eric-asks-about-tomorrows-seat-without-pressure",
+      "desktopPath": "assets/vis-s18-eric-asks-about-tomorrows-seat-without-pressure.png",
+      "portraitPath": "assets/vis-s18-eric-asks-about-tomorrows-seat-without-pressure-portrait.png",
+      "sha256": "5556f9a16b19a49731c331d7a0d6323efb36f3c45566dd06da1f6bfab601d765",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
