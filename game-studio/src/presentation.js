@@ -2922,6 +2922,14 @@ export const presentationData = {
         "ru": "Алиса сразу вспоминает название фильма для Ника",
         "en": "Alice immediately recalls the film title for Nick"
       }
+    },
+    "s48-group-laughs-camera-free-walk-memory": {
+      "kind": "cg",
+      "src": "assets/vis-s48-group-laughs-camera-free-walk-memory.png",
+      "alt": {
+        "ru": "Друзья вспоминают прогулку без камеры перед отъездом",
+        "en": "Friends remember the camera-free walk before departure"
+      }
     }
   },
   "beats": {
@@ -26817,6 +26825,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s48-alice-remembers-nick-film-title",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s48-c2-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s48-group-laughs-camera-free-walk-memory",
           "mode": "replace-stage"
         }
       }

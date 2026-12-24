@@ -1110,6 +1110,10 @@
       "path": "assets/vis-s48-final-breakfast-with-icelandic-cookbook.png",
       "sha256": "79d57b5f4f1be2636b47080755c5a416d71ac04d9348f2ea2d3bd6467fdd8f83"
     },
+    "s48-group-laughs-camera-free-walk-memory": {
+      "path": "assets/vis-s48-group-laughs-camera-free-walk-memory.png",
+      "sha256": "67ba5f7907609c736cee91867aff036b42b0821e22f531382b5d9020c8d7487c"
+    },
     "s48-guesthouse-exit-group": {
       "path": "assets/vis-s48-guesthouse-exit-group.png",
       "sha256": "7a695ba7a055539dc80dd04f5c69563b264f6f74f634cb71b21af451aa29bc85"
@@ -4205,6 +4209,15 @@
       "desktopPath": "assets/vis-s48-alice-remembers-nick-film-title.png",
       "portraitPath": "assets/vis-s48-alice-remembers-nick-film-title-portrait.png",
       "sha256": "cff35a52656cc58663737d8310c7bb77b72050f40a514ac16ab7c757aebdba55",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s48-group-laughs-camera-free-walk-memory-portrait": {
+      "desktopMediaId": "s48-group-laughs-camera-free-walk-memory",
+      "desktopPath": "assets/vis-s48-group-laughs-camera-free-walk-memory.png",
+      "portraitPath": "assets/vis-s48-group-laughs-camera-free-walk-memory-portrait.png",
+      "sha256": "2cc0d06e782297326122f13f60f69559240f8620036dde4fc728832cad3657e5",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -16971,6 +16971,66 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s48-group-laughs-camera-free-walk-memory",
+      "role": "cg",
+      "path": "assets/vis-s48-group-laughs-camera-free-walk-memory.png",
+      "targetPath": "assets/vis-s48-group-laughs-camera-free-walk-memory.png",
+      "sourceBlobSha": null,
+      "sha256": "67ba5f7907609c736cee91867aff036b42b0821e22f531382b5d9020c8d7487c",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s48-group-laughs-camera-free-walk-memory.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "67ba5f7907609c736cee91867aff036b42b0821e22f531382b5d9020c8d7487c"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s48-group-laughs-camera-free-walk-memory.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/cg/s48-guesthouse-exit-group.png",
+          "sourceBlobSha": "bd60d4687607c0a7625ece0c645dd0ad8f2e9075",
+          "sha256": "7a695ba7a055539dc80dd04f5c69563b264f6f74f634cb71b21af451aa29bc85"
+        },
+        {
+          "path": "assets/vis-s04-guesthouse-parking-wait.png",
+          "sourceBlobSha": null,
+          "sha256": "21cf5431c6b105bd6e9c93caa86b32f1033c4de78c84975f3af82abe4e9bc3ed"
+        },
+        {
+          "path": "assets/vis-s04-guesthouse-parking-wait-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "6a9f8602f87019534c83978221cf1336308efa5d80cea2223a642cfa5e76ae07"
+        },
+        {
+          "path": "assets/vis-s48-final-breakfast-with-icelandic-cookbook.png",
+          "sourceBlobSha": null,
+          "sha256": "79d57b5f4f1be2636b47080755c5a416d71ac04d9348f2ea2d3bd6467fdd8f83"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
