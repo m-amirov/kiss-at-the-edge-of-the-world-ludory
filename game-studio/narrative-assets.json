@@ -1486,6 +1486,10 @@
       "path": "assets/vis-s59-group-sings-childhood-tunes.png",
       "sha256": "7a806dbe239433bc7b53a93f8ec83870d7c083a844376e1d38581851b9caf166"
     },
+    "s60-alice-repairs-wooden-bird-head-with-tape": {
+      "path": "assets/vis-s60-alice-repairs-wooden-bird-head-with-tape.png",
+      "sha256": "59859b3bc87883c1328c49d34a0c390edef7a2cf7d9a2154fa2227f3b10894e0"
+    },
     "s60-blackout-dinner-damir-discovers-lemon-on-bread": {
       "path": "assets/vis-s60-blackout-dinner-damir-discovers-lemon-on-bread.png",
       "sha256": "419dc03ca7337ddd691dfd0e09a0a9f9b07c0bab052b4542dc2ca315766f0d8d"
@@ -5025,6 +5029,15 @@
       "portraitPath": "assets/vis-s60-group-reacts-to-intact-wooden-bird-talisman-portrait.png",
       "sha256": "8fdcc942b2ca93d935ba93bce3be742ca7a73d438a197099d72821f4695b68e5",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s60-alice-repairs-wooden-bird-head-with-tape-portrait": {
+      "desktopMediaId": "s60-alice-repairs-wooden-bird-head-with-tape",
+      "desktopPath": "assets/vis-s60-alice-repairs-wooden-bird-head-with-tape.png",
+      "portraitPath": "assets/vis-s60-alice-repairs-wooden-bird-head-with-tape-portrait.png",
+      "sha256": "9b93db17c2cf7fb83be9a8f4c9db36843d3599c453240d0d3484331da8479dc0",
+      "dimensions": "942x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

@@ -3426,6 +3426,14 @@ export const presentationData = {
         "ru": "Друзья улыбаются над целой деревянной птицей-талисманом",
         "en": "The friends laugh about the intact wooden bird mascot"
       }
+    },
+    "s60-alice-repairs-wooden-bird-head-with-tape": {
+      "kind": "cg",
+      "src": "assets/vis-s60-alice-repairs-wooden-bird-head-with-tape.png",
+      "alt": {
+        "ru": "Алиса чинит деревянную птицу клейкой лентой, друзья смеются",
+        "en": "Alice repairs the wooden bird's head with tape while her friends laugh"
+      }
     }
   },
   "beats": {
@@ -28011,6 +28019,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s60-group-reacts-to-intact-wooden-bird-talisman",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s60-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s60-alice-repairs-wooden-bird-head-with-tape",
           "mode": "replace-stage"
         }
       }

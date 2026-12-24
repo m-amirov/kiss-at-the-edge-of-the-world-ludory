@@ -15241,6 +15241,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s60-alice-repairs-wooden-bird-head-with-tape-portrait",
+      "desktopMediaId": "s60-alice-repairs-wooden-bird-head-with-tape",
+      "desktopPath": "assets/vis-s60-alice-repairs-wooden-bird-head-with-tape.png",
+      "portraitPath": "assets/vis-s60-alice-repairs-wooden-bird-head-with-tape-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "9b93db17c2cf7fb83be9a8f4c9db36843d3599c453240d0d3484331da8479dc0",
+      "dimensions": "942x1670",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "9b93db17c2cf7fb83be9a8f4c9db36843d3599c453240d0d3484331da8479dc0"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s60-alice-repairs-wooden-bird-head-with-tape.png",
+          "sourceBlobSha": null,
+          "sha256": "59859b3bc87883c1328c49d34a0c390edef7a2cf7d9a2154fa2227f3b10894e0"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

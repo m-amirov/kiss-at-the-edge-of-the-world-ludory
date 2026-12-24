@@ -24,6 +24,7 @@ export function originalSaveAvailableFromRuntimeStatus(status, previous = false)
 }
 
 const ORIGINAL_CG_RESPONSIVE_SOURCES = Object.freeze({
+  'vis-s60-alice-repairs-wooden-bird-head-with-tape.png': Object.freeze({ portrait: 'vis-s60-alice-repairs-wooden-bird-head-with-tape-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s60-group-reacts-to-intact-wooden-bird-talisman.png': Object.freeze({ portrait: 'vis-s60-group-reacts-to-intact-wooden-bird-talisman-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s60-four-friends-show-intact-souvenirs-during-blackout.png': Object.freeze({ portrait: 'vis-s60-four-friends-show-intact-souvenirs-during-blackout-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s60-blackout-dinner-damir-discovers-lemon-on-bread.png': Object.freeze({ portrait: 'vis-s60-blackout-dinner-damir-discovers-lemon-on-bread-portrait.png', composition: 'a1-portrait-original' }),
