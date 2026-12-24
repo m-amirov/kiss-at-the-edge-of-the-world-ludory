@@ -1226,6 +1226,10 @@
       "path": "assets/vis-s57-alice-damir-stairway-morning-coffee.png",
       "sha256": "d4f66ef4783904cf2acdc5fef4b2f7669261a22f56cb5f1e6ef9d9ba985f2746"
     },
+    "s57-alice-damir-walk-to-harbor-at-dawn": {
+      "path": "assets/vis-s57-alice-damir-walk-to-harbor-at-dawn.png",
+      "sha256": "a89c8177ca3e6e385ea7f363765261cbdc9b43b367b93796e218038fb2279f34"
+    },
     "s58-alice-salt-noticeboard": {
       "path": "assets/vis-s58-alice-salt-noticeboard.png",
       "sha256": "a5720b991b077affcf0201d3758e226e2100cba1c0de944b8b3b377c8147acf1"
@@ -4244,6 +4248,15 @@
       "desktopPath": "assets/vis-s57-alice-damir-stairway-morning-coffee.png",
       "portraitPath": "assets/vis-s57-alice-damir-stairway-morning-coffee-portrait.png",
       "sha256": "2e4c171df64e941edfbeedbbf6968d651d7cd2163b92c58b225ace14712e8121",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s57-alice-damir-walk-to-harbor-at-dawn-portrait": {
+      "desktopMediaId": "s57-alice-damir-walk-to-harbor-at-dawn",
+      "desktopPath": "assets/vis-s57-alice-damir-walk-to-harbor-at-dawn.png",
+      "portraitPath": "assets/vis-s57-alice-damir-walk-to-harbor-at-dawn-portrait.png",
+      "sha256": "040d689c7997b7627f9c85b4f00e3bd01728530db86a423ba28d59203dbe87b7",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -2944,6 +2944,14 @@
         "ru": "Алиса и Дамир встречаются на лестнице с двумя чашками кофе",
         "en": "Alice and Damir meet on the stair landing with two coffees"
       }
+    },
+    "s57-alice-damir-walk-to-harbor-at-dawn": {
+      "kind": "cg",
+      "src": "assets/vis-s57-alice-damir-walk-to-harbor-at-dawn.png",
+      "alt": {
+        "ru": "Алиса и Дамир идут к гавани на рассвете",
+        "en": "Alice and Damir walk toward the harbor at dawn"
+      }
     }
   },
   "beats": {
@@ -26875,6 +26883,24 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s57-alice-damir-stairway-morning-coffee",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s57-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s57-alice-damir-walk-to-harbor-at-dawn",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s57-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s57-alice-damir-walk-to-harbor-at-dawn",
           "mode": "replace-stage"
         }
       }

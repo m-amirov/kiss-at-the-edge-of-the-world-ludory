@@ -17141,6 +17141,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s57-alice-damir-walk-to-harbor-at-dawn",
+      "role": "cg",
+      "path": "assets/vis-s57-alice-damir-walk-to-harbor-at-dawn.png",
+      "targetPath": "assets/vis-s57-alice-damir-walk-to-harbor-at-dawn.png",
+      "sourceBlobSha": null,
+      "sha256": "a89c8177ca3e6e385ea7f363765261cbdc9b43b367b93796e218038fb2279f34",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s57-alice-damir-walk-to-harbor-at-dawn.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "a89c8177ca3e6e385ea7f363765261cbdc9b43b367b93796e218038fb2279f34"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s57-alice-damir-walk-to-harbor-at-dawn.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s37-alice-eric-early-walk-with-one-thermos.png",
+          "sourceBlobSha": null,
+          "sha256": "eba8aae22740ed704290713088f63fab3f932ff5cf286d9cf4e800406e80e3e2"
+        },
+        {
+          "path": "assets/vis-s37-alice-eric-early-walk-with-one-thermos-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "de55cfa23b0adea7a3fcb08f3cd82523623f3e590198e31aeb042eea81163cbf"
+        },
+        {
+          "path": "assets/vis-s57-alice-damir-stairway-morning-coffee.png",
+          "sourceBlobSha": null,
+          "sha256": "d4f66ef4783904cf2acdc5fef4b2f7669261a22f56cb5f1e6ef9d9ba985f2746"
+        },
+        {
+          "path": "assets/backgrounds/snaefellsnes-bakery-dawn.png",
+          "sourceBlobSha": "3f74d000be14de9cecce6cfe75510f087da0d2c2",
+          "sha256": "bfc88acd5919b194d4de46cf00ba0f893a6977247b75ac404360a9c7d0b7e5fa"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
