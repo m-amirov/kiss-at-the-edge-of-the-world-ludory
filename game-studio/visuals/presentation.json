@@ -3120,6 +3120,14 @@
         "ru": "Алиса предлагает Дамиру зайти в кафе попробовать незнакомое блюдо",
         "en": "Alice invites Damir into the cafe to try the unfamiliar dish"
       }
+    },
+    "s39-alice-damir-repeat-unfamiliar-refrain": {
+      "kind": "cg",
+      "src": "assets/vis-s39-alice-damir-repeat-unfamiliar-refrain.png",
+      "alt": {
+        "ru": "Алиса и Дамир тихо повторяют незнакомый припев",
+        "en": "Alice and Damir quietly repeat the unfamiliar refrain"
+      }
     }
   },
   "beats": {
@@ -27303,6 +27311,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s39-alice-invites-damir-to-try-cafe-dish",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-s56-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-alice-damir-repeat-unfamiliar-refrain",
           "mode": "replace-stage"
         }
       }

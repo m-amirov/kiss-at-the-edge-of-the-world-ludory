@@ -1046,6 +1046,10 @@
       "path": "assets/vis-s39-alice-damir-cafe-walk.png",
       "sha256": "229f4d2898d66f135e027d6d871517363174c4e40c9fc580dbcf1fe0163f282e"
     },
+    "s39-alice-damir-repeat-unfamiliar-refrain": {
+      "path": "assets/vis-s39-alice-damir-repeat-unfamiliar-refrain.png",
+      "sha256": "e5474fe5a42fb709448c6c8065601e71614f136502fd8e493bd6f74bbd1e3903"
+    },
     "s39-alice-damir-share-everyday-stories": {
       "path": "assets/vis-s39-alice-damir-share-everyday-stories.png",
       "sha256": "baa540b2f8246bc8d268b34a6282caaec8b7fa8385912a43e98cf4f382caa9ef"
@@ -4531,6 +4535,15 @@
       "portraitPath": "assets/vis-s39-alice-invites-damir-to-try-cafe-dish-portrait.png",
       "sha256": "50ba26f735e8ba6483033e28e318cff02906b7f2221d4b56e20465d0848c1e06",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s39-alice-damir-repeat-unfamiliar-refrain-portrait": {
+      "desktopMediaId": "s39-alice-damir-repeat-unfamiliar-refrain",
+      "desktopPath": "assets/vis-s39-alice-damir-repeat-unfamiliar-refrain.png",
+      "portraitPath": "assets/vis-s39-alice-damir-repeat-unfamiliar-refrain-portrait.png",
+      "sha256": "cc3bea3823591781c9b6ed5eb3890aa4ff033f3e6896e27c36c9e799deb251aa",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

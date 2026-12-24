@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s39-alice-damir-repeat-unfamiliar-refrain', 'vis-s39-alice-damir-repeat-unfamiliar-refrain-portrait.png'],
   ['s39-alice-invites-damir-to-try-cafe-dish', 'vis-s39-alice-invites-damir-to-try-cafe-dish-portrait.png'],
   ['s39-damir-offers-separate-day-without-reproach', 'vis-s39-damir-offers-separate-day-without-reproach-portrait.png'],
   ['s39-damir-gives-plans-in-advance', 'vis-s39-damir-gives-plans-in-advance-portrait.png'],
@@ -517,6 +518,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's39-alice-damir-repeat-unfamiliar-refrain': 'vis-s39-alice-damir-repeat-unfamiliar-refrain.png',
       's39-alice-invites-damir-to-try-cafe-dish': 'vis-s39-alice-invites-damir-to-try-cafe-dish.png',
       's39-damir-offers-separate-day-without-reproach': 'vis-s39-damir-offers-separate-day-without-reproach.png',
       's39-damir-gives-plans-in-advance': 'vis-s39-damir-gives-plans-in-advance.png',
