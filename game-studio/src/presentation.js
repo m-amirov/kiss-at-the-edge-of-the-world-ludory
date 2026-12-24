@@ -3074,6 +3074,14 @@ export const presentationData = {
         "ru": "Алиса осмысляет разговор, не переписывая прошлое",
         "en": "Alice reflects without rewriting the past"
       }
+    },
+    "s39-damir-respects-no-renewed-romance": {
+      "kind": "cg",
+      "src": "assets/vis-s39-damir-respects-no-renewed-romance.png",
+      "alt": {
+        "ru": "Дамир принимает решение Алисы не возобновлять роман",
+        "en": "Damir respects Alice's decision not to renew the romance"
+      }
     }
   },
   "beats": {
@@ -27203,6 +27211,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s39-alice-reflects-without-rewriting-the-past",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-c1-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-damir-respects-no-renewed-romance",
           "mode": "replace-stage"
         }
       }

@@ -1050,6 +1050,10 @@
       "path": "assets/vis-s39-alice-reflects-without-rewriting-the-past.png",
       "sha256": "4bcc4f858b0a962b678ceab2e6490bbc5bb30509869eed3b8573c6b7757e0189"
     },
+    "s39-damir-respects-no-renewed-romance": {
+      "path": "assets/vis-s39-damir-respects-no-renewed-romance.png",
+      "sha256": "cb7de1dceceeea691d12fefb77ddfb630e66ad99b67d15c4687e8fe1471c991e"
+    },
     "s40-alice-laptop-window": {
       "path": "assets/vis-s40-alice-laptop-window.png",
       "sha256": "8192692fe1b4baf4d0ec1228349a9732aa462b0079f0e11b01271983d656969c"
@@ -4453,6 +4457,15 @@
       "portraitPath": "assets/vis-s39-alice-reflects-without-rewriting-the-past-portrait.png",
       "sha256": "1e6fab1004b27c48cf4247e847f607c6925beebb649d5e524c99084760f271c0",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s39-damir-respects-no-renewed-romance-portrait": {
+      "desktopMediaId": "s39-damir-respects-no-renewed-romance",
+      "desktopPath": "assets/vis-s39-damir-respects-no-renewed-romance.png",
+      "portraitPath": "assets/vis-s39-damir-respects-no-renewed-romance-portrait.png",
+      "sha256": "9e169b91b8ccca623547e4c43c3f064341183fca62b690d6434b480f20d6180c",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
