@@ -3690,6 +3690,14 @@ export const presentationData = {
         "ru": "Дамир сообщает о дате собеседования и отдельном решении о работе",
         "en": "Damir shares the clinic interview date and his independent career decision"
       }
+    },
+    "s34-alice-walks-alone-with-coffee-phone-pocket": {
+      "kind": "cg",
+      "src": "assets/vis-s34-alice-walks-alone-with-coffee-phone-pocket.png",
+      "alt": {
+        "ru": "Алиса одна идёт по дождливой улице с кофе, телефон в кармане",
+        "en": "Alice walks alone in the rain with coffee and her phone put away"
+      }
     }
   },
   "beats": {
@@ -28600,6 +28608,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s34-damir-shares-clinic-date-and-own-decision",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-alice-walks-alone-with-coffee-phone-pocket",
           "mode": "replace-stage"
         }
       }

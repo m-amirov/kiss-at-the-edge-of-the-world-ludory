@@ -1050,6 +1050,10 @@
       "path": "assets/vis-s34-alice-reads-marina-morning-letter-uneasy.png",
       "sha256": "ba41507bf7e411fb465b9a7eee57484e9b6d20a4894febbcf229fc9e3b5b8b54"
     },
+    "s34-alice-walks-alone-with-coffee-phone-pocket": {
+      "path": "assets/vis-s34-alice-walks-alone-with-coffee-phone-pocket.png",
+      "sha256": "cc45765e9e27e636aeab9d1646ecc7e821ffc77a525b6981b30b99e47b0a70ee"
+    },
     "s34-cancelled-evening": {
       "path": "assets/vis-s34-cancelled-evening.webp",
       "sha256": "7a3a2182aed85797e45d3268e590a88e7485017714cfdc38e5ef8f2fe1ee184b"
@@ -5453,6 +5457,15 @@
       "desktopPath": "assets/vis-s34-damir-shares-clinic-date-and-own-decision.png",
       "portraitPath": "assets/vis-s34-damir-shares-clinic-date-and-own-decision-portrait.png",
       "sha256": "b5bb7753da7e8f0166e6cf8afe29a7c7bb767293b9e4319af1dbd0a7dfe73ce5",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s34-alice-walks-alone-with-coffee-phone-pocket-portrait": {
+      "desktopMediaId": "s34-alice-walks-alone-with-coffee-phone-pocket",
+      "desktopPath": "assets/vis-s34-alice-walks-alone-with-coffee-phone-pocket.png",
+      "portraitPath": "assets/vis-s34-alice-walks-alone-with-coffee-phone-pocket-portrait.png",
+      "sha256": "59e83e09e8c82c135b538b945ac27c9a757d95a846d812f5f1a8090325f3f5f6",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

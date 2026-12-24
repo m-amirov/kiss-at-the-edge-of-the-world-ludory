@@ -22081,6 +22081,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s34-alice-walks-alone-with-coffee-phone-pocket",
+      "role": "cg",
+      "path": "assets/vis-s34-alice-walks-alone-with-coffee-phone-pocket.png",
+      "targetPath": "assets/vis-s34-alice-walks-alone-with-coffee-phone-pocket.png",
+      "sourceBlobSha": null,
+      "sha256": "cc45765e9e27e636aeab9d1646ecc7e821ffc77a525b6981b30b99e47b0a70ee",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s34-alice-walks-alone-with-coffee-phone-pocket.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "cc45765e9e27e636aeab9d1646ecc7e821ffc77a525b6981b30b99e47b0a70ee"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s34-alice-walks-alone-with-coffee-phone-pocket.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/backgrounds/akureyri-street-master.png",
+          "sourceBlobSha": "f9198fb08218ffef1217c12b91038acff12a4e84",
+          "sha256": "ba50fb5282814f2a515380eaa1b1ad09f92d20f764f50474ebb05d207b3e0ae4"
+        },
+        {
+          "path": "assets/cg/s34-cancelled-evening.webp",
+          "sourceBlobSha": "cea69e840f3d8c454a8504a1733313727c43b7c6",
+          "sha256": "7a3a2182aed85797e45d3268e590a88e7485017714cfdc38e5ef8f2fe1ee184b"
+        },
+        {
+          "path": "assets/cg/s34-cancelled-evening-portrait.png",
+          "sourceBlobSha": "12177ce30d852611ffe8d1ac325dffd76c43035e",
+          "sha256": "ada136cd36903a05bf4846d4f755be97435026ed56e66dae23bc100262b5b5e7"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
