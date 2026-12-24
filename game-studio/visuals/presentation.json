@@ -3320,6 +3320,14 @@
         "ru": "Эрик предлагает Алисе пару сухих носков у машины",
         "en": "Eric offers Alice a pair of dry socks at the van"
       }
+    },
+    "s28-alice-eric-dance-two-steps-at-car": {
+      "kind": "cg",
+      "src": "assets/vis-s28-alice-eric-dance-two-steps-at-car.png",
+      "alt": {
+        "ru": "Алиса и Эрик делают два смешных танцевальных шага у машины",
+        "en": "Alice and Eric take two playful dance steps at the car"
+      }
     }
   },
   "beats": {
@@ -27761,6 +27769,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s28-eric-offers-alice-dry-socks-at-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-c2-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-alice-eric-dance-two-steps-at-car",
           "mode": "replace-stage"
         }
       }

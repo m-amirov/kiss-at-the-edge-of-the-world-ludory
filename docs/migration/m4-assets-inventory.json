@@ -19636,6 +19636,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s28-alice-eric-dance-two-steps-at-car",
+      "role": "cg",
+      "path": "assets/vis-s28-alice-eric-dance-two-steps-at-car.png",
+      "targetPath": "assets/vis-s28-alice-eric-dance-two-steps-at-car.png",
+      "sourceBlobSha": null,
+      "sha256": "8fed81e723b3988faa56a0afec1ac68c1bf74d0b47fb10aec956d1e4b5856c51",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s28-alice-eric-dance-two-steps-at-car.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "8fed81e723b3988faa56a0afec1ac68c1bf74d0b47fb10aec956d1e4b5856c51"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s28-alice-eric-dance-two-steps-at-car.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s28-eric-offers-alice-dry-socks-at-van.png",
+          "sourceBlobSha": null,
+          "sha256": "fd4f3d8056b6a8d97c480e7aa9ccfc7d310319817c78908cbc1891153143ebc7"
+        },
+        {
+          "path": "assets/vis-s28-eric-offers-alice-dry-socks-at-van-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "db85d7238610efbedf302c33ba5d87294081c1fc89ed6e11ac4ff582164d1e46"
+        },
+        {
+          "path": "assets/vis-s53-nick-shows-confirmation-of-private-footage-deletion-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "13f44f06e4616fb6ebd3cc4bce7ca5a3c64f65da3f97e0ae2471a8f309d29fb7"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
