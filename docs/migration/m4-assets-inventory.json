@@ -24416,6 +24416,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s24-alice-confirms-smokehouse-question-on-walk-home",
+      "role": "cg",
+      "path": "assets/vis-s24-alice-confirms-smokehouse-question-on-walk-home.png",
+      "targetPath": "assets/vis-s24-alice-confirms-smokehouse-question-on-walk-home.png",
+      "sourceBlobSha": null,
+      "sha256": "ec0ce7c8ec917bf619f545aff971c9aa03781efede165e4dd022870d2ae223cb",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s24-alice-confirms-smokehouse-question-on-walk-home.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "ec0ce7c8ec917bf619f545aff971c9aa03781efede165e4dd022870d2ae223cb"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s24-alice-confirms-smokehouse-question-on-walk-home.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/cg/s24-nick-pier-consent.png",
+          "sourceBlobSha": "834c37caed4dce7dff19b11ad800f818f08038ba",
+          "sha256": "acd6f882a04dc2c35c509ee40eda183d531f6b8522afeb1b6a30f9a808b2e15a"
+        },
+        {
+          "path": "assets/vis-s23-alice-confirms-tomorrow-smokehouse-visit-by-phone.png",
+          "sourceBlobSha": null,
+          "sha256": "1f02fa9d8c2671ae4d14003ff71ae6d7d6f8a23783549bc43d7220ea709828f5"
+        },
+        {
+          "path": "assets/vis-s58-seydisfjordur-group-grocery-walk.png",
+          "sourceBlobSha": null,
+          "sha256": "ac3b2e51e6182e7e5f0c3c204856ba96093c9ff5413a3b9426de8d7cef118110"
+        },
+        {
+          "path": "assets/vis-s24-nick-invites-camera-free-evening-without-answer-now-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "1b0df9cec464701dbfd83c2e8930539ecdc977a8fcc43369bde86ce146003a49"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

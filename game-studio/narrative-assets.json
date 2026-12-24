@@ -870,6 +870,10 @@
       "path": "assets/vis-s23-group-returns-to-van-bread-four-cups-gull-joke.png",
       "sha256": "3222a43463c9559be940850cd6bdb6b5d435de7aaa6514052fbb637ac50a2ce1"
     },
+    "s24-alice-confirms-smokehouse-question-on-walk-home": {
+      "path": "assets/vis-s24-alice-confirms-smokehouse-question-on-walk-home.png",
+      "sha256": "ec0ce7c8ec917bf619f545aff971c9aa03781efede165e4dd022870d2ae223cb"
+    },
     "s24-nick-brief-hand-assistance-off-low-pier-planks": {
       "path": "assets/vis-s24-nick-brief-hand-assistance-off-low-pier-planks.png",
       "sha256": "fa9d7b03219a6a5ffa34b684c2d8aa90553b1505b41574e2ffd4604a6f71c473"
@@ -6026,6 +6030,15 @@
       "portraitPath": "assets/vis-s24-nick-invites-camera-free-evening-without-answer-now-portrait.png",
       "sha256": "1b0df9cec464701dbfd83c2e8930539ecdc977a8fcc43369bde86ce146003a49",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s24-alice-confirms-smokehouse-question-on-walk-home-portrait": {
+      "desktopMediaId": "s24-alice-confirms-smokehouse-question-on-walk-home",
+      "desktopPath": "assets/vis-s24-alice-confirms-smokehouse-question-on-walk-home.png",
+      "portraitPath": "assets/vis-s24-alice-confirms-smokehouse-question-on-walk-home-portrait.png",
+      "sha256": "9d7dcb7c2ab3f8e0b59a1f85ccac22e6b57a0c6a743b02042ceffce29c2d7987",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

@@ -4040,6 +4040,14 @@
         "ru": "Ник предлагает вечер без камеры и оставляет Алисе время для ответа",
         "en": "Nick invites Alice to a camera-free evening without demanding an answer"
       }
+    },
+    "s24-alice-confirms-smokehouse-question-on-walk-home": {
+      "kind": "cg",
+      "src": "assets/vis-s24-alice-confirms-smokehouse-question-on-walk-home.png",
+      "alt": {
+        "ru": "Алиса по дороге домой получает подтверждение вопроса для коптильни",
+        "en": "Alice confirms the smokehouse interview question on her walk home"
+      }
     }
   },
   "beats": {
@@ -29418,6 +29426,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s24-nick-invites-camera-free-evening-without-answer-now",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-common-b-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-alice-confirms-smokehouse-question-on-walk-home",
           "mode": "replace-stage"
         }
       }
