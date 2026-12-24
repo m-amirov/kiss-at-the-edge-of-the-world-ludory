@@ -1346,3 +1346,14 @@ test('new source-bound CG s57-alice-damir-laugh-about-neighbors-dog',()=>{
 test('new source-bound CG s21-ragna-labels-towels-as-alice-posts-note',()=>{
  const row={"id": "s21-ragna-labels-towels-as-alice-posts-note", "sha": "6ae954d92ce89a200ebd9779dbd80ba1dcd208a4c0c2dd2936a2a04a24c98767", "portrait_sha": "b883077f3d10650d136ea066e1eee7dc6f5d23b02d0fc1087990b1bcd0e05cb5", "beats": ["s21-intro-05"], "boundaries": ["s21-intro-04", "s21-intro-06", "s21-choice-note-01"]};const m=presentationData.media[row.id];assert.equal(m?.kind,'cg');const b=readFileSync(asset(m.src));const p=readFileSync(asset('assets/vis-'+row.id+'-portrait.png'));assert.equal(createHash('sha256').update(b).digest('hex'),row.sha);assert.equal(createHash('sha256').update(p).digest('hex'),row.portrait_sha);assert.deepEqual([b.readUInt32BE(16),b.readUInt32BE(20)],[1672, 941]);assert.deepEqual([p.readUInt32BE(16),p.readUInt32BE(20)],[941, 1671]);for(const beat of row.beats)assert.deepEqual(presentationData.beats[beat]?.[0]?.cg,{mediaId:row.id,mode:'replace-stage'},beat);for(const beat of row.boundaries)assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,row.id,beat);assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
 });
+
+
+test('S21 original writing room continues through neutral letter choice note',()=>{
+ const id='s21-alice-hofn-room';assert.equal(presentationData.media[id]?.kind,'cg');
+ assert.equal(createHash('sha256').update(readFileSync(asset(presentationData.media[id].src))).digest('hex'),'0039e3ec3ddea4d771bb7b844d06a23f6c92a0ac1fc0ad42f0a2ffd64ce97683');
+ assert.equal(createHash('sha256').update(readFileSync(asset('assets/vis-s21-alice-hofn-room-portrait.png'))).digest('hex'),'89669ca893d8b7cfc157d734962eef85ca9749a2f98120e99afa39f0f5a9e588');
+ assert.deepEqual(presentationData.beats['s21-choice-note-01']?.[0],{id:'source-art-continuity',cg:{mediaId:id,mode:'replace-stage'}});
+ for(const b of ['s21-intro-06','s21-intro-07','s21-people-01','s21-place-01','s21-own-01'])assert.equal(presentationData.beats[b]?.[0]?.cg?.mediaId,id,b);
+ assert.equal(presentationData.beats['s21-intro-05']?.[0]?.cg?.mediaId,'s21-ragna-labels-towels-as-alice-posts-note');
+ assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
+});

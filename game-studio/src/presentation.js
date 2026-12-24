@@ -27042,6 +27042,15 @@ export const presentationData = {
           "mode": "replace-stage"
         }
       }
+    ],
+    "s21-choice-note-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s21-alice-hofn-room",
+          "mode": "replace-stage"
+        }
+      }
     ]
   }
 };
