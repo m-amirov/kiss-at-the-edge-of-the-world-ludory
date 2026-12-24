@@ -4138,6 +4138,14 @@ export const presentationData = {
         "ru": "Алиса перечитывает предложение редакции в гостевом доме перед отправкой",
         "en": "Alice rereads her editorial proposal at the guesthouse before sending"
       }
+    },
+    "s64-alice-marks-week-without-travel-on-trail": {
+      "kind": "cg",
+      "src": "assets/vis-s64-alice-marks-week-without-travel-on-trail.png",
+      "alt": {
+        "ru": "Алиса отмечает неделю без командировок в календаре на тропе",
+        "en": "Alice marks a week without work travel in her calendar on the trail"
+      }
     }
   },
   "beats": {
@@ -29642,6 +29650,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s64-alice-rereads-proposal-at-guesthouse-before-send",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s64-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s64-alice-marks-week-without-travel-on-trail",
           "mode": "replace-stage"
         }
       }

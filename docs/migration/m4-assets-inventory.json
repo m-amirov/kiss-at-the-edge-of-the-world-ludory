@@ -25081,6 +25081,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s64-alice-marks-week-without-travel-on-trail",
+      "role": "cg",
+      "path": "assets/vis-s64-alice-marks-week-without-travel-on-trail.png",
+      "targetPath": "assets/vis-s64-alice-marks-week-without-travel-on-trail.png",
+      "sourceBlobSha": null,
+      "sha256": "fa6e5bc85846c7baf106e2bed52229c37db66026b0cfb9cc8fce93fb6576dc1b",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s64-alice-marks-week-without-travel-on-trail.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "fa6e5bc85846c7baf106e2bed52229c37db66026b0cfb9cc8fce93fb6576dc1b"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s64-alice-marks-week-without-travel-on-trail.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/cg/s64-alice-snaefellsnes-trail.png",
+          "sourceBlobSha": "c7497323ba26084641bd9462700b8d4eba218760",
+          "sha256": "697c61cfc89eae4fb8494dd15dd223258c920e7c6bfa940c55bd626819e0aab1"
+        },
+        {
+          "path": "assets/vis-s24-alice-confirms-smokehouse-question-on-walk-home.png",
+          "sourceBlobSha": null,
+          "sha256": "ec0ce7c8ec917bf619f545aff971c9aa03781efede165e4dd022870d2ae223cb"
+        },
+        {
+          "path": "assets/vis-s64-alice-rereads-proposal-at-guesthouse-before-send-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "8e9a4921658876e5d4ff6a996fa32cb79dca22861160ee4b137591bb90471d03"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
