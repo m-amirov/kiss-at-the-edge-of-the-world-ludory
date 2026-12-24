@@ -3328,6 +3328,14 @@
         "ru": "Алиса и Эрик делают два смешных танцевальных шага у машины",
         "en": "Alice and Eric take two playful dance steps at the car"
       }
+    },
+    "s28-alice-eric-sit-quietly-beside-car": {
+      "kind": "cg",
+      "src": "assets/vis-s28-alice-eric-sit-quietly-beside-car.png",
+      "alt": {
+        "ru": "Алиса и Эрик спокойно сидят рядом и договариваются о чае без расписания",
+        "en": "Alice and Eric sit quietly beside each other and discuss tea without a schedule"
+      }
     }
   },
   "beats": {
@@ -27778,6 +27786,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s28-alice-eric-dance-two-steps-at-car",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-c2-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-alice-eric-sit-quietly-beside-car",
           "mode": "replace-stage"
         }
       }

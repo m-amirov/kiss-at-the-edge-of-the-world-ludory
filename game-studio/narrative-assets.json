@@ -894,6 +894,10 @@
       "path": "assets/vis-s28-alice-eric-read-parking-sign-together.png",
       "sha256": "58f9c758aeccada60e2a02df587e4bd42d8b53e247ba7714c44b57059f0cdd39"
     },
+    "s28-alice-eric-sit-quietly-beside-car": {
+      "path": "assets/vis-s28-alice-eric-sit-quietly-beside-car.png",
+      "sha256": "1ac288e835cef7e8f4a02faedc47e6ba07f13c762320e20f09caaad505880969"
+    },
     "s28-alice-leads-marked-trail-at-fork": {
       "path": "assets/vis-s28-alice-leads-marked-trail-at-fork.png",
       "sha256": "86cdaad4bfacf52a84893d66bff44daabfe62990c5daf067701f0d035b6c49f6"
@@ -4868,6 +4872,15 @@
       "desktopPath": "assets/vis-s28-alice-eric-dance-two-steps-at-car.png",
       "portraitPath": "assets/vis-s28-alice-eric-dance-two-steps-at-car-portrait.png",
       "sha256": "86619dce2930e55895900edbcd13439e9bdf57f236cb24449826641bd823363f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s28-alice-eric-sit-quietly-beside-car-portrait": {
+      "desktopMediaId": "s28-alice-eric-sit-quietly-beside-car",
+      "desktopPath": "assets/vis-s28-alice-eric-sit-quietly-beside-car.png",
+      "portraitPath": "assets/vis-s28-alice-eric-sit-quietly-beside-car-portrait.png",
+      "sha256": "6a81c2293d865c673ec4e7b8d1c105119e33df8fc26c15cb209628ac6dea679e",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
