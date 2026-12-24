@@ -1090,6 +1090,10 @@
       "path": "assets/vis-s47-alice-morning-harbour.webp",
       "sha256": "2af4cb5965b5c804f5e442141b29d9e9941ecfce17dc68c3838949d065592bc4"
     },
+    "s48-final-breakfast-with-icelandic-cookbook": {
+      "path": "assets/vis-s48-final-breakfast-with-icelandic-cookbook.png",
+      "sha256": "79d57b5f4f1be2636b47080755c5a416d71ac04d9348f2ea2d3bd6467fdd8f83"
+    },
     "s48-guesthouse-exit-group": {
       "path": "assets/vis-s48-guesthouse-exit-group.png",
       "sha256": "7a695ba7a055539dc80dd04f5c69563b264f6f74f634cb71b21af451aa29bc85"
@@ -4128,6 +4132,15 @@
       "portraitPath": "assets/vis-s37-eric-shows-sister-gift-message-portrait.png",
       "sha256": "c76421788a810d836eb60a7909346515b45ece7d24772e4000922df0eab0a280",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s48-final-breakfast-with-icelandic-cookbook-portrait": {
+      "desktopMediaId": "s48-final-breakfast-with-icelandic-cookbook",
+      "desktopPath": "assets/vis-s48-final-breakfast-with-icelandic-cookbook.png",
+      "portraitPath": "assets/vis-s48-final-breakfast-with-icelandic-cookbook-portrait.png",
+      "sha256": "281b904f49e8da107c5cdc985be6284b340550d385b20d8d39ea78e487a283b5",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

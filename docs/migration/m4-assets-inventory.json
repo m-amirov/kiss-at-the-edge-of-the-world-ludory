@@ -16621,6 +16621,66 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s48-final-breakfast-with-icelandic-cookbook",
+      "role": "cg",
+      "path": "assets/vis-s48-final-breakfast-with-icelandic-cookbook.png",
+      "targetPath": "assets/vis-s48-final-breakfast-with-icelandic-cookbook.png",
+      "sourceBlobSha": null,
+      "sha256": "79d57b5f4f1be2636b47080755c5a416d71ac04d9348f2ea2d3bd6467fdd8f83",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s48-final-breakfast-with-icelandic-cookbook.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "79d57b5f4f1be2636b47080755c5a416d71ac04d9348f2ea2d3bd6467fdd8f83"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s48-final-breakfast-with-icelandic-cookbook.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/backgrounds/guesthouse-common-kitchen-evening.png",
+          "sourceBlobSha": "328a53070a5b2e9fd23075964d2a6c9fc16511e0",
+          "sha256": "f6c3e566baf906961a9540d927f73477dcd1734cd8850051a1abce31af9e2fb8"
+        },
+        {
+          "path": "assets/vis-s65-guesthouse-locked-kitchen.png",
+          "sourceBlobSha": null,
+          "sha256": "d815505d3d51057111cf93a62fba44c0c291cb05b4a2c0d707a554befbfa4978"
+        },
+        {
+          "path": "assets/vis-s62-alice-bookstore-choice-corrected.png",
+          "sourceBlobSha": null,
+          "sha256": "aa72660ff10a43bf2a3c1a16c5f1cb51bc696cb12d8b8eafbab84ee442373dd1"
+        },
+        {
+          "path": "assets/vis-s54-group-applauds-at-karaoke-table-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "1025db34c459115c4c5b562ec6e681a85ec2ee5f7951a8bf4178b20b7acc48ba"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

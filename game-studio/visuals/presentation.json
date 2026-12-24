@@ -2872,6 +2872,14 @@
         "ru": "Эрик показывает Алисе сообщение сестры о подарке",
         "en": "Eric shows Alice his sister's message about the gift"
       }
+    },
+    "s48-final-breakfast-with-icelandic-cookbook": {
+      "kind": "cg",
+      "src": "assets/vis-s48-final-breakfast-with-icelandic-cookbook.png",
+      "alt": {
+        "ru": "Последний общий завтрак с книгой об исландской кухне",
+        "en": "Final shared breakfast with the Icelandic kitchen book"
+      }
     }
   },
   "beats": {
@@ -26686,6 +26694,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s37-eric-shows-sister-gift-message",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s48-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s48-final-breakfast-with-icelandic-cookbook",
           "mode": "replace-stage"
         }
       }

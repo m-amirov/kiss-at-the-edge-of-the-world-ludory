@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s48-final-breakfast-with-icelandic-cookbook', 'vis-s48-final-breakfast-with-icelandic-cookbook-portrait.png'],
   ['s37-eric-shows-sister-gift-message', 'vis-s37-eric-shows-sister-gift-message-portrait.png'],
   ['s37-alice-eric-invent-a-silly-game-rule', 'vis-s37-alice-eric-invent-a-silly-game-rule-portrait.png'],
   ['s37-alice-eric-discuss-shared-day-expectations', 'vis-s37-alice-eric-discuss-shared-day-expectations-portrait.png'],
@@ -486,6 +487,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's48-final-breakfast-with-icelandic-cookbook': 'vis-s48-final-breakfast-with-icelandic-cookbook.png',
       's37-eric-shows-sister-gift-message': 'vis-s37-eric-shows-sister-gift-message.png',
       's37-alice-eric-invent-a-silly-game-rule': 'vis-s37-alice-eric-invent-a-silly-game-rule.png',
       's37-alice-eric-discuss-shared-day-expectations': 'vis-s37-alice-eric-discuss-shared-day-expectations.png',
