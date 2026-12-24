@@ -3850,6 +3850,14 @@ export const presentationData = {
         "ru": "Алиса и Ник обсуждают предварительный монтаж и границы использования кадров",
         "en": "Alice and Nick review the earlier edit and discuss footage boundaries"
       }
+    },
+    "s33-nick-closes-laptop-before-rework": {
+      "kind": "cg",
+      "src": "assets/vis-s33-nick-closes-laptop-before-rework.png",
+      "alt": {
+        "ru": "Ник закрывает ноутбук перед переделкой, Алиса может выйти",
+        "en": "Nick closes his laptop before reworking the edit and Alice can step outside"
+      }
     }
   },
   "beats": {
@@ -28958,6 +28966,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s33-alice-nick-review-earlier-edit-and-set-limits",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-c1-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-nick-closes-laptop-before-rework",
           "mode": "replace-stage"
         }
       }
