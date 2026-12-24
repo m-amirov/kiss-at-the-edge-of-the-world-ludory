@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s21-alice-marks-bookstore-on-personal-map', 'vis-s21-alice-marks-bookstore-on-personal-map-portrait.png'],
   ['s21-alice-texts-friend-without-photo', 'vis-s21-alice-texts-friend-without-photo-portrait.png'],
   ['s21-alice-reviews-own-edits-with-private-notebook-closed', 'vis-s21-alice-reviews-own-edits-with-private-notebook-closed-portrait.png'],
   ['s21-alice-reads-marinas-morning-reply', 'vis-s21-alice-reads-marinas-morning-reply-portrait.png'],
@@ -509,6 +510,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's21-alice-marks-bookstore-on-personal-map': 'vis-s21-alice-marks-bookstore-on-personal-map.png',
       's21-alice-texts-friend-without-photo': 'vis-s21-alice-texts-friend-without-photo.png',
       's21-alice-reviews-own-edits-with-private-notebook-closed': 'vis-s21-alice-reviews-own-edits-with-private-notebook-closed.png',
       's21-alice-reads-marinas-morning-reply': 'vis-s21-alice-reads-marinas-morning-reply.png',

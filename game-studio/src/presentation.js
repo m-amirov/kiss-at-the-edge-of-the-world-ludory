@@ -3058,6 +3058,14 @@ export const presentationData = {
         "ru": "Алиса пишет подруге без фотографии",
         "en": "Alice texts her friend without a photo"
       }
+    },
+    "s21-alice-marks-bookstore-on-personal-map": {
+      "kind": "cg",
+      "src": "assets/vis-s21-alice-marks-bookstore-on-personal-map.png",
+      "alt": {
+        "ru": "Алиса отмечает книжный магазин для себя",
+        "en": "Alice bookmarks the bookstore for herself"
+      }
     }
   },
   "beats": {
@@ -27151,6 +27159,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s21-alice-texts-friend-without-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-bookstore-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s21-alice-marks-bookstore-on-personal-map",
           "mode": "replace-stage"
         }
       }
