@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s29-alice-films-nick-unposed-face-in-wind', 'vis-s29-alice-films-nick-unposed-face-in-wind-portrait.png'],
   ['s29-alice-picks-absurd-puffin-postcard-nick-matches-stamp', 'vis-s29-alice-picks-absurd-puffin-postcard-nick-matches-stamp-portrait.png'],
   ['s29-nick-offers-alice-usb-card-reader-at-van', 'vis-s29-nick-offers-alice-usb-card-reader-at-van-portrait.png'],
   ['s29-alice-speaks-to-nick-with-camera-on-bench', 'vis-s29-alice-speaks-to-nick-with-camera-on-bench-portrait.png'],
@@ -642,6 +643,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's29-alice-films-nick-unposed-face-in-wind': 'vis-s29-alice-films-nick-unposed-face-in-wind.png',
       's29-alice-picks-absurd-puffin-postcard-nick-matches-stamp': 'vis-s29-alice-picks-absurd-puffin-postcard-nick-matches-stamp.png',
       's29-nick-offers-alice-usb-card-reader-at-van': 'vis-s29-nick-offers-alice-usb-card-reader-at-van.png',
       's29-alice-speaks-to-nick-with-camera-on-bench': 'vis-s29-alice-speaks-to-nick-with-camera-on-bench.png',

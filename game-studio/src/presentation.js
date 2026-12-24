@@ -4098,6 +4098,14 @@ export const presentationData = {
         "ru": "Алиса выбирает смешную открытку с тупиком, Ник подбирает марку",
         "en": "Alice chooses a silly puffin postcard and Nick finds the matching stamp"
       }
+    },
+    "s29-alice-films-nick-unposed-face-in-wind": {
+      "kind": "cg",
+      "src": "assets/vis-s29-alice-films-nick-unposed-face-in-wind.png",
+      "alt": {
+        "ru": "Алиса сама снимает сосредоточенное лицо Ника на ветру",
+        "en": "Alice controls the camera and films Nick's unposed concentrated face"
+      }
     }
   },
   "beats": {
@@ -29557,6 +29565,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s29-alice-picks-absurd-puffin-postcard-nick-matches-stamp",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-c2-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-alice-films-nick-unposed-face-in-wind",
           "mode": "replace-stage"
         }
       }
