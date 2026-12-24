@@ -1046,6 +1046,10 @@
       "path": "assets/vis-s39-alice-damir-cafe-walk.png",
       "sha256": "229f4d2898d66f135e027d6d871517363174c4e40c9fc580dbcf1fe0163f282e"
     },
+    "s39-alice-damir-share-everyday-stories": {
+      "path": "assets/vis-s39-alice-damir-share-everyday-stories.png",
+      "sha256": "baa540b2f8246bc8d268b34a6282caaec8b7fa8385912a43e98cf4f382caa9ef"
+    },
     "s39-alice-reflects-without-rewriting-the-past": {
       "path": "assets/vis-s39-alice-reflects-without-rewriting-the-past.png",
       "sha256": "4bcc4f858b0a962b678ceab2e6490bbc5bb30509869eed3b8573c6b7757e0189"
@@ -4466,6 +4470,15 @@
       "portraitPath": "assets/vis-s39-damir-respects-no-renewed-romance-portrait.png",
       "sha256": "9e169b91b8ccca623547e4c43c3f064341183fca62b690d6434b480f20d6180c",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s39-alice-damir-share-everyday-stories-portrait": {
+      "desktopMediaId": "s39-alice-damir-share-everyday-stories",
+      "desktopPath": "assets/vis-s39-alice-damir-share-everyday-stories.png",
+      "portraitPath": "assets/vis-s39-alice-damir-share-everyday-stories-portrait.png",
+      "sha256": "0509fafe74cb0bb53666f4afca5f86149fe244d4689e7f25e2792d0422f418ba",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

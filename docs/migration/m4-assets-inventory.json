@@ -18026,6 +18026,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s39-alice-damir-share-everyday-stories",
+      "role": "cg",
+      "path": "assets/vis-s39-alice-damir-share-everyday-stories.png",
+      "targetPath": "assets/vis-s39-alice-damir-share-everyday-stories.png",
+      "sourceBlobSha": null,
+      "sha256": "baa540b2f8246bc8d268b34a6282caaec8b7fa8385912a43e98cf4f382caa9ef",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s39-alice-damir-share-everyday-stories.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "baa540b2f8246bc8d268b34a6282caaec8b7fa8385912a43e98cf4f382caa9ef"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s39-alice-damir-share-everyday-stories.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s39-alice-damir-cafe-walk-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "815361d1236108ff64644d33bf56bc1c477977a7d4e68ed7de78fef41d9060fe"
+        },
+        {
+          "path": "assets/vis-s39-damir-respects-no-renewed-romance.png",
+          "sourceBlobSha": null,
+          "sha256": "cb7de1dceceeea691d12fefb77ddfb630e66ad99b67d15c4687e8fe1471c991e"
+        },
+        {
+          "path": "assets/vis-s57-alice-damir-return-with-no-new-promises-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "3fd1e1ba9da95dcf70ebaefd8309a4aca5a1fb7fdf8facaf7436510ae8fc57b4"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

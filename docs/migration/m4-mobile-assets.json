@@ -13467,6 +13467,49 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s39-alice-damir-share-everyday-stories-portrait",
+      "desktopMediaId": "s39-alice-damir-share-everyday-stories",
+      "desktopPath": "assets/vis-s39-alice-damir-share-everyday-stories.png",
+      "portraitPath": "assets/vis-s39-alice-damir-share-everyday-stories-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "0509fafe74cb0bb53666f4afca5f86149fe244d4689e7f25e2792d0422f418ba",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "0509fafe74cb0bb53666f4afca5f86149fe244d4689e7f25e2792d0422f418ba"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s39-alice-damir-share-everyday-stories.png",
+          "sourceBlobSha": null,
+          "sha256": "baa540b2f8246bc8d268b34a6282caaec8b7fa8385912a43e98cf4f382caa9ef"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

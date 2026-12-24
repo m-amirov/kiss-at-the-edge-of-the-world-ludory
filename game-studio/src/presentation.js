@@ -3082,6 +3082,14 @@ export const presentationData = {
         "ru": "Дамир принимает решение Алисы не возобновлять роман",
         "en": "Damir respects Alice's decision not to renew the romance"
       }
+    },
+    "s39-alice-damir-share-everyday-stories": {
+      "kind": "cg",
+      "src": "assets/vis-s39-alice-damir-share-everyday-stories.png",
+      "alt": {
+        "ru": "Алиса и Дамир рассказывают друг другу о повседневной жизни",
+        "en": "Alice and Damir share stories about everyday life"
+      }
     }
   },
   "beats": {
@@ -27220,6 +27228,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s39-damir-respects-no-renewed-romance",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-c2-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-alice-damir-share-everyday-stories",
           "mode": "replace-stage"
         }
       }
