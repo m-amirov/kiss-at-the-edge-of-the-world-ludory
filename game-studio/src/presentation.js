@@ -4162,6 +4162,14 @@ export const presentationData = {
         "ru": "Алиса улыбается голосам друзей и закрывает ноутбук",
         "en": "Alice smiles at her friends outside and closes her laptop"
       }
+    },
+    "s40-alice-notes-band-name-for-herself": {
+      "kind": "cg",
+      "src": "assets/vis-s40-alice-notes-band-name-for-herself.png",
+      "alt": {
+        "ru": "После концерта Алиса сохраняет название группы только для себя",
+        "en": "Alice privately notes the band name after the concert"
+      }
     }
   },
   "beats": {
@@ -29693,6 +29701,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s40-alice-smiles-and-closes-laptop-after-writing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-c2-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-notes-band-name-for-herself",
           "mode": "replace-stage"
         }
       }

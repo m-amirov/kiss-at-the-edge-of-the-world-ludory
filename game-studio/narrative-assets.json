@@ -1358,6 +1358,10 @@
       "path": "assets/vis-s40-alice-laptop-window.png",
       "sha256": "8192692fe1b4baf4d0ec1228349a9732aa462b0079f0e11b01271983d656969c"
     },
+    "s40-alice-notes-band-name-for-herself": {
+      "path": "assets/vis-s40-alice-notes-band-name-for-herself.png",
+      "sha256": "f3b8f85e8a3f54cc5849b4f10ddc0b2abe30bba013d715e39af4d72002c7dc82"
+    },
     "s40-alice-room-laptop-window": {
       "path": "assets/vis-s40-alice-room-laptop-window.png",
       "sha256": "7687839e21f6c71266779e7b2da273beec93b45985be7357fb3cc14399529a48"
@@ -6221,6 +6225,15 @@
       "portraitPath": "assets/vis-s40-alice-smiles-and-closes-laptop-after-writing-portrait.png",
       "sha256": "ebe925e38cd1125eb9218884b9067a8de67543b9371c0ed4d046e572ef705f28",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s40-alice-notes-band-name-for-herself-portrait": {
+      "desktopMediaId": "s40-alice-notes-band-name-for-herself",
+      "desktopPath": "assets/vis-s40-alice-notes-band-name-for-herself.png",
+      "portraitPath": "assets/vis-s40-alice-notes-band-name-for-herself-portrait.png",
+      "sha256": "e987cd9f2c6ad249c92973063415391167333afac0561772ae66094603403c37",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
