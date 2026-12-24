@@ -17720,6 +17720,49 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s49-alice-initiates-dance-familiar-melody-callback-portrait",
+      "desktopMediaId": "s49-alice-initiates-dance-familiar-melody-callback",
+      "desktopPath": "assets/vis-s49-alice-initiates-dance-familiar-melody-callback.png",
+      "portraitPath": "assets/vis-s49-alice-initiates-dance-familiar-melody-callback-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "d931be250e454c0300d356277cc9703c64503009ef89d0dd9c26620d05cf8c67",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "d931be250e454c0300d356277cc9703c64503009ef89d0dd9c26620d05cf8c67"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s49-alice-initiates-dance-familiar-melody-callback.png",
+          "sourceBlobSha": null,
+          "sha256": "cca7347b23ff73df7cafae362e09da40ce14c7b0d36d53c2e660a0ff19de36b1"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

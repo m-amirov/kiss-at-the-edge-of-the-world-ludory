@@ -3930,6 +3930,14 @@ export const presentationData = {
         "ru": "Эрик возвращает Алисе забытый в зале шарф у лестницы и желает спокойной ночи",
         "en": "Eric returns Alice's scarf at the stairs and says goodnight"
       }
+    },
+    "s49-alice-initiates-dance-familiar-melody-callback": {
+      "kind": "cg",
+      "src": "assets/vis-s49-alice-initiates-dance-familiar-melody-callback.png",
+      "alt": {
+        "ru": "Алиса первой узнаёт знакомую мелодию и протягивает Эрику руку",
+        "en": "Alice recognizes the familiar melody first and offers Eric her hand"
+      }
     }
   },
   "beats": {
@@ -29173,6 +29181,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s49-eric-returns-alices-scarf-at-stairs-goodnight",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s49-callback-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s49-alice-initiates-dance-familiar-melody-callback",
           "mode": "replace-stage"
         }
       }
