@@ -3986,6 +3986,14 @@ export const presentationData = {
         "ru": "Эрик сам подписывает открытку для сестры рядом с выбранной деревянной птицей",
         "en": "Eric writes his sister a postcard beside their chosen wooden bird"
       }
+    },
+    "s63-violinist-writes-melody-on-alice-ticket": {
+      "kind": "cg",
+      "src": "assets/vis-s63-violinist-writes-melody-on-alice-ticket.png",
+      "alt": {
+        "ru": "Скрипачка записывает название мелодии на билете Алисы",
+        "en": "The violinist writes the melody title on Alice’s ticket"
+      }
     }
   },
   "beats": {
@@ -29292,6 +29300,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s50-eric-signs-postcard-for-sister-with-wooden-bird",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s63-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s63-violinist-writes-melody-on-alice-ticket",
           "mode": "replace-stage"
         }
       }

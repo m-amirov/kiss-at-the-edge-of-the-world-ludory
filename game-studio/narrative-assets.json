@@ -1882,6 +1882,10 @@
       "path": "assets/vis-s63-alice-solo-concert.webp",
       "sha256": "215afee53da5ff0fe1f9f4ccb2bdb3cc43449cec2dfee1a32f33126efb69660e"
     },
+    "s63-violinist-writes-melody-on-alice-ticket": {
+      "path": "assets/vis-s63-violinist-writes-melody-on-alice-ticket.png",
+      "sha256": "c6aa0bc46c98da907b1f53c098b68fa7efe92521e556ae462eeeaf6f35b37caf"
+    },
     "s64-alice-snaefellsnes-trail": {
       "path": "assets/vis-s64-alice-snaefellsnes-trail.png",
       "sha256": "697c61cfc89eae4fb8494dd15dd223258c920e7c6bfa940c55bd626819e0aab1"
@@ -5935,6 +5939,15 @@
       "portraitPath": "assets/vis-s50-eric-signs-postcard-for-sister-with-wooden-bird-portrait.png",
       "sha256": "a657eca67c7fade1a1eff2555dd9d2098fb11fbc58d1e43a579cb6a035495ffc",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s63-violinist-writes-melody-on-alice-ticket-portrait": {
+      "desktopMediaId": "s63-violinist-writes-melody-on-alice-ticket",
+      "desktopPath": "assets/vis-s63-violinist-writes-melody-on-alice-ticket.png",
+      "portraitPath": "assets/vis-s63-violinist-writes-melody-on-alice-ticket-portrait.png",
+      "sha256": "4c5eb022123943c6f831503efa7eed32ef1548b34127cef2059f0efbe6676d70",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
