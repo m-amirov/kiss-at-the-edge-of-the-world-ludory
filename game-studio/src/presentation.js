@@ -3218,6 +3218,14 @@ export const presentationData = {
         "ru": "После обмена книгами Ник закрывает роман Алисы, уважая её заметки",
         "en": "Nick closes Alice's novel after the book exchange, respecting her notes"
       }
+    },
+    "s62-alice-announces-a-day-of-her-own-to-group": {
+      "kind": "cg",
+      "src": "assets/vis-s62-alice-announces-a-day-of-her-own-to-group.png",
+      "alt": {
+        "ru": "Алиса сообщает друзьям, что проведёт день самостоятельно",
+        "en": "Alice tells the group she will spend the day independently"
+      }
     }
   },
   "beats": {
@@ -27506,6 +27514,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s53-nick-closes-alices-novel-after-book-exchange",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s62-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s62-alice-announces-a-day-of-her-own-to-group",
           "mode": "replace-stage"
         }
       }

@@ -1486,6 +1486,10 @@
       "path": "assets/vis-s61-hofn-streets.png",
       "sha256": "dd24ec408fbd1770d27dc5d9c72d468df7e6760ff9b3ce13829f202c91dc6ec8"
     },
+    "s62-alice-announces-a-day-of-her-own-to-group": {
+      "path": "assets/vis-s62-alice-announces-a-day-of-her-own-to-group.png",
+      "sha256": "5df2b84357fbbc35ea276f42c4a2e62d1fa7e946b3b177633e92155713ae9064"
+    },
     "s62-alice-bookstore-choice": {
       "path": "assets/vis-s62-alice-bookstore-choice.webp",
       "sha256": "ff691e7bc432581d79aa572ad8623d3ddf37fc45775e5544f1ff6052dfcd2d04"
@@ -4686,6 +4690,15 @@
       "desktopPath": "assets/vis-s53-nick-closes-alices-novel-after-book-exchange.png",
       "portraitPath": "assets/vis-s53-nick-closes-alices-novel-after-book-exchange-portrait.png",
       "sha256": "38046c76c37df8a9ce878d09ff1b641a16e247a44e72ecbd52a38a1482bccf41",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s62-alice-announces-a-day-of-her-own-to-group-portrait": {
+      "desktopMediaId": "s62-alice-announces-a-day-of-her-own-to-group",
+      "desktopPath": "assets/vis-s62-alice-announces-a-day-of-her-own-to-group.png",
+      "portraitPath": "assets/vis-s62-alice-announces-a-day-of-her-own-to-group-portrait.png",
+      "sha256": "95bcd7d4d0f0a9653d99a9fb5a8f456121047984d9427ca41e7623f10beefec8",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
