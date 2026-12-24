@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s62-alice-adds-line-to-unsent-letter', 'vis-s62-alice-adds-line-to-unsent-letter-portrait.png'],
   ['s62-alice-reflects-on-choosing-her-own-pace', 'vis-s62-alice-reflects-on-choosing-her-own-pace-portrait.png'],
   ['s62-alice-sits-alone-at-quiet-pool', 'vis-s62-alice-sits-alone-at-quiet-pool-portrait.png'],
   ['s62-alice-announces-a-day-of-her-own-to-group', 'vis-s62-alice-announces-a-day-of-her-own-to-group-portrait.png'],
@@ -535,6 +536,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's62-alice-adds-line-to-unsent-letter': 'vis-s62-alice-adds-line-to-unsent-letter.png',
       's62-alice-reflects-on-choosing-her-own-pace': 'vis-s62-alice-reflects-on-choosing-her-own-pace.png',
       's62-alice-sits-alone-at-quiet-pool': 'vis-s62-alice-sits-alone-at-quiet-pool.png',
       's62-alice-announces-a-day-of-her-own-to-group': 'vis-s62-alice-announces-a-day-of-her-own-to-group.png',

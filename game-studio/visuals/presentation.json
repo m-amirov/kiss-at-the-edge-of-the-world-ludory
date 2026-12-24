@@ -3240,6 +3240,14 @@
         "ru": "После бассейна Алиса размышляет о собственном темпе, книга лежит в сумке",
         "en": "After the pool Alice reflects on choosing her own pace, the book stays in her bag"
       }
+    },
+    "s62-alice-adds-line-to-unsent-letter": {
+      "kind": "cg",
+      "src": "assets/vis-s62-alice-adds-line-to-unsent-letter.png",
+      "alt": {
+        "ru": "Алиса добавляет строку в неотправленное письмо себе утром",
+        "en": "Alice adds one line to her unsent letter to herself in the morning"
+      }
     }
   },
   "beats": {
@@ -27573,6 +27581,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s62-alice-reflects-on-choosing-her-own-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s62-callback-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s62-alice-adds-line-to-unsent-letter",
           "mode": "replace-stage"
         }
       }
