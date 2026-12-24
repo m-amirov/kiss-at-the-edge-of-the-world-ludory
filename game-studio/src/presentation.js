@@ -3026,6 +3026,14 @@ export const presentationData = {
         "ru": "Алиса зачёркивает часть записи на чеке за суп",
         "en": "Alice crosses out part of the note on her soup receipt"
       }
+    },
+    "s21-four-friends-own-activities-after-alices-walk": {
+      "kind": "cg",
+      "src": "assets/vis-s21-four-friends-own-activities-after-alices-walk.png",
+      "alt": {
+        "ru": "Друзья заняты своими делами после прогулки Алисы",
+        "en": "Friends attend to their own things after Alice's walk"
+      }
     }
   },
   "beats": {
@@ -27065,6 +27073,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s21-alice-crosses-out-soup-receipt-note",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-common-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s21-four-friends-own-activities-after-alices-walk",
           "mode": "replace-stage"
         }
       }

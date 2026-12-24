@@ -766,6 +766,10 @@
       "path": "assets/vis-s21-alice-hofn-room.png",
       "sha256": "0039e3ec3ddea4d771bb7b844d06a23f6c92a0ac1fc0ad42f0a2ffd64ce97683"
     },
+    "s21-four-friends-own-activities-after-alices-walk": {
+      "path": "assets/vis-s21-four-friends-own-activities-after-alices-walk.png",
+      "sha256": "cc1c6a79f06f3a0c4cac688aa70ecd1ed86f9d7e77f2400ec03a6e67a4825d42"
+    },
     "s21-ragna-labels-towels-as-alice-posts-note": {
       "path": "assets/vis-s21-ragna-labels-towels-as-alice-posts-note.png",
       "sha256": "6ae954d92ce89a200ebd9779dbd80ba1dcd208a4c0c2dd2936a2a04a24c98767"
@@ -4374,6 +4378,15 @@
       "desktopPath": "assets/vis-s21-alice-crosses-out-soup-receipt-note.png",
       "portraitPath": "assets/vis-s21-alice-crosses-out-soup-receipt-note-portrait.png",
       "sha256": "e8898f854bece95c3c133298bcf73b37c3679644088bb6f1cb1b9acb1e850c76",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s21-four-friends-own-activities-after-alices-walk-portrait": {
+      "desktopMediaId": "s21-four-friends-own-activities-after-alices-walk",
+      "desktopPath": "assets/vis-s21-four-friends-own-activities-after-alices-walk.png",
+      "portraitPath": "assets/vis-s21-four-friends-own-activities-after-alices-walk-portrait.png",
+      "sha256": "4a14677a7eba3a182ebc83093b950276712101becc686b6cfe67be6e53a0d572",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

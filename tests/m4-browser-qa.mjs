@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s21-four-friends-own-activities-after-alices-walk', 'vis-s21-four-friends-own-activities-after-alices-walk-portrait.png'],
   ['s21-alice-crosses-out-soup-receipt-note', 'vis-s21-alice-crosses-out-soup-receipt-note-portrait.png'],
   ['s21-ragna-labels-towels-as-alice-posts-note', 'vis-s21-ragna-labels-towels-as-alice-posts-note-portrait.png'],
   ['s57-alice-damir-laugh-about-neighbors-dog', 'vis-s57-alice-damir-laugh-about-neighbors-dog-portrait.png'],
@@ -505,6 +506,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's21-four-friends-own-activities-after-alices-walk': 'vis-s21-four-friends-own-activities-after-alices-walk.png',
       's21-alice-crosses-out-soup-receipt-note': 'vis-s21-alice-crosses-out-soup-receipt-note.png',
       's21-ragna-labels-towels-as-alice-posts-note': 'vis-s21-ragna-labels-towels-as-alice-posts-note.png',
       's57-alice-damir-laugh-about-neighbors-dog': 'vis-s57-alice-damir-laugh-about-neighbors-dog.png',
