@@ -882,6 +882,10 @@
       "path": "assets/vis-s27-egilsstadir-boardwalk.png",
       "sha256": "2f8c46ad171940ca1b0ffaae9c8ece0ed72f7c470dc0cd81887b972b34fc26d6"
     },
+    "s28-alice-asks-eric-to-lead-return-path": {
+      "path": "assets/vis-s28-alice-asks-eric-to-lead-return-path.png",
+      "sha256": "c7d6aa7458e846659e8b527e0e601be5fb4e9af8d862b44a34ecca4595efcc4d"
+    },
     "s28-alice-leads-marked-trail-at-fork": {
       "path": "assets/vis-s28-alice-leads-marked-trail-at-fork.png",
       "sha256": "86cdaad4bfacf52a84893d66bff44daabfe62990c5daf067701f0d035b6c49f6"
@@ -4804,6 +4808,15 @@
       "portraitPath": "assets/vis-s28-alice-leads-marked-trail-at-fork-portrait.png",
       "sha256": "97c2adcce8469fec76e5d30d6f01530e89683fb5ee0d9fbed090d04340f23b57",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s28-alice-asks-eric-to-lead-return-path-portrait": {
+      "desktopMediaId": "s28-alice-asks-eric-to-lead-return-path",
+      "desktopPath": "assets/vis-s28-alice-asks-eric-to-lead-return-path.png",
+      "portraitPath": "assets/vis-s28-alice-asks-eric-to-lead-return-path-portrait.png",
+      "sha256": "962acda2eb33f39a457d67e4f70631cc16684939f35d2fb2f911a35d702032cf",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

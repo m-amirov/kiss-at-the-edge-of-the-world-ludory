@@ -19421,6 +19421,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s28-alice-asks-eric-to-lead-return-path",
+      "role": "cg",
+      "path": "assets/vis-s28-alice-asks-eric-to-lead-return-path.png",
+      "targetPath": "assets/vis-s28-alice-asks-eric-to-lead-return-path.png",
+      "sourceBlobSha": null,
+      "sha256": "c7d6aa7458e846659e8b527e0e601be5fb4e9af8d862b44a34ecca4595efcc4d",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s28-alice-asks-eric-to-lead-return-path.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "c7d6aa7458e846659e8b527e0e601be5fb4e9af8d862b44a34ecca4595efcc4d"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s28-alice-asks-eric-to-lead-return-path.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/cg/s28-hverfjall-hood.png",
+          "sourceBlobSha": "8f5f24aecf653db42df4fa5988511f271ffecbda",
+          "sha256": "0627fea5615891262a1393b011eb4549b3130952ff55233f3e0d6c2f8825bb5c"
+        },
+        {
+          "path": "assets/vis-s28-alice-leads-marked-trail-at-fork.png",
+          "sourceBlobSha": null,
+          "sha256": "86cdaad4bfacf52a84893d66bff44daabfe62990c5daf067701f0d035b6c49f6"
+        },
+        {
+          "path": "assets/vis-s28-alice-leads-marked-trail-at-fork-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "97c2adcce8469fec76e5d30d6f01530e89683fb5ee0d9fbed090d04340f23b57"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

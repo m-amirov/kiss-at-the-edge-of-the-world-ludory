@@ -3290,6 +3290,14 @@ export const presentationData = {
         "ru": "Алиса сама ведёт Эрика по открытой размеченной тропе",
         "en": "Alice leads Eric on the open marked trail at the fork"
       }
+    },
+    "s28-alice-asks-eric-to-lead-return-path": {
+      "kind": "cg",
+      "src": "assets/vis-s28-alice-asks-eric-to-lead-return-path.png",
+      "alt": {
+        "ru": "Алиса просит Эрика вести на обратном пути",
+        "en": "Alice asks Eric to lead on the return path"
+      }
     }
   },
   "beats": {
@@ -27695,6 +27703,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s28-alice-leads-marked-trail-at-fork",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-alice-asks-eric-to-lead-return-path",
           "mode": "replace-stage"
         }
       }
