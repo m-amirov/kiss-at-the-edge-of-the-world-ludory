@@ -3530,6 +3530,14 @@ export const presentationData = {
         "ru": "Алиса сохраняет впечатление от вечера без новых обещаний",
         "en": "Alice keeps the impression of the new evening without new promises"
       }
+    },
+    "s56-damir-wet-sleeve-drips-near-alices-boot": {
+      "kind": "cg",
+      "src": "assets/vis-s56-damir-wet-sleeve-drips-near-alices-boot.png",
+      "alt": {
+        "ru": "Алиса и Дамир смеются, когда вода с его рукава стекает возле её ботинка",
+        "en": "Alice and Damir laugh as water drips from his wet sleeve near her boot"
+      }
     }
   },
   "beats": {
@@ -28250,6 +28258,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s56-alice-keeps-new-evening-without-promises",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s56-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s56-damir-wet-sleeve-drips-near-alices-boot",
           "mode": "replace-stage"
         }
       }

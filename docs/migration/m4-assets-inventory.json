@@ -21006,6 +21006,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s56-damir-wet-sleeve-drips-near-alices-boot",
+      "role": "cg",
+      "path": "assets/vis-s56-damir-wet-sleeve-drips-near-alices-boot.png",
+      "targetPath": "assets/vis-s56-damir-wet-sleeve-drips-near-alices-boot.png",
+      "sourceBlobSha": null,
+      "sha256": "47918bb1d0ea44c134e7afb8ea19045e7359d8524e125baeed6f45a827300e68",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s56-damir-wet-sleeve-drips-near-alices-boot.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "47918bb1d0ea44c134e7afb8ea19045e7359d8524e125baeed6f45a827300e68"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s56-damir-wet-sleeve-drips-near-alices-boot.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/cg/s56-cafe-musicians.webp",
+          "sourceBlobSha": "462e218ccec9cc0c12146f0bcf40b64ed3d1bbb7",
+          "sha256": "50b6d978cdecba97e5bedc2badc6e635d38968065b325c5b5c79beb9c3fad590"
+        },
+        {
+          "path": "assets/vis-s39-damir-invites-alice-to-buy-bread.png",
+          "sourceBlobSha": null,
+          "sha256": "1c1b0a261857cb53c7c013d934f0abe584273644c9b6fc7bbc5925375025d3a3"
+        },
+        {
+          "path": "assets/vis-s56-alice-chooses-slow-dance-with-damir-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "c7003e803a59c66e54b323b206ef8d314a7c26906525bcdfa6384ed84235dff8"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
