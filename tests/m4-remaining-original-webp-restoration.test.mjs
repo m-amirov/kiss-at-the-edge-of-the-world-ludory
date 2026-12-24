@@ -46,7 +46,7 @@ test('15 byte-identical original WebP files preserved; 16 source-art cues mapped
     assert.equal(entry?.licenseEvidence, null, 'rights approval must not be fabricated');
   }
   const restoredCues = sourceMap.entries.filter(item => expected.some(([id]) => item.admittedMediaId === id));
-  assert.equal(restoredCues.length, 13);
+  assert.equal(restoredCues.length, 12); // One paused S56 cue now maps the source-bound correction; original bytes remain.
   const bookstore = sourceMap.entries.filter(item => item.sourceCueId === 's62-alice-bookstore-choice');
   assert.equal(bookstore.length, 1);
   assert.equal(bookstore[0].sourceArt, 'cg/s62-alice-bookstore-choice.webp');
@@ -78,5 +78,17 @@ test('15 byte-identical original WebP files preserved; 16 source-art cues mapped
   }
   assert.equal(sourceMap.entries.filter(item => item.sourceArt && !item.admittedMediaId).length, 0);
   assert.deepEqual(presentationData.beats['s56-active-01'][0].when, { flag: 's34-status-active' });
-  assert.deepEqual(presentationData.beats['s56-paused-01'][0].when, { flag: 's34-status-paused' });
+  const paused = sourceMap.entries.filter(item => item.sourceCueId === 's56-cafe-new-song-paused');
+  assert.equal(paused.length, 1);
+  assert.equal(paused[0].sourceArt, 'cg/s56-cafe-musicians.webp');
+  assert.equal(paused[0].graphBeatId, 's56-paused-01');
+  assert.equal(paused[0].admittedMediaId, 's56-group-listens-to-music-on-paused-route');
+  assert.deepEqual(presentationData.beats['s56-paused-01'], [{id:'restored-original-s56-cafe-new-song-paused',when:{flag:'s34-status-paused'},cg:{mediaId:paused[0].admittedMediaId,mode:'replace-stage'}}]);
+  const pausedReplacement = inventory.entries.find(item => item.id === paused[0].admittedMediaId);
+  assert.equal(pausedReplacement.sourceKind, 'generated-source-bound');
+  assert.ok(pausedReplacement.referenceSources.some(ref => ref.sourceBlobSha === '462e218ccec9cc0c12146f0bcf40b64ed3d1bbb7' && ref.sha256 === '50b6d978cdecba97e5bedc2badc6e635d38968065b325c5b5c79beb9c3fad590'));
+  assert.deepEqual(presentationData.beats['s56-c1-a-01'], [
+    {id:'source-art-continuity',cg:{mediaId:'s56-cafe-musicians',mode:'replace-stage'},when:{flag:'s34-status-active'}},
+    {id:'s56-c1-a-paused-group-continuity',cg:{mediaId:paused[0].admittedMediaId,mode:'replace-stage'},when:{flag:'s34-status-paused'}}
+  ]);
 });

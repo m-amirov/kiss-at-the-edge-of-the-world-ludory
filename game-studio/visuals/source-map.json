@@ -895,9 +895,9 @@
       "status": "mapped",
       "location": "Акюрейри: музыкальное кафе, стол у окна; музыканты играют новую для Алисы и Дамира песню",
       "sourceArt": "cg/s56-cafe-musicians.webp",
-      "admittedMediaId": "s56-cafe-musicians",
+      "admittedMediaId": "s56-group-listens-to-music-on-paused-route",
       "fallback": "neutral",
-      "mappingNote": "Pinned original WebP restored byte-for-byte: 462e218ccec9cc0c12146f0bcf40b64ed3d1bbb7; source cue unchanged; rights tracked separately",
+      "mappingNote": "Pinned original WebP restored byte-for-byte: 462e218ccec9cc0c12146f0bcf40b64ed3d1bbb7; source cue unchanged; rights tracked separately; paused-route presentation now uses source-bound group image; exact original remains admitted and used for active route.",
       "when": {
         "flag": "s34-status-paused"
       }

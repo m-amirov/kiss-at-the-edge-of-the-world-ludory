@@ -21226,6 +21226,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s56-group-listens-to-music-on-paused-route",
+      "role": "cg",
+      "path": "assets/vis-s56-group-listens-to-music-on-paused-route.png",
+      "targetPath": "assets/vis-s56-group-listens-to-music-on-paused-route.png",
+      "sourceBlobSha": null,
+      "sha256": "772c7944151c51528211146a27e1043d66f35d64e86babbe36bf16ddc17213a7",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s56-group-listens-to-music-on-paused-route.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "772c7944151c51528211146a27e1043d66f35d64e86babbe36bf16ddc17213a7"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s56-group-listens-to-music-on-paused-route.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/cg/s56-cafe-musicians.webp",
+          "sourceBlobSha": "462e218ccec9cc0c12146f0bcf40b64ed3d1bbb7",
+          "sha256": "50b6d978cdecba97e5bedc2badc6e635d38968065b325c5b5c79beb9c3fad590"
+        },
+        {
+          "path": "assets/vis-s62-alice-shows-group-cookbook-recipe-at-dinner.png",
+          "sourceBlobSha": null,
+          "sha256": "41540e579f70563532d77428f5c8e1cca2e9bcb2a5925ea733f42f6d76aa8a91"
+        },
+        {
+          "path": "assets/vis-s56-alice-chooses-slow-dance-with-damir.png",
+          "sourceBlobSha": null,
+          "sha256": "89fbfe6dd9e310a11979ca8199bf3dfd898940d2a84066f7a0aabb6eecefe71b"
+        },
+        {
+          "path": "assets/vis-s62-alice-shows-group-cookbook-recipe-at-dinner-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "58ee2bd0936b57782547f6cf315b011edb635cddc13a9c17edaef8ab56eba49f"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

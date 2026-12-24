@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s56-group-listens-to-music-on-paused-route', 'vis-s56-group-listens-to-music-on-paused-route-portrait.png'],
   ['s56-alice-damir-laugh-about-new-chorus', 'vis-s56-alice-damir-laugh-about-new-chorus-portrait.png'],
   ['s56-damir-points-out-cafe-for-future-food-stop', 'vis-s56-damir-points-out-cafe-for-future-food-stop-portrait.png'],
   ['s56-alice-damir-pause-at-hotel-door-without-promises', 'vis-s56-alice-damir-pause-at-hotel-door-without-promises-portrait.png'],
@@ -575,6 +576,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's56-group-listens-to-music-on-paused-route': 'vis-s56-group-listens-to-music-on-paused-route.png',
       's56-alice-damir-laugh-about-new-chorus': 'vis-s56-alice-damir-laugh-about-new-chorus.png',
       's56-damir-points-out-cafe-for-future-food-stop': 'vis-s56-damir-points-out-cafe-for-future-food-stop.png',
       's56-alice-damir-pause-at-hotel-door-without-promises': 'vis-s56-alice-damir-pause-at-hotel-door-without-promises.png',

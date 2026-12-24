@@ -3562,6 +3562,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир смеются над неудачной попыткой повторить новый припев",
         "en": "Alice and Damir laugh about their unsuccessful attempt at the new chorus"
       }
+    },
+    "s56-group-listens-to-music-on-paused-route": {
+      "kind": "cg",
+      "src": "assets/vis-s56-group-listens-to-music-on-paused-route.png",
+      "alt": {
+        "ru": "На паузе все четверо слушают музыку, Алиса и Дамир сидят по разные стороны стола",
+        "en": "During the paused relationship all four friends listen to music, Alice and Damir sit on opposite sides of the table"
+      }
     }
   },
   "beats": {
@@ -4626,12 +4634,12 @@ export const presentationData = {
     "s56-paused-01": [
       {
         "id": "restored-original-s56-cafe-new-song-paused",
+        "cg": {
+          "mediaId": "s56-group-listens-to-music-on-paused-route",
+          "mode": "replace-stage"
+        },
         "when": {
           "flag": "s34-status-paused"
-        },
-        "cg": {
-          "mediaId": "s56-cafe-musicians",
-          "mode": "replace-stage"
         }
       }
     ],
@@ -15440,6 +15448,16 @@ export const presentationData = {
         },
         "when": {
           "flag": "s34-status-active"
+        }
+      },
+      {
+        "id": "s56-c1-a-paused-group-continuity",
+        "cg": {
+          "mediaId": "s56-group-listens-to-music-on-paused-route",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "flag": "s34-status-paused"
         }
       }
     ],
