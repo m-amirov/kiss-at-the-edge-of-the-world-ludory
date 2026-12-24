@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s49-alice-eric-cold-lakeshore-single-lamp-reflection', 'vis-s49-alice-eric-cold-lakeshore-single-lamp-reflection-portrait.png'],
   ['s41-alice-reflects-on-facts-before-editor-call', 'vis-s41-alice-reflects-on-facts-before-editor-call-portrait.png'],
   ['s41-alice-solo-hot-chocolate-without-editor-messages', 'vis-s41-alice-solo-hot-chocolate-without-editor-messages-portrait.png'],
   ['s41-four-friends-camera-free-waterfront-walk', 'vis-s41-four-friends-camera-free-waterfront-walk-portrait.png'],
@@ -619,6 +620,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's49-alice-eric-cold-lakeshore-single-lamp-reflection': 'vis-s49-alice-eric-cold-lakeshore-single-lamp-reflection.png',
       's41-alice-reflects-on-facts-before-editor-call': 'vis-s41-alice-reflects-on-facts-before-editor-call.png',
       's41-alice-solo-hot-chocolate-without-editor-messages': 'vis-s41-alice-solo-hot-chocolate-without-editor-messages.png',
       's41-four-friends-camera-free-waterfront-walk': 'vis-s41-four-friends-camera-free-waterfront-walk.png',

@@ -1815,3 +1815,7 @@ test('S49 original invitation remains visible at prompt and both dispatch choice
  for(const beat of ['s49-c90-answer-a-01','s49-c90-answer-b-01'])assert.equal(presentationData.beats[beat]?.[0]?.cg?.mediaId,'s49-reykjahlid-window-dance',beat);
  assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
 });
+
+test('new source-bound CG s49-alice-eric-cold-lakeshore-single-lamp-reflection',()=>{
+ const row={"id": "s49-alice-eric-cold-lakeshore-single-lamp-reflection", "sha": "699c41174862d6bcdec9d9bb2036eae5fcb5f55cbf51d550ae60c96de144d289", "portrait_sha": "1441061dee44e780942ea01530d89c5287b7b29d7fe6982130fc6f00d54e5efb", "beats": ["s49-c1-b-01"], "boundaries": ["s49-c1-a-02", "s49-common-01"]};const m=presentationData.media[row.id];assert.equal(m?.kind,'cg');const b=readFileSync(asset(m.src));const p=readFileSync(asset('assets/vis-'+row.id+'-portrait.png'));assert.equal(createHash('sha256').update(b).digest('hex'),row.sha);assert.equal(createHash('sha256').update(p).digest('hex'),row.portrait_sha);assert.deepEqual([b.readUInt32BE(16),b.readUInt32BE(20)],[1672, 941]);assert.deepEqual([p.readUInt32BE(16),p.readUInt32BE(20)],[941, 1671]);for(const beat of row.beats)assert.deepEqual(presentationData.beats[beat]?.[0]?.cg,{mediaId:row.id,mode:'replace-stage'},beat);for(const beat of row.boundaries)assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,row.id,beat);assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
+});

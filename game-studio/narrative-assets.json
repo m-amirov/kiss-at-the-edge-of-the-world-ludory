@@ -1466,6 +1466,10 @@
       "path": "assets/vis-s48-third-candid-group-self-timer-photo.png",
       "sha256": "b501e463f7757f4181d61a7007a20cf4d2832baa2be8d70100670f7e02deb9fb"
     },
+    "s49-alice-eric-cold-lakeshore-single-lamp-reflection": {
+      "path": "assets/vis-s49-alice-eric-cold-lakeshore-single-lamp-reflection.png",
+      "sha256": "699c41174862d6bcdec9d9bb2036eae5fcb5f55cbf51d550ae60c96de144d289"
+    },
     "s49-eric-invites-alice-before-dance": {
       "path": "assets/vis-s49-eric-invites-alice-before-dance.png",
       "sha256": "7d3b76e71cc87b2950f322ab0c3e26fee8df35ebc35e2067df3bb0b7063166dc"
@@ -5817,6 +5821,15 @@
       "desktopPath": "assets/vis-s41-alice-reflects-on-facts-before-editor-call.png",
       "portraitPath": "assets/vis-s41-alice-reflects-on-facts-before-editor-call-portrait.png",
       "sha256": "d3b2c981d9fa4f8359fd97cbe2d882095a738211fcb249a0795e7f989617b4d7",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s49-alice-eric-cold-lakeshore-single-lamp-reflection-portrait": {
+      "desktopMediaId": "s49-alice-eric-cold-lakeshore-single-lamp-reflection",
+      "desktopPath": "assets/vis-s49-alice-eric-cold-lakeshore-single-lamp-reflection.png",
+      "portraitPath": "assets/vis-s49-alice-eric-cold-lakeshore-single-lamp-reflection-portrait.png",
+      "sha256": "1441061dee44e780942ea01530d89c5287b7b29d7fe6982130fc6f00d54e5efb",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

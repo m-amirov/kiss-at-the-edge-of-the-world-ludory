@@ -3914,6 +3914,14 @@ export const presentationData = {
         "ru": "Алиса размышляет о фактах и догадках перед разговором с редактором",
         "en": "Alice reflects on facts versus assumptions before her editorial call"
       }
+    },
+    "s49-alice-eric-cold-lakeshore-single-lamp-reflection": {
+      "kind": "cg",
+      "src": "assets/vis-s49-alice-eric-cold-lakeshore-single-lamp-reflection.png",
+      "alt": {
+        "ru": "Алиса и Эрик ненадолго выходят к тёмному озеру и смотрят на отражение фонаря",
+        "en": "Alice and Eric briefly walk to the dark lakeshore and watch the single lamp reflection"
+      }
     }
   },
   "beats": {
@@ -29139,6 +29147,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s49-eric-invites-alice-before-dance",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s49-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s49-alice-eric-cold-lakeshore-single-lamp-reflection",
           "mode": "replace-stage"
         }
       }
