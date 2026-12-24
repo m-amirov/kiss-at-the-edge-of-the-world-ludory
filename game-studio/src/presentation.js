@@ -2842,6 +2842,14 @@ export const presentationData = {
         "ru": "Друзья смеются над историей пропавшей шапки",
         "en": "Friends laugh over the missing hat"
       }
+    },
+    "s37-eric-asks-when-alice-is-ready": {
+      "kind": "cg",
+      "src": "assets/vis-s37-eric-asks-when-alice-is-ready.png",
+      "alt": {
+        "ru": "Эрик спрашивает Алису, когда ей удобно выйти",
+        "en": "Eric asks when Alice is ready to go out"
+      }
     }
   },
   "beats": {
@@ -26620,6 +26628,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s37-friends-laugh-over-missing-hat",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-s32-c90-echo-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-eric-asks-when-alice-is-ready",
           "mode": "replace-stage"
         }
       }

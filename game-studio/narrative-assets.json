@@ -930,6 +930,10 @@
       "path": "assets/vis-s37-eric-alice-cafe.webp",
       "sha256": "8e067e89e6123bfb1749e7eb9822bbdd1ed4ffe0adc07dd17aaec73ed9c5a92c"
     },
+    "s37-eric-asks-when-alice-is-ready": {
+      "path": "assets/vis-s37-eric-asks-when-alice-is-ready.png",
+      "sha256": "b24816942d225ba5a83b287bde3c1457ec4c736c76a05d0f60b111c3c897f0ff"
+    },
     "s37-eric-explains-weather-log-in-fishing-museum": {
       "path": "assets/vis-s37-eric-explains-weather-log-in-fishing-museum.png",
       "sha256": "d5fd85433c36d4130c2373842e14cd3ea841818a2089b30a50e3420830a21f0b"
@@ -4076,6 +4080,15 @@
       "portraitPath": "assets/vis-s37-friends-laugh-over-missing-hat-portrait.png",
       "sha256": "bca9c08c74a00d13145a9c23ff8fff1e0e38a01d17354516bd0307a93a8ae3e0",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s37-eric-asks-when-alice-is-ready-portrait": {
+      "desktopMediaId": "s37-eric-asks-when-alice-is-ready",
+      "desktopPath": "assets/vis-s37-eric-asks-when-alice-is-ready.png",
+      "portraitPath": "assets/vis-s37-eric-asks-when-alice-is-ready-portrait.png",
+      "sha256": "f3ab339f282e7b4b8557935367c4084906b0c5ac6a3f3c547d84a8f82b7c175f",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
