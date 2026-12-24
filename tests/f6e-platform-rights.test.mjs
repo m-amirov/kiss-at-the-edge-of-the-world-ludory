@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
+import { historicalRightsSource } from '../tools/ci-historical-rights-source.mjs';
 
 const repo = path.resolve(import.meta.dirname, '..');
 const packetPath = path.join(repo, 'docs/evidence/f6e-platform-rights-packet.json');
@@ -11,6 +13,10 @@ const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 test('F6E rights packet is source-bound, complete for both ZIP receipts, and keeps legal status unverified', () => {
   const packet = JSON.parse(fs.readFileSync(packetPath, 'utf8'));
   assert.equal(packet.schemaVersion, 1);
+  assert.equal(packet.source.commit, historicalRightsSource);
+  // The November receipt is a historical attestation, not a mutable statement
+  // about the current working tree. Verify the bytes from its pinned Git object.
+  execFileSync('git', ['cat-file', '-e', `${historicalRightsSource}^{commit}`], { cwd: repo });
   assert.equal(packet.independentLegalReview, false);
   assert.equal(packet.resources.length, 89);
   assert.equal(packet.ownerConfirmation.registryBinding.resourceCount, 69);
@@ -41,7 +47,8 @@ test('F6E rights packet is source-bound, complete for both ZIP receipts, and kee
         assert.equal(resource.exports['vk-games'].sha256, resource.sourceSha256);
         continue;
       }
-      const source = fs.readFileSync(path.join(repo, 'game-studio', resource.sourcePath));
+      const source = execFileSync('git', ['show', `${historicalRightsSource}:game-studio/${resource.sourcePath}`],
+        { cwd: repo, maxBuffer: 32 * 1024 * 1024 });
       assert.equal(sha256(source), resource.sourceSha256, resource.sourcePath);
       assert.equal(source.length, resource.sourceBytes, resource.sourcePath);
     }
@@ -61,5 +68,36 @@ test('F6E rights packet is source-bound, complete for both ZIP receipts, and kee
       'assets/fonts/OFL-CormorantGaramond.txt', 'assets/fonts/OFL-Manrope.txt']) {
       assert.ok(names.includes(name), `${target} missing ${name}`);
     }
+  }
+});
+
+// Release-candidate evidence stays bound to the exact checked source tree; no
+// current package or legal PASS is inherited from the historical F6E packet.
+test('current local export evidence is source-tree bound and does not attest rights or publication', () => {
+  const candidate = JSON.parse(fs.readFileSync(path.join(repo, 'docs/evidence/local-final-candidate-13b529b.json'), 'utf8'));
+  assert.equal(candidate.schemaVersion, 1);
+  const tree = ref => execFileSync('git', ['rev-parse', `${ref}:game-studio`], { cwd: repo, encoding: 'utf8' }).trim();
+  assert.equal(tree('HEAD'), candidate.gameStudioTree, 'candidate export must be refreshed when author source changes');
+  // The proof commit can be absent in a shallow checkout; HEAD has the exact
+  // source tree, and the independent report binds every source file by SHA-256.
+  execFileSync('git', ['diff', '--exit-code', 'HEAD', '--', 'game-studio'], { cwd: repo });
+  assert.match(candidate.sourceCommit, /^[a-f0-9]{40}$/);
+  assert.equal(candidate.releaseReady, false);
+  assert.equal(candidate.publicationAllowed, false);
+  assert.equal(candidate.independentLegalReview, false);
+  assert.equal(candidate.ownerDistributionConfirmation, false);
+  assert.equal(candidate.gateRecommendation.RIGHTS_PASS, 'BLOCKED_UNVERIFIED_OWNER_AND_DISTRIBUTION_RIGHTS');
+  assert.equal(candidate.gateRecommendation.RELEASE_READY, 'BLOCKED');
+  const evidence = candidate.technicalArchiveEvidence;
+  assert.match(evidence.sourceDigest, /^[a-f0-9]{64}$/);
+  assert.equal(evidence.sourceFilesVerified, 1133);
+  assert.equal(evidence.sameWebpBytesBothTargets, true);
+  assert.equal(candidate.artEvidence.activeImageFiles, candidate.artEvidence.sourceHashMatches);
+  for (const archive of Object.values(evidence.archives)) {
+    assert.match(archive.sha256, /^[a-f0-9]{64}$/);
+    assert.ok(archive.zipBytes > 0 && archive.zipBytes <= 100_000_000);
+    assert.ok(archive.expandedBytes > 0 && archive.expandedBytes <= 100_000_000);
+    assert.equal(archive.decodedWebpDerivations + archive.preservedExistingWebp, candidate.artEvidence.activeImageFiles);
+    assert.equal(archive.exactAudioFiles, 16);
   }
 });

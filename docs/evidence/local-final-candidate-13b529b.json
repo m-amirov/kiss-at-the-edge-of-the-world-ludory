@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "kind": "local-final-candidate-technical-evidence",
+  "sourceCommit": "13b529ba52f8faacc9deb178c2ec496819322f6d",
+  "gameStudioTree": "ea15d753cfb0de3f397ddbe9bf99df99ffae1fe6",
+  "engineCommit": "e21bf8e4ff4904fb83f4850c4f1661e62eaf0df4",
+  "technicalArchiveEvidence": {
+    "sourceDigest": "d28221da10c216d3ef63542593fe134bd0c380c2b9f902a21957fc4689204ecc",
+    "sourceFilesVerified": 1133,
+    "adaptive": {
+      "budget": 96468992,
+      "priority": 72
+    },
+    "archives": {
+      "yandex": {
+        "zipBytes": 96583971,
+        "expandedBytes": 96390817,
+        "sha256": "f9e3253a7da76b57e3cd8f18127419c91669d87b0611ddd40c283158bedaedb3",
+        "members": 1034,
+        "decodedWebpDerivations": 985,
+        "preservedExistingWebp": 24,
+        "exactAudioFiles": 16,
+        "headroomBytes": 8466783,
+        "priorQ85ExpandedBytes": 97692723,
+        "reductionPercent": 1.33,
+        "tiers": {
+          "preserved": 10,
+          "compact": 881,
+          "key": 88,
+          "detail": 2,
+          "standard": 2,
+          "baseline": 2
+        },
+        "priorityTiers": {
+          "key": 46,
+          "detail": 1,
+          "standard": 1,
+          "compact": 23,
+          "baseline": 1
+        },
+        "sameTierResponsivePairs": 462
+      },
+      "vk": {
+        "zipBytes": 96596094,
+        "expandedBytes": 96402590,
+        "sha256": "7f7e064a91ca9a7fca511488cfd77d746ffd9afc10e1cf110772f0e8f7b67dec",
+        "members": 1037,
+        "decodedWebpDerivations": 985,
+        "preservedExistingWebp": 24,
+        "exactAudioFiles": 16,
+        "headroomBytes": 8455010,
+        "priorQ85ExpandedBytes": 97705173,
+        "reductionPercent": 1.33,
+        "tiers": {
+          "preserved": 10,
+          "compact": 881,
+          "key": 88,
+          "detail": 2,
+          "standard": 2,
+          "baseline": 2
+        },
+        "priorityTiers": {
+          "key": 46,
+          "detail": 1,
+          "standard": 1,
+          "compact": 23,
+          "baseline": 1
+        },
+        "sameTierResponsivePairs": 462
+      }
+    },
+    "sameWebpBytesBothTargets": true
+  },
+  "artEvidence": {
+    "activeImageFiles": 1009,
+    "sourceHashMatches": 1009,
+    "referenceTechnicalMatched": 721,
+    "incompleteOriginalSourceDeclarations": 8,
+    "licenseEvidenceMissing": 23
+  },
+  "checks": {
+    "sourceFilesVerified": 1133,
+    "exporterDeterministicRederive": "CANDIDATES_BUILT_LOCAL",
+    "independentArchiveMemberHashAndDecode": "PASS",
+    "mockSdkBrowserAudioAndLanguage": "PASS",
+    "mockSdkBrowserColdTransitionAndRotate": "PASS",
+    "mockSdkListingMedia": "PASS"
+  },
+  "gateRecommendation": {
+    "RIGHTS_PASS": "BLOCKED_UNVERIFIED_OWNER_AND_DISTRIBUTION_RIGHTS",
+    "SECURITY_ADVISORIES_PASS": "BLOCKED_UNCONFIRMED_DEPENDENCY_ACCEPTANCE",
+    "PLATFORM_PASS": "NOT_RUN_REAL_SDK",
+    "RELEASE_READY": "BLOCKED"
+  },
+  "independentLegalReview": false,
+  "ownerDistributionConfirmation": false,
+  "releaseReady": false,
+  "publicationAllowed": false,
+  "scope": "Local export and exact archive evidence; not a legal attestation or platform approval. The historical F6E packet remains immutable and only evidence of its recorded source commit. A later test/docs-only commit may share this identical game-studio tree without requiring a second byte-identical archive."
+}

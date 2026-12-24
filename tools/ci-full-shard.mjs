@@ -1,6 +1,7 @@
 import { readdirSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
+import { prepareHistoricalRightsSource } from './ci-historical-rights-source.mjs';
 
 const finaleFile = 'tests/m4-finale-pacing.test.mjs';
 
@@ -21,6 +22,7 @@ function main() {
   const files = selectFullShard(all, process.argv[2]);
   if (!files.length) throw new Error('Full CI shard has no test files');
   console.log('FULL_NARRATIVE_TESTS:', files.join(' '));
+  prepareHistoricalRightsSource(files);
   const result = spawnSync(process.execPath, ['--test', '--test-concurrency=2', ...files],
     { stdio: 'inherit' });
   if (result.error) throw result.error;

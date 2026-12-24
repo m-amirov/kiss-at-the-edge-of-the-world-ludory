@@ -1,5 +1,6 @@
 import { execFileSync, spawnSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
+import { prepareHistoricalRightsSource } from './ci-historical-rights-source.mjs';
 
 const contracts = [
   'tests/ci-draft-contract.test.mjs',
@@ -34,6 +35,7 @@ function main() {
   const tests = selectDraftTests(tracked, changed);
   if (!contracts.every(path => tests.includes(path))) throw new Error('Missing draft CI contract');
   console.log('DRAFT_NARRATIVE_TESTS (not full release QA):', tests.join(' '));
+  prepareHistoricalRightsSource(tests);
   const result = spawnSync(process.execPath, ['--test', '--test-concurrency=2', '--test-skip-pattern', draftSkipPattern, ...tests], { stdio: 'inherit' });
   if (result.error) throw result.error;
   process.exitCode = result.status ?? 1;
