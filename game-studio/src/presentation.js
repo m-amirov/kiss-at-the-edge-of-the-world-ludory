@@ -3098,6 +3098,14 @@ export const presentationData = {
         "ru": "Алиса ставит будильник для утренней встречи",
         "en": "Alice sets the alarm for the morning meeting"
       }
+    },
+    "s39-damir-gives-plans-in-advance": {
+      "kind": "cg",
+      "src": "assets/vis-s39-damir-gives-plans-in-advance.png",
+      "alt": {
+        "ru": "Дамир заранее говорит Алисе о своих планах",
+        "en": "Damir lets Alice know his plans in advance"
+      }
     }
   },
   "beats": {
@@ -27254,6 +27262,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s39-alice-sets-alarm-for-morning-meeting",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-s34-c90-echo-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-damir-gives-plans-in-advance",
           "mode": "replace-stage"
         }
       }

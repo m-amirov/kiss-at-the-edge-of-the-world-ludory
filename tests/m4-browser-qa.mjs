@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s39-damir-gives-plans-in-advance', 'vis-s39-damir-gives-plans-in-advance-portrait.png'],
   ['s39-alice-sets-alarm-for-morning-meeting', 'vis-s39-alice-sets-alarm-for-morning-meeting-portrait.png'],
   ['s39-alice-damir-share-everyday-stories', 'vis-s39-alice-damir-share-everyday-stories-portrait.png'],
   ['s39-damir-respects-no-renewed-romance', 'vis-s39-damir-respects-no-renewed-romance-portrait.png'],
@@ -514,6 +515,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's39-damir-gives-plans-in-advance': 'vis-s39-damir-gives-plans-in-advance.png',
       's39-alice-sets-alarm-for-morning-meeting': 'vis-s39-alice-sets-alarm-for-morning-meeting.png',
       's39-alice-damir-share-everyday-stories': 'vis-s39-alice-damir-share-everyday-stories.png',
       's39-damir-respects-no-renewed-romance': 'vis-s39-damir-respects-no-renewed-romance.png',

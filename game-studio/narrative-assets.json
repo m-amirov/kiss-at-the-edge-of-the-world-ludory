@@ -1058,6 +1058,10 @@
       "path": "assets/vis-s39-alice-sets-alarm-for-morning-meeting.png",
       "sha256": "1baa95b2dcd8133c6f0f06c0f5945f0485cc95f8d2a9f25af9b85073f305abda"
     },
+    "s39-damir-gives-plans-in-advance": {
+      "path": "assets/vis-s39-damir-gives-plans-in-advance.png",
+      "sha256": "16e0018d7970f3cc536380ce0e0c2ed4720a8b154e47999e128892533cbfae5a"
+    },
     "s39-damir-respects-no-renewed-romance": {
       "path": "assets/vis-s39-damir-respects-no-renewed-romance.png",
       "sha256": "cb7de1dceceeea691d12fefb77ddfb630e66ad99b67d15c4687e8fe1471c991e"
@@ -4492,6 +4496,15 @@
       "portraitPath": "assets/vis-s39-alice-sets-alarm-for-morning-meeting-portrait.png",
       "sha256": "7dc0d8831990ba6e462f4f88510aa5efaa4771636f304a5a903c5a7339c4f021",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s39-damir-gives-plans-in-advance-portrait": {
+      "desktopMediaId": "s39-damir-gives-plans-in-advance",
+      "desktopPath": "assets/vis-s39-damir-gives-plans-in-advance.png",
+      "portraitPath": "assets/vis-s39-damir-gives-plans-in-advance-portrait.png",
+      "sha256": "7b596408ad5ceb90bdcadc26c831181595f9dbdb4d488384e5fb795451db612d",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
