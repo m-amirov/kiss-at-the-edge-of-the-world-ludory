@@ -1222,6 +1222,10 @@
       "path": "assets/vis-s53-akureyri-pool-tea.png",
       "sha256": "50f04f25f548740a91c459f3c534916677762ad5ff438a1472e975580717e619"
     },
+    "s53-alice-nick-choose-strange-city-postcard": {
+      "path": "assets/vis-s53-alice-nick-choose-strange-city-postcard.png",
+      "sha256": "d1495529363f2bb25b985655519bcf3d24076a65100809cbcfa995003c8543fa"
+    },
     "s53-alice-reflects-without-new-promises": {
       "path": "assets/vis-s53-alice-reflects-without-new-promises.png",
       "sha256": "07ee570e03041d1d4578c2b92e2f1057fe39998d0ade1b96be7b3ba2d6b894b1"
@@ -4622,6 +4626,15 @@
       "portraitPath": "assets/vis-s53-alice-reflects-without-new-promises-portrait.png",
       "sha256": "cea27af750fe773c92cf40ee8bc5689adaa3f46ccdc9656668731373687649df",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s53-alice-nick-choose-strange-city-postcard-portrait": {
+      "desktopMediaId": "s53-alice-nick-choose-strange-city-postcard",
+      "desktopPath": "assets/vis-s53-alice-nick-choose-strange-city-postcard.png",
+      "portraitPath": "assets/vis-s53-alice-nick-choose-strange-city-postcard-portrait.png",
+      "sha256": "541af1d1da690c3fcc2fd3edc33581200f3023e5184bafcc54d0046455bd656f",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

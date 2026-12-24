@@ -3178,6 +3178,14 @@ export const presentationData = {
         "ru": "Алиса размышляет о спокойном дне без новых обещаний",
         "en": "Alice reflects on a calm day without new promises"
       }
+    },
+    "s53-alice-nick-choose-strange-city-postcard": {
+      "kind": "cg",
+      "src": "assets/vis-s53-alice-nick-choose-strange-city-postcard.png",
+      "alt": {
+        "ru": "Алиса и Ник выбирают странную открытку с городом для его сестры",
+        "en": "Alice and Nick choose a whimsical city postcard for his sister"
+      }
     }
   },
   "beats": {
@@ -27421,6 +27429,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s53-alice-reflects-without-new-promises",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s53-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s53-alice-nick-choose-strange-city-postcard",
           "mode": "replace-stage"
         }
       }
