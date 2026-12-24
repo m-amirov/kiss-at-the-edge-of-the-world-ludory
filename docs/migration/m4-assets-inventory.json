@@ -22651,6 +22651,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s23-alice-confirms-tomorrow-smokehouse-visit-by-phone",
+      "role": "cg",
+      "path": "assets/vis-s23-alice-confirms-tomorrow-smokehouse-visit-by-phone.png",
+      "targetPath": "assets/vis-s23-alice-confirms-tomorrow-smokehouse-visit-by-phone.png",
+      "sourceBlobSha": null,
+      "sha256": "1f02fa9d8c2671ae4d14003ff71ae6d7d6f8a23783549bc43d7220ea709828f5",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s23-alice-confirms-tomorrow-smokehouse-visit-by-phone.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "1f02fa9d8c2671ae4d14003ff71ae6d7d6f8a23783549bc43d7220ea709828f5"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s23-alice-confirms-tomorrow-smokehouse-visit-by-phone.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s25-three-friends-offer-alice-independent-trip.png",
+          "sourceBlobSha": null,
+          "sha256": "109a468ba38aaec44f857655034d1d0ca825bf5859daa352f5e9623296ee3acc"
+        },
+        {
+          "path": "assets/vis-s26-damir-holds-door-for-hostess.png",
+          "sourceBlobSha": null,
+          "sha256": "32f206813f75c99d3b401db5dfcd1d6ca6ea883958387ed8c435e88191fa0ebc"
+        },
+        {
+          "path": "assets/vis-s12-vik-stationery-notebook.png",
+          "sourceBlobSha": null,
+          "sha256": "0ae0bef9ce585d66db0df839866bea25477559ea9cd63fd22706079e7811b8fc"
+        },
+        {
+          "path": "assets/vis-s25-damir-holds-door-as-alice-reaches-for-jacket-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "168651d4a3a1c5443635977d6ba661801efacce47525cde5c85367fbd46181db"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

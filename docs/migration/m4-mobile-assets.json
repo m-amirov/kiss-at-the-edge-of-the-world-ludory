@@ -16968,6 +16968,44 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s23-alice-confirms-tomorrow-smokehouse-visit-by-phone-portrait",
+      "desktopMediaId": "s23-alice-confirms-tomorrow-smokehouse-visit-by-phone",
+      "desktopPath": "assets/vis-s23-alice-confirms-tomorrow-smokehouse-visit-by-phone.png",
+      "portraitPath": "assets/vis-s23-alice-confirms-tomorrow-smokehouse-visit-by-phone-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "0348a47776677547c5e0b46e8a41556817e3b83bccfd2723db7790676c1ae5fd",
+      "dimensions": "941x1671",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "0348a47776677547c5e0b46e8a41556817e3b83bccfd2723db7790676c1ae5fd"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s23-alice-confirms-tomorrow-smokehouse-visit-by-phone.png",
+          "sourceBlobSha": null,
+          "sha256": "1f02fa9d8c2671ae4d14003ff71ae6d7d6f8a23783549bc43d7220ea709828f5"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

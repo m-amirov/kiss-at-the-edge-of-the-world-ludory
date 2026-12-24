@@ -3778,6 +3778,14 @@ export const presentationData = {
         "ru": "Четверо друзей возвращаются к машине с хлебом и четырьмя стаканами, Алиса смеётся над шуткой Эрика",
         "en": "The four friends return to the van with bread and four cups as Alice laughs at Eric's joke"
       }
+    },
+    "s23-alice-confirms-tomorrow-smokehouse-visit-by-phone": {
+      "kind": "cg",
+      "src": "assets/vis-s23-alice-confirms-tomorrow-smokehouse-visit-by-phone.png",
+      "alt": {
+        "ru": "Алиса звонит в коптильню и записывает адрес, хозяйка гостевого дома показывает место для обуви",
+        "en": "Alice calls the smokehouse and notes the address while the guesthouse hostess points out the boot mat"
+      }
     }
   },
   "beats": {
@@ -28805,6 +28813,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s23-group-returns-to-van-bread-four-cups-gull-joke",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-common-b-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-alice-confirms-tomorrow-smokehouse-visit-by-phone",
           "mode": "replace-stage"
         }
       }
