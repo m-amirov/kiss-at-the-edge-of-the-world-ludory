@@ -1054,6 +1054,10 @@
       "path": "assets/vis-s32-alice-asks-time-apart-eric-listens.png",
       "sha256": "a6415af324c6a80c33f64465fe3bfbcf9eef6f5b7477b3ab1a270fe1637cf2b1"
     },
+    "s32-alice-honest-ending-no-shared-winter-promise": {
+      "path": "assets/vis-s32-alice-honest-ending-no-shared-winter-promise.png",
+      "sha256": "09b7bb9fc55e68f09b1638cb3bac653fde42949655b575eaf81ea510776820e6"
+    },
     "s32-eric-calendar-crossroads": {
       "path": "assets/vis-s32-eric-calendar-crossroads.png",
       "sha256": "2c24734a24b7fbf58ea281e52f230813a9b07c5747dd7c590bc40a8800f1da92"
@@ -5662,6 +5666,15 @@
       "portraitPath": "assets/vis-s32-eric-gives-alice-bun-bag-without-pressure-portrait.png",
       "sha256": "c0ac99aab5c20c8287021c29769b3a05a14d041c29a919cdb861831d8f5e3eeb",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s32-alice-honest-ending-no-shared-winter-promise-portrait": {
+      "desktopMediaId": "s32-alice-honest-ending-no-shared-winter-promise",
+      "desktopPath": "assets/vis-s32-alice-honest-ending-no-shared-winter-promise.png",
+      "portraitPath": "assets/vis-s32-alice-honest-ending-no-shared-winter-promise-portrait.png",
+      "sha256": "d77b62585f68b616f7ac0cee8974cc3c68597dface0b9ed7a67b7d423c4e4a3f",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

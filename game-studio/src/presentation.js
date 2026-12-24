@@ -3818,6 +3818,14 @@ export const presentationData = {
         "ru": "Эрик отдаёт Алисе булочку в бумажном пакете без давления",
         "en": "Eric gives Alice a bun in a paper bag without pressure"
       }
+    },
+    "s32-alice-honest-ending-no-shared-winter-promise": {
+      "kind": "cg",
+      "src": "assets/vis-s32-alice-honest-ending-no-shared-winter-promise.png",
+      "alt": {
+        "ru": "Алиса честно завершает романтическую историю, не обещая менять свою жизнь",
+        "en": "Alice honestly closes the romantic relationship without promising to change her life"
+      }
     }
   },
   "beats": {
@@ -28890,6 +28898,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s32-eric-gives-alice-bun-bag-without-pressure",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-c1-c-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-alice-honest-ending-no-shared-winter-promise",
           "mode": "replace-stage"
         }
       }
