@@ -21381,6 +21381,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1673x940, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s25-alice-records-hostess-after-permission-at-smokehouse",
+      "role": "cg",
+      "path": "assets/vis-s25-alice-records-hostess-after-permission-at-smokehouse.png",
+      "targetPath": "assets/vis-s25-alice-records-hostess-after-permission-at-smokehouse.png",
+      "sourceBlobSha": null,
+      "sha256": "28531ee6b2282492793e53db9dc5263da89cf2b3edaa2c12e3ca95d88ccf7a92",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s25-alice-records-hostess-after-permission-at-smokehouse.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "28531ee6b2282492793e53db9dc5263da89cf2b3edaa2c12e3ca95d88ccf7a92"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s25-alice-records-hostess-after-permission-at-smokehouse.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s26-damir-holds-door-for-hostess.png",
+          "sourceBlobSha": null,
+          "sha256": "32f206813f75c99d3b401db5dfcd1d6ca6ea883958387ed8c435e88191fa0ebc"
+        },
+        {
+          "path": "assets/vis-s25-damir-holds-door-as-alice-reaches-for-jacket.png",
+          "sourceBlobSha": null,
+          "sha256": "0f255296a4584cacaee6ba6e276e6d3d116eea7ae05f9acb60d7056fe77e7fa7"
+        },
+        {
+          "path": "assets/vis-s25-damir-holds-door-as-alice-reaches-for-jacket-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "168651d4a3a1c5443635977d6ba661801efacce47525cde5c85367fbd46181db"
+        },
+        {
+          "path": "assets/vis-s56-group-listens-to-music-on-paused-route-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "edc3aed209bfc6bc5b7bb05948708556b7c59b68663b38e8885e9fc5603eedb2"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

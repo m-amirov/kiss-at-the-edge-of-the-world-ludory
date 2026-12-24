@@ -3586,6 +3586,14 @@ export const presentationData = {
         "ru": "Дамир придерживает дверь, пока Алиса достаёт куртку",
         "en": "Damir holds the door as Alice reaches for her jacket, with Nick and Eric nearby"
       }
+    },
+    "s25-alice-records-hostess-after-permission-at-smokehouse": {
+      "kind": "cg",
+      "src": "assets/vis-s25-alice-records-hostess-after-permission-at-smokehouse.png",
+      "alt": {
+        "ru": "Алиса записывает рассказ хозяйки в коптильне после согласия",
+        "en": "Alice records the hostess at the smokehouse after receiving permission"
+      }
     }
   },
   "beats": {
@@ -28379,6 +28387,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s25-damir-holds-door-as-alice-reaches-for-jacket",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-common-b-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-alice-records-hostess-after-permission-at-smokehouse",
           "mode": "replace-stage"
         }
       }

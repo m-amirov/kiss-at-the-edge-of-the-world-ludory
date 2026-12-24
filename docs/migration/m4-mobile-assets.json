@@ -16016,6 +16016,44 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s25-alice-records-hostess-after-permission-at-smokehouse-portrait",
+      "desktopMediaId": "s25-alice-records-hostess-after-permission-at-smokehouse",
+      "desktopPath": "assets/vis-s25-alice-records-hostess-after-permission-at-smokehouse.png",
+      "portraitPath": "assets/vis-s25-alice-records-hostess-after-permission-at-smokehouse-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "73b0bafc59fb0812bfab1ee2a1ae757e0c665949b426082fc6a56d8c157f827f",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "73b0bafc59fb0812bfab1ee2a1ae757e0c665949b426082fc6a56d8c157f827f"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s25-alice-records-hostess-after-permission-at-smokehouse.png",
+          "sourceBlobSha": null,
+          "sha256": "28531ee6b2282492793e53db9dc5263da89cf2b3edaa2c12e3ca95d88ccf7a92"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
