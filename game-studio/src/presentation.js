@@ -4234,6 +4234,14 @@ export const presentationData = {
         "ru": "Алиса спокойно размышляет о будущем накануне возвращения в Рейкьявик",
         "en": "Alice quietly reflects before returning to Reykjavík"
       }
+    },
+    "s02-nick-shares-half-bun-as-group-leaves-cafe": {
+      "kind": "cg",
+      "src": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe.png",
+      "alt": {
+        "ru": "Ник делится половиной булочки, остальные собираются выходить из кафе",
+        "en": "Nick shares half his bun as the group leaves the roadside cafe"
+      }
     }
   },
   "beats": {
@@ -29846,6 +29854,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s51-alice-reflects-before-return-to-reykjavik",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s02-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s02-nick-shares-half-bun-as-group-leaves-cafe",
           "mode": "replace-stage"
         }
       }

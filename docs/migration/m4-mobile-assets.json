@@ -19259,6 +19259,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s02-nick-shares-half-bun-as-group-leaves-cafe-portrait",
+      "desktopMediaId": "s02-nick-shares-half-bun-as-group-leaves-cafe",
+      "desktopPath": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe.png",
+      "portraitPath": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "c60df97122936f10df9ce6932aef8427306279e4f3bc0c6c743e6c469647e311",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "c60df97122936f10df9ce6932aef8427306279e4f3bc0c6c743e6c469647e311"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe.png",
+          "sourceBlobSha": null,
+          "sha256": "98fd990774893bb4216e8f2e1275c84074db588134395dc1ad0cd29fe72476fd"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

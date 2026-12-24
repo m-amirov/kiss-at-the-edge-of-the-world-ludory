@@ -25716,6 +25716,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s02-nick-shares-half-bun-as-group-leaves-cafe",
+      "role": "cg",
+      "path": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe.png",
+      "targetPath": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe.png",
+      "sourceBlobSha": null,
+      "sha256": "98fd990774893bb4216e8f2e1275c84074db588134395dc1ad0cd29fe72476fd",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "98fd990774893bb4216e8f2e1275c84074db588134395dc1ad0cd29fe72476fd"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/backgrounds/s02-roadside-cafe.png",
+          "sourceBlobSha": "e7f84b8674c4b232928e72e8854905fa06b95b42",
+          "sha256": "f6d2adc4a65d2b30e9eb86203e34a848cc79c69a206a9f81a5a6c9b823bb1c13"
+        },
+        {
+          "path": "assets/vis-s04-guesthouse-luggage-unload.png",
+          "sourceBlobSha": null,
+          "sha256": "ba3e7e55b367ec5eebc0b5d7feade4a04cbeca18258e55467e4a7e64dc6d1895"
+        },
+        {
+          "path": "assets/vis-s15-damir-alice-share-bun-halves-at-van.png",
+          "sourceBlobSha": null,
+          "sha256": "b2e45fb9840775066aef088ef597394cefe444fa243aa33607163441efe68dd0"
+        },
+        {
+          "path": "assets/vis-s22-nick-records-consented-luggage-unload-at-seydisfjordur-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "022d7d6d711c5e8253cca80d72febd32d3d99135b7c5ca36d93404303f9a3eb6"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

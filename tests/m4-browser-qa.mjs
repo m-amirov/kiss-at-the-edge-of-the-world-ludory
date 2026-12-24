@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s02-nick-shares-half-bun-as-group-leaves-cafe', 'vis-s02-nick-shares-half-bun-as-group-leaves-cafe-portrait.png'],
   ['s51-alice-reflects-before-return-to-reykjavik', 'vis-s51-alice-reflects-before-return-to-reykjavik-portrait.png'],
   ['s51-alice-finds-handdrawn-honest-card-agreement', 'vis-s51-alice-finds-handdrawn-honest-card-agreement-portrait.png'],
   ['s35-alice-receives-editor-new-angle-message', 'vis-s35-alice-receives-editor-new-angle-message-portrait.png'],
@@ -659,6 +660,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's02-nick-shares-half-bun-as-group-leaves-cafe': 'vis-s02-nick-shares-half-bun-as-group-leaves-cafe.png',
       's51-alice-reflects-before-return-to-reykjavik': 'vis-s51-alice-reflects-before-return-to-reykjavik.png',
       's51-alice-finds-handdrawn-honest-card-agreement': 'vis-s51-alice-finds-handdrawn-honest-card-agreement.png',
       's35-alice-receives-editor-new-angle-message': 'vis-s35-alice-receives-editor-new-angle-message.png',
