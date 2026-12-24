@@ -2818,6 +2818,14 @@ export const presentationData = {
         "ru": "Алиса и Эрик расходятся по разным номерам",
         "en": "Alice and Eric enter separate guesthouse rooms"
       }
+    },
+    "s37-alice-eric-early-walk-with-one-thermos": {
+      "kind": "cg",
+      "src": "assets/vis-s37-alice-eric-early-walk-with-one-thermos.png",
+      "alt": {
+        "ru": "Алиса и Эрик на ранней прогулке с одним термосом",
+        "en": "Alice and Eric take an early walk with one thermos"
+      }
     }
   },
   "beats": {
@@ -26569,6 +26577,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s37-alice-eric-enter-separate-guesthouse-rooms",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-c2-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-alice-eric-early-walk-with-one-thermos",
           "mode": "replace-stage"
         }
       }
