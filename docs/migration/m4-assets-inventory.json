@@ -17451,6 +17451,66 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s57-nick-finds-charger-in-guesthouse-hall",
+      "role": "cg",
+      "path": "assets/vis-s57-nick-finds-charger-in-guesthouse-hall.png",
+      "targetPath": "assets/vis-s57-nick-finds-charger-in-guesthouse-hall.png",
+      "sourceBlobSha": null,
+      "sha256": "a2d523b1e788b32c3251ef9dc47c1cb939a4c380db6e6bc63ea7fecb260b0eca",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s57-nick-finds-charger-in-guesthouse-hall.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "a2d523b1e788b32c3251ef9dc47c1cb939a4c380db6e6bc63ea7fecb260b0eca"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s57-nick-finds-charger-in-guesthouse-hall.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s57-alice-damir-stairway-morning-coffee.png",
+          "sourceBlobSha": null,
+          "sha256": "d4f66ef4783904cf2acdc5fef4b2f7669261a22f56cb5f1e6ef9d9ba985f2746"
+        },
+        {
+          "path": "assets/vis-s57-alice-damir-stairway-morning-coffee-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "2e4c171df64e941edfbeedbbf6968d651d7cd2163b92c58b225ace14712e8121"
+        },
+        {
+          "path": "assets/vis-s65-guesthouse-locked-kitchen.png",
+          "sourceBlobSha": null,
+          "sha256": "d815505d3d51057111cf93a62fba44c0c291cb05b4a2c0d707a554befbfa4978"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

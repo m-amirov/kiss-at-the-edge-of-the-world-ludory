@@ -2994,6 +2994,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир идут обратно без новых обещаний",
         "en": "Alice and Damir walk back without new promises"
       }
+    },
+    "s57-nick-finds-charger-in-guesthouse-hall": {
+      "kind": "cg",
+      "src": "assets/vis-s57-nick-finds-charger-in-guesthouse-hall.png",
+      "alt": {
+        "ru": "Ник находит зарядку в холле гостевого дома",
+        "en": "Nick finds his charger in the guesthouse hall"
+      }
     }
   },
   "beats": {
@@ -26988,6 +26996,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s57-alice-damir-return-with-no-new-promises",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s57-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s57-nick-finds-charger-in-guesthouse-hall",
           "mode": "replace-stage"
         }
       }
