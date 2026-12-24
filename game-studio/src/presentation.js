@@ -2914,6 +2914,14 @@ export const presentationData = {
         "ru": "Эрик возвращает Алисе бумажную закладку",
         "en": "Eric returns Alice's paper bookmark"
       }
+    },
+    "s48-alice-remembers-nick-film-title": {
+      "kind": "cg",
+      "src": "assets/vis-s48-alice-remembers-nick-film-title.png",
+      "alt": {
+        "ru": "Алиса сразу вспоминает название фильма для Ника",
+        "en": "Alice immediately recalls the film title for Nick"
+      }
     }
   },
   "beats": {
@@ -26800,6 +26808,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s48-eric-returns-alices-paper-bookmark",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s48-route-nick-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s48-alice-remembers-nick-film-title",
           "mode": "replace-stage"
         }
       }

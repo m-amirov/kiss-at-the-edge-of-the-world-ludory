@@ -1094,6 +1094,10 @@
       "path": "assets/vis-s48-alice-invites-friends-to-meet-again.png",
       "sha256": "53123945b80e440d1f64ec604cb0f5a4d18b1cac4d237d085b3bab2bbe949651"
     },
+    "s48-alice-remembers-nick-film-title": {
+      "path": "assets/vis-s48-alice-remembers-nick-film-title.png",
+      "sha256": "3114c801a77861607a6981d93e59471612a9bbae99189ad60ff0118b47098113"
+    },
     "s48-alice-shows-shum-photo-to-nick-and-damir": {
       "path": "assets/vis-s48-alice-shows-shum-photo-to-nick-and-damir.png",
       "sha256": "8b64162b24c907e84d7f02937e326277e6c9530feb927b076b06209dbe8f2825"
@@ -4193,6 +4197,15 @@
       "portraitPath": "assets/vis-s48-eric-returns-alices-paper-bookmark-portrait.png",
       "sha256": "4e24cd3d2c0e3cb3b174cc8efac640d3c40f185ffb489eecd759970f4f28f63f",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s48-alice-remembers-nick-film-title-portrait": {
+      "desktopMediaId": "s48-alice-remembers-nick-film-title",
+      "desktopPath": "assets/vis-s48-alice-remembers-nick-film-title.png",
+      "portraitPath": "assets/vis-s48-alice-remembers-nick-film-title-portrait.png",
+      "sha256": "cff35a52656cc58663737d8310c7bb77b72050f40a514ac16ab7c757aebdba55",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

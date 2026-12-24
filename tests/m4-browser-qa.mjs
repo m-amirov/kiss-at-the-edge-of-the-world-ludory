@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s48-alice-remembers-nick-film-title', 'vis-s48-alice-remembers-nick-film-title-portrait.png'],
   ['s48-eric-returns-alices-paper-bookmark', 'vis-s48-eric-returns-alices-paper-bookmark-portrait.png'],
   ['s48-alice-shows-shum-photo-to-nick-and-damir', 'vis-s48-alice-shows-shum-photo-to-nick-and-damir-portrait.png'],
   ['s48-alice-invites-friends-to-meet-again', 'vis-s48-alice-invites-friends-to-meet-again-portrait.png'],
@@ -491,6 +492,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's48-alice-remembers-nick-film-title': 'vis-s48-alice-remembers-nick-film-title.png',
       's48-eric-returns-alices-paper-bookmark': 'vis-s48-eric-returns-alices-paper-bookmark.png',
       's48-alice-shows-shum-photo-to-nick-and-damir': 'vis-s48-alice-shows-shum-photo-to-nick-and-damir.png',
       's48-alice-invites-friends-to-meet-again': 'vis-s48-alice-invites-friends-to-meet-again.png',
