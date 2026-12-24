@@ -15208,6 +15208,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s60-group-reacts-to-intact-wooden-bird-talisman-portrait",
+      "desktopMediaId": "s60-group-reacts-to-intact-wooden-bird-talisman",
+      "desktopPath": "assets/vis-s60-group-reacts-to-intact-wooden-bird-talisman.png",
+      "portraitPath": "assets/vis-s60-group-reacts-to-intact-wooden-bird-talisman-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "8fdcc942b2ca93d935ba93bce3be742ca7a73d438a197099d72821f4695b68e5",
+      "dimensions": "941x1670",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "8fdcc942b2ca93d935ba93bce3be742ca7a73d438a197099d72821f4695b68e5"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s60-group-reacts-to-intact-wooden-bird-talisman.png",
+          "sourceBlobSha": null,
+          "sha256": "ba53bac980d91ce34ff2c61bc72655f4b4059d33eb04cd21131376de08233986"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

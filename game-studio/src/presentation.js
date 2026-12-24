@@ -3418,6 +3418,14 @@ export const presentationData = {
         "ru": "Четверо друзей показывают друг другу четыре сувенира при фонарях",
         "en": "Four friends show their four intact souvenirs during the blackout"
       }
+    },
+    "s60-group-reacts-to-intact-wooden-bird-talisman": {
+      "kind": "cg",
+      "src": "assets/vis-s60-group-reacts-to-intact-wooden-bird-talisman.png",
+      "alt": {
+        "ru": "Друзья улыбаются над целой деревянной птицей-талисманом",
+        "en": "The friends laugh about the intact wooden bird mascot"
+      }
     }
   },
   "beats": {
@@ -27976,6 +27984,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s60-four-friends-show-intact-souvenirs-during-blackout",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s60-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s60-group-reacts-to-intact-wooden-bird-talisman",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s60-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s60-group-reacts-to-intact-wooden-bird-talisman",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s60-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s60-group-reacts-to-intact-wooden-bird-talisman",
           "mode": "replace-stage"
         }
       }
