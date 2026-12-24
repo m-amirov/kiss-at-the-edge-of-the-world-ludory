@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s29-nick-offers-alice-usb-card-reader-at-van', 'vis-s29-nick-offers-alice-usb-card-reader-at-van-portrait.png'],
   ['s29-alice-speaks-to-nick-with-camera-on-bench', 'vis-s29-alice-speaks-to-nick-with-camera-on-bench-portrait.png'],
   ['s22-alice-quiet-road-request-after-dinner-memory', 'vis-s22-alice-quiet-road-request-after-dinner-memory-portrait.png'],
   ['s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk', 'vis-s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk-portrait.png'],
@@ -640,6 +641,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's29-nick-offers-alice-usb-card-reader-at-van': 'vis-s29-nick-offers-alice-usb-card-reader-at-van.png',
       's29-alice-speaks-to-nick-with-camera-on-bench': 'vis-s29-alice-speaks-to-nick-with-camera-on-bench.png',
       's22-alice-quiet-road-request-after-dinner-memory': 'vis-s22-alice-quiet-road-request-after-dinner-memory.png',
       's22-alice-eric-evening-seydisfjordur-fishing-harbor-walk': 'vis-s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk.png',

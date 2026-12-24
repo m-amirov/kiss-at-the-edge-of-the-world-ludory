@@ -4082,6 +4082,14 @@ export const presentationData = {
         "ru": "Алиса пробует произнести фразу статьи, глядя на Ника, камера на скамье",
         "en": "Alice practices her article opening while speaking to Nick, camera resting on bench"
       }
+    },
+    "s29-nick-offers-alice-usb-card-reader-at-van": {
+      "kind": "cg",
+      "src": "assets/vis-s29-nick-offers-alice-usb-card-reader-at-van.png",
+      "alt": {
+        "ru": "Ник передаёт Алисе картридер у машины",
+        "en": "Nick offers Alice the USB card reader beside the van"
+      }
     }
   },
   "beats": {
@@ -29523,6 +29531,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s29-alice-speaks-to-nick-with-camera-on-bench",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-nick-offers-alice-usb-card-reader-at-van",
           "mode": "replace-stage"
         }
       }

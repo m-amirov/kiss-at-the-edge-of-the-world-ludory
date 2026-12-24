@@ -24686,6 +24686,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s29-nick-offers-alice-usb-card-reader-at-van",
+      "role": "cg",
+      "path": "assets/vis-s29-nick-offers-alice-usb-card-reader-at-van.png",
+      "targetPath": "assets/vis-s29-nick-offers-alice-usb-card-reader-at-van.png",
+      "sourceBlobSha": null,
+      "sha256": "481882cb86d61208c127570459154f7a109986c28a0b51ca0e81f5382acd1f4f",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s29-nick-offers-alice-usb-card-reader-at-van.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "481882cb86d61208c127570459154f7a109986c28a0b51ca0e81f5382acd1f4f"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s29-nick-offers-alice-usb-card-reader-at-van.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/vis-s29-alice-speaks-to-nick-with-camera-on-bench.png",
+          "sourceBlobSha": null,
+          "sha256": "5c4936ac0838cb5063966fdb6070171bd6102113091e832d1c6c6e39a660c5ac"
+        },
+        {
+          "path": "assets/vis-s28-alice-eric-sit-quietly-beside-car.png",
+          "sourceBlobSha": null,
+          "sha256": "1ac288e835cef7e8f4a02faedc47e6ba07f13c762320e20f09caaad505880969"
+        },
+        {
+          "path": "assets/vis-s29-alice-speaks-to-nick-with-camera-on-bench-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "6a1f827c2360fbb432764b89216680b682b790f2279951ed850aa4f572e41087"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
