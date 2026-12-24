@@ -2978,6 +2978,14 @@ export const presentationData = {
         "ru": "Алиса сама целует Дамира у скамьи на рассвете",
         "en": "Alice initiates the kiss with Damir by the harbor bench"
       }
+    },
+    "s57-alice-hugs-damir-and-wants-to-meet-again": {
+      "kind": "cg",
+      "src": "assets/vis-s57-alice-hugs-damir-and-wants-to-meet-again.png",
+      "alt": {
+        "ru": "Алиса обнимает Дамира и предлагает увидеться дома",
+        "en": "Alice hugs Damir and suggests meeting again at home"
+      }
     }
   },
   "beats": {
@@ -26954,6 +26962,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s57-alice-initiates-harbor-kiss",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s57-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s57-alice-hugs-damir-and-wants-to-meet-again",
           "mode": "replace-stage"
         }
       }

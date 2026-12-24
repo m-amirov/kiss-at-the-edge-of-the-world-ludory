@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s57-alice-hugs-damir-and-wants-to-meet-again', 'vis-s57-alice-hugs-damir-and-wants-to-meet-again-portrait.png'],
   ['s57-alice-initiates-harbor-kiss', 'vis-s57-alice-initiates-harbor-kiss-portrait.png'],
   ['s57-alice-suggests-breakfast-together', 'vis-s57-alice-suggests-breakfast-together-portrait.png'],
   ['s57-alice-damir-watch-sunrise-on-stone-step', 'vis-s57-alice-damir-watch-sunrise-on-stone-step-portrait.png'],
@@ -499,6 +500,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's57-alice-hugs-damir-and-wants-to-meet-again': 'vis-s57-alice-hugs-damir-and-wants-to-meet-again.png',
       's57-alice-initiates-harbor-kiss': 'vis-s57-alice-initiates-harbor-kiss.png',
       's57-alice-suggests-breakfast-together': 'vis-s57-alice-suggests-breakfast-together.png',
       's57-alice-damir-watch-sunrise-on-stone-step': 'vis-s57-alice-damir-watch-sunrise-on-stone-step.png',

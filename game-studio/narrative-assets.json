@@ -1234,6 +1234,10 @@
       "path": "assets/vis-s57-alice-damir-watch-sunrise-on-stone-step.png",
       "sha256": "0d04fb418645d5dd14682ce2ee095e163f182e44aa015a0dae5b9566addbbe5f"
     },
+    "s57-alice-hugs-damir-and-wants-to-meet-again": {
+      "path": "assets/vis-s57-alice-hugs-damir-and-wants-to-meet-again.png",
+      "sha256": "17777b5d0e9e09c4112c7f233ae0a927da035541681dce7f7a60f09dcbab795e"
+    },
     "s57-alice-initiates-harbor-kiss": {
       "path": "assets/vis-s57-alice-initiates-harbor-kiss.png",
       "sha256": "c39f1b77bd6a5044863612b91bd58b951f2cc8f7379c7e28502acd5cea30511e"
@@ -4297,6 +4301,15 @@
       "portraitPath": "assets/vis-s57-alice-initiates-harbor-kiss-portrait.png",
       "sha256": "9cad5b408955eee95d50d702cff88b3b1e8db92bfee5f3deb299fed452d2340e",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s57-alice-hugs-damir-and-wants-to-meet-again-portrait": {
+      "desktopMediaId": "s57-alice-hugs-damir-and-wants-to-meet-again",
+      "desktopPath": "assets/vis-s57-alice-hugs-damir-and-wants-to-meet-again.png",
+      "portraitPath": "assets/vis-s57-alice-hugs-damir-and-wants-to-meet-again-portrait.png",
+      "sha256": "154117635dcfe7a55953229c3804d2a54340d936bbdba7b3c76d7a6ae0c0cc1a",
+      "dimensions": "942x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
