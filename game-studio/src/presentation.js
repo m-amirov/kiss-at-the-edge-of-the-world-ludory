@@ -3570,6 +3570,14 @@ export const presentationData = {
         "ru": "На паузе все четверо слушают музыку, Алиса и Дамир сидят по разные стороны стола",
         "en": "During the paused relationship all four friends listen to music, Alice and Damir sit on opposite sides of the table"
       }
+    },
+    "s25-three-friends-offer-alice-independent-trip": {
+      "kind": "cg",
+      "src": "assets/vis-s25-three-friends-offer-alice-independent-trip.png",
+      "alt": {
+        "ru": "Трое друзей предлагают Алисе самостоятельно поехать в коптильню",
+        "en": "All three friends offer Alice practical help for her independent trip to the smokehouse"
+      }
     }
   },
   "beats": {
@@ -28336,6 +28344,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s56-alice-damir-laugh-about-new-chorus",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-common-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-three-friends-offer-alice-independent-trip",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-common-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-three-friends-offer-alice-independent-trip",
           "mode": "replace-stage"
         }
       }

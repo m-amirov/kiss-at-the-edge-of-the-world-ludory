@@ -21276,6 +21276,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s25-three-friends-offer-alice-independent-trip",
+      "role": "cg",
+      "path": "assets/vis-s25-three-friends-offer-alice-independent-trip.png",
+      "targetPath": "assets/vis-s25-three-friends-offer-alice-independent-trip.png",
+      "sourceBlobSha": null,
+      "sha256": "109a468ba38aaec44f857655034d1d0ca825bf5859daa352f5e9623296ee3acc",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s25-three-friends-offer-alice-independent-trip.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "109a468ba38aaec44f857655034d1d0ca825bf5859daa352f5e9623296ee3acc"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s25-three-friends-offer-alice-independent-trip.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/cg/s25-damir-clarity-talk.png",
+          "sourceBlobSha": "61bd48117ac600526d429244743aae967db70866",
+          "sha256": "445889b4e4ec41e45eab64c36d64c48283530e7d892336108a5c8ab37dc5518b"
+        },
+        {
+          "path": "assets/vis-s62-alice-announces-a-day-of-her-own-to-group.png",
+          "sourceBlobSha": null,
+          "sha256": "5df2b84357fbbc35ea276f42c4a2e62d1fa7e946b3b177633e92155713ae9064"
+        },
+        {
+          "path": "assets/vis-s04-guesthouse-doorway-arrival.png",
+          "sourceBlobSha": null,
+          "sha256": "f8a2ab2514a98d8fc9ddf86f7aa22c72acb1e28f98bd18f07df82ef36fbc00fe"
+        },
+        {
+          "path": "assets/vis-s62-alice-announces-a-day-of-her-own-to-group-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "95bcd7d4d0f0a9653d99a9fb5a8f456121047984d9427ca41e7623f10beefec8"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
