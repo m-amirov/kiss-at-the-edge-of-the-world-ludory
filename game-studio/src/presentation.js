@@ -3114,6 +3114,14 @@ export const presentationData = {
         "ru": "Дамир без упрёка предлагает провести день отдельно",
         "en": "Damir offers a separate day without reproach"
       }
+    },
+    "s39-alice-invites-damir-to-try-cafe-dish": {
+      "kind": "cg",
+      "src": "assets/vis-s39-alice-invites-damir-to-try-cafe-dish.png",
+      "alt": {
+        "ru": "Алиса предлагает Дамиру зайти в кафе попробовать незнакомое блюдо",
+        "en": "Alice invites Damir into the cafe to try the unfamiliar dish"
+      }
     }
   },
   "beats": {
@@ -27288,6 +27296,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s39-damir-offers-separate-day-without-reproach",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-s56-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-alice-invites-damir-to-try-cafe-dish",
           "mode": "replace-stage"
         }
       }

@@ -1050,6 +1050,10 @@
       "path": "assets/vis-s39-alice-damir-share-everyday-stories.png",
       "sha256": "baa540b2f8246bc8d268b34a6282caaec8b7fa8385912a43e98cf4f382caa9ef"
     },
+    "s39-alice-invites-damir-to-try-cafe-dish": {
+      "path": "assets/vis-s39-alice-invites-damir-to-try-cafe-dish.png",
+      "sha256": "9fc4e40e15e2267c357d2c68c25eafae9ada152367dd380d589c4c9f60efbe7f"
+    },
     "s39-alice-reflects-without-rewriting-the-past": {
       "path": "assets/vis-s39-alice-reflects-without-rewriting-the-past.png",
       "sha256": "4bcc4f858b0a962b678ceab2e6490bbc5bb30509869eed3b8573c6b7757e0189"
@@ -4518,6 +4522,15 @@
       "portraitPath": "assets/vis-s39-damir-offers-separate-day-without-reproach-portrait.png",
       "sha256": "cb462e8463abd94a13fec83a1001dfb09a188bc9d1cf46a38ed4275df41a4f78",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s39-alice-invites-damir-to-try-cafe-dish-portrait": {
+      "desktopMediaId": "s39-alice-invites-damir-to-try-cafe-dish",
+      "desktopPath": "assets/vis-s39-alice-invites-damir-to-try-cafe-dish.png",
+      "portraitPath": "assets/vis-s39-alice-invites-damir-to-try-cafe-dish-portrait.png",
+      "sha256": "50ba26f735e8ba6483033e28e318cff02906b7f2221d4b56e20465d0848c1e06",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
