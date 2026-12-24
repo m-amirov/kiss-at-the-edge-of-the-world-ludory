@@ -920,7 +920,7 @@
     },
     "s25-alice-records-hostess-after-permission-at-smokehouse": {
       "path": "assets/vis-s25-alice-records-hostess-after-permission-at-smokehouse.png",
-      "sha256": "28531ee6b2282492793e53db9dc5263da89cf2b3edaa2c12e3ca95d88ccf7a92"
+      "sha256": "f5a34e118f9c90d0cb316ac00e36f85e1d43bb8113402156f9881c27eaa719f9"
     },
     "s25-alice-returns-eric-course-page-with-two-questions": {
       "path": "assets/vis-s25-alice-returns-eric-course-page-with-two-questions.png",
@@ -5632,7 +5632,7 @@
       "desktopMediaId": "s25-alice-records-hostess-after-permission-at-smokehouse",
       "desktopPath": "assets/vis-s25-alice-records-hostess-after-permission-at-smokehouse.png",
       "portraitPath": "assets/vis-s25-alice-records-hostess-after-permission-at-smokehouse-portrait.png",
-      "sha256": "73b0bafc59fb0812bfab1ee2a1ae757e0c665949b426082fc6a56d8c157f827f",
+      "sha256": "2e4efb2f28a2397647b896db6e1474bb25118d159849cc8eb81ac07a64b366c4",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
