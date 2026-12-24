@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s35-alice-receives-editor-new-angle-message', 'vis-s35-alice-receives-editor-new-angle-message-portrait.png'],
   ['s35-alice-reads-problematic-editorial-draft-in-cafe', 'vis-s35-alice-reads-problematic-editorial-draft-in-cafe-portrait.png'],
   ['s08-alice-damir-laugh-with-two-coffee-mugs-by-window', 'vis-s08-alice-damir-laugh-with-two-coffee-mugs-by-window-portrait.png'],
   ['s08-alice-looks-back-damir-closes-overfull-backpack', 'vis-s08-alice-looks-back-damir-closes-overfull-backpack-portrait.png'],
@@ -656,6 +657,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's35-alice-receives-editor-new-angle-message': 'vis-s35-alice-receives-editor-new-angle-message.png',
       's35-alice-reads-problematic-editorial-draft-in-cafe': 'vis-s35-alice-reads-problematic-editorial-draft-in-cafe.png',
       's08-alice-damir-laugh-with-two-coffee-mugs-by-window': 'vis-s08-alice-damir-laugh-with-two-coffee-mugs-by-window.png',
       's08-alice-looks-back-damir-closes-overfull-backpack': 'vis-s08-alice-looks-back-damir-closes-overfull-backpack.png',

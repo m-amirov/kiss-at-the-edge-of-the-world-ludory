@@ -1186,6 +1186,10 @@
       "path": "assets/vis-s35-alice-reads-problematic-editorial-draft-in-cafe.png",
       "sha256": "97e20af6d8b9863d238e4aa7becdf6f48d87d05b99be853219d1aa9c7fcac703"
     },
+    "s35-alice-receives-editor-new-angle-message": {
+      "path": "assets/vis-s35-alice-receives-editor-new-angle-message.png",
+      "sha256": "ba8c65698d13438e897c6436a38b265518d9a173440a47127da5f7a753ac5ec6"
+    },
     "s36-alice-puts-found-glove-in-van-door-pocket": {
       "path": "assets/vis-s36-alice-puts-found-glove-in-van-door-pocket.png",
       "sha256": "8e7b45d9fe6ffa1e3e55a733426d464fb8870820d87ff04231b849d1d516e5a8"
@@ -6299,6 +6303,15 @@
       "portraitPath": "assets/vis-s35-alice-reads-problematic-editorial-draft-in-cafe-portrait.png",
       "sha256": "139013dfd6958602a8c623459f993d9cb6023d431a5b55391832070b49cbc4c9",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s35-alice-receives-editor-new-angle-message-portrait": {
+      "desktopMediaId": "s35-alice-receives-editor-new-angle-message",
+      "desktopPath": "assets/vis-s35-alice-receives-editor-new-angle-message.png",
+      "portraitPath": "assets/vis-s35-alice-receives-editor-new-angle-message-portrait.png",
+      "sha256": "8c87e5d49beac1c86fde15a2cb8fbbed4746ccce9b6853d5f1da5870208a8a23",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

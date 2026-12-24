@@ -4210,6 +4210,14 @@ export const presentationData = {
         "ru": "Алиса читает спорный редакционный заголовок в кафе",
         "en": "Alice reads the problematic editorial draft headline in the cafe"
       }
+    },
+    "s35-alice-receives-editor-new-angle-message": {
+      "kind": "cg",
+      "src": "assets/vis-s35-alice-receives-editor-new-angle-message.png",
+      "alt": {
+        "ru": "Вечером Алиса получает сообщение редактора о новом ракурсе",
+        "en": "In the evening Alice receives the editor's message about the new angle"
+      }
     }
   },
   "beats": {
@@ -29795,6 +29803,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s35-alice-reads-problematic-editorial-draft-in-cafe",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s35-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s35-alice-receives-editor-new-angle-message",
           "mode": "replace-stage"
         }
       }
