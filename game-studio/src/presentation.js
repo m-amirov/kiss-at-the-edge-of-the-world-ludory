@@ -3874,6 +3874,14 @@ export const presentationData = {
         "ru": "После удаления личных записей Алиса и Ник едут в общей машине молча",
         "en": "After deletion of personal recordings Alice and Nick ride silently in the shared van"
       }
+    },
+    "s33-alice-takes-time-before-group-dinner": {
+      "kind": "cg",
+      "src": "assets/vis-s33-alice-takes-time-before-group-dinner.png",
+      "alt": {
+        "ru": "Алиса берёт время для себя перед общим ужином",
+        "en": "Alice takes some time for herself before the group dinner"
+      }
     }
   },
   "beats": {
@@ -29009,6 +29017,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s33-alice-nick-silent-shared-van-after-deletion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-alice-takes-time-before-group-dinner",
           "mode": "replace-stage"
         }
       }

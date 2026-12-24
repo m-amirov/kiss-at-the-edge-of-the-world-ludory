@@ -23301,6 +23301,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s33-alice-takes-time-before-group-dinner",
+      "role": "cg",
+      "path": "assets/vis-s33-alice-takes-time-before-group-dinner.png",
+      "targetPath": "assets/vis-s33-alice-takes-time-before-group-dinner.png",
+      "sourceBlobSha": null,
+      "sha256": "60baec640d84ee490ef3bd14a626ec0b9b142a45b3f356e5f19661ac47a376e6",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s33-alice-takes-time-before-group-dinner.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "60baec640d84ee490ef3bd14a626ec0b9b142a45b3f356e5f19661ac47a376e6"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s33-alice-takes-time-before-group-dinner.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s33-nick-hotel-confrontation.png",
+          "sourceBlobSha": null,
+          "sha256": "eca9bafe62a20de3a1b6b4c7c666aa370bc5cd432c7d3605968eed63b2c1103a"
+        },
+        {
+          "path": "assets/vis-s33-alice-reads-closed-access-confirmation-on-own-time.png",
+          "sourceBlobSha": null,
+          "sha256": "c538877a53ba2adce1528d69c433fc5ae66d9f0d0642dabe26f919b5f323829b"
+        },
+        {
+          "path": "assets/vis-s34-alice-rewrites-article-on-floor-beside-suitcase.png",
+          "sourceBlobSha": null,
+          "sha256": "655a5d6a41ae2d0e44fa445970104059df4d00209e03e2c81d3bf6dc80bb3bb6"
+        },
+        {
+          "path": "assets/vis-s33-alice-reads-closed-access-confirmation-on-own-time-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "a44ea5d97835a991eac5d28ed3a8e9174a355036c64ebe6a9109ae17371c4455"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s33-alice-takes-time-before-group-dinner', 'vis-s33-alice-takes-time-before-group-dinner-portrait.png'],
   ['s33-alice-nick-silent-shared-van-after-deletion', 'vis-s33-alice-nick-silent-shared-van-after-deletion-portrait.png'],
   ['s33-alice-reads-closed-access-confirmation-on-own-time', 'vis-s33-alice-reads-closed-access-confirmation-on-own-time-portrait.png'],
   ['s33-nick-closes-laptop-before-rework', 'vis-s33-nick-closes-laptop-before-rework-portrait.png'],
@@ -614,6 +615,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's33-alice-takes-time-before-group-dinner': 'vis-s33-alice-takes-time-before-group-dinner.png',
       's33-alice-nick-silent-shared-van-after-deletion': 'vis-s33-alice-nick-silent-shared-van-after-deletion.png',
       's33-alice-reads-closed-access-confirmation-on-own-time': 'vis-s33-alice-reads-closed-access-confirmation-on-own-time.png',
       's33-nick-closes-laptop-before-rework': 'vis-s33-nick-closes-laptop-before-rework.png',

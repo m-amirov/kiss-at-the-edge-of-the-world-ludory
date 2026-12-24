@@ -1086,6 +1086,10 @@
       "path": "assets/vis-s33-alice-reads-closed-access-confirmation-on-own-time.png",
       "sha256": "c538877a53ba2adce1528d69c433fc5ae66d9f0d0642dabe26f919b5f323829b"
     },
+    "s33-alice-takes-time-before-group-dinner": {
+      "path": "assets/vis-s33-alice-takes-time-before-group-dinner.png",
+      "sha256": "60baec640d84ee490ef3bd14a626ec0b9b142a45b3f356e5f19661ac47a376e6"
+    },
     "s33-nick-closes-laptop-before-rework": {
       "path": "assets/vis-s33-nick-closes-laptop-before-rework.png",
       "sha256": "8e00c513496909941a41ecdc0696b69d07493f9303e0dea18d38ae321e3f545a"
@@ -5753,6 +5757,15 @@
       "portraitPath": "assets/vis-s33-alice-nick-silent-shared-van-after-deletion-portrait.png",
       "sha256": "4979a5cf0c50470b1ed7f194f74403457d4c5f02b0ce77b5a4077617181832eb",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s33-alice-takes-time-before-group-dinner-portrait": {
+      "desktopMediaId": "s33-alice-takes-time-before-group-dinner",
+      "desktopPath": "assets/vis-s33-alice-takes-time-before-group-dinner.png",
+      "portraitPath": "assets/vis-s33-alice-takes-time-before-group-dinner-portrait.png",
+      "sha256": "7542ab0f3b1031663766cb35db336364dfe521d7ae3cb4ec8cb926e6795cd938",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
