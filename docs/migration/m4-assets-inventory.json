@@ -18881,6 +18881,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s53-nick-closes-alices-novel-after-book-exchange",
+      "role": "cg",
+      "path": "assets/vis-s53-nick-closes-alices-novel-after-book-exchange.png",
+      "targetPath": "assets/vis-s53-nick-closes-alices-novel-after-book-exchange.png",
+      "sourceBlobSha": null,
+      "sha256": "d7e17b2b9f211fe61fb49793a916f9df71fc27c71094734c373ac7a407698378",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s53-nick-closes-alices-novel-after-book-exchange.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "d7e17b2b9f211fe61fb49793a916f9df71fc27c71094734c373ac7a407698378"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s53-nick-closes-alices-novel-after-book-exchange.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/vis-s38-alice-nick-exchange-two-used-books.png",
+          "sourceBlobSha": null,
+          "sha256": "3de8dd0a6456a36c98bdf57917621c08efcea9a571d92822d015d06b85ce7da8"
+        },
+        {
+          "path": "assets/vis-s53-alice-nick-discuss-future-coffee-without-filming-plans.png",
+          "sourceBlobSha": null,
+          "sha256": "46c075f18dfede83d9832bd922efc14e8a889e9726302cdb488781bbeb215c1f"
+        },
+        {
+          "path": "assets/vis-s53-alice-nick-discuss-future-coffee-without-filming-plans-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "a489985a9f61ac2cb98edd44470efc2fe93dfb62a4bbbc0c5486bbcd1de53690"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

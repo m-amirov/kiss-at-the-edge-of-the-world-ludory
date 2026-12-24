@@ -3210,6 +3210,14 @@ export const presentationData = {
         "ru": "Алиса и Ник обсуждают будущую кофейню без расписания съёмок",
         "en": "Alice and Nick discuss future coffee without a filming schedule"
       }
+    },
+    "s53-nick-closes-alices-novel-after-book-exchange": {
+      "kind": "cg",
+      "src": "assets/vis-s53-nick-closes-alices-novel-after-book-exchange.png",
+      "alt": {
+        "ru": "После обмена книгами Ник закрывает роман Алисы, уважая её заметки",
+        "en": "Nick closes Alice's novel after the book exchange, respecting her notes"
+      }
     }
   },
   "beats": {
@@ -27489,6 +27497,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s53-alice-nick-discuss-future-coffee-without-filming-plans",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s53-c2-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s53-nick-closes-alices-novel-after-book-exchange",
           "mode": "replace-stage"
         }
       }

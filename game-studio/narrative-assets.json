@@ -1238,6 +1238,10 @@
       "path": "assets/vis-s53-alice-reflects-without-new-promises.png",
       "sha256": "07ee570e03041d1d4578c2b92e2f1057fe39998d0ade1b96be7b3ba2d6b894b1"
     },
+    "s53-nick-closes-alices-novel-after-book-exchange": {
+      "path": "assets/vis-s53-nick-closes-alices-novel-after-book-exchange.png",
+      "sha256": "d7e17b2b9f211fe61fb49793a916f9df71fc27c71094734c373ac7a407698378"
+    },
     "s53-nick-enjoys-warm-cinnamon-bun-without-phone": {
       "path": "assets/vis-s53-nick-enjoys-warm-cinnamon-bun-without-phone.png",
       "sha256": "20455f6f6a5ced54ff2e2fb95014e5bda41010db6018f2500ed2c52eeb7223f0"
@@ -4674,6 +4678,15 @@
       "portraitPath": "assets/vis-s53-alice-nick-discuss-future-coffee-without-filming-plans-portrait.png",
       "sha256": "a489985a9f61ac2cb98edd44470efc2fe93dfb62a4bbbc0c5486bbcd1de53690",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s53-nick-closes-alices-novel-after-book-exchange-portrait": {
+      "desktopMediaId": "s53-nick-closes-alices-novel-after-book-exchange",
+      "desktopPath": "assets/vis-s53-nick-closes-alices-novel-after-book-exchange.png",
+      "portraitPath": "assets/vis-s53-nick-closes-alices-novel-after-book-exchange-portrait.png",
+      "sha256": "38046c76c37df8a9ce878d09ff1b641a16e247a44e72ecbd52a38a1482bccf41",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
