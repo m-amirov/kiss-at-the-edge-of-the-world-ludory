@@ -4194,6 +4194,14 @@ export const presentationData = {
         "ru": "Алиса оглядывается с лестницы, Дамир застёгивает переполненный рюкзак",
         "en": "Alice looks back from the stairs while Damir closes his overfilled backpack"
       }
+    },
+    "s08-alice-damir-laugh-with-two-coffee-mugs-by-window": {
+      "kind": "cg",
+      "src": "assets/vis-s08-alice-damir-laugh-with-two-coffee-mugs-by-window.png",
+      "alt": {
+        "ru": "Алиса и Дамир смеются за двумя кружками кофе у окна",
+        "en": "Alice and Damir laugh over two separate coffee mugs by the window"
+      }
     }
   },
   "beats": {
@@ -29761,6 +29769,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s08-alice-looks-back-damir-closes-overfull-backpack",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-warm-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-alice-damir-laugh-with-two-coffee-mugs-by-window",
           "mode": "replace-stage"
         }
       }
