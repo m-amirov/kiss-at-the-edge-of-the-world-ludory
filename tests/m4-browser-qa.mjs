@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s21-ragna-labels-towels-as-alice-posts-note', 'vis-s21-ragna-labels-towels-as-alice-posts-note-portrait.png'],
   ['s57-alice-damir-laugh-about-neighbors-dog', 'vis-s57-alice-damir-laugh-about-neighbors-dog-portrait.png'],
   ['s57-nick-finds-charger-in-guesthouse-hall', 'vis-s57-nick-finds-charger-in-guesthouse-hall-portrait.png'],
   ['s57-alice-damir-return-with-no-new-promises', 'vis-s57-alice-damir-return-with-no-new-promises-portrait.png'],
@@ -503,6 +504,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's21-ragna-labels-towels-as-alice-posts-note': 'vis-s21-ragna-labels-towels-as-alice-posts-note.png',
       's57-alice-damir-laugh-about-neighbors-dog': 'vis-s57-alice-damir-laugh-about-neighbors-dog.png',
       's57-nick-finds-charger-in-guesthouse-hall': 'vis-s57-nick-finds-charger-in-guesthouse-hall.png',
       's57-alice-damir-return-with-no-new-promises': 'vis-s57-alice-damir-return-with-no-new-promises.png',

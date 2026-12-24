@@ -762,6 +762,10 @@
       "path": "assets/vis-s21-alice-hofn-room.png",
       "sha256": "0039e3ec3ddea4d771bb7b844d06a23f6c92a0ac1fc0ad42f0a2ffd64ce97683"
     },
+    "s21-ragna-labels-towels-as-alice-posts-note": {
+      "path": "assets/vis-s21-ragna-labels-towels-as-alice-posts-note.png",
+      "sha256": "6ae954d92ce89a200ebd9779dbd80ba1dcd208a4c0c2dd2936a2a04a24c98767"
+    },
     "s23-eric-harbor-plan": {
       "path": "assets/vis-s23-eric-harbor-plan.png",
       "sha256": "5d49a086898a4dccbde332a8681ee3c99d52df326bc0236515512a51b979918e"
@@ -4349,6 +4353,15 @@
       "portraitPath": "assets/vis-s57-alice-damir-laugh-about-neighbors-dog-portrait.png",
       "sha256": "49b4cf199e385bf7412bd245e40d34d2172b04722792a349299be55de4825788",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s21-ragna-labels-towels-as-alice-posts-note-portrait": {
+      "desktopMediaId": "s21-ragna-labels-towels-as-alice-posts-note",
+      "desktopPath": "assets/vis-s21-ragna-labels-towels-as-alice-posts-note.png",
+      "portraitPath": "assets/vis-s21-ragna-labels-towels-as-alice-posts-note-portrait.png",
+      "sha256": "b883077f3d10650d136ea066e1eee7dc6f5d23b02d0fc1087990b1bcd0e05cb5",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

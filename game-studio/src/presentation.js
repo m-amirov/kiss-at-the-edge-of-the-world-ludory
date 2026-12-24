@@ -3010,6 +3010,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир смеются над историей соседской собаки",
         "en": "Alice and Damir laugh about the neighbor's dog"
       }
+    },
+    "s21-ragna-labels-towels-as-alice-posts-note": {
+      "kind": "cg",
+      "src": "assets/vis-s21-ragna-labels-towels-as-alice-posts-note.png",
+      "alt": {
+        "ru": "Рагна подписывает полотенца, Алиса оставляет записку на доске",
+        "en": "Ragna labels towels while Alice posts a drying-rack note"
+      }
     }
   },
   "beats": {
@@ -27022,6 +27030,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s57-alice-damir-laugh-about-neighbors-dog",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-intro-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s21-ragna-labels-towels-as-alice-posts-note",
           "mode": "replace-stage"
         }
       }
