@@ -18451,6 +18451,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s38-alice-nick-camera-free-square-bench",
+      "role": "cg",
+      "path": "assets/vis-s38-alice-nick-camera-free-square-bench.png",
+      "targetPath": "assets/vis-s38-alice-nick-camera-free-square-bench.png",
+      "sourceBlobSha": null,
+      "sha256": "688a4106f10ef75e21e023411977c02b3394995256a2b0906f74d961dc525015",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s38-alice-nick-camera-free-square-bench.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "688a4106f10ef75e21e023411977c02b3394995256a2b0906f74d961dc525015"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s38-alice-nick-camera-free-square-bench.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/cg/s38-alice-nick-ordinary-day.png",
+          "sourceBlobSha": "f0c68993a06872b42f4d1695037df64731097b5b",
+          "sha256": "c67f933507fe2e560fe805b15105eacdde757e419b0bdbded50eb4b553e6b935"
+        },
+        {
+          "path": "assets/vis-s38-alice-nick-ordinary-walk-after-choice.png",
+          "sourceBlobSha": null,
+          "sha256": "c33f5c347920eb881e68e5d05fb84b2e7775423c01ef62b526daa31a163d785a"
+        },
+        {
+          "path": "assets/vis-s38-alice-nick-ordinary-walk-after-choice-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "fee50cdd4dea0ada4913d5d52751e0c41cad232b02f857366347f408b966af98"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

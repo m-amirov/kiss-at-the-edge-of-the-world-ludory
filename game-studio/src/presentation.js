@@ -3146,6 +3146,14 @@ export const presentationData = {
         "ru": "Дамир предлагает Алисе купить горячий хлеб для группы",
         "en": "Damir invites Alice to buy warm bread for the group"
       }
+    },
+    "s38-alice-nick-camera-free-square-bench": {
+      "kind": "cg",
+      "src": "assets/vis-s38-alice-nick-camera-free-square-bench.png",
+      "alt": {
+        "ru": "Алиса и Ник отдыхают на скамье после прогулки без камеры",
+        "en": "Alice and Nick rest on the square bench after a camera-free walk"
+      }
     }
   },
   "beats": {
@@ -4374,7 +4382,7 @@ export const presentationData = {
       {
         "id": "visual-s38-alice-nick-ordinary-day-1",
         "cg": {
-          "mediaId": "s38-alice-nick-ordinary-day",
+          "mediaId": "s38-alice-nick-camera-free-square-bench",
           "mode": "replace-stage"
         }
       }

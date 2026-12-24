@@ -998,6 +998,10 @@
       "path": "assets/vis-s38-alice-invites-nick-ordinary-weekend.png",
       "sha256": "fa33db950d1b85d2780f021b6c29102824369889c3cab3404a5c06a2a9e22795"
     },
+    "s38-alice-nick-camera-free-square-bench": {
+      "path": "assets/vis-s38-alice-nick-camera-free-square-bench.png",
+      "sha256": "688a4106f10ef75e21e023411977c02b3394995256a2b0906f74d961dc525015"
+    },
     "s38-alice-nick-coffee-weather-joke": {
       "path": "assets/vis-s38-alice-nick-coffee-weather-joke.png",
       "sha256": "0fdcd5ec2597fe8f0b77d4f6f100e541860cdad80992cc53450b29f771c9a80c"
@@ -4570,6 +4574,15 @@
       "portraitPath": "assets/vis-s39-damir-invites-alice-to-buy-bread-portrait.png",
       "sha256": "f43cb1324dcc1b7fe5c4cb78dc79087e2905ffdd86a2ee7a2c765385106d89c0",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s38-alice-nick-camera-free-square-bench-portrait": {
+      "desktopMediaId": "s38-alice-nick-camera-free-square-bench",
+      "desktopPath": "assets/vis-s38-alice-nick-camera-free-square-bench.png",
+      "portraitPath": "assets/vis-s38-alice-nick-camera-free-square-bench-portrait.png",
+      "sha256": "97e420fdfe1d96a7f2eb4fe1a9a3c8983a7cddee02b9024d7a2b3c8922bb225a",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

@@ -14,6 +14,7 @@ const evidenceDir = resolve(process.env.M4_BROWSER_EVIDENCE_DIR || 'artifacts/m4
 const types = new Map([['.html', 'text/html'], ['.js', 'text/javascript'], ['.json', 'application/json'],
   ['.css', 'text/css'], ['.svg', 'image/svg+xml'], ['.webp', 'image/webp'], ['.png', 'image/png']]);
 const mobileCgCompositions = new Map([
+  ['s38-alice-nick-camera-free-square-bench', 'a1-portrait-original'],
   ['s39-damir-invites-alice-to-buy-bread', 'a1-portrait-original'],
   ['s39-alice-damir-musical-postcard-shop', 'a1-portrait-original'],
   ['damir-coffee-cg', 'a2-s03'],
@@ -29,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s38-alice-nick-camera-free-square-bench', 'vis-s38-alice-nick-camera-free-square-bench-portrait.png'],
   ['s39-damir-invites-alice-to-buy-bread', 'vis-s39-damir-invites-alice-to-buy-bread-portrait.png'],
   ['s39-alice-damir-musical-postcard-shop', 'vis-s39-alice-damir-musical-postcard-shop-portrait.png'],
   ['s39-alice-damir-repeat-unfamiliar-refrain', 'vis-s39-alice-damir-repeat-unfamiliar-refrain-portrait.png'],
@@ -522,6 +524,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's38-alice-nick-camera-free-square-bench': 'vis-s38-alice-nick-camera-free-square-bench.png',
       's39-damir-invites-alice-to-buy-bread': 'vis-s39-damir-invites-alice-to-buy-bread.png',
       's39-alice-damir-musical-postcard-shop': 'vis-s39-alice-damir-musical-postcard-shop.png',
       's39-alice-damir-repeat-unfamiliar-refrain': 'vis-s39-alice-damir-repeat-unfamiliar-refrain.png',
@@ -1107,6 +1110,7 @@ async function captureMobileViewports(page, prefix, beatId, variantId, label, me
 
 async function assertResponsiveSourceSwitch(page, mediaId, label) {
   const desktopFile = {
+    's38-alice-nick-camera-free-square-bench': 'vis-s38-alice-nick-camera-free-square-bench.png',
     's39-damir-invites-alice-to-buy-bread': 'vis-s39-damir-invites-alice-to-buy-bread.png',
     's39-alice-damir-musical-postcard-shop': 'vis-s39-alice-damir-musical-postcard-shop.png',
     'damir-coffee-cg': 'vis-s03-damir.png',
@@ -1643,7 +1647,7 @@ async function main() {
       ['s26-choice-alice-01', 0, new Map([['s26-route-choice', 3]]),
         'visual-s26-alice-choice-1', 'S26 Alice route', 's26-alice-group-decision'],
       ['s38-paused-01', 1, new Map([['s26-route-choice', 1], ['s33-c1-choice', 1], ['s36-route-choice', 0]]),
-        'visual-s38-alice-nick-ordinary-day-1', 'S38 ordinary day', 's38-alice-nick-ordinary-day'],
+        'visual-s38-alice-nick-ordinary-day-1', 'S38 camera-free ordinary day', 's38-alice-nick-camera-free-square-bench'],
       ['s39-active-01', 2, new Map([['s26-route-choice', 2]]),
         'visual-s39-alice-damir-walk-prelude-1', 'S39 musical postcard shop', 's39-alice-damir-musical-postcard-shop'],
     ];
