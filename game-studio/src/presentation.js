@@ -3394,6 +3394,14 @@ export const presentationData = {
         "ru": "Алиса и Эрик спокойно прощаются у двери гостевого дома",
         "en": "Alice and Eric say a polite goodbye at the guesthouse door"
       }
+    },
+    "s18-eric-selects-saved-song-for-future-drive": {
+      "kind": "cg",
+      "src": "assets/vis-s18-eric-selects-saved-song-for-future-drive.png",
+      "alt": {
+        "ru": "Эрик выбирает знакомую песню на предстоящую дорогу, Алиса предлагает подождать",
+        "en": "Eric selects a familiar song for the upcoming drive, Alice suggests waiting"
+      }
     }
   },
   "beats": {
@@ -27925,6 +27933,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s18-alice-eric-polite-goodbye-at-guesthouse-door",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-song-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s18-eric-selects-saved-song-for-future-drive",
           "mode": "replace-stage"
         }
       }

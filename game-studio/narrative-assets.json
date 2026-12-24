@@ -622,6 +622,10 @@
       "path": "assets/vis-s18-eric-returns-scarf-and-notes-song-on-map.png",
       "sha256": "5defd6ff3606a218eeb1988b3c6238c474320bd416b47095596b20088be62eb6"
     },
+    "s18-eric-selects-saved-song-for-future-drive": {
+      "path": "assets/vis-s18-eric-selects-saved-song-for-future-drive.png",
+      "sha256": "999a173ad7485f36f8907e277974955f9deadba574d27f0f1c63b1726f3d17ca"
+    },
     "s18-eric-thanks-alice-for-detour-notebook": {
       "path": "assets/vis-s18-eric-thanks-alice-for-detour-notebook.png",
       "sha256": "c7d73014947f1cc375b617cd29faab3bf41693b249877669b77e229a38776b03"
@@ -4973,6 +4977,15 @@
       "portraitPath": "assets/vis-s18-alice-eric-polite-goodbye-at-guesthouse-door-portrait.png",
       "sha256": "fe629bb62885df377383e59311b4c24f946bd6d84f2c4ac6e529bb8901b9509d",
       "dimensions": "940x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s18-eric-selects-saved-song-for-future-drive-portrait": {
+      "desktopMediaId": "s18-eric-selects-saved-song-for-future-drive",
+      "desktopPath": "assets/vis-s18-eric-selects-saved-song-for-future-drive.png",
+      "portraitPath": "assets/vis-s18-eric-selects-saved-song-for-future-drive-portrait.png",
+      "sha256": "dee42196668d72843a4577883d58dee7ac2e029aa1f7c5da34bebbb3f8085cf2",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
