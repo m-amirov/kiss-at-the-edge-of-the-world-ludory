@@ -57,7 +57,7 @@ html[data-mobile-preference="portrait"] header.reader-chrome .reader-chrome__act
 /* Source menu geometry: editorial title column over the admitted original cover. */
 .original-home {
   position: fixed; z-index: 25; inset: 0;
-  display: flex; align-items: center; overflow-y: auto;
+  display: flex; align-items: safe center; overflow-y: auto;
   padding: clamp(28px,6vw,88px) clamp(22px,8vw,150px);
   background-color: #0c1722;
   background-image: linear-gradient(90deg,rgba(5,13,20,.92),rgba(5,13,20,.66) 42%,rgba(5,13,20,.12) 78%),
@@ -95,6 +95,11 @@ html[data-mobile-preference="portrait"] header.reader-chrome .reader-chrome__act
 .original-home__settings button { min-height: 44px; margin: 0 8px 8px 0; }
 .original-home__settings label { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 12px; }
 .original-home__settings input[type=range] { width: min(220px,100%); min-height: 44px; accent-color: #e8be9c; }
+@media (min-width: 681px) and (max-height: 760px) {
+  .original-home:has(.original-home__settings:not([hidden])) { padding-block: 24px; }
+  .original-home:has(.original-home__settings:not([hidden])) h1 { font-size: clamp(44px,6vw,64px); margin: 8px 0 14px; }
+  .original-home:has(.original-home__settings:not([hidden])) .original-home__actions { margin-top: 16px; }
+}
 body.original-game[data-reading-size="large"] #game .ludory-narrative__panel > p { font-size: clamp(20px,2.6vw,25px); }
 
 /* Higher specificity overrides renderer-scoped defaults without editing them. */
