@@ -3362,6 +3362,14 @@ export const presentationData = {
         "ru": "Эрик спрашивает Алису о завтрашнем месте в машине без давления",
         "en": "Eric asks Alice about tomorrow's seat without pressure"
       }
+    },
+    "s18-eric-thanks-alice-for-detour-notebook": {
+      "kind": "cg",
+      "src": "assets/vis-s18-eric-thanks-alice-for-detour-notebook.png",
+      "alt": {
+        "ru": "Эрик благодарит Алису за обнаруженную ошибку на схеме обхода",
+        "en": "Eric thanks Alice for noticing the detour problem first"
+      }
     }
   },
   "beats": {
@@ -27848,6 +27856,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s18-eric-asks-about-tomorrows-seat-without-pressure",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-l-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s18-eric-thanks-alice-for-detour-notebook",
           "mode": "replace-stage"
         }
       }
