@@ -603,6 +603,9 @@ test('mobile admission fails closed for missing or tampered portrait PNGs', () =
     const tampered = { ...fixtureManifest, entries: [{ ...entry, sha256: '0'.repeat(64), licenseEvidence: { ...entry.licenseEvidence, sha256: '0'.repeat(64) } }] };
     writeFileSync(join(docsRoot, 'm4-mobile-assets.json'), `${JSON.stringify(tampered)}\n`);
     assert.throws(() => validateMobileAssets({ projectRoot, presentation }), /SHA-256 mismatch/);
+    const overlong = { ...fixtureManifest, entries: [{ ...entry, id: 'm'.repeat(65) }] };
+    writeFileSync(join(docsRoot, 'm4-mobile-assets.json'), `${JSON.stringify(overlong)}\n`);
+    assert.throws(() => validateMobileAssets({ projectRoot, presentation }), /unsafe Studio proof ID/);
   } finally {
     rmSync(fixtureRoot, { recursive: true, force: true });
   }
@@ -822,4 +825,15 @@ test('all reviewed restored original portraits switch only on mobile and retain 
   assert.equal(originalCgSource(desktop,390),portrait);assert.equal(originalCgSource(desktop,1920),desktop);assert.equal(originalCgMobileMode(desktop,390),'portrait');
  }
  for(const id of ['s19-hofn-pool','s27-egilsstadir-boardwalk','s33-nick-teaser-reveal','s53-nick-no-camera-pool']) assert.equal(active.has(id),false,'unreviewed or inconsistent source '+id);
+});
+
+
+test('all admitted mobile proof IDs conform to the native Studio 64-character contract', () => {
+  const proof=JSON.parse(readFileSync(join(studio,'narrative-assets.json'),'utf8'));
+  assert.equal(Object.keys(proof.mobileAssets).length,mobile.entries.length);
+  for(const entry of mobile.entries){
+    assert.match(entry.id,/^[a-z][a-z0-9_-]{0,63}$/,entry.id);
+    assert.equal(proof.mobileAssets[entry.id]?.portraitPath,entry.portraitPath,entry.id);
+    assert.equal(proof.mobileAssets[entry.id]?.sha256,entry.sha256,entry.id);
+  }
 });
