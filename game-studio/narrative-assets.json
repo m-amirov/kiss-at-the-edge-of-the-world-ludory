@@ -1294,6 +1294,10 @@
       "path": "assets/vis-s42-nick-bakery-phone-put-away.png",
       "sha256": "a4af3b36252a8acf8ddeb5b4c0db0845acc356cfb1af3552fba34082e81e67d3"
     },
+    "s43-alice-chooses-modern-city-book-in-bookstore": {
+      "path": "assets/vis-s43-alice-chooses-modern-city-book-in-bookstore.png",
+      "sha256": "e9ac49a8112ea34d1c3ccf60188d28b4b3b828fbf971aefb39bd499886a0c80f"
+    },
     "s44-eric-epilogue-month-later": {
       "path": "assets/vis-s44-eric-epilogue-month-later.png",
       "sha256": "d1987ead5dac9fd26c74694c8d64dadf73c6a79066c8c1c829f426cbf520a03b"
@@ -5506,6 +5510,15 @@
       "portraitPath": "assets/vis-s34-alice-rewrites-article-on-floor-beside-suitcase-portrait.png",
       "sha256": "52e94a5c970d1fea994fb131a176038efc93289bafc98207b6e3f6e1bbd33337",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s43-alice-chooses-modern-city-book-in-bookstore-portrait": {
+      "desktopMediaId": "s43-alice-chooses-modern-city-book-in-bookstore",
+      "desktopPath": "assets/vis-s43-alice-chooses-modern-city-book-in-bookstore.png",
+      "portraitPath": "assets/vis-s43-alice-chooses-modern-city-book-in-bookstore-portrait.png",
+      "sha256": "47bd7b5d6fc6391f9ce2610016f363869c125ff6a9353bcdce47cc53d42a745b",
+      "dimensions": "940x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

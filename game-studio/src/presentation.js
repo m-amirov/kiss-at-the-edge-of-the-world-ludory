@@ -3722,6 +3722,14 @@ export const presentationData = {
         "ru": "Алиса одна на полу возле чемодана переписывает абзац статьи",
         "en": "Alice rewrites a paragraph of her article alone on the floor beside her suitcase"
       }
+    },
+    "s43-alice-chooses-modern-city-book-in-bookstore": {
+      "kind": "cg",
+      "src": "assets/vis-s43-alice-chooses-modern-city-book-in-bookstore.png",
+      "alt": {
+        "ru": "Алиса перелистывает знакомую книгу и выбирает другую о современной городской жизни",
+        "en": "Alice browses an old story collection and chooses a different book about modern city life"
+      }
     }
   },
   "beats": {
@@ -28668,6 +28676,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s34-alice-rewrites-article-on-floor-beside-suitcase",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s43-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s43-alice-chooses-modern-city-book-in-bookstore",
           "mode": "replace-stage"
         }
       }
