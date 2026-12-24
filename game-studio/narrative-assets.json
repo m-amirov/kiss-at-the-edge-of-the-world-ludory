@@ -598,6 +598,10 @@
       "path": "assets/vis-s17-hofn-guesthouse.png",
       "sha256": "385b4795f708736ac0caa56d860eff9f1c4090f094f5a8c5af8cb342ca2dcc37"
     },
+    "s18-alice-eric-polite-goodbye-at-guesthouse-door": {
+      "path": "assets/vis-s18-alice-eric-polite-goodbye-at-guesthouse-door.png",
+      "sha256": "e01f004fc4db27d59933efab56f15bc238ad4d04fd86b7422b411d84763b045f"
+    },
     "s18-alice-eric-return-walk-without-handholding": {
       "path": "assets/vis-s18-alice-eric-return-walk-without-handholding.png",
       "sha256": "5bbccefe8b3d76b256e06cdffa6081335fe0b38452a36081145267df24707596"
@@ -4959,6 +4963,15 @@
       "desktopPath": "assets/vis-s18-alice-eric-return-walk-without-handholding.png",
       "portraitPath": "assets/vis-s18-alice-eric-return-walk-without-handholding-portrait.png",
       "sha256": "2321fec28521e4109ed6842d5b483004c03ece3a9b9842276bbe56af91b5477e",
+      "dimensions": "940x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s18-alice-eric-polite-goodbye-at-guesthouse-door-portrait": {
+      "desktopMediaId": "s18-alice-eric-polite-goodbye-at-guesthouse-door",
+      "desktopPath": "assets/vis-s18-alice-eric-polite-goodbye-at-guesthouse-door.png",
+      "portraitPath": "assets/vis-s18-alice-eric-polite-goodbye-at-guesthouse-door-portrait.png",
+      "sha256": "fe629bb62885df377383e59311b4c24f946bd6d84f2c4ac6e529bb8901b9509d",
       "dimensions": "940x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

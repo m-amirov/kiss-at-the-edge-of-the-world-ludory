@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s18-alice-eric-polite-goodbye-at-guesthouse-door', 'vis-s18-alice-eric-polite-goodbye-at-guesthouse-door-portrait.png'],
   ['s18-alice-eric-return-walk-without-handholding', 'vis-s18-alice-eric-return-walk-without-handholding-portrait.png'],
   ['s18-eric-returns-scarf-and-notes-song-on-map', 'vis-s18-eric-returns-scarf-and-notes-song-on-map-portrait.png'],
   ['s18-eric-thanks-alice-for-detour-notebook', 'vis-s18-eric-thanks-alice-for-detour-notebook-portrait.png'],
@@ -553,6 +554,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's18-alice-eric-polite-goodbye-at-guesthouse-door': 'vis-s18-alice-eric-polite-goodbye-at-guesthouse-door.png',
       's18-alice-eric-return-walk-without-handholding': 'vis-s18-alice-eric-return-walk-without-handholding.png',
       's18-eric-returns-scarf-and-notes-song-on-map': 'vis-s18-eric-returns-scarf-and-notes-song-on-map.png',
       's18-eric-thanks-alice-for-detour-notebook': 'vis-s18-eric-thanks-alice-for-detour-notebook.png',

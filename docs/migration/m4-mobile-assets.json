@@ -15056,6 +15056,49 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s18-alice-eric-polite-goodbye-at-guesthouse-door-portrait",
+      "desktopMediaId": "s18-alice-eric-polite-goodbye-at-guesthouse-door",
+      "desktopPath": "assets/vis-s18-alice-eric-polite-goodbye-at-guesthouse-door.png",
+      "portraitPath": "assets/vis-s18-alice-eric-polite-goodbye-at-guesthouse-door-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "fe629bb62885df377383e59311b4c24f946bd6d84f2c4ac6e529bb8901b9509d",
+      "dimensions": "940x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "fe629bb62885df377383e59311b4c24f946bd6d84f2c4ac6e529bb8901b9509d"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s18-alice-eric-polite-goodbye-at-guesthouse-door.png",
+          "sourceBlobSha": null,
+          "sha256": "e01f004fc4db27d59933efab56f15bc238ad4d04fd86b7422b411d84763b045f"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

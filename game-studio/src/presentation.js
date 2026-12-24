@@ -3386,6 +3386,14 @@ export const presentationData = {
         "ru": "Алиса и Эрик идут обратно рядом, без автоматического прикосновения",
         "en": "Alice and Eric walk back side by side without automatically holding hands"
       }
+    },
+    "s18-alice-eric-polite-goodbye-at-guesthouse-door": {
+      "kind": "cg",
+      "src": "assets/vis-s18-alice-eric-polite-goodbye-at-guesthouse-door.png",
+      "alt": {
+        "ru": "Алиса и Эрик спокойно прощаются у двери гостевого дома",
+        "en": "Alice and Eric say a polite goodbye at the guesthouse door"
+      }
     }
   },
   "beats": {
@@ -27908,6 +27916,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s18-alice-eric-return-walk-without-handholding",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-leave-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s18-alice-eric-polite-goodbye-at-guesthouse-door",
           "mode": "replace-stage"
         }
       }
