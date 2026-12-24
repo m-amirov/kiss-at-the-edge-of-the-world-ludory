@@ -3336,6 +3336,14 @@
         "ru": "Алиса и Эрик спокойно сидят рядом и договариваются о чае без расписания",
         "en": "Alice and Eric sit quietly beside each other and discuss tea without a schedule"
       }
+    },
+    "s18-host-pins-alices-safe-detour-diagram": {
+      "kind": "cg",
+      "src": "assets/vis-s18-host-pins-alices-safe-detour-diagram.png",
+      "alt": {
+        "ru": "Хозяйка закрепляет у двери схему безопасного обхода Алисы",
+        "en": "The guesthouse host pins Alice's safe detour diagram by the door"
+      }
     }
   },
   "beats": {
@@ -27795,6 +27803,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s28-alice-eric-sit-quietly-beside-car",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-common-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s18-host-pins-alices-safe-detour-diagram",
           "mode": "replace-stage"
         }
       }

@@ -626,6 +626,10 @@
       "path": "assets/vis-s18-hofn-room-morning.png",
       "sha256": "fc75aa2d8fbd96ae2ac78a0d47906b8f211680bebdff8bf1f2443894ce33f2ed"
     },
+    "s18-host-pins-alices-safe-detour-diagram": {
+      "path": "assets/vis-s18-host-pins-alices-safe-detour-diagram.png",
+      "sha256": "9605f0aa6595566db9f749bbccc4dad6ac4797fef5ad052eed42eeab6dd20efe"
+    },
     "s19-alice-finds-locker-wristband": {
       "path": "assets/vis-s19-alice-finds-locker-wristband.png",
       "sha256": "e9ac004c4a26776b967618a5e5ec3b58e49658b3d3e3caa38e2742c8b8fad356"
@@ -4881,6 +4885,15 @@
       "desktopPath": "assets/vis-s28-alice-eric-sit-quietly-beside-car.png",
       "portraitPath": "assets/vis-s28-alice-eric-sit-quietly-beside-car-portrait.png",
       "sha256": "6a81c2293d865c673ec4e7b8d1c105119e33df8fc26c15cb209628ac6dea679e",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s18-host-pins-alices-safe-detour-diagram-portrait": {
+      "desktopMediaId": "s18-host-pins-alices-safe-detour-diagram",
+      "desktopPath": "assets/vis-s18-host-pins-alices-safe-detour-diagram.png",
+      "portraitPath": "assets/vis-s18-host-pins-alices-safe-detour-diagram-portrait.png",
+      "sha256": "f8ea0706537d17c6750398e6ec7d3610f5dea4441cfffe61ee919cbbe757f712",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

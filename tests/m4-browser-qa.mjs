@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s18-host-pins-alices-safe-detour-diagram', 'vis-s18-host-pins-alices-safe-detour-diagram-portrait.png'],
   ['s28-alice-eric-sit-quietly-beside-car', 'vis-s28-alice-eric-sit-quietly-beside-car-portrait.png'],
   ['s28-alice-eric-dance-two-steps-at-car', 'vis-s28-alice-eric-dance-two-steps-at-car-portrait.png'],
   ['s28-eric-offers-alice-dry-socks-at-van', 'vis-s28-eric-offers-alice-dry-socks-at-van-portrait.png'],
@@ -547,6 +548,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's18-host-pins-alices-safe-detour-diagram': 'vis-s18-host-pins-alices-safe-detour-diagram.png',
       's28-alice-eric-sit-quietly-beside-car': 'vis-s28-alice-eric-sit-quietly-beside-car.png',
       's28-alice-eric-dance-two-steps-at-car': 'vis-s28-alice-eric-dance-two-steps-at-car.png',
       's28-eric-offers-alice-dry-socks-at-van': 'vis-s28-eric-offers-alice-dry-socks-at-van.png',
