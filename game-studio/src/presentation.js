@@ -4050,6 +4050,14 @@ export const presentationData = {
         "ru": "Алиса по дороге домой получает подтверждение вопроса для коптильни",
         "en": "Alice confirms the smokehouse interview question on her walk home"
       }
+    },
+    "s22-nick-records-consented-luggage-unload-at-seydisfjordur": {
+      "kind": "cg",
+      "src": "assets/vis-s22-nick-records-consented-luggage-unload-at-seydisfjordur.png",
+      "alt": {
+        "ru": "Ник с согласия группы снимает выгрузку вещей у гостевого дома в Сейдисфьордюре",
+        "en": "Nick briefly records the consented luggage unloading at Seydisfjordur"
+      }
     }
   },
   "beats": {
@@ -29437,6 +29445,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s24-alice-confirms-smokehouse-question-on-walk-home",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s22-common-b-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s22-nick-records-consented-luggage-unload-at-seydisfjordur",
           "mode": "replace-stage"
         }
       }

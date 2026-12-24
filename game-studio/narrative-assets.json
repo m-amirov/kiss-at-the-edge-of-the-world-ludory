@@ -850,6 +850,10 @@
       "path": "assets/vis-s21-ragna-labels-towels-as-alice-posts-note.png",
       "sha256": "6ae954d92ce89a200ebd9779dbd80ba1dcd208a4c0c2dd2936a2a04a24c98767"
     },
+    "s22-nick-records-consented-luggage-unload-at-seydisfjordur": {
+      "path": "assets/vis-s22-nick-records-consented-luggage-unload-at-seydisfjordur.png",
+      "sha256": "e050f06cb15eac0d8cacb35c5e8034fea3644118eae4009f4df97dc303e6de70"
+    },
     "s23-alice-closes-laptop-after-marina-reply": {
       "path": "assets/vis-s23-alice-closes-laptop-after-marina-reply.png",
       "sha256": "cc47daf8f77192889398af1bb9a74ec8c11a891a7fc8cb872cbb14840b4659b1"
@@ -6039,6 +6043,15 @@
       "portraitPath": "assets/vis-s24-alice-confirms-smokehouse-question-on-walk-home-portrait.png",
       "sha256": "9d7dcb7c2ab3f8e0b59a1f85ccac22e6b57a0c6a743b02042ceffce29c2d7987",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s22-nick-records-consented-luggage-unload-at-seydisfjordur-portrait": {
+      "desktopMediaId": "s22-nick-records-consented-luggage-unload-at-seydisfjordur",
+      "desktopPath": "assets/vis-s22-nick-records-consented-luggage-unload-at-seydisfjordur.png",
+      "portraitPath": "assets/vis-s22-nick-records-consented-luggage-unload-at-seydisfjordur-portrait.png",
+      "sha256": "022d7d6d711c5e8253cca80d72febd32d3d99135b7c5ca36d93404303f9a3eb6",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
