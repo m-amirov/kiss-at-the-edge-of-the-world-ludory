@@ -2954,6 +2954,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир идут к гавани на рассвете",
         "en": "Alice and Damir walk toward the harbor at dawn"
       }
+    },
+    "s57-alice-damir-watch-sunrise-on-stone-step": {
+      "kind": "cg",
+      "src": "assets/vis-s57-alice-damir-watch-sunrise-on-stone-step.png",
+      "alt": {
+        "ru": "Алиса и Дамир встречают рассвет на холодной ступеньке",
+        "en": "Alice and Damir watch the sunrise from the stone step"
+      }
     }
   },
   "beats": {
@@ -26903,6 +26911,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s57-alice-damir-walk-to-harbor-at-dawn",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s57-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s57-alice-damir-watch-sunrise-on-stone-step",
           "mode": "replace-stage"
         }
       }
