@@ -3042,6 +3042,14 @@ export const presentationData = {
         "ru": "Алиса читает утренний ответ Марины",
         "en": "Alice reads Marina's morning reply"
       }
+    },
+    "s21-alice-reviews-own-edits-with-private-notebook-closed": {
+      "kind": "cg",
+      "src": "assets/vis-s21-alice-reviews-own-edits-with-private-notebook-closed.png",
+      "alt": {
+        "ru": "Алиса проверяет свои правки, оставляя личный блокнот закрытым",
+        "en": "Alice reviews her own edits with her private notebook closed"
+      }
     }
   },
   "beats": {
@@ -27117,6 +27125,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s21-alice-reads-marinas-morning-reply",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-m-c-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s21-alice-reviews-own-edits-with-private-notebook-closed",
           "mode": "replace-stage"
         }
       }

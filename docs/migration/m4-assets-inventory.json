@@ -17776,6 +17776,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s21-alice-reviews-own-edits-with-private-notebook-closed",
+      "role": "cg",
+      "path": "assets/vis-s21-alice-reviews-own-edits-with-private-notebook-closed.png",
+      "targetPath": "assets/vis-s21-alice-reviews-own-edits-with-private-notebook-closed.png",
+      "sourceBlobSha": null,
+      "sha256": "ffeafd6ec09cf40941724be65214937dc6d759f6a3016ac089afdcc5092fef20",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s21-alice-reviews-own-edits-with-private-notebook-closed.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "ffeafd6ec09cf40941724be65214937dc6d759f6a3016ac089afdcc5092fef20"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s21-alice-reviews-own-edits-with-private-notebook-closed.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s21-alice-reads-marinas-morning-reply.png",
+          "sourceBlobSha": null,
+          "sha256": "3e54fc93747095e4834ffd7396ef5a61f76f2e6c088b9976e0bfd21e2a108934"
+        },
+        {
+          "path": "assets/vis-s21-alice-reads-marinas-morning-reply-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "cd823ea3b9ca437d20388ee68019f4a6a0f3a012a24d7e6e062469ad7b224bc7"
+        },
+        {
+          "path": "assets/cg/s21-alice-hofn-room.png",
+          "sourceBlobSha": "c6d374b976e8abb0310883988a3d83cebbf4118c",
+          "sha256": "0039e3ec3ddea4d771bb7b844d06a23f6c92a0ac1fc0ad42f0a2ffd64ce97683"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
