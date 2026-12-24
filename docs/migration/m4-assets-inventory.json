@@ -23406,6 +23406,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s41-four-friends-camera-free-waterfront-walk",
+      "role": "cg",
+      "path": "assets/vis-s41-four-friends-camera-free-waterfront-walk.png",
+      "targetPath": "assets/vis-s41-four-friends-camera-free-waterfront-walk.png",
+      "sourceBlobSha": null,
+      "sha256": "7ba1cbf1634c89a4ed86c1cf65b0e98e1ab698182c8118bdcfbb5819c83d255e",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s41-four-friends-camera-free-waterfront-walk.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "7ba1cbf1634c89a4ed86c1cf65b0e98e1ab698182c8118bdcfbb5819c83d255e"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s41-four-friends-camera-free-waterfront-walk.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s41-four-friends-arrive-reykjavik-luggage-thermos.png",
+          "sourceBlobSha": null,
+          "sha256": "398d13f4af9176012754d5fa4e2aa89da2d6e1a15c32c6cc9d80ca73e8bc13d6"
+        },
+        {
+          "path": "assets/backgrounds/reykjavik-harbour-master.webp",
+          "sourceBlobSha": "d45b97da6e4629e4c4b4daccccf6f84e42710f8b",
+          "sha256": "7737a290f8acf0240fb44520f75a6946769c937915683ac13bded53b7793b79b"
+        },
+        {
+          "path": "assets/vis-s23-group-returns-to-van-bread-four-cups-gull-joke.png",
+          "sourceBlobSha": null,
+          "sha256": "3222a43463c9559be940850cd6bdb6b5d435de7aaa6514052fbb637ac50a2ce1"
+        },
+        {
+          "path": "assets/vis-s23-group-returns-to-van-bread-four-cups-gull-joke-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "e3abd6d705b4d95cae264cfa3a49fbafd135a816fe3e4e98889ad7b07d3b2922"
+        },
+        {
+          "path": "assets/vis-s34-closed-route-group-discusses-tomorrow-opposite-sides-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "b5ff885835efc3b0e977e9ee37196686d04eab2cd1425481a1e2b0ddd1a4ef41"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
