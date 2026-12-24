@@ -20476,6 +20476,66 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s36-alice-puts-found-glove-in-van-door-pocket",
+      "role": "cg",
+      "path": "assets/vis-s36-alice-puts-found-glove-in-van-door-pocket.png",
+      "targetPath": "assets/vis-s36-alice-puts-found-glove-in-van-door-pocket.png",
+      "sourceBlobSha": null,
+      "sha256": "8e7b45d9fe6ffa1e3e55a733426d464fb8870820d87ff04231b849d1d516e5a8",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s36-alice-puts-found-glove-in-van-door-pocket.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "8e7b45d9fe6ffa1e3e55a733426d464fb8870820d87ff04231b849d1d516e5a8"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s36-alice-puts-found-glove-in-van-door-pocket.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s04-guesthouse-luggage-unload.png",
+          "sourceBlobSha": null,
+          "sha256": "ba3e7e55b367ec5eebc0b5d7feade4a04cbeca18258e55467e4a7e64dc6d1895"
+        },
+        {
+          "path": "assets/vis-s15-alice-closes-private-draft-in-van.png",
+          "sourceBlobSha": null,
+          "sha256": "184a8e5a185c89ab8163ba16d8d6c59a2066b654fafe507490b43bcf2468ae3c"
+        },
+        {
+          "path": "assets/vis-s05-bakery-exit-to-van-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "6759538129ce3acfc9d818ce4ab9bc91839427fcac29301b0a6e4c8132320bda"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

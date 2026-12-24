@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s36-alice-puts-found-glove-in-van-door-pocket', 'vis-s36-alice-puts-found-glove-in-van-door-pocket-portrait.png'],
   ['s60-alice-shares-four-uneven-chocolate-pieces', 'vis-s60-alice-shares-four-uneven-chocolate-pieces-portrait.png'],
   ['s60-nick-presents-crooked-napkin-route-to-alice', 'vis-s60-nick-presents-crooked-napkin-route-to-alice-portrait.png'],
   ['s60-alice-repairs-wooden-bird-head-with-tape', 'vis-s60-alice-repairs-wooden-bird-head-with-tape-portrait.png'],
@@ -561,6 +562,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's36-alice-puts-found-glove-in-van-door-pocket': 'vis-s36-alice-puts-found-glove-in-van-door-pocket.png',
       's60-alice-shares-four-uneven-chocolate-pieces': 'vis-s60-alice-shares-four-uneven-chocolate-pieces.png',
       's60-nick-presents-crooked-napkin-route-to-alice': 'vis-s60-nick-presents-crooked-napkin-route-to-alice.png',
       's60-alice-repairs-wooden-bird-head-with-tape': 'vis-s60-alice-repairs-wooden-bird-head-with-tape.png',

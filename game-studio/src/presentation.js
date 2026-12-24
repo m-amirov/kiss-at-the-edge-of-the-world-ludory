@@ -3450,6 +3450,14 @@ export const presentationData = {
         "ru": "Алиса делит шоколадку на четыре неровные части для друзей",
         "en": "Alice shares the chocolate bar in four uneven pieces with her friends"
       }
+    },
+    "s36-alice-puts-found-glove-in-van-door-pocket": {
+      "kind": "cg",
+      "src": "assets/vis-s36-alice-puts-found-glove-in-van-door-pocket.png",
+      "alt": {
+        "ru": "Алиса кладёт найденную перчатку в карман двери машины",
+        "en": "Alice puts the found glove in the van's door pocket"
+      }
     }
   },
   "beats": {
@@ -28062,6 +28070,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s60-alice-shares-four-uneven-chocolate-pieces",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s36-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s36-alice-puts-found-glove-in-van-door-pocket",
           "mode": "replace-stage"
         }
       }
