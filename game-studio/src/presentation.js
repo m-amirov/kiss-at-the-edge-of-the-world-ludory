@@ -4146,6 +4146,14 @@ export const presentationData = {
         "ru": "Алиса отмечает неделю без командировок в календаре на тропе",
         "en": "Alice marks a week without work travel in her calendar on the trail"
       }
+    },
+    "s64-nick-passes-hostess-note-alice-keeps-her-book": {
+      "kind": "cg",
+      "src": "assets/vis-s64-nick-passes-hostess-note-alice-keeps-her-book.png",
+      "alt": {
+        "ru": "Ник передаёт записку хозяйки, Алиса решает оставить книгу себе",
+        "en": "Nick passes the hostess note and Alice decides to keep her book"
+      }
     }
   },
   "beats": {
@@ -29659,6 +29667,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s64-alice-marks-week-without-travel-on-trail",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s64-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s64-nick-passes-hostess-note-alice-keeps-her-book",
           "mode": "replace-stage"
         }
       }

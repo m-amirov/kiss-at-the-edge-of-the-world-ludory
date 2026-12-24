@@ -25131,6 +25131,71 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s64-nick-passes-hostess-note-alice-keeps-her-book",
+      "role": "cg",
+      "path": "assets/vis-s64-nick-passes-hostess-note-alice-keeps-her-book.png",
+      "targetPath": "assets/vis-s64-nick-passes-hostess-note-alice-keeps-her-book.png",
+      "sourceBlobSha": null,
+      "sha256": "906318d4112f99e6b60e51083d95a832a43363027302354ce4928acd95ff3d19",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s64-nick-passes-hostess-note-alice-keeps-her-book.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "906318d4112f99e6b60e51083d95a832a43363027302354ce4928acd95ff3d19"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s64-nick-passes-hostess-note-alice-keeps-her-book.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/vis-s64-alice-rereads-proposal-at-guesthouse-before-send.png",
+          "sourceBlobSha": null,
+          "sha256": "6b06a39598db955fe84e61ecd1aa74ef5f0b473ad1ebdb6f4e5421924a40161b"
+        },
+        {
+          "path": "assets/vis-s62-alice-bookstore-choice-corrected.png",
+          "sourceBlobSha": null,
+          "sha256": "aa72660ff10a43bf2a3c1a16c5f1cb51bc696cb12d8b8eafbab84ee442373dd1"
+        },
+        {
+          "path": "assets/vis-s62-alice-announces-a-day-of-her-own-to-group.png",
+          "sourceBlobSha": null,
+          "sha256": "5df2b84357fbbc35ea276f42c4a2e62d1fa7e946b3b177633e92155713ae9064"
+        },
+        {
+          "path": "assets/vis-s62-alice-announces-a-day-of-her-own-to-group-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "95bcd7d4d0f0a9653d99a9fb5a8f456121047984d9427ca41e7623f10beefec8"
+        },
+        {
+          "path": "assets/vis-s22-nick-records-consented-luggage-unload-at-seydisfjordur-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "022d7d6d711c5e8253cca80d72febd32d3d99135b7c5ca36d93404303f9a3eb6"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

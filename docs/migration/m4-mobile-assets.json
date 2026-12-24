@@ -18826,6 +18826,49 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s64-nick-passes-hostess-note-alice-keeps-her-book-portrait",
+      "desktopMediaId": "s64-nick-passes-hostess-note-alice-keeps-her-book",
+      "desktopPath": "assets/vis-s64-nick-passes-hostess-note-alice-keeps-her-book.png",
+      "portraitPath": "assets/vis-s64-nick-passes-hostess-note-alice-keeps-her-book-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "c4ae1633953a3ee48d67e2f132fd080f9db95707700366d7be00d8f25335dfac",
+      "dimensions": "941x1671",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "c4ae1633953a3ee48d67e2f132fd080f9db95707700366d7be00d8f25335dfac"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s64-nick-passes-hostess-note-alice-keeps-her-book.png",
+          "sourceBlobSha": null,
+          "sha256": "906318d4112f99e6b60e51083d95a832a43363027302354ce4928acd95ff3d19"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
