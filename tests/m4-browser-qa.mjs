@@ -1664,8 +1664,9 @@ async function main() {
       await advanceToBeat(mobile.page, 's07-common-a-01');
       await assertPilotCue(mobile.page, 's07-common-a-01', 'visual-s07-kitchen-pasta-1', 'mobile S07 pasta', 's07-kitchen-pasta');
       await captureMobileViewports(mobile.page, 'mobile-s07-kitchen-pasta', 's07-common-a-01', 'visual-s07-kitchen-pasta-1', 'mobile S07 pasta', 's07-kitchen-pasta');
+      // S18-common-01 explicitly takes place in Alice's own room; not at breakfast.
       await advanceToBeat(mobile.page, 's18-common-01');
-      await assertPilotCue(mobile.page, 's18-common-01', 'visual-s18-hofn-breakfast-morning-1', 'mobile S18 day-ten morning', 's18-hofn-breakfast-morning');
+      await assertPilotCue(mobile.page, 's18-common-01', 'visual-s18-hofn-breakfast-morning-1', 'mobile S18 private reflection in room', 's21-alice-hofn-room');
       await mobile.page.screenshot({ path: join(evidenceDir, 'mobile-s18-day-ten-morning.png'), fullPage: true });
       assert.deepEqual(mobile.errors, [], `mobile JS errors: ${mobile.errors.join('; ')}`);
     } finally { await mobile.context.close(); }
@@ -1810,7 +1811,7 @@ async function main() {
         'Original S18 Eric walking choice', 's18-hofn-harbour');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s18-restored-choices.png'), fullPage: true });
       await advanceToBeat(desktop.page, 's18-common-01');
-      await assertPilotCue(desktop.page, 's18-common-01', 'visual-s18-hofn-breakfast-morning-1', 'S18 day-ten morning', 's18-hofn-breakfast-morning');
+      await assertPilotCue(desktop.page, 's18-common-01', 'visual-s18-hofn-breakfast-morning-1', 'S18 private reflection in room', 's21-alice-hofn-room');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s18-day-ten-morning.png'), fullPage: true });
       await advanceToBeat(desktop.page, 's18-common-02');
       await assertPilotCue(desktop.page, 's18-common-02', 'visual-s18-hofn-room-morning-1', 'S18 morning room', 's18-hofn-room-morning');
