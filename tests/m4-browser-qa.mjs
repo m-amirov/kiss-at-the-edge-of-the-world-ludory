@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s12-alice-damir-yield-at-shared-corridor-basin', 'vis-s12-alice-damir-yield-at-shared-corridor-basin-portrait.png'],
   ['s25-eric-shows-alice-two-course-testing-messages', 'vis-s25-eric-shows-alice-two-course-testing-messages-portrait.png'],
   ['s25-alice-returns-eric-course-page-with-two-questions', 'vis-s25-alice-returns-eric-course-page-with-two-questions-portrait.png'],
   ['s25-nick-shows-alice-producer-reply-with-damir', 'vis-s25-nick-shows-alice-producer-reply-with-damir-portrait.png'],
@@ -582,6 +583,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's12-alice-damir-yield-at-shared-corridor-basin': 'vis-s12-alice-damir-yield-at-shared-corridor-basin.png',
       's25-eric-shows-alice-two-course-testing-messages': 'vis-s25-eric-shows-alice-two-course-testing-messages.png',
       's25-alice-returns-eric-course-page-with-two-questions': 'vis-s25-alice-returns-eric-course-page-with-two-questions.png',
       's25-nick-shows-alice-producer-reply-with-damir': 'vis-s25-nick-shows-alice-producer-reply-with-damir.png',

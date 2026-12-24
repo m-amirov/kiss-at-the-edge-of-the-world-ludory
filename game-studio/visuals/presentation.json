@@ -3616,6 +3616,14 @@
         "ru": "Эрик показывает Алисе два сообщения о пробной программе",
         "en": "Eric shows Alice two messages about testing his course"
       }
+    },
+    "s12-alice-damir-yield-at-shared-corridor-basin": {
+      "kind": "cg",
+      "src": "assets/vis-s12-alice-damir-yield-at-shared-corridor-basin.png",
+      "alt": {
+        "ru": "Алиса и Дамир уступают друг другу место у общей раковины",
+        "en": "Alice and Damir make space for each other at the shared corridor washbasin"
+      }
     }
   },
   "beats": {
@@ -28445,6 +28453,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s25-eric-shows-alice-two-course-testing-messages",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-alice-damir-yield-at-shared-corridor-basin",
           "mode": "replace-stage"
         }
       }
