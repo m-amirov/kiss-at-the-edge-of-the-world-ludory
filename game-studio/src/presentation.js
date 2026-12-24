@@ -3274,6 +3274,14 @@ export const presentationData = {
         "ru": "Алиса ест горячую булочку, убрав телефон",
         "en": "Alice enjoys a hot cinnamon bun with her phone put away"
       }
+    },
+    "s62-alice-shows-group-cookbook-recipe-at-dinner": {
+      "kind": "cg",
+      "src": "assets/vis-s62-alice-shows-group-cookbook-recipe-at-dinner.png",
+      "alt": {
+        "ru": "Алиса показывает друзьям страницу с рецептом за ужином",
+        "en": "Alice shows the group the cookbook recipe at dinner"
+      }
     }
   },
   "beats": {
@@ -27643,6 +27651,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s62-alice-enjoys-hot-bun-with-phone-put-away",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s62-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s62-alice-shows-group-cookbook-recipe-at-dinner",
           "mode": "replace-stage"
         }
       }

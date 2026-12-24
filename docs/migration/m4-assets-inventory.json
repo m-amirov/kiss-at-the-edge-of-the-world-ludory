@@ -19316,6 +19316,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s62-alice-shows-group-cookbook-recipe-at-dinner",
+      "role": "cg",
+      "path": "assets/vis-s62-alice-shows-group-cookbook-recipe-at-dinner.png",
+      "targetPath": "assets/vis-s62-alice-shows-group-cookbook-recipe-at-dinner.png",
+      "sourceBlobSha": null,
+      "sha256": "41540e579f70563532d77428f5c8e1cca2e9bcb2a5925ea733f42f6d76aa8a91",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s62-alice-shows-group-cookbook-recipe-at-dinner.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "41540e579f70563532d77428f5c8e1cca2e9bcb2a5925ea733f42f6d76aa8a91"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s62-alice-shows-group-cookbook-recipe-at-dinner.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s48-final-breakfast-with-icelandic-cookbook.png",
+          "sourceBlobSha": null,
+          "sha256": "79d57b5f4f1be2636b47080755c5a416d71ac04d9348f2ea2d3bd6467fdd8f83"
+        },
+        {
+          "path": "assets/vis-s62-alice-bookstore-choice-corrected.png",
+          "sourceBlobSha": null,
+          "sha256": "aa72660ff10a43bf2a3c1a16c5f1cb51bc696cb12d8b8eafbab84ee442373dd1"
+        },
+        {
+          "path": "assets/vis-s62-alice-announces-a-day-of-her-own-to-group.png",
+          "sourceBlobSha": null,
+          "sha256": "5df2b84357fbbc35ea276f42c4a2e62d1fa7e946b3b177633e92155713ae9064"
+        },
+        {
+          "path": "assets/vis-s03-group-dinner-ordinary-greeting.png",
+          "sourceBlobSha": null,
+          "sha256": "1acfe17f7fbeff5ee3f97d0e9ebc306e0dcce07ab7da7e0db2e5ae1891cb47d0"
+        },
+        {
+          "path": "assets/vis-s53-nick-shows-confirmation-of-private-footage-deletion-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "13f44f06e4616fb6ebd3cc4bce7ca5a3c64f65da3f97e0ae2471a8f309d29fb7"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
