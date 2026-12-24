@@ -3226,6 +3226,14 @@ export const presentationData = {
         "ru": "Алиса сообщает друзьям, что проведёт день самостоятельно",
         "en": "Alice tells the group she will spend the day independently"
       }
+    },
+    "s62-alice-sits-alone-at-quiet-pool": {
+      "kind": "cg",
+      "src": "assets/vis-s62-alice-sits-alone-at-quiet-pool.png",
+      "alt": {
+        "ru": "Алиса спокойно сидит у бортика бассейна одна, без камеры и блокнота",
+        "en": "Alice sits alone beside the quiet pool without a camera or notebook"
+      }
     }
   },
   "beats": {
@@ -27523,6 +27531,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s62-alice-announces-a-day-of-her-own-to-group",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s62-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s62-alice-sits-alone-at-quiet-pool",
           "mode": "replace-stage"
         }
       }

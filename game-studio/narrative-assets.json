@@ -1498,6 +1498,10 @@
       "path": "assets/vis-s62-alice-bookstore-choice-corrected.png",
       "sha256": "aa72660ff10a43bf2a3c1a16c5f1cb51bc696cb12d8b8eafbab84ee442373dd1"
     },
+    "s62-alice-sits-alone-at-quiet-pool": {
+      "path": "assets/vis-s62-alice-sits-alone-at-quiet-pool.png",
+      "sha256": "0d79a11da63802192f993faaf61fe33a74347b29b308cb1ba565e87dedeb087d"
+    },
     "s63-alice-solo-concert": {
       "path": "assets/vis-s63-alice-solo-concert.webp",
       "sha256": "215afee53da5ff0fe1f9f4ccb2bdb3cc43449cec2dfee1a32f33126efb69660e"
@@ -4700,6 +4704,15 @@
       "portraitPath": "assets/vis-s62-alice-announces-a-day-of-her-own-to-group-portrait.png",
       "sha256": "95bcd7d4d0f0a9653d99a9fb5a8f456121047984d9427ca41e7623f10beefec8",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s62-alice-sits-alone-at-quiet-pool-portrait": {
+      "desktopMediaId": "s62-alice-sits-alone-at-quiet-pool",
+      "desktopPath": "assets/vis-s62-alice-sits-alone-at-quiet-pool.png",
+      "portraitPath": "assets/vis-s62-alice-sits-alone-at-quiet-pool-portrait.png",
+      "sha256": "2a910fe096c7b31e57d81dbff28bec5d9796254f62d37aa8837207fb4dd39a0b",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
