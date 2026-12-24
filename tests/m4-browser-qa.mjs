@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s36-mechanic-explains-resolved-tire-puncture', 'vis-s36-mechanic-explains-resolved-tire-puncture-portrait.png'],
   ['s36-damir-brings-coffee-while-eric-rests-at-garage', 'vis-s36-damir-brings-coffee-while-eric-rests-at-garage-portrait.png'],
   ['s36-alice-puts-found-glove-in-van-door-pocket', 'vis-s36-alice-puts-found-glove-in-van-door-pocket-portrait.png'],
   ['s60-alice-shares-four-uneven-chocolate-pieces', 'vis-s60-alice-shares-four-uneven-chocolate-pieces-portrait.png'],
@@ -563,6 +564,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's36-mechanic-explains-resolved-tire-puncture': 'vis-s36-mechanic-explains-resolved-tire-puncture.png',
       's36-damir-brings-coffee-while-eric-rests-at-garage': 'vis-s36-damir-brings-coffee-while-eric-rests-at-garage.png',
       's36-alice-puts-found-glove-in-van-door-pocket': 'vis-s36-alice-puts-found-glove-in-van-door-pocket.png',
       's60-alice-shares-four-uneven-chocolate-pieces': 'vis-s60-alice-shares-four-uneven-chocolate-pieces.png',

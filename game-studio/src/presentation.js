@@ -3466,6 +3466,14 @@ export const presentationData = {
         "ru": "Эрик отдыхает у сервиса, Дамир приносит кофе всем, Ник спрашивает о самочувствии",
         "en": "Eric rests outside the garage as Damir brings coffee and Nick asks how he feels"
       }
+    },
+    "s36-mechanic-explains-resolved-tire-puncture": {
+      "kind": "cg",
+      "src": "assets/vis-s36-mechanic-explains-resolved-tire-puncture.png",
+      "alt": {
+        "ru": "Мастер рассказывает о небольшом металлическом предмете после ремонта шины",
+        "en": "The mechanic explains the small metal fragment after the tire repair"
+      }
     }
   },
   "beats": {
@@ -28096,6 +28104,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s36-damir-brings-coffee-while-eric-rests-at-garage",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s36-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s36-mechanic-explains-resolved-tire-puncture",
           "mode": "replace-stage"
         }
       }
