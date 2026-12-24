@@ -2938,6 +2938,14 @@ export const presentationData = {
         "ru": "Эрик спрашивает Алису о её часе в кофейне",
         "en": "Eric asks Alice about her solo cafe hour"
       }
+    },
+    "s57-alice-damir-stairway-morning-coffee": {
+      "kind": "cg",
+      "src": "assets/vis-s57-alice-damir-stairway-morning-coffee.png",
+      "alt": {
+        "ru": "Алиса и Дамир встречаются на лестнице с двумя чашками кофе",
+        "en": "Alice and Damir meet on the stair landing with two coffees"
+      }
     }
   },
   "beats": {
@@ -26851,6 +26859,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s48-eric-asks-about-alices-solo-cafe-hour",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s57-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s57-alice-damir-stairway-morning-coffee",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s57-s39-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s57-alice-damir-stairway-morning-coffee",
           "mode": "replace-stage"
         }
       }

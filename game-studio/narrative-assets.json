@@ -1222,6 +1222,10 @@
       "path": "assets/vis-s56-cafe-musicians.webp",
       "sha256": "50b6d978cdecba97e5bedc2badc6e635d38968065b325c5b5c79beb9c3fad590"
     },
+    "s57-alice-damir-stairway-morning-coffee": {
+      "path": "assets/vis-s57-alice-damir-stairway-morning-coffee.png",
+      "sha256": "d4f66ef4783904cf2acdc5fef4b2f7669261a22f56cb5f1e6ef9d9ba985f2746"
+    },
     "s58-alice-salt-noticeboard": {
       "path": "assets/vis-s58-alice-salt-noticeboard.png",
       "sha256": "a5720b991b077affcf0201d3758e226e2100cba1c0de944b8b3b377c8147acf1"
@@ -4231,6 +4235,15 @@
       "desktopPath": "assets/vis-s48-eric-asks-about-alices-solo-cafe-hour.png",
       "portraitPath": "assets/vis-s48-eric-asks-about-alices-solo-cafe-hour-portrait.png",
       "sha256": "0edd2f586a640ae5d9b1c501f9aa833acfe068f23003bad7744a99052c25d698",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s57-alice-damir-stairway-morning-coffee-portrait": {
+      "desktopMediaId": "s57-alice-damir-stairway-morning-coffee",
+      "desktopPath": "assets/vis-s57-alice-damir-stairway-morning-coffee.png",
+      "portraitPath": "assets/vis-s57-alice-damir-stairway-morning-coffee-portrait.png",
+      "sha256": "2e4c171df64e941edfbeedbbf6968d651d7cd2163b92c58b225ace14712e8121",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
