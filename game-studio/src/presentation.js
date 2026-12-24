@@ -3162,6 +3162,14 @@ export const presentationData = {
         "ru": "Ник ест тёплую булочку с корицей, не доставая телефон",
         "en": "Nick enjoys a warm cinnamon bun without taking out his phone"
       }
+    },
+    "s53-nick-shows-confirmation-of-private-footage-deletion": {
+      "kind": "cg",
+      "src": "assets/vis-s53-nick-shows-confirmation-of-private-footage-deletion.png",
+      "alt": {
+        "ru": "Ник показывает Алисе подтверждение удаления личного фрагмента",
+        "en": "Nick shows Alice confirmation of deletion of the private footage"
+      }
     }
   },
   "beats": {
@@ -27369,6 +27377,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s53-nick-enjoys-warm-cinnamon-bun-without-phone",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s53-paused-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s53-nick-shows-confirmation-of-private-footage-deletion",
           "mode": "replace-stage"
         }
       }

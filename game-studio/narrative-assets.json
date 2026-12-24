@@ -1230,6 +1230,10 @@
       "path": "assets/vis-s53-nick-no-camera-pool.png",
       "sha256": "f1b6bb4204e8034520c5644f1e94e9019983c666962d67cfeb845ec94f29b8df"
     },
+    "s53-nick-shows-confirmation-of-private-footage-deletion": {
+      "path": "assets/vis-s53-nick-shows-confirmation-of-private-footage-deletion.png",
+      "sha256": "e06efc9bdb006428effd7e6f340e8651eb28bc01ffb050462834b43e52de503a"
+    },
     "s54-alice-accepts-nick-invitation-camera-free": {
       "path": "assets/vis-s54-alice-accepts-nick-invitation-camera-free.png",
       "sha256": "ba52de611a4d2862e3782a842a6557f91b92f7eb7a5e9098311aa1c4e563d1fd"
@@ -4595,6 +4599,15 @@
       "desktopPath": "assets/vis-s53-nick-enjoys-warm-cinnamon-bun-without-phone.png",
       "portraitPath": "assets/vis-s53-nick-enjoys-warm-cinnamon-bun-without-phone-portrait.png",
       "sha256": "6d2892eb3f852932f55e634490150cc9cf2ea6d8166131c51a92ab5486acba9b",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s53-nick-shows-confirmation-of-private-footage-deletion-portrait": {
+      "desktopMediaId": "s53-nick-shows-confirmation-of-private-footage-deletion",
+      "desktopPath": "assets/vis-s53-nick-shows-confirmation-of-private-footage-deletion.png",
+      "portraitPath": "assets/vis-s53-nick-shows-confirmation-of-private-footage-deletion-portrait.png",
+      "sha256": "13f44f06e4616fb6ebd3cc4bce7ca5a3c64f65da3f97e0ae2471a8f309d29fb7",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
