@@ -598,6 +598,10 @@
       "path": "assets/vis-s17-hofn-guesthouse.png",
       "sha256": "385b4795f708736ac0caa56d860eff9f1c4090f094f5a8c5af8cb342ca2dcc37"
     },
+    "s18-alice-eric-return-walk-without-handholding": {
+      "path": "assets/vis-s18-alice-eric-return-walk-without-handholding.png",
+      "sha256": "5bbccefe8b3d76b256e06cdffa6081335fe0b38452a36081145267df24707596"
+    },
     "s18-alice-takes-second-thermos": {
       "path": "assets/vis-s18-alice-takes-second-thermos.png",
       "sha256": "60f97b07e0d4a72cd5fab1da4deba78fe39c370b1682c407f1ff42ab9a6b7207"
@@ -4947,6 +4951,15 @@
       "portraitPath": "assets/vis-s18-eric-returns-scarf-and-notes-song-on-map-portrait.png",
       "sha256": "9bacc8846d8cbfde466a22e9b939cf1959844bc0966585f120f4e0889c57a404",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s18-alice-eric-return-walk-without-handholding-portrait": {
+      "desktopMediaId": "s18-alice-eric-return-walk-without-handholding",
+      "desktopPath": "assets/vis-s18-alice-eric-return-walk-without-handholding.png",
+      "portraitPath": "assets/vis-s18-alice-eric-return-walk-without-handholding-portrait.png",
+      "sha256": "2321fec28521e4109ed6842d5b483004c03ece3a9b9842276bbe56af91b5477e",
+      "dimensions": "940x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

@@ -3378,6 +3378,14 @@ export const presentationData = {
         "ru": "Эрик возвращает Алисе шарф и отмечает песню на своей карте",
         "en": "Eric returns Alice's scarf and notes the song on his map"
       }
+    },
+    "s18-alice-eric-return-walk-without-handholding": {
+      "kind": "cg",
+      "src": "assets/vis-s18-alice-eric-return-walk-without-handholding.png",
+      "alt": {
+        "ru": "Алиса и Эрик идут обратно рядом, без автоматического прикосновения",
+        "en": "Alice and Eric walk back side by side without automatically holding hands"
+      }
     }
   },
   "beats": {
@@ -27882,6 +27890,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s18-eric-returns-scarf-and-notes-song-on-map",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-kiss-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s18-alice-eric-return-walk-without-handholding",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-stay-06": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s18-alice-eric-return-walk-without-handholding",
           "mode": "replace-stage"
         }
       }
