@@ -1506,6 +1506,10 @@
       "path": "assets/vis-s62-alice-has-unhurried-breakfast-before-bookstore.png",
       "sha256": "52db9f9e7c2bd8ad9550dde38fa1c6f75e5c856753e4ba102bd6157464b614d0"
     },
+    "s62-alice-receives-friends-new-kettle-photo": {
+      "path": "assets/vis-s62-alice-receives-friends-new-kettle-photo.png",
+      "sha256": "6197b44b9d7d3d172f51602186ea5afa8820626058f21d097ff8a44ecc4d32bd"
+    },
     "s62-alice-reflects-on-choosing-her-own-pace": {
       "path": "assets/vis-s62-alice-reflects-on-choosing-her-own-pace.png",
       "sha256": "a397370c0eb5a25e83cc6c2d813bff13d92edbb6f4cbfc041aa8bc8e33f8d3cd"
@@ -4752,6 +4756,15 @@
       "portraitPath": "assets/vis-s62-alice-has-unhurried-breakfast-before-bookstore-portrait.png",
       "sha256": "d1fc3e7671a656a3879b2a3eecfdfe2ef3a758b5bbe1470de6c1e811e61f6c9e",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s62-alice-receives-friends-new-kettle-photo-portrait": {
+      "desktopMediaId": "s62-alice-receives-friends-new-kettle-photo",
+      "desktopPath": "assets/vis-s62-alice-receives-friends-new-kettle-photo.png",
+      "portraitPath": "assets/vis-s62-alice-receives-friends-new-kettle-photo-portrait.png",
+      "sha256": "62d5bf6789555438aa43a722e9c07770b498e98520ab2f64cb6c53917b6a33f7",
+      "dimensions": "942x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

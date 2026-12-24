@@ -19211,6 +19211,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s62-alice-receives-friends-new-kettle-photo",
+      "role": "cg",
+      "path": "assets/vis-s62-alice-receives-friends-new-kettle-photo.png",
+      "targetPath": "assets/vis-s62-alice-receives-friends-new-kettle-photo.png",
+      "sourceBlobSha": null,
+      "sha256": "6197b44b9d7d3d172f51602186ea5afa8820626058f21d097ff8a44ecc4d32bd",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s62-alice-receives-friends-new-kettle-photo.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "6197b44b9d7d3d172f51602186ea5afa8820626058f21d097ff8a44ecc4d32bd"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s62-alice-receives-friends-new-kettle-photo.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s62-alice-has-unhurried-breakfast-before-bookstore.png",
+          "sourceBlobSha": null,
+          "sha256": "52db9f9e7c2bd8ad9550dde38fa1c6f75e5c856753e4ba102bd6157464b614d0"
+        },
+        {
+          "path": "assets/vis-s62-alice-bookstore-choice-corrected.png",
+          "sourceBlobSha": null,
+          "sha256": "aa72660ff10a43bf2a3c1a16c5f1cb51bc696cb12d8b8eafbab84ee442373dd1"
+        },
+        {
+          "path": "assets/vis-s53-alice-receives-photo-of-empty-memory-card-at-night.png",
+          "sourceBlobSha": null,
+          "sha256": "4cf527f37453ad7f7025de4c91e73c8f41206f1748a96e0a9681238b9e5f2b7c"
+        },
+        {
+          "path": "assets/vis-s62-alice-has-unhurried-breakfast-before-bookstore-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "d1fc3e7671a656a3879b2a3eecfdfe2ef3a758b5bbe1470de6c1e811e61f6c9e"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

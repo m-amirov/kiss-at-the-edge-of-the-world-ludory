@@ -3258,6 +3258,14 @@ export const presentationData = {
         "ru": "Алиса спокойно завтракает у окна перед открытием книжного",
         "en": "Alice has an unhurried breakfast by the window before the bookstore opens"
       }
+    },
+    "s62-alice-receives-friends-new-kettle-photo": {
+      "kind": "cg",
+      "src": "assets/vis-s62-alice-receives-friends-new-kettle-photo.png",
+      "alt": {
+        "ru": "Алиса получает фото нового чайника подруги",
+        "en": "Alice receives a photo of her friend's new kettle"
+      }
     }
   },
   "beats": {
@@ -27609,6 +27617,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s62-alice-has-unhurried-breakfast-before-bookstore",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s62-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s62-alice-receives-friends-new-kettle-photo",
           "mode": "replace-stage"
         }
       }
