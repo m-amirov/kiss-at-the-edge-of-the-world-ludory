@@ -3306,6 +3306,14 @@ export const presentationData = {
         "ru": "Эрик достаёт маленькую сложенную запасную карту",
         "en": "Eric reveals his small folded backup map"
       }
+    },
+    "s28-alice-eric-read-parking-sign-together": {
+      "kind": "cg",
+      "src": "assets/vis-s28-alice-eric-read-parking-sign-together.png",
+      "alt": {
+        "ru": "Алиса и Эрик идут рядом и вместе читают указатель к парковке",
+        "en": "Alice and Eric walk side by side and read the parking sign together"
+      }
     }
   },
   "beats": {
@@ -27729,6 +27737,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s28-eric-reveals-folded-backup-map",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-alice-eric-read-parking-sign-together",
           "mode": "replace-stage"
         }
       }

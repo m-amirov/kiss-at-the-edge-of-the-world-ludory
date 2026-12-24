@@ -886,6 +886,10 @@
       "path": "assets/vis-s28-alice-asks-eric-to-lead-return-path.png",
       "sha256": "c7d6aa7458e846659e8b527e0e601be5fb4e9af8d862b44a34ecca4595efcc4d"
     },
+    "s28-alice-eric-read-parking-sign-together": {
+      "path": "assets/vis-s28-alice-eric-read-parking-sign-together.png",
+      "sha256": "58f9c758aeccada60e2a02df587e4bd42d8b53e247ba7714c44b57059f0cdd39"
+    },
     "s28-alice-leads-marked-trail-at-fork": {
       "path": "assets/vis-s28-alice-leads-marked-trail-at-fork.png",
       "sha256": "86cdaad4bfacf52a84893d66bff44daabfe62990c5daf067701f0d035b6c49f6"
@@ -4829,6 +4833,15 @@
       "desktopPath": "assets/vis-s28-eric-reveals-folded-backup-map.png",
       "portraitPath": "assets/vis-s28-eric-reveals-folded-backup-map-portrait.png",
       "sha256": "aa34ea66a592e67b5ee82b071ea0b7deff608fbd99595f19f5f88a8074f249e0",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s28-alice-eric-read-parking-sign-together-portrait": {
+      "desktopMediaId": "s28-alice-eric-read-parking-sign-together",
+      "desktopPath": "assets/vis-s28-alice-eric-read-parking-sign-together.png",
+      "portraitPath": "assets/vis-s28-alice-eric-read-parking-sign-together-portrait.png",
+      "sha256": "3a4eca481295e992c2c9bad28308e6d2525b5d09da3dd1fce56a0ede51325953",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

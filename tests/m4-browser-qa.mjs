@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s28-alice-eric-read-parking-sign-together', 'vis-s28-alice-eric-read-parking-sign-together-portrait.png'],
   ['s28-eric-reveals-folded-backup-map', 'vis-s28-eric-reveals-folded-backup-map-portrait.png'],
   ['s28-alice-asks-eric-to-lead-return-path', 'vis-s28-alice-asks-eric-to-lead-return-path-portrait.png'],
   ['s28-alice-leads-marked-trail-at-fork', 'vis-s28-alice-leads-marked-trail-at-fork-portrait.png'],
@@ -543,6 +544,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's28-alice-eric-read-parking-sign-together': 'vis-s28-alice-eric-read-parking-sign-together.png',
       's28-eric-reveals-folded-backup-map': 'vis-s28-eric-reveals-folded-backup-map.png',
       's28-alice-asks-eric-to-lead-return-path': 'vis-s28-alice-asks-eric-to-lead-return-path.png',
       's28-alice-leads-marked-trail-at-fork': 'vis-s28-alice-leads-marked-trail-at-fork.png',
