@@ -16641,6 +16641,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s34-closed-route-group-discusses-tomorrow-opposite-sides-portrait",
+      "desktopMediaId": "s34-closed-route-group-discusses-tomorrow-opposite-sides",
+      "desktopPath": "assets/vis-s34-closed-route-group-discusses-tomorrow-opposite-sides.png",
+      "portraitPath": "assets/vis-s34-closed-route-group-discusses-tomorrow-opposite-sides-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "b5ff885835efc3b0e977e9ee37196686d04eab2cd1425481a1e2b0ddd1a4ef41",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "b5ff885835efc3b0e977e9ee37196686d04eab2cd1425481a1e2b0ddd1a4ef41"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s34-closed-route-group-discusses-tomorrow-opposite-sides.png",
+          "sourceBlobSha": null,
+          "sha256": "ce2c0210d9774758db82f29246fcf107cb11d0903572dd0c7944413589a97a72"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

@@ -22186,6 +22186,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s34-closed-route-group-discusses-tomorrow-opposite-sides",
+      "role": "cg",
+      "path": "assets/vis-s34-closed-route-group-discusses-tomorrow-opposite-sides.png",
+      "targetPath": "assets/vis-s34-closed-route-group-discusses-tomorrow-opposite-sides.png",
+      "sourceBlobSha": null,
+      "sha256": "ce2c0210d9774758db82f29246fcf107cb11d0903572dd0c7944413589a97a72",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s34-closed-route-group-discusses-tomorrow-opposite-sides.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "ce2c0210d9774758db82f29246fcf107cb11d0903572dd0c7944413589a97a72"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s34-closed-route-group-discusses-tomorrow-opposite-sides.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/cg/s34-cancelled-evening.webp",
+          "sourceBlobSha": "cea69e840f3d8c454a8504a1733313727c43b7c6",
+          "sha256": "7a3a2182aed85797e45d3268e590a88e7485017714cfdc38e5ef8f2fe1ee184b"
+        },
+        {
+          "path": "assets/vis-s56-group-listens-to-music-on-paused-route.png",
+          "sourceBlobSha": null,
+          "sha256": "772c7944151c51528211146a27e1043d66f35d64e86babbe36bf16ddc17213a7"
+        },
+        {
+          "path": "assets/cg/s32-eric-calendar-crossroads.png",
+          "sourceBlobSha": "f39a2d4e7b18bd38f4341d70cdc727d4519d463b",
+          "sha256": "2c24734a24b7fbf58ea281e52f230813a9b07c5747dd7c590bc40a8800f1da92"
+        },
+        {
+          "path": "assets/vis-s34-damir-shares-clinic-date-and-own-decision.png",
+          "sourceBlobSha": null,
+          "sha256": "f2f9f1fb6eedc929ff612b218bb32f0f8f5511351a788a6e904f774a7ccba4df"
+        },
+        {
+          "path": "assets/vis-s56-group-listens-to-music-on-paused-route-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "edc3aed209bfc6bc5b7bb05948708556b7c59b68663b38e8885e9fc5603eedb2"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

@@ -3706,6 +3706,14 @@ export const presentationData = {
         "ru": "Дамир уходит к лестнице, Алиса обдумывает выбранную паузу",
         "en": "Damir walks toward the stairs while Alice considers her chosen pause"
       }
+    },
+    "s34-closed-route-group-discusses-tomorrow-opposite-sides": {
+      "kind": "cg",
+      "src": "assets/vis-s34-closed-route-group-discusses-tomorrow-opposite-sides.png",
+      "alt": {
+        "ru": "После отказа от романтического продолжения Алиса и Дамир сидят напротив за общим столом",
+        "en": "After closing their romantic relationship Alice and Damir sit opposite at the group table"
+      }
     }
   },
   "beats": {
@@ -28634,6 +28642,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s34-damir-leaves-toward-stairs-alice-chosen-pause",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-c1-c-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-closed-route-group-discusses-tomorrow-opposite-sides",
           "mode": "replace-stage"
         }
       }
