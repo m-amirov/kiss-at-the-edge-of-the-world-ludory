@@ -3946,6 +3946,14 @@ export const presentationData = {
         "ru": "Эрик предлагает Алисе сесть у окна до начала музыки",
         "en": "Eric invites Alice to sit by the window before the music begins"
       }
+    },
+    "s50-eric-shows-childhood-potato-flatbread-recipe": {
+      "kind": "cg",
+      "src": "assets/vis-s50-eric-shows-childhood-potato-flatbread-recipe.png",
+      "alt": {
+        "ru": "Эрик показывает Алисе рецепт картофельной лепёшки в книжном магазине",
+        "en": "Eric shows Alice his childhood potato flatbread recipe; the clerk sets two plain paper bookmarks"
+      }
     }
   },
   "beats": {
@@ -29207,6 +29215,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s49-eric-invites-alice-to-window-seat-quiet-callback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s50-active-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s50-eric-shows-childhood-potato-flatbread-recipe",
           "mode": "replace-stage"
         }
       }

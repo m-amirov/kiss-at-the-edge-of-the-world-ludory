@@ -23791,6 +23791,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s50-eric-shows-childhood-potato-flatbread-recipe",
+      "role": "cg",
+      "path": "assets/vis-s50-eric-shows-childhood-potato-flatbread-recipe.png",
+      "targetPath": "assets/vis-s50-eric-shows-childhood-potato-flatbread-recipe.png",
+      "sourceBlobSha": null,
+      "sha256": "a440b35709a139a4633630d2ab4549308145687489635f2aa18548084bc6b91d",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s50-eric-shows-childhood-potato-flatbread-recipe.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "a440b35709a139a4633630d2ab4549308145687489635f2aa18548084bc6b91d"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s50-eric-shows-childhood-potato-flatbread-recipe.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s62-alice-bookstore-choice-corrected.png",
+          "sourceBlobSha": null,
+          "sha256": "aa72660ff10a43bf2a3c1a16c5f1cb51bc696cb12d8b8eafbab84ee442373dd1"
+        },
+        {
+          "path": "assets/cg/s32-eric-calendar-crossroads.png",
+          "sourceBlobSha": "f39a2d4e7b18bd38f4341d70cdc727d4519d463b",
+          "sha256": "2c24734a24b7fbf58ea281e52f230813a9b07c5747dd7c590bc40a8800f1da92"
+        },
+        {
+          "path": "assets/vis-s25-alice-returns-eric-course-page-with-two-questions-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "f53a0f18b6772cee78836dcfd22b194e429abb16f22fcf06aac432859c1bd53f"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

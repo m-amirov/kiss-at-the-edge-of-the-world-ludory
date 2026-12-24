@@ -17806,6 +17806,49 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s50-eric-shows-childhood-potato-flatbread-recipe-portrait",
+      "desktopMediaId": "s50-eric-shows-childhood-potato-flatbread-recipe",
+      "desktopPath": "assets/vis-s50-eric-shows-childhood-potato-flatbread-recipe.png",
+      "portraitPath": "assets/vis-s50-eric-shows-childhood-potato-flatbread-recipe-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "ad9c594750eae3a611c40ac9a471d2f6ea0fbd9f9e7c1728af380b58e33c06bb",
+      "dimensions": "941x1671",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "ad9c594750eae3a611c40ac9a471d2f6ea0fbd9f9e7c1728af380b58e33c06bb"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s50-eric-shows-childhood-potato-flatbread-recipe.png",
+          "sourceBlobSha": null,
+          "sha256": "a440b35709a139a4633630d2ab4549308145687489635f2aa18548084bc6b91d"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

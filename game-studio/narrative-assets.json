@@ -1490,6 +1490,10 @@
       "path": "assets/vis-s49-reykjahlid-window-dance.png",
       "sha256": "35c546c606ed7d11be5ae5e3fad8bf737f52feae9e92e9fd334abe556c38b34f"
     },
+    "s50-eric-shows-childhood-potato-flatbread-recipe": {
+      "path": "assets/vis-s50-eric-shows-childhood-potato-flatbread-recipe.png",
+      "sha256": "a440b35709a139a4633630d2ab4549308145687489635f2aa18548084bc6b91d"
+    },
     "s52-glove-found": {
       "path": "assets/vis-s52-glove-found.webp",
       "sha256": "62baca9c9dea6701fd442f19530461da65eef798e61665a29367f6c29bc4c6a5"
@@ -5869,6 +5873,15 @@
       "desktopPath": "assets/vis-s49-eric-invites-alice-to-window-seat-quiet-callback.png",
       "portraitPath": "assets/vis-s49-eric-invites-alice-to-window-seat-quiet-callback-portrait.png",
       "sha256": "7148772a86c31c5d173b60a4ad37399c4b9527dbb9678717ad60fc3a972dad25",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s50-eric-shows-childhood-potato-flatbread-recipe-portrait": {
+      "desktopMediaId": "s50-eric-shows-childhood-potato-flatbread-recipe",
+      "desktopPath": "assets/vis-s50-eric-shows-childhood-potato-flatbread-recipe.png",
+      "portraitPath": "assets/vis-s50-eric-shows-childhood-potato-flatbread-recipe-portrait.png",
+      "sha256": "ad9c594750eae3a611c40ac9a471d2f6ea0fbd9f9e7c1728af380b58e33c06bb",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
