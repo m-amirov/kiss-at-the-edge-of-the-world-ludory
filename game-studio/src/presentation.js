@@ -3346,6 +3346,14 @@ export const presentationData = {
         "ru": "Хозяйка закрепляет у двери схему безопасного обхода Алисы",
         "en": "The guesthouse host pins Alice's safe detour diagram by the door"
       }
+    },
+    "s18-four-friends-pack-in-hall-before-morning-departure": {
+      "kind": "cg",
+      "src": "assets/vis-s18-four-friends-pack-in-hall-before-morning-departure.png",
+      "alt": {
+        "ru": "Четверо друзей собирают вещи в коридоре к утреннему выезду",
+        "en": "Four friends pack in the hallway for tomorrow morning's departure"
+      }
     }
   },
   "beats": {
@@ -27814,6 +27822,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s18-host-pins-alices-safe-detour-diagram",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-common-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s18-four-friends-pack-in-hall-before-morning-departure",
           "mode": "replace-stage"
         }
       }
