@@ -16291,6 +16291,66 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s37-nick-asks-for-more-late-breakfast",
+      "role": "cg",
+      "path": "assets/vis-s37-nick-asks-for-more-late-breakfast.png",
+      "targetPath": "assets/vis-s37-nick-asks-for-more-late-breakfast.png",
+      "sourceBlobSha": null,
+      "sha256": "6d53e4f1eb4f27386cd5e86f239efa7424e76156ff983b117b33d34dc3957ddd",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s37-nick-asks-for-more-late-breakfast.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "6d53e4f1eb4f27386cd5e86f239efa7424e76156ff983b117b33d34dc3957ddd"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s37-nick-asks-for-more-late-breakfast.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/backgrounds/s37-snaefellsnes-guesthouse-day.png",
+          "sourceBlobSha": "f6617b858c89a42f55ff966af7dffc0ce1e76515",
+          "sha256": "eaef888cc0f4d38058c4f8c58eba13818903dc1e26a264ae65fabd28050f60df"
+        },
+        {
+          "path": "assets/cg/s07-kitchen-pasta.png",
+          "sourceBlobSha": "8a6fc3ee078afa6a4a203d68ea7a3b9bdd0f2dff",
+          "sha256": "452ab108a997fd6371dd338635ddfe94bdbcf7b85a39fb552ae00fbcde3dd6df"
+        },
+        {
+          "path": "assets/vis-s54-group-applauds-at-karaoke-table-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "1025db34c459115c4c5b562ec6e681a85ec2ee5f7951a8bf4178b20b7acc48ba"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

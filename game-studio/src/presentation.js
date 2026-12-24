@@ -2826,6 +2826,14 @@ export const presentationData = {
         "ru": "Алиса и Эрик на ранней прогулке с одним термосом",
         "en": "Alice and Eric take an early walk with one thermos"
       }
+    },
+    "s37-nick-asks-for-more-late-breakfast": {
+      "kind": "cg",
+      "src": "assets/vis-s37-nick-asks-for-more-late-breakfast.png",
+      "alt": {
+        "ru": "Ник просит добавки за запоздалым завтраком",
+        "en": "Nick asks for a second helping at the late breakfast"
+      }
     }
   },
   "beats": {
@@ -26586,6 +26594,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s37-alice-eric-early-walk-with-one-thermos",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-c2-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-nick-asks-for-more-late-breakfast",
           "mode": "replace-stage"
         }
       }

@@ -934,6 +934,10 @@
       "path": "assets/vis-s37-eric-explains-weather-log-in-fishing-museum.png",
       "sha256": "d5fd85433c36d4130c2373842e14cd3ea841818a2089b30a50e3420830a21f0b"
     },
+    "s37-nick-asks-for-more-late-breakfast": {
+      "path": "assets/vis-s37-nick-asks-for-more-late-breakfast.png",
+      "sha256": "6d53e4f1eb4f27386cd5e86f239efa7424e76156ff983b117b33d34dc3957ddd"
+    },
     "s37-snaefellsnes-guesthouse-day": {
       "path": "assets/vis-s37-snaefellsnes-guesthouse-day.png",
       "sha256": "eaef888cc0f4d38058c4f8c58eba13818903dc1e26a264ae65fabd28050f60df"
@@ -4050,6 +4054,15 @@
       "portraitPath": "assets/vis-s37-alice-eric-early-walk-with-one-thermos-portrait.png",
       "sha256": "de55cfa23b0adea7a3fcb08f3cd82523623f3e590198e31aeb042eea81163cbf",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s37-nick-asks-for-more-late-breakfast-portrait": {
+      "desktopMediaId": "s37-nick-asks-for-more-late-breakfast",
+      "desktopPath": "assets/vis-s37-nick-asks-for-more-late-breakfast.png",
+      "portraitPath": "assets/vis-s37-nick-asks-for-more-late-breakfast-portrait.png",
+      "sha256": "3bda9715a786b1d10cb510a9b2cf08d3b2406fbf90eebd01e57ba509bd543feb",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
