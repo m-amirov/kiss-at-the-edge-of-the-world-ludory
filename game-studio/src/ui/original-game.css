@@ -97,8 +97,11 @@ html[data-mobile-preference="portrait"] header.reader-chrome .reader-chrome__act
 .original-home__settings input[type=range] { width: min(220px,100%); min-height: 44px; accent-color: #e8be9c; }
 @media (min-width: 681px) and (max-height: 760px) {
   .original-home:has(.original-home__settings:not([hidden])) { padding-block: 24px; }
-  .original-home:has(.original-home__settings:not([hidden])) h1 { font-size: clamp(44px,6vw,64px); margin: 8px 0 14px; }
-  .original-home:has(.original-home__settings:not([hidden])) .original-home__actions { margin-top: 16px; }
+  .original-home:has(.original-home__settings:not([hidden])) h1 { font-size: clamp(44px,5vw,56px); margin: 6px 0 10px; }
+  .original-home:has(.original-home__settings:not([hidden])) .original-home__summary { font-size: 16px; line-height: 1.4; }
+  .original-home:has(.original-home__settings:not([hidden])) .original-home__actions { margin-top: 12px; }
+  .original-home:has(.original-home__settings:not([hidden])) button { min-height: 44px; }
+  .original-home:has(.original-home__settings:not([hidden])) .original-home__settings { padding-block: 8px; }
 }
 body.original-game[data-reading-size="large"] #game .ludory-narrative__panel > p { font-size: clamp(20px,2.6vw,25px); }
 
