@@ -242,6 +242,10 @@
       "path": "assets/vis-s07-yellow-hat-signal-equipment.png",
       "sha256": "9ce7aac2e90a7b95cb2cef3337d790c05374718eed3b177641e69d08cbb95060"
     },
+    "s08-alice-looks-back-damir-closes-overfull-backpack": {
+      "path": "assets/vis-s08-alice-looks-back-damir-closes-overfull-backpack.png",
+      "sha256": "64033d5e91e954ae0ace126e86312baf5a88f1b50da56f9b16c6e666dec4777c"
+    },
     "s08-alice-returns-to-private-notebook-two-observations": {
       "path": "assets/vis-s08-alice-returns-to-private-notebook-two-observations.png",
       "sha256": "7ef0758dc2a6059efa475a955f77d62e103fd92cedcbdaf339969b422516baae"
@@ -6259,6 +6263,15 @@
       "desktopPath": "assets/vis-s08-alice-returns-to-private-notebook-two-observations.png",
       "portraitPath": "assets/vis-s08-alice-returns-to-private-notebook-two-observations-portrait.png",
       "sha256": "c375c3bad042082d9e56e8695c74a6a80c9437da87a748ea3c418e42e958d4c0",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s08-alice-looks-back-damir-closes-overfull-backpack-portrait": {
+      "desktopMediaId": "s08-alice-looks-back-damir-closes-overfull-backpack",
+      "desktopPath": "assets/vis-s08-alice-looks-back-damir-closes-overfull-backpack.png",
+      "portraitPath": "assets/vis-s08-alice-looks-back-damir-closes-overfull-backpack-portrait.png",
+      "sha256": "4857e4939a40fe5c36a5a0893326b7330a4e40b5b0ce86cdf5868b8fb20cf8a0",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

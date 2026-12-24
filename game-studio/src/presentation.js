@@ -4186,6 +4186,14 @@ export const presentationData = {
         "ru": "Алиса возвращается к личному блокноту и записывает два утренних наблюдения",
         "en": "Alice returns to her private notebook and writes two morning observations"
       }
+    },
+    "s08-alice-looks-back-damir-closes-overfull-backpack": {
+      "kind": "cg",
+      "src": "assets/vis-s08-alice-looks-back-damir-closes-overfull-backpack.png",
+      "alt": {
+        "ru": "Алиса оглядывается с лестницы, Дамир застёгивает переполненный рюкзак",
+        "en": "Alice looks back from the stairs while Damir closes his overfilled backpack"
+      }
     }
   },
   "beats": {
@@ -29744,6 +29752,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s08-alice-returns-to-private-notebook-two-observations",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-neutral-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-alice-looks-back-damir-closes-overfull-backpack",
           "mode": "replace-stage"
         }
       }
