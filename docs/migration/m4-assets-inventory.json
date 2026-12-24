@@ -20246,6 +20246,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s60-four-friends-show-intact-souvenirs-during-blackout",
+      "role": "cg",
+      "path": "assets/vis-s60-four-friends-show-intact-souvenirs-during-blackout.png",
+      "targetPath": "assets/vis-s60-four-friends-show-intact-souvenirs-during-blackout.png",
+      "sourceBlobSha": null,
+      "sha256": "010063bf518176b2fa1136401508c2bef3579e289f680efbb68ebe09ef8e4abd",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s60-four-friends-show-intact-souvenirs-during-blackout.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "010063bf518176b2fa1136401508c2bef3579e289f680efbb68ebe09ef8e4abd"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s60-four-friends-show-intact-souvenirs-during-blackout.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s60-blackout-dinner-damir-discovers-lemon-on-bread.png",
+          "sourceBlobSha": null,
+          "sha256": "419dc03ca7337ddd691dfd0e09a0a9f9b07c0bab052b4542dc2ca315766f0d8d"
+        },
+        {
+          "path": "assets/vis-s30-damir-corrects-chocolate-filling.png",
+          "sourceBlobSha": null,
+          "sha256": "1c6c7a092f68f39476018f9725cafee9aecca673ecbc388026c8b67ddced5e39"
+        },
+        {
+          "path": "assets/vis-s62-alice-shows-group-cookbook-recipe-at-dinner.png",
+          "sourceBlobSha": null,
+          "sha256": "41540e579f70563532d77428f5c8e1cca2e9bcb2a5925ea733f42f6d76aa8a91"
+        },
+        {
+          "path": "assets/vis-s60-blackout-dinner-damir-discovers-lemon-on-bread-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "051e18b010f3c45a70b9b8c8b3786c4e07041d1ef7ebb8b8676d54ffe91d478e"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

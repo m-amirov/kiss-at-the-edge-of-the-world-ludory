@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s60-four-friends-show-intact-souvenirs-during-blackout', 'vis-s60-four-friends-show-intact-souvenirs-during-blackout-portrait.png'],
   ['s60-blackout-dinner-damir-discovers-lemon-on-bread', 'vis-s60-blackout-dinner-damir-discovers-lemon-on-bread-portrait.png'],
   ['s18-eric-selects-saved-song-for-future-drive', 'vis-s18-eric-selects-saved-song-for-future-drive-portrait.png'],
   ['s18-alice-eric-polite-goodbye-at-guesthouse-door', 'vis-s18-alice-eric-polite-goodbye-at-guesthouse-door-portrait.png'],
@@ -556,6 +557,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's60-four-friends-show-intact-souvenirs-during-blackout': 'vis-s60-four-friends-show-intact-souvenirs-during-blackout.png',
       's60-blackout-dinner-damir-discovers-lemon-on-bread': 'vis-s60-blackout-dinner-damir-discovers-lemon-on-bread.png',
       's18-eric-selects-saved-song-for-future-drive': 'vis-s18-eric-selects-saved-song-for-future-drive.png',
       's18-alice-eric-polite-goodbye-at-guesthouse-door': 'vis-s18-alice-eric-polite-goodbye-at-guesthouse-door.png',

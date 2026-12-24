@@ -3410,6 +3410,14 @@ export const presentationData = {
         "ru": "Во время отключения света Дамир обнаруживает лимон на хлебе",
         "en": "During the blackout dinner Damir discovers lemon on his bread"
       }
+    },
+    "s60-four-friends-show-intact-souvenirs-during-blackout": {
+      "kind": "cg",
+      "src": "assets/vis-s60-four-friends-show-intact-souvenirs-during-blackout.png",
+      "alt": {
+        "ru": "Четверо друзей показывают друг другу четыре сувенира при фонарях",
+        "en": "Four friends show their four intact souvenirs during the blackout"
+      }
     }
   },
   "beats": {
@@ -27959,6 +27967,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s60-blackout-dinner-damir-discovers-lemon-on-bread",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s60-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s60-four-friends-show-intact-souvenirs-during-blackout",
           "mode": "replace-stage"
         }
       }
