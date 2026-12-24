@@ -1550,6 +1550,10 @@
       "path": "assets/vis-s50-eric-signs-postcard-for-sister-with-wooden-bird.png",
       "sha256": "4ae3030c0dc146b7e93c91ca171dfdbb973d287c4d7e98e41e7a5c3040d2445a"
     },
+    "s52-alice-recognizes-similar-puffin-postcard-callback": {
+      "path": "assets/vis-s52-alice-recognizes-similar-puffin-postcard-callback.png",
+      "sha256": "8002539be9f0e08132713885d3443349e76772d5ca061b61073926d747eb24be"
+    },
     "s52-cafe-owner-offers-unrelated-small-child-mitten": {
       "path": "assets/vis-s52-cafe-owner-offers-unrelated-small-child-mitten.png",
       "sha256": "eac69ac3c96f018956163933cae3a8528a7bd887614f6908c928da4f00c4ce43"
@@ -6143,6 +6147,15 @@
       "portraitPath": "assets/vis-s52-cafe-owner-offers-unrelated-small-child-mitten-portrait.png",
       "sha256": "13db35c97e0324b01f49d2f83e65f62e00f45ba920110b898f9b48424ee7ae3d",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s52-alice-recognizes-similar-puffin-postcard-callback-portrait": {
+      "desktopMediaId": "s52-alice-recognizes-similar-puffin-postcard-callback",
+      "desktopPath": "assets/vis-s52-alice-recognizes-similar-puffin-postcard-callback.png",
+      "portraitPath": "assets/vis-s52-alice-recognizes-similar-puffin-postcard-callback-portrait.png",
+      "sha256": "32957d54b50773c97bfbc7064d5d47e1aa2d52fb332543a022b95bcd242c885b",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

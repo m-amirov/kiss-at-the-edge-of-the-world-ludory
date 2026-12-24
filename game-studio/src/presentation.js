@@ -4114,6 +4114,14 @@ export const presentationData = {
         "ru": "Хозяйка кафе предлагает чужую детскую варежку с оторванной резинкой",
         "en": "Cafe owner offers an unrelated child's mitten with a broken elastic"
       }
+    },
+    "s52-alice-recognizes-similar-puffin-postcard-callback": {
+      "kind": "cg",
+      "src": "assets/vis-s52-alice-recognizes-similar-puffin-postcard-callback.png",
+      "alt": {
+        "ru": "Алиса узнаёт похожую открытку с тупиком, Ник предлагает отправить её",
+        "en": "Alice recognizes the similar puffin postcard and Nick suggests sending one"
+      }
     }
   },
   "beats": {
@@ -29591,6 +29599,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s52-cafe-owner-offers-unrelated-small-child-mitten",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s52-callback-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s52-alice-recognizes-similar-puffin-postcard-callback",
           "mode": "replace-stage"
         }
       }
