@@ -2898,6 +2898,14 @@ export const presentationData = {
         "ru": "Алиса предлагает друзьям встретиться снова",
         "en": "Alice invites all friends to meet again"
       }
+    },
+    "s48-alice-shows-shum-photo-to-nick-and-damir": {
+      "kind": "cg",
+      "src": "assets/vis-s48-alice-shows-shum-photo-to-nick-and-damir.png",
+      "alt": {
+        "ru": "Алиса показывает Нику и Дамиру снимок Шума",
+        "en": "Alice shows the Shum photograph to Nick and Damir"
+      }
     }
   },
   "beats": {
@@ -26766,6 +26774,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s48-alice-invites-friends-to-meet-again",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s48-route-damir-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s48-alice-shows-shum-photo-to-nick-and-damir",
           "mode": "replace-stage"
         }
       }
