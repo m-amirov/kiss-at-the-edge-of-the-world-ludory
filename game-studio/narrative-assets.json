@@ -850,6 +850,10 @@
       "path": "assets/vis-s21-ragna-labels-towels-as-alice-posts-note.png",
       "sha256": "6ae954d92ce89a200ebd9779dbd80ba1dcd208a4c0c2dd2936a2a04a24c98767"
     },
+    "s23-alice-closes-laptop-after-marina-reply": {
+      "path": "assets/vis-s23-alice-closes-laptop-after-marina-reply.png",
+      "sha256": "cc47daf8f77192889398af1bb9a74ec8c11a891a7fc8cb872cbb14840b4659b1"
+    },
     "s23-alice-confirms-tomorrow-smokehouse-visit-by-phone": {
       "path": "assets/vis-s23-alice-confirms-tomorrow-smokehouse-visit-by-phone.png",
       "sha256": "1f02fa9d8c2671ae4d14003ff71ae6d7d6f8a23783549bc43d7220ea709828f5"
@@ -5610,6 +5614,15 @@
       "portraitPath": "assets/vis-s23-alice-confirms-tomorrow-smokehouse-visit-by-phone-portrait.png",
       "sha256": "0348a47776677547c5e0b46e8a41556817e3b83bccfd2723db7790676c1ae5fd",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s23-alice-closes-laptop-after-marina-reply-portrait": {
+      "desktopMediaId": "s23-alice-closes-laptop-after-marina-reply",
+      "desktopPath": "assets/vis-s23-alice-closes-laptop-after-marina-reply.png",
+      "portraitPath": "assets/vis-s23-alice-closes-laptop-after-marina-reply-portrait.png",
+      "sha256": "a2b171be4aec2077ca22e6a796ce3c24c87da81f5ac1c804b3dcf4e6d404b287",
+      "dimensions": "942x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

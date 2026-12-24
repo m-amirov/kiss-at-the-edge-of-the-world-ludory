@@ -3786,6 +3786,14 @@ export const presentationData = {
         "ru": "Алиса звонит в коптильню и записывает адрес, хозяйка гостевого дома показывает место для обуви",
         "en": "Alice calls the smokehouse and notes the address while the guesthouse hostess points out the boot mat"
       }
+    },
+    "s23-alice-closes-laptop-after-marina-reply": {
+      "kind": "cg",
+      "src": "assets/vis-s23-alice-closes-laptop-after-marina-reply.png",
+      "alt": {
+        "ru": "Алиса закрывает ноутбук после отправки абзаца и ответа Марины",
+        "en": "Alice closes her laptop after sending the paragraph and receiving Marina's reply"
+      }
     }
   },
   "beats": {
@@ -28822,6 +28830,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s23-alice-confirms-tomorrow-smokehouse-visit-by-phone",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-repair-roles-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-alice-closes-laptop-after-marina-reply",
           "mode": "replace-stage"
         }
       }

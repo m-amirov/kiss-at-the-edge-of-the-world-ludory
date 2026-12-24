@@ -22706,6 +22706,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s23-alice-closes-laptop-after-marina-reply",
+      "role": "cg",
+      "path": "assets/vis-s23-alice-closes-laptop-after-marina-reply.png",
+      "targetPath": "assets/vis-s23-alice-closes-laptop-after-marina-reply.png",
+      "sourceBlobSha": null,
+      "sha256": "cc47daf8f77192889398af1bb9a74ec8c11a891a7fc8cb872cbb14840b4659b1",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s23-alice-closes-laptop-after-marina-reply.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "cc47daf8f77192889398af1bb9a74ec8c11a891a7fc8cb872cbb14840b4659b1"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s23-alice-closes-laptop-after-marina-reply.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s23-alice-confirms-tomorrow-smokehouse-visit-by-phone.png",
+          "sourceBlobSha": null,
+          "sha256": "1f02fa9d8c2671ae4d14003ff71ae6d7d6f8a23783549bc43d7220ea709828f5"
+        },
+        {
+          "path": "assets/vis-s34-alice-rewrites-article-on-floor-beside-suitcase.png",
+          "sourceBlobSha": null,
+          "sha256": "655a5d6a41ae2d0e44fa445970104059df4d00209e03e2c81d3bf6dc80bb3bb6"
+        },
+        {
+          "path": "assets/vis-s23-alice-confirms-tomorrow-smokehouse-visit-by-phone-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "0348a47776677547c5e0b46e8a41556817e3b83bccfd2723db7790676c1ae5fd"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
