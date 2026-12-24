@@ -22601,6 +22601,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s23-group-returns-to-van-bread-four-cups-gull-joke",
+      "role": "cg",
+      "path": "assets/vis-s23-group-returns-to-van-bread-four-cups-gull-joke.png",
+      "targetPath": "assets/vis-s23-group-returns-to-van-bread-four-cups-gull-joke.png",
+      "sourceBlobSha": null,
+      "sha256": "3222a43463c9559be940850cd6bdb6b5d435de7aaa6514052fbb637ac50a2ce1",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s23-group-returns-to-van-bread-four-cups-gull-joke.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "3222a43463c9559be940850cd6bdb6b5d435de7aaa6514052fbb637ac50a2ce1"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s23-group-returns-to-van-bread-four-cups-gull-joke.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/cg/s23-eric-harbor-plan.png",
+          "sourceBlobSha": "25d0c9d2d37aee079513da401bd64346062e5459",
+          "sha256": "5d49a086898a4dccbde332a8681ee3c99d52df326bc0236515512a51b979918e"
+        },
+        {
+          "path": "assets/vis-s14-group-water-check-at-van.png",
+          "sourceBlobSha": null,
+          "sha256": "ac9f6e6e09d324acc9da0d8abbf81c565a6199b728f8865981be2aeaae2902e7"
+        },
+        {
+          "path": "assets/vis-s25-three-friends-offer-alice-independent-trip.png",
+          "sourceBlobSha": null,
+          "sha256": "109a468ba38aaec44f857655034d1d0ca825bf5859daa352f5e9623296ee3acc"
+        },
+        {
+          "path": "assets/vis-s25-damir-holds-door-as-alice-reaches-for-jacket-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "168651d4a3a1c5443635977d6ba661801efacce47525cde5c85367fbd46181db"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

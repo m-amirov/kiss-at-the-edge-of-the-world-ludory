@@ -3770,6 +3770,14 @@ export const presentationData = {
         "ru": "Алиса спокойно гуляет одна по городу с выключенным телефоном",
         "en": "Alice walks calmly through the city alone with her phone switched off"
       }
+    },
+    "s23-group-returns-to-van-bread-four-cups-gull-joke": {
+      "kind": "cg",
+      "src": "assets/vis-s23-group-returns-to-van-bread-four-cups-gull-joke.png",
+      "alt": {
+        "ru": "Четверо друзей возвращаются к машине с хлебом и четырьмя стаканами, Алиса смеётся над шуткой Эрика",
+        "en": "The four friends return to the van with bread and four cups as Alice laughs at Eric's joke"
+      }
     }
   },
   "beats": {
@@ -28779,6 +28787,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s43-alice-walks-city-alone-with-phone-off",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-common-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-group-returns-to-van-bread-four-cups-gull-joke",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-common-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-group-returns-to-van-bread-four-cups-gull-joke",
           "mode": "replace-stage"
         }
       }

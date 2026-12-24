@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s23-group-returns-to-van-bread-four-cups-gull-joke', 'vis-s23-group-returns-to-van-bread-four-cups-gull-joke-portrait.png'],
   ['s43-alice-walks-city-alone-with-phone-off', 'vis-s43-alice-walks-city-alone-with-phone-off-portrait.png'],
   ['s43-alice-tells-acquaintance-about-road-and-pauses', 'vis-s43-alice-tells-acquaintance-about-road-and-pauses-portrait.png'],
   ['s43-alice-independent-evening-before-choice', 'vis-s43-alice-independent-evening-before-choice-portrait.png'],
@@ -601,6 +602,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's23-group-returns-to-van-bread-four-cups-gull-joke': 'vis-s23-group-returns-to-van-bread-four-cups-gull-joke.png',
       's43-alice-walks-city-alone-with-phone-off': 'vis-s43-alice-walks-city-alone-with-phone-off.png',
       's43-alice-tells-acquaintance-about-road-and-pauses': 'vis-s43-alice-tells-acquaintance-about-road-and-pauses.png',
       's43-alice-independent-evening-before-choice': 'vis-s43-alice-independent-evening-before-choice.png',
