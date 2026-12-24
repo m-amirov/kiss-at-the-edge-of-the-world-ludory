@@ -20691,6 +20691,71 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s36-group-organizes-coffee-while-eric-talks-to-mechanic",
+      "role": "cg",
+      "path": "assets/vis-s36-group-organizes-coffee-while-eric-talks-to-mechanic.png",
+      "targetPath": "assets/vis-s36-group-organizes-coffee-while-eric-talks-to-mechanic.png",
+      "sourceBlobSha": null,
+      "sha256": "17f9e0df6d35d2eaa16472be1048c12c639240869ad6831c85c12cc2b023b7d5",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s36-group-organizes-coffee-while-eric-talks-to-mechanic.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "17f9e0df6d35d2eaa16472be1048c12c639240869ad6831c85c12cc2b023b7d5"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s36-group-organizes-coffee-while-eric-talks-to-mechanic.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/vis-s36-damir-brings-coffee-while-eric-rests-at-garage.png",
+          "sourceBlobSha": null,
+          "sha256": "7a6f5058b47fe283ff9e673514d8be68963c8a808218bb0f9e460eae7b336745"
+        },
+        {
+          "path": "assets/vis-s36-mechanic-explains-resolved-tire-puncture.png",
+          "sourceBlobSha": null,
+          "sha256": "1703a1c6a789ff20c4a82241d04d4a63f81f90a72e059fb18c6b16b224e86a5c"
+        },
+        {
+          "path": "assets/vis-s36-mechanic-explains-resolved-tire-puncture-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "1bc36c31bac9f70104fe6eaea7ecdb52a43701dfed2ef57a04fb2a122e7313fa"
+        },
+        {
+          "path": "assets/vis-s18-four-friends-pack-in-hall-before-morning-departure-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "c8a7bf739c989b19d8b2898ada06cbd1e686cab62259962645a11c8272a3a44a"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

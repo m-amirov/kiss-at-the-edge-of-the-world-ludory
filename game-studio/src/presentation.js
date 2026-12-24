@@ -3482,6 +3482,14 @@ export const presentationData = {
         "ru": "Алиса спокойно размышляет, как провести ожидание ремонта",
         "en": "Alice quietly reflects on how to spend the repair wait"
       }
+    },
+    "s36-group-organizes-coffee-while-eric-talks-to-mechanic": {
+      "kind": "cg",
+      "src": "assets/vis-s36-group-organizes-coffee-while-eric-talks-to-mechanic.png",
+      "alt": {
+        "ru": "Друзья устраиваются в зоне ожидания, Дамир находит горячую воду, Эрик разговаривает с мастером",
+        "en": "Friends organize a waiting table and hot water while Eric talks to the mechanic"
+      }
     }
   },
   "beats": {
@@ -28130,6 +28138,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s36-alice-reflects-how-to-spend-repair-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s36-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s36-group-organizes-coffee-while-eric-talks-to-mechanic",
           "mode": "replace-stage"
         }
       }
