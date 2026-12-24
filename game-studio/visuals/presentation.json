@@ -3504,6 +3504,14 @@
         "ru": "После ремонта друзья гуляют до маленького кафе, Ник фотографирует вывеску, Дамир покупает печенье",
         "en": "After the repair the group walks to a small cafe, Nick photographs the sign and Damir buys cookies"
       }
+    },
+    "s36-group-talks-about-radio-with-repair-receipt": {
+      "kind": "cg",
+      "src": "assets/vis-s36-group-talks-about-radio-with-repair-receipt.png",
+      "alt": {
+        "ru": "Друзья у окна кафе обсуждают музыку, Эрик показывает чек за ремонт",
+        "en": "Friends talk about the radio by the cafe window as Eric shows the repair receipt"
+      }
     }
   },
   "beats": {
@@ -28179,6 +28187,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s36-group-visits-small-cafe-after-repair-walk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s36-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s36-group-talks-about-radio-with-repair-receipt",
           "mode": "replace-stage"
         }
       }

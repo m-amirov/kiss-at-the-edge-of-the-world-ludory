@@ -1018,6 +1018,10 @@
       "path": "assets/vis-s36-group-organizes-coffee-while-eric-talks-to-mechanic.png",
       "sha256": "17f9e0df6d35d2eaa16472be1048c12c639240869ad6831c85c12cc2b023b7d5"
     },
+    "s36-group-talks-about-radio-with-repair-receipt": {
+      "path": "assets/vis-s36-group-talks-about-radio-with-repair-receipt.png",
+      "sha256": "6221d4dcef68eb6db6c9f5ff2ffa497b6aa2bb470ef035ebbd34c75fcf041447"
+    },
     "s36-group-visits-small-cafe-after-repair-walk": {
       "path": "assets/vis-s36-group-visits-small-cafe-after-repair-walk.png",
       "sha256": "349f2a096b237713f5a64e2e45261a66cd6539364d231f8b5490f86b41102014"
@@ -5155,6 +5159,15 @@
       "portraitPath": "assets/vis-s36-group-visits-small-cafe-after-repair-walk-portrait.png",
       "sha256": "157eb5c03982e9c75909b52d6514d86c34b29f254857bb58d6a3647e12dc3435",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s36-group-talks-about-radio-with-repair-receipt-portrait": {
+      "desktopMediaId": "s36-group-talks-about-radio-with-repair-receipt",
+      "desktopPath": "assets/vis-s36-group-talks-about-radio-with-repair-receipt.png",
+      "portraitPath": "assets/vis-s36-group-talks-about-radio-with-repair-receipt-portrait.png",
+      "sha256": "2d8a1e0b385b7fd2b31ac87c7d69ddda4e6bbe5386c66482a84cdc899e8afa52",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

@@ -20856,6 +20856,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s36-group-talks-about-radio-with-repair-receipt",
+      "role": "cg",
+      "path": "assets/vis-s36-group-talks-about-radio-with-repair-receipt.png",
+      "targetPath": "assets/vis-s36-group-talks-about-radio-with-repair-receipt.png",
+      "sourceBlobSha": null,
+      "sha256": "6221d4dcef68eb6db6c9f5ff2ffa497b6aa2bb470ef035ebbd34c75fcf041447",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s36-group-talks-about-radio-with-repair-receipt.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "6221d4dcef68eb6db6c9f5ff2ffa497b6aa2bb470ef035ebbd34c75fcf041447"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s36-group-talks-about-radio-with-repair-receipt.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s36-group-visits-small-cafe-after-repair-walk.png",
+          "sourceBlobSha": null,
+          "sha256": "349f2a096b237713f5a64e2e45261a66cd6539364d231f8b5490f86b41102014"
+        },
+        {
+          "path": "assets/vis-s36-group-organizes-coffee-while-eric-talks-to-mechanic.png",
+          "sourceBlobSha": null,
+          "sha256": "17f9e0df6d35d2eaa16472be1048c12c639240869ad6831c85c12cc2b023b7d5"
+        },
+        {
+          "path": "assets/vis-s60-four-friends-show-intact-souvenirs-during-blackout.png",
+          "sourceBlobSha": null,
+          "sha256": "010063bf518176b2fa1136401508c2bef3579e289f680efbb68ebe09ef8e4abd"
+        },
+        {
+          "path": "assets/vis-s62-alice-shows-group-cookbook-recipe-at-dinner-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "58ee2bd0936b57782547f6cf315b011edb635cddc13a9c17edaef8ab56eba49f"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
