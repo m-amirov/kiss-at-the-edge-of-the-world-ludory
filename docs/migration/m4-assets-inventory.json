@@ -15966,6 +15966,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s54-nick-recalls-camera-free-coffee",
+      "role": "cg",
+      "path": "assets/vis-s54-nick-recalls-camera-free-coffee.png",
+      "targetPath": "assets/vis-s54-nick-recalls-camera-free-coffee.png",
+      "sourceBlobSha": null,
+      "sha256": "c43812d6f88cce168acf8e23b29b981c5110761baa410ed58884a9fafe9d20b6",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s54-nick-recalls-camera-free-coffee.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "c43812d6f88cce168acf8e23b29b981c5110761baa410ed58884a9fafe9d20b6"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s54-nick-recalls-camera-free-coffee.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/cg/s54-alice-nick-karaoke.png",
+          "sourceBlobSha": "760e3e42b396b76a8a7d818e68f2c144f479e64e",
+          "sha256": "c9327f345d06886001e2e60edd2e32e0dbed7526f3a7a033530412ef4d4fc26e"
+        },
+        {
+          "path": "assets/vis-s54-nick-confesses-on-guesthouse-porch.png",
+          "sourceBlobSha": null,
+          "sha256": "0940065e5f7cccfc1d18e9abd9385de3fc262751c0aa6dcb5d1252e4577abd72"
+        },
+        {
+          "path": "assets/vis-s54-nick-confesses-on-guesthouse-porch-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "c95624ac23c501ff8f5f062a75472a729864996fec343e28cf1fde2446c48a9c"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

@@ -2778,6 +2778,14 @@ export const presentationData = {
         "ru": "Друзья вместе аплодируют за столом в караоке",
         "en": "Friends applaud together at the karaoke table"
       }
+    },
+    "s54-nick-recalls-camera-free-coffee": {
+      "kind": "cg",
+      "src": "assets/vis-s54-nick-recalls-camera-free-coffee.png",
+      "alt": {
+        "ru": "Ник вспоминает приглашение на кофе без камеры",
+        "en": "Nick recalls the camera-free coffee invitation"
+      }
     }
   },
   "beats": {
@@ -26466,6 +26474,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s54-group-applauds-at-karaoke-table",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s54-s38-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s54-nick-recalls-camera-free-coffee",
           "mode": "replace-stage"
         }
       }
