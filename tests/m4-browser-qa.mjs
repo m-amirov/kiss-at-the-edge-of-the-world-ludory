@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s37-alice-reflects-after-honest-conversation', 'vis-s37-alice-reflects-after-honest-conversation-portrait.png'],
   ['s37-eric-explains-weather-log-in-fishing-museum', 'vis-s37-eric-explains-weather-log-in-fishing-museum-portrait.png'],
   ['s54-nick-shows-bookmark-in-bird-book', 'vis-s54-nick-shows-bookmark-in-bird-book-portrait.png'],
   ['s54-nick-recalls-camera-free-coffee', 'vis-s54-nick-recalls-camera-free-coffee-portrait.png'],
@@ -477,6 +478,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's37-alice-reflects-after-honest-conversation': 'vis-s37-alice-reflects-after-honest-conversation.png',
       's37-eric-explains-weather-log-in-fishing-museum': 'vis-s37-eric-explains-weather-log-in-fishing-museum.png',
       's54-nick-shows-bookmark-in-bird-book': 'vis-s54-nick-shows-bookmark-in-bird-book.png',
       's54-nick-recalls-camera-free-coffee': 'vis-s54-nick-recalls-camera-free-coffee.png',

@@ -2802,6 +2802,14 @@ export const presentationData = {
         "ru": "Эрик рассказывает Алисе историю журнала погоды в музее рыболовства",
         "en": "Eric explains the weather log's history in the fishing museum"
       }
+    },
+    "s37-alice-reflects-after-honest-conversation": {
+      "kind": "cg",
+      "src": "assets/vis-s37-alice-reflects-after-honest-conversation.png",
+      "alt": {
+        "ru": "Алиса осмысляет честный разговор",
+        "en": "Alice reflects on the honest conversation"
+      }
     }
   },
   "beats": {
@@ -26517,6 +26525,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s37-eric-explains-weather-log-in-fishing-museum",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-alice-reflects-after-honest-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-alice-reflects-after-honest-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-alice-reflects-after-honest-conversation",
           "mode": "replace-stage"
         }
       }

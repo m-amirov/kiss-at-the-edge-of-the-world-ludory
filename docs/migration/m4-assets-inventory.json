@@ -16131,6 +16131,51 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s37-alice-reflects-after-honest-conversation",
+      "role": "cg",
+      "path": "assets/vis-s37-alice-reflects-after-honest-conversation.png",
+      "targetPath": "assets/vis-s37-alice-reflects-after-honest-conversation.png",
+      "sourceBlobSha": null,
+      "sha256": "c2f81bc67bbfb9604f044e45369bb4003d4f09cdb4b32d20b66e89cd2123dbfe",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s37-alice-reflects-after-honest-conversation.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "c2f81bc67bbfb9604f044e45369bb4003d4f09cdb4b32d20b66e89cd2123dbfe"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s37-alice-reflects-after-honest-conversation.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/cg/s37-eric-alice-cafe-portrait.png",
+          "sourceBlobSha": "51cf93c70da6278163af693fddd77bdcfba168a9",
+          "sha256": "d006a0fa4385d4a0bf6d146187801e34b765a6a4a32a7569cc113ed8d1e3a14c"
+        },
+        {
+          "path": "assets/vis-s42-alice-reflects-before-future-decision.png",
+          "sourceBlobSha": null,
+          "sha256": "65c19e9427253ae637bef23ed60b739366d5745189c98edebbfa3d3ea45690e4"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

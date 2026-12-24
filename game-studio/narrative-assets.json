@@ -914,6 +914,10 @@
       "path": "assets/vis-s36-snaefellsnes-drive.webp",
       "sha256": "6949555cabd32c01bb5c8e9ea9f87ee5e0bc5fc94b2b05589ca817bd50e102ce"
     },
+    "s37-alice-reflects-after-honest-conversation": {
+      "path": "assets/vis-s37-alice-reflects-after-honest-conversation.png",
+      "sha256": "c2f81bc67bbfb9604f044e45369bb4003d4f09cdb4b32d20b66e89cd2123dbfe"
+    },
     "s37-eric-alice-cafe": {
       "path": "assets/vis-s37-eric-alice-cafe.webp",
       "sha256": "8e067e89e6123bfb1749e7eb9822bbdd1ed4ffe0adc07dd17aaec73ed9c5a92c"
@@ -4011,6 +4015,15 @@
       "portraitPath": "assets/vis-s37-eric-explains-weather-log-in-fishing-museum-portrait.png",
       "sha256": "45f11a50862b19ac6a5341d90cba63b1184ff21468df73e0506e24753c1befaf",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s37-alice-reflects-after-honest-conversation-portrait": {
+      "desktopMediaId": "s37-alice-reflects-after-honest-conversation",
+      "desktopPath": "assets/vis-s37-alice-reflects-after-honest-conversation.png",
+      "portraitPath": "assets/vis-s37-alice-reflects-after-honest-conversation-portrait.png",
+      "sha256": "a7f10c0b9aa42c68bb7542b0a81a173b0a69427048fc9b0c712403745fbce931",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
