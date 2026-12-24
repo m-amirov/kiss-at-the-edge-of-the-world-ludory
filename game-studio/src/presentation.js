@@ -4178,6 +4178,14 @@ export const presentationData = {
         "ru": "Алиса улыбается ответу подруги о встрече после поездки",
         "en": "Alice smiles at her friend's reply about a walk and coffee after the trip"
       }
+    },
+    "s08-alice-returns-to-private-notebook-two-observations": {
+      "kind": "cg",
+      "src": "assets/vis-s08-alice-returns-to-private-notebook-two-observations.png",
+      "alt": {
+        "ru": "Алиса возвращается к личному блокноту и записывает два утренних наблюдения",
+        "en": "Alice returns to her private notebook and writes two morning observations"
+      }
     }
   },
   "beats": {
@@ -29727,6 +29735,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s40-alice-smiles-at-friends-walk-coffee-reply",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-alice-returns-to-private-notebook-two-observations",
           "mode": "replace-stage"
         }
       }

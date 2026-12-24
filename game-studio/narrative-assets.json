@@ -242,6 +242,10 @@
       "path": "assets/vis-s07-yellow-hat-signal-equipment.png",
       "sha256": "9ce7aac2e90a7b95cb2cef3337d790c05374718eed3b177641e69d08cbb95060"
     },
+    "s08-alice-returns-to-private-notebook-two-observations": {
+      "path": "assets/vis-s08-alice-returns-to-private-notebook-two-observations.png",
+      "sha256": "7ef0758dc2a6059efa475a955f77d62e103fd92cedcbdaf339969b422516baae"
+    },
     "s08-corridor-interview-invitation": {
       "path": "assets/vis-s08-corridor-interview-invitation.png",
       "sha256": "b134b2292c831dfb24cc0f1917e546f18ef233f68c223698329ab965db45f4e3"
@@ -6246,6 +6250,15 @@
       "desktopPath": "assets/vis-s40-alice-smiles-at-friends-walk-coffee-reply.png",
       "portraitPath": "assets/vis-s40-alice-smiles-at-friends-walk-coffee-reply-portrait.png",
       "sha256": "45f1223b780e18f1f448cc06225eb8fa473aae0aa11fd1ab28d64caf8afed118",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s08-alice-returns-to-private-notebook-two-observations-portrait": {
+      "desktopMediaId": "s08-alice-returns-to-private-notebook-two-observations",
+      "desktopPath": "assets/vis-s08-alice-returns-to-private-notebook-two-observations.png",
+      "portraitPath": "assets/vis-s08-alice-returns-to-private-notebook-two-observations-portrait.png",
+      "sha256": "c375c3bad042082d9e56e8695c74a6a80c9437da87a748ea3c418e42e958d4c0",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

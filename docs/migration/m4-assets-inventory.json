@@ -25351,6 +25351,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s08-alice-returns-to-private-notebook-two-observations",
+      "role": "cg",
+      "path": "assets/vis-s08-alice-returns-to-private-notebook-two-observations.png",
+      "targetPath": "assets/vis-s08-alice-returns-to-private-notebook-two-observations.png",
+      "sourceBlobSha": null,
+      "sha256": "7ef0758dc2a6059efa475a955f77d62e103fd92cedcbdaf339969b422516baae",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s08-alice-returns-to-private-notebook-two-observations.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "7ef0758dc2a6059efa475a955f77d62e103fd92cedcbdaf339969b422516baae"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s08-alice-returns-to-private-notebook-two-observations.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s07-alice-keeps-private-notebook.png",
+          "sourceBlobSha": null,
+          "sha256": "8553e5978569fd9d4a65f4f76e1734bffd6eeaa83c8e76aa89fba324e008df0d"
+        },
+        {
+          "path": "assets/vis-s08-guesthouse-staircase-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "80ff4bb9421dc600883a45b36b59f8e292ff21332a6d26f09b80328e8c2b463b"
+        },
+        {
+          "path": "assets/vis-s08-guesthouse-staircase-conversation-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "7fca15f0c8bde748e283606d904f786ff107c6f7eda4cb937c98d821c20866fa"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
