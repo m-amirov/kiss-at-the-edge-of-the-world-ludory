@@ -14,6 +14,7 @@ const evidenceDir = resolve(process.env.M4_BROWSER_EVIDENCE_DIR || 'artifacts/m4
 const types = new Map([['.html', 'text/html'], ['.js', 'text/javascript'], ['.json', 'application/json'],
   ['.css', 'text/css'], ['.svg', 'image/svg+xml'], ['.webp', 'image/webp'], ['.png', 'image/png']]);
 const mobileCgCompositions = new Map([
+  ['s39-alice-damir-musical-postcard-shop', 'a1-portrait-original'],
   ['damir-coffee-cg', 'a2-s03'],
   ['s07-kitchen-pasta', 'a1-s07'],
   ['s07-kitchen-cards', 'a1-s07'],
@@ -27,6 +28,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s39-alice-damir-musical-postcard-shop', 'vis-s39-alice-damir-musical-postcard-shop-portrait.png'],
   ['s39-alice-damir-repeat-unfamiliar-refrain', 'vis-s39-alice-damir-repeat-unfamiliar-refrain-portrait.png'],
   ['s39-alice-invites-damir-to-try-cafe-dish', 'vis-s39-alice-invites-damir-to-try-cafe-dish-portrait.png'],
   ['s39-damir-offers-separate-day-without-reproach', 'vis-s39-damir-offers-separate-day-without-reproach-portrait.png'],
@@ -518,6 +520,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's39-alice-damir-musical-postcard-shop': 'vis-s39-alice-damir-musical-postcard-shop.png',
       's39-alice-damir-repeat-unfamiliar-refrain': 'vis-s39-alice-damir-repeat-unfamiliar-refrain.png',
       's39-alice-invites-damir-to-try-cafe-dish': 'vis-s39-alice-invites-damir-to-try-cafe-dish.png',
       's39-damir-offers-separate-day-without-reproach': 'vis-s39-damir-offers-separate-day-without-reproach.png',
@@ -1101,6 +1104,7 @@ async function captureMobileViewports(page, prefix, beatId, variantId, label, me
 
 async function assertResponsiveSourceSwitch(page, mediaId, label) {
   const desktopFile = {
+    's39-alice-damir-musical-postcard-shop': 'vis-s39-alice-damir-musical-postcard-shop.png',
     'damir-coffee-cg': 'vis-s03-damir.png',
     's07-kitchen-pasta': 'vis-s07-kitchen-pasta.png',
     's07-kitchen-cards': 'vis-s07-kitchen-cards.png',
@@ -1637,7 +1641,7 @@ async function main() {
       ['s38-paused-01', 1, new Map([['s26-route-choice', 1], ['s33-c1-choice', 1], ['s36-route-choice', 0]]),
         'visual-s38-alice-nick-ordinary-day-1', 'S38 ordinary day', 's38-alice-nick-ordinary-day'],
       ['s39-active-01', 2, new Map([['s26-route-choice', 2]]),
-        'visual-s39-alice-damir-walk-prelude-1', 'S39 pre-café street', 's39-alice-damir-cafe-walk'],
+        'visual-s39-alice-damir-walk-prelude-1', 'S39 musical postcard shop', 's39-alice-damir-musical-postcard-shop'],
     ];
     // A single real playthrough covers the chronological S04/S09/S13/S15/S18 art.
     // Previously every target replayed 1,000+ native actions from the airport.
@@ -1695,7 +1699,7 @@ async function main() {
           await assertShortReaderPages(special.page, `${target}-320x700`, target === 's38-paused-01' ? s38Paused : s39Active.split(/\n\s*\n/u)[0]);
         }
         if (target === 's39-active-01') {
-          // S39 active starts outdoors. Café art appears only from the native
+          // S39 active starts at the music-card shop. Café art appears only from the native
           // second paragraph beat, independently of viewport-local page count.
           await advanceToBeat(special.page, 's39-active-02');
           await assertPilotCue(special.page, 's39-active-02', 'visual-s39-alice-damir-cafe-1',

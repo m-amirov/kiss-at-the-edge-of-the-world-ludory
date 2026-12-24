@@ -109,8 +109,10 @@ test('S39 active artwork follows canonical paragraph beats without UI page-count
   assert.match(authored[0], /^Они вышли из гостевого дома/u);
   assert.match(authored[1], /^В кафе они заказали/u);
   assert.match(authored[2], /^У Дамира зазвонил телефон/u);
-  assert.equal(presentation.beats['s39-active-01'][0].background, 's39-alice-damir-cafe-walk');
-  assert.equal(presentation.beats['s39-active-01'][0].cg, undefined);
+  assert.equal(presentation.beats['s39-active-01'][0].id, 'visual-s39-alice-damir-walk-prelude-1');
+  assert.equal(presentation.beats['s39-active-01'][0].cg.mediaId, 's39-alice-damir-musical-postcard-shop');
+  assert.equal(presentation.beats['s39-active-01'][0].cg.mode, 'replace-stage');
+  assert.equal(presentation.beats['s39-active-01'][0].background, undefined);
   for (const id of ['s39-active-02', 's39-active-03']) {
     assert.equal(presentation.beats[id][0].cg.mediaId, 's39-alice-damir-cafe');
     assert.equal(presentation.beats[id][0].cg.mode, 'replace-stage');

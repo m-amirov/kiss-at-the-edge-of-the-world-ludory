@@ -3130,6 +3130,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир тихо повторяют незнакомый припев",
         "en": "Alice and Damir quietly repeat the unfamiliar refrain"
       }
+    },
+    "s39-alice-damir-musical-postcard-shop": {
+      "kind": "cg",
+      "src": "assets/vis-s39-alice-damir-musical-postcard-shop.png",
+      "alt": {
+        "ru": "Алиса и Дамир в магазине музыкальных открыток",
+        "en": "Alice and Damir in the musical postcard shop"
+      }
     }
   },
   "beats": {
@@ -4472,7 +4480,10 @@ export const presentationData = {
     "s39-active-01": [
       {
         "id": "visual-s39-alice-damir-walk-prelude-1",
-        "background": "s39-alice-damir-cafe-walk"
+        "cg": {
+          "mediaId": "s39-alice-damir-musical-postcard-shop",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s39-active-02": [
