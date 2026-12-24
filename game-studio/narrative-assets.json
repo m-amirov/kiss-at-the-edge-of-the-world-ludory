@@ -1322,6 +1322,10 @@
       "path": "assets/vis-s40-alice-room-laptop-window.png",
       "sha256": "7687839e21f6c71266779e7b2da273beec93b45985be7357fb3cc14399529a48"
     },
+    "s41-alice-reflects-on-facts-before-editor-call": {
+      "path": "assets/vis-s41-alice-reflects-on-facts-before-editor-call.png",
+      "sha256": "43da2030496015dc276befc16318124c3c92fd167d07c3e42d00c7bd8f1e639d"
+    },
     "s41-alice-solo-hot-chocolate-without-editor-messages": {
       "path": "assets/vis-s41-alice-solo-hot-chocolate-without-editor-messages.png",
       "sha256": "d6bc9ebb677218c4f45066d643082082bf43d762fc3e91f15e15363bcff07b96"
@@ -5805,6 +5809,15 @@
       "portraitPath": "assets/vis-s41-alice-solo-hot-chocolate-without-editor-messages-portrait.png",
       "sha256": "6b0b1ac68490f01ee4f47c5a30484a7342416cd5fcec61a5e689700f46028cf8",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s41-alice-reflects-on-facts-before-editor-call-portrait": {
+      "desktopMediaId": "s41-alice-reflects-on-facts-before-editor-call",
+      "desktopPath": "assets/vis-s41-alice-reflects-on-facts-before-editor-call.png",
+      "portraitPath": "assets/vis-s41-alice-reflects-on-facts-before-editor-call-portrait.png",
+      "sha256": "d3b2c981d9fa4f8359fd97cbe2d882095a738211fcb249a0795e7f989617b4d7",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

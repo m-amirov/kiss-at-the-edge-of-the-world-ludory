@@ -3906,6 +3906,14 @@ export const presentationData = {
         "ru": "Алиса одна отдыхает за горячим шоколадом, не проверяя редакторскую переписку",
         "en": "Alice rests alone over hot chocolate without checking editorial messages"
       }
+    },
+    "s41-alice-reflects-on-facts-before-editor-call": {
+      "kind": "cg",
+      "src": "assets/vis-s41-alice-reflects-on-facts-before-editor-call.png",
+      "alt": {
+        "ru": "Алиса размышляет о фактах и догадках перед разговором с редактором",
+        "en": "Alice reflects on facts versus assumptions before her editorial call"
+      }
     }
   },
   "beats": {
@@ -29077,6 +29085,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s41-alice-solo-hot-chocolate-without-editor-messages",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s41-c90-echo-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s41-alice-reflects-on-facts-before-editor-call",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s41-c90-echo-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s41-alice-reflects-on-facts-before-editor-call",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s41-c90-echo-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s41-alice-reflects-on-facts-before-editor-call",
           "mode": "replace-stage"
         }
       }
