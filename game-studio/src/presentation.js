@@ -3810,6 +3810,14 @@ export const presentationData = {
         "ru": "Алиса просит немного побыть отдельно, Эрик внимательно слушает",
         "en": "Alice asks for time apart while Eric listens respectfully"
       }
+    },
+    "s32-eric-gives-alice-bun-bag-without-pressure": {
+      "kind": "cg",
+      "src": "assets/vis-s32-eric-gives-alice-bun-bag-without-pressure.png",
+      "alt": {
+        "ru": "Эрик отдаёт Алисе булочку в бумажном пакете без давления",
+        "en": "Eric gives Alice a bun in a paper bag without pressure"
+      }
     }
   },
   "beats": {
@@ -28873,6 +28881,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s32-alice-asks-time-apart-eric-listens",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-c1-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-eric-gives-alice-bun-bag-without-pressure",
           "mode": "replace-stage"
         }
       }

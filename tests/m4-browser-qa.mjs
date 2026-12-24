@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s32-eric-gives-alice-bun-bag-without-pressure', 'vis-s32-eric-gives-alice-bun-bag-without-pressure-portrait.png'],
   ['s32-alice-asks-time-apart-eric-listens', 'vis-s32-alice-asks-time-apart-eric-listens-portrait.png'],
   ['s23-alice-saves-draft-and-sets-tomorrow-reminder', 'vis-s23-alice-saves-draft-and-sets-tomorrow-reminder-portrait.png'],
   ['s23-alice-closes-laptop-after-marina-reply', 'vis-s23-alice-closes-laptop-after-marina-reply-portrait.png'],
@@ -606,6 +607,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's32-eric-gives-alice-bun-bag-without-pressure': 'vis-s32-eric-gives-alice-bun-bag-without-pressure.png',
       's32-alice-asks-time-apart-eric-listens': 'vis-s32-alice-asks-time-apart-eric-listens.png',
       's23-alice-saves-draft-and-sets-tomorrow-reminder': 'vis-s23-alice-saves-draft-and-sets-tomorrow-reminder.png',
       's23-alice-closes-laptop-after-marina-reply': 'vis-s23-alice-closes-laptop-after-marina-reply.png',

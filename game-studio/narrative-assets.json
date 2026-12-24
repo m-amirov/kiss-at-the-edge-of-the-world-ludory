@@ -1058,6 +1058,10 @@
       "path": "assets/vis-s32-eric-calendar-crossroads.png",
       "sha256": "2c24734a24b7fbf58ea281e52f230813a9b07c5747dd7c590bc40a8800f1da92"
     },
+    "s32-eric-gives-alice-bun-bag-without-pressure": {
+      "path": "assets/vis-s32-eric-gives-alice-bun-bag-without-pressure.png",
+      "sha256": "e92126894795771f6e6b691c0824260104ac7a217d7052a35bd2fdb37f108230"
+    },
     "s33-nick-hotel-confrontation": {
       "path": "assets/vis-s33-nick-hotel-confrontation.png",
       "sha256": "eca9bafe62a20de3a1b6b4c7c666aa370bc5cd432c7d3605968eed63b2c1103a"
@@ -5648,6 +5652,15 @@
       "desktopPath": "assets/vis-s32-alice-asks-time-apart-eric-listens.png",
       "portraitPath": "assets/vis-s32-alice-asks-time-apart-eric-listens-portrait.png",
       "sha256": "494862a5cc7dff5b79350d21e27f096e4c2eb291a90d5f16626e0019b11fb832",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s32-eric-gives-alice-bun-bag-without-pressure-portrait": {
+      "desktopMediaId": "s32-eric-gives-alice-bun-bag-without-pressure",
+      "desktopPath": "assets/vis-s32-eric-gives-alice-bun-bag-without-pressure.png",
+      "portraitPath": "assets/vis-s32-eric-gives-alice-bun-bag-without-pressure-portrait.png",
+      "sha256": "c0ac99aab5c20c8287021c29769b3a05a14d041c29a919cdb861831d8f5e3eeb",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
