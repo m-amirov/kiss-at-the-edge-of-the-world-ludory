@@ -4074,6 +4074,14 @@ export const presentationData = {
         "ru": "Алиса спокойно формулирует просьбу в машине после воспоминания о вечере",
         "en": "Alice calmly considers her request in the van after remembering the evening"
       }
+    },
+    "s29-alice-speaks-to-nick-with-camera-on-bench": {
+      "kind": "cg",
+      "src": "assets/vis-s29-alice-speaks-to-nick-with-camera-on-bench.png",
+      "alt": {
+        "ru": "Алиса пробует произнести фразу статьи, глядя на Ника, камера на скамье",
+        "en": "Alice practices her article opening while speaking to Nick, camera resting on bench"
+      }
     }
   },
   "beats": {
@@ -29506,6 +29514,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s22-alice-quiet-road-request-after-dinner-memory",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-c1-c-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-alice-speaks-to-nick-with-camera-on-bench",
           "mode": "replace-stage"
         }
       }

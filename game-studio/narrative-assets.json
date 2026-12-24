@@ -1038,6 +1038,10 @@
       "path": "assets/vis-s28-hverfjall-hood.png",
       "sha256": "0627fea5615891262a1393b011eb4549b3130952ff55233f3e0d6c2f8825bb5c"
     },
+    "s29-alice-speaks-to-nick-with-camera-on-bench": {
+      "path": "assets/vis-s29-alice-speaks-to-nick-with-camera-on-bench.png",
+      "sha256": "5c4936ac0838cb5063966fdb6070171bd6102113091e832d1c6c6e39a660c5ac"
+    },
     "s29-nick-playback": {
       "path": "assets/vis-s29-nick-playback.webp",
       "sha256": "6de857f94b82cfca1ded40a9ea859b59ffe66408b734d7d97105b50e4a1b3d1b"
@@ -6077,6 +6081,15 @@
       "desktopPath": "assets/vis-s22-alice-quiet-road-request-after-dinner-memory.png",
       "portraitPath": "assets/vis-s22-alice-quiet-road-request-after-dinner-memory-portrait.png",
       "sha256": "876ac1c859c388f5610cc24f3d157891a630c8ee7f9e1af01d9fd5ff588020c0",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s29-alice-speaks-to-nick-with-camera-on-bench-portrait": {
+      "desktopMediaId": "s29-alice-speaks-to-nick-with-camera-on-bench",
+      "desktopPath": "assets/vis-s29-alice-speaks-to-nick-with-camera-on-bench.png",
+      "portraitPath": "assets/vis-s29-alice-speaks-to-nick-with-camera-on-bench-portrait.png",
+      "sha256": "6a1f827c2360fbb432764b89216680b682b790f2279951ed850aa4f572e41087",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
