@@ -1357,3 +1357,7 @@ test('S21 original writing room continues through neutral letter choice note',()
  assert.equal(presentationData.beats['s21-intro-05']?.[0]?.cg?.mediaId,'s21-ragna-labels-towels-as-alice-posts-note');
  assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
 });
+
+test('new source-bound CG s21-alice-crosses-out-soup-receipt-note',()=>{
+ const row={"id": "s21-alice-crosses-out-soup-receipt-note", "sha": "41a4565c0de54d63f95f64895ed52caa874235154604371e55ff21401ca37f84", "portrait_sha": "e8898f854bece95c3c133298bcf73b37c3679644088bb6f1cb1b9acb1e850c76", "beats": ["s21-common-01"], "boundaries": ["s21-common-02", "s21-common-03", "s21-choice-note-01"]};const m=presentationData.media[row.id];assert.equal(m?.kind,'cg');const b=readFileSync(asset(m.src));const p=readFileSync(asset('assets/vis-'+row.id+'-portrait.png'));assert.equal(createHash('sha256').update(b).digest('hex'),row.sha);assert.equal(createHash('sha256').update(p).digest('hex'),row.portrait_sha);assert.deepEqual([b.readUInt32BE(16),b.readUInt32BE(20)],[1672, 941]);assert.deepEqual([p.readUInt32BE(16),p.readUInt32BE(20)],[941, 1672]);for(const beat of row.beats)assert.deepEqual(presentationData.beats[beat]?.[0]?.cg,{mediaId:row.id,mode:'replace-stage'},beat);for(const beat of row.boundaries)assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,row.id,beat);assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
+});

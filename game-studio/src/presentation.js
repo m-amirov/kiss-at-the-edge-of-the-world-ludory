@@ -3018,6 +3018,14 @@ export const presentationData = {
         "ru": "Рагна подписывает полотенца, Алиса оставляет записку на доске",
         "en": "Ragna labels towels while Alice posts a drying-rack note"
       }
+    },
+    "s21-alice-crosses-out-soup-receipt-note": {
+      "kind": "cg",
+      "src": "assets/vis-s21-alice-crosses-out-soup-receipt-note.png",
+      "alt": {
+        "ru": "Алиса зачёркивает часть записи на чеке за суп",
+        "en": "Alice crosses out part of the note on her soup receipt"
+      }
     }
   },
   "beats": {
@@ -27048,6 +27056,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s21-alice-hofn-room",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s21-alice-crosses-out-soup-receipt-note",
           "mode": "replace-stage"
         }
       }
