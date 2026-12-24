@@ -4240,6 +4240,14 @@
         "ru": "Ник делится половиной булочки, остальные собираются выходить из кафе",
         "en": "Nick shares half his bun as the group leaves the roadside cafe"
       }
+    },
+    "s17-alice-considers-four-coats-in-hofn-hall": {
+      "kind": "cg",
+      "src": "assets/vis-s17-alice-considers-four-coats-in-hofn-hall.png",
+      "alt": {
+        "ru": "Алиса у четырёх курток решает, как провести свободное время в Хёбне",
+        "en": "Alice considers four coats in the Höfn hallway before choosing her own evening"
+      }
     }
   },
   "beats": {
@@ -29861,6 +29869,24 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s02-nick-shares-half-bun-as-group-leaves-cafe",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-common-b-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s17-alice-considers-four-coats-in-hofn-hall",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-evening-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s17-alice-considers-four-coats-in-hofn-hall",
           "mode": "replace-stage"
         }
       }

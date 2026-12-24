@@ -25766,6 +25766,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s17-alice-considers-four-coats-in-hofn-hall",
+      "role": "cg",
+      "path": "assets/vis-s17-alice-considers-four-coats-in-hofn-hall.png",
+      "targetPath": "assets/vis-s17-alice-considers-four-coats-in-hofn-hall.png",
+      "sourceBlobSha": null,
+      "sha256": "52a30169c47cd7846a38d1af919ac48150835eb8e0010f73c49361c29687bcbe",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s17-alice-considers-four-coats-in-hofn-hall.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "52a30169c47cd7846a38d1af919ac48150835eb8e0010f73c49361c29687bcbe"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s17-alice-considers-four-coats-in-hofn-hall.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/cg/s17-hofn-guesthouse.png",
+          "sourceBlobSha": "395461cb0f8feae73de6b04f06bd470cca6c8f38",
+          "sha256": "385b4795f708736ac0caa56d860eff9f1c4090f094f5a8c5af8cb342ca2dcc37"
+        },
+        {
+          "path": "assets/vis-s08-guesthouse-staircase-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "80ff4bb9421dc600883a45b36b59f8e292ff21332a6d26f09b80328e8c2b463b"
+        },
+        {
+          "path": "assets/vis-s51-alice-reflects-before-return-to-reykjavik-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "47607ddb22fd43af07dfff0a26beea103b78184d8fb9f7060982c27cdaf99a8f"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
