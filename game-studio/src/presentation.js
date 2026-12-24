@@ -2858,6 +2858,14 @@ export const presentationData = {
         "ru": "Алиса и Эрик договариваются о свободном дне",
         "en": "Alice and Eric discuss their hopes for the free day"
       }
+    },
+    "s37-alice-eric-invent-a-silly-game-rule": {
+      "kind": "cg",
+      "src": "assets/vis-s37-alice-eric-invent-a-silly-game-rule.png",
+      "alt": {
+        "ru": "Алиса и Эрик придумывают нелепое правило игры",
+        "en": "Alice and Eric invent a silly game rule"
+      }
     }
   },
   "beats": {
@@ -26654,6 +26662,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s37-alice-eric-discuss-shared-day-expectations",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-s50-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-alice-eric-invent-a-silly-game-rule",
           "mode": "replace-stage"
         }
       }
