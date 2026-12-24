@@ -21116,6 +21116,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s56-damir-points-out-cafe-for-future-food-stop",
+      "role": "cg",
+      "path": "assets/vis-s56-damir-points-out-cafe-for-future-food-stop.png",
+      "targetPath": "assets/vis-s56-damir-points-out-cafe-for-future-food-stop.png",
+      "sourceBlobSha": null,
+      "sha256": "f45bce784291e03bcb7e3933f6ac99fcb279ecceb848a901e4f3ab1c25b11606",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s56-damir-points-out-cafe-for-future-food-stop.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "f45bce784291e03bcb7e3933f6ac99fcb279ecceb848a901e4f3ab1c25b11606"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s56-damir-points-out-cafe-for-future-food-stop.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s56-alice-damir-pause-at-hotel-door-without-promises.png",
+          "sourceBlobSha": null,
+          "sha256": "139b200d4f01dad0385f054ed0e0faf3db7e371ae0eab6dfcf9d9c5ee22bfd6c"
+        },
+        {
+          "path": "assets/vis-s56-damir-wet-sleeve-drips-near-alices-boot.png",
+          "sourceBlobSha": null,
+          "sha256": "47918bb1d0ea44c134e7afb8ea19045e7359d8524e125baeed6f45a827300e68"
+        },
+        {
+          "path": "assets/vis-s56-alice-damir-pause-at-hotel-door-without-promises-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "53aea922a9dc75a3a0fb77cdff038057fe7eb8bec0338d52587e98f01217c8d9"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
