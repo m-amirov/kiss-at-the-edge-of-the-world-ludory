@@ -119,5 +119,8 @@ test('S39 active artwork follows canonical paragraph beats without UI page-count
   }
   // The paused-route opening is already in the café; do not move its cue.
   assert.equal(presentation.beats['s39-paused-01'][0].cg.mediaId, 's39-alice-damir-cafe');
-  assert.equal(presentation.beats['s39-common-01'][0].background, 's39-alice-damir-cafe-walk');
+  assert.equal(presentation.beats['s39-common-01'][0].id, 'visual-s39-alice-damir-cafe-walk-1');
+  assert.equal(presentation.beats['s39-common-01'][0].cg.mediaId, 's39-damir-invites-alice-to-buy-bread');
+  assert.equal(presentation.beats['s39-common-01'][0].cg.mode, 'replace-stage');
+  assert.equal(presentation.beats['s39-common-01'][0].background, undefined);
 });

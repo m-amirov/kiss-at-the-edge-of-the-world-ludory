@@ -3138,6 +3138,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир в магазине музыкальных открыток",
         "en": "Alice and Damir in the musical postcard shop"
       }
+    },
+    "s39-damir-invites-alice-to-buy-bread": {
+      "kind": "cg",
+      "src": "assets/vis-s39-damir-invites-alice-to-buy-bread.png",
+      "alt": {
+        "ru": "Дамир предлагает Алисе купить горячий хлеб для группы",
+        "en": "Damir invites Alice to buy warm bread for the group"
+      }
     }
   },
   "beats": {
@@ -4456,7 +4464,10 @@ export const presentationData = {
     "s39-common-01": [
       {
         "id": "visual-s39-alice-damir-cafe-walk-1",
-        "background": "s39-alice-damir-cafe-walk"
+        "cg": {
+          "mediaId": "s39-damir-invites-alice-to-buy-bread",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s52-intro-01": [

@@ -14,6 +14,7 @@ const evidenceDir = resolve(process.env.M4_BROWSER_EVIDENCE_DIR || 'artifacts/m4
 const types = new Map([['.html', 'text/html'], ['.js', 'text/javascript'], ['.json', 'application/json'],
   ['.css', 'text/css'], ['.svg', 'image/svg+xml'], ['.webp', 'image/webp'], ['.png', 'image/png']]);
 const mobileCgCompositions = new Map([
+  ['s39-damir-invites-alice-to-buy-bread', 'a1-portrait-original'],
   ['s39-alice-damir-musical-postcard-shop', 'a1-portrait-original'],
   ['damir-coffee-cg', 'a2-s03'],
   ['s07-kitchen-pasta', 'a1-s07'],
@@ -28,6 +29,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s39-damir-invites-alice-to-buy-bread', 'vis-s39-damir-invites-alice-to-buy-bread-portrait.png'],
   ['s39-alice-damir-musical-postcard-shop', 'vis-s39-alice-damir-musical-postcard-shop-portrait.png'],
   ['s39-alice-damir-repeat-unfamiliar-refrain', 'vis-s39-alice-damir-repeat-unfamiliar-refrain-portrait.png'],
   ['s39-alice-invites-damir-to-try-cafe-dish', 'vis-s39-alice-invites-damir-to-try-cafe-dish-portrait.png'],
@@ -520,6 +522,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's39-damir-invites-alice-to-buy-bread': 'vis-s39-damir-invites-alice-to-buy-bread.png',
       's39-alice-damir-musical-postcard-shop': 'vis-s39-alice-damir-musical-postcard-shop.png',
       's39-alice-damir-repeat-unfamiliar-refrain': 'vis-s39-alice-damir-repeat-unfamiliar-refrain.png',
       's39-alice-invites-damir-to-try-cafe-dish': 'vis-s39-alice-invites-damir-to-try-cafe-dish.png',
@@ -1104,6 +1107,7 @@ async function captureMobileViewports(page, prefix, beatId, variantId, label, me
 
 async function assertResponsiveSourceSwitch(page, mediaId, label) {
   const desktopFile = {
+    's39-damir-invites-alice-to-buy-bread': 'vis-s39-damir-invites-alice-to-buy-bread.png',
     's39-alice-damir-musical-postcard-shop': 'vis-s39-alice-damir-musical-postcard-shop.png',
     'damir-coffee-cg': 'vis-s03-damir.png',
     's07-kitchen-pasta': 'vis-s07-kitchen-pasta.png',
@@ -1710,13 +1714,13 @@ async function main() {
           await assertPilotCue(special.page, 's39-active-03', 'visual-s39-alice-damir-cafe-1',
             'S39 café remains through third beat', 's39-alice-damir-cafe');
           await advanceToBeat(special.page, 's39-common-01');
-          await assertPilotCue(special.page, 's39-common-01', 'visual-s39-alice-damir-cafe-walk-1', 'S39 café walk', 's39-alice-damir-cafe-walk');
+          await assertPilotCue(special.page, 's39-common-01', 'visual-s39-alice-damir-cafe-walk-1', 'S39 street bread invitation', 's39-damir-invites-alice-to-buy-bread');
           await special.page.screenshot({ path: join(evidenceDir, 'desktop-s39-cafe-walk.png'), fullPage: true });
-          await captureMobileViewports(special.page, 'mobile-s39-cafe-walk', 's39-common-01', 'visual-s39-alice-damir-cafe-walk-1', 'mobile S39 café walk', 's39-alice-damir-cafe-walk');
+          await captureMobileViewports(special.page, 'mobile-s39-cafe-walk', 's39-common-01', 'visual-s39-alice-damir-cafe-walk-1', 'mobile S39 street bread invitation', 's39-damir-invites-alice-to-buy-bread');
           await special.page.setViewportSize({ width: 1440, height: 900 });
           await special.page.evaluate(() => new Promise(resolve =>
             requestAnimationFrame(() => requestAnimationFrame(() => requestAnimationFrame(resolve)))));
-          await assertPilotCue(special.page, 's39-common-01', 'visual-s39-alice-damir-cafe-walk-1', 'desktop S39 café walk 1440x900', 's39-alice-damir-cafe-walk');
+          await assertPilotCue(special.page, 's39-common-01', 'visual-s39-alice-damir-cafe-walk-1', 'desktop S39 street bread invitation 1440x900', 's39-damir-invites-alice-to-buy-bread');
           await special.page.screenshot({ path: join(evidenceDir, 'desktop-s39-cafe-walk-1440x900.png'), fullPage: true });
           await special.page.setViewportSize({ width: 390, height: 844 });
           await special.page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));

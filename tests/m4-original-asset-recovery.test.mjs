@@ -50,7 +50,7 @@ test('all 58 provenance-matched candidates are admitted as original PNG bytes', 
   const byId = new Map(inventory.entries.map(entry => [entry.id, entry]));
   assert.equal(inventory.sourceCommit, '1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c');
   assert.equal(restoredIds.length, 58);
-  assert.equal(inventory.entries.filter(entry => entry.status === 'accepted').length, 395);
+  assert.equal(inventory.entries.filter(entry => entry.status === 'accepted').length, 396);
   assert.equal(inventory.entries.filter(entry => entry.status === 'candidate').length, 0);
   assert.equal(inventory.entries.filter(entry => entry.status === 'blocked').length, 45);
 
@@ -76,8 +76,8 @@ test('all 58 provenance-matched candidates are admitted as original PNG bytes', 
 test('presentation contains every admitted story image and keeps authored route boundaries', () => {
   const byId = new Map(inventory.entries.map(entry => [entry.id, entry]));
   const admittedStory = [...byId.values()].filter(entry => entry.status === 'accepted' && entry.admittedProject === 'game-studio' && entry.role !== 'branding');
-  assert.equal(admittedStory.length, 392);
-  assert.equal(Object.keys(presentationData.media).length, 392);
+  assert.equal(admittedStory.length, 393);
+  assert.equal(Object.keys(presentationData.media).length, 393);
   for (const entry of admittedStory) {
     const match = mediaBySource.get(entry.admittedPath);
     assert.ok(match, `${entry.id}: missing presentation media`);
@@ -105,7 +105,8 @@ test('presentation contains every admitted story image and keeps authored route 
     'the complete music-card shop artwork replaces the mismatched cafe background');
   assert.equal(beat('s39-active-02').cg.mediaId, 's39-alice-damir-cafe');
   assert.equal(beat('s39-active-03').cg.mediaId, 's39-alice-damir-cafe');
-  assert.equal(beat('s39-common-01').background, 's39-alice-damir-cafe-walk');
+  assert.equal(beat('s39-common-01').cg.mediaId, 's39-damir-invites-alice-to-buy-bread');
+  assert.equal(beat('s39-common-01').background, undefined);
   assert.equal(beat('s44-common-01').cg.mediaId, 's44-eric-epilogue-month-later');
   assert.equal(beat('s45-common-01').cg.mediaId, 's45-nick-home-epilogue-month-later');
   assert.equal(beat('s46-common-01').cg.mediaId, 's46-damir-epilogue-month-later');

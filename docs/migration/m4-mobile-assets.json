@@ -13763,6 +13763,49 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s39-damir-invites-alice-to-buy-bread-portrait",
+      "desktopMediaId": "s39-damir-invites-alice-to-buy-bread",
+      "desktopPath": "assets/vis-s39-damir-invites-alice-to-buy-bread.png",
+      "portraitPath": "assets/vis-s39-damir-invites-alice-to-buy-bread-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "f43cb1324dcc1b7fe5c4cb78dc79087e2905ffdd86a2ee7a2c765385106d89c0",
+      "dimensions": "941x1670",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "f43cb1324dcc1b7fe5c4cb78dc79087e2905ffdd86a2ee7a2c765385106d89c0"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s39-damir-invites-alice-to-buy-bread.png",
+          "sourceBlobSha": null,
+          "sha256": "1c1b0a261857cb53c7c013d934f0abe584273644c9b6fc7bbc5925375025d3a3"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
