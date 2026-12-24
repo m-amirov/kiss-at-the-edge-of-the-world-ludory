@@ -834,6 +834,10 @@
       "path": "assets/vis-s25-alice-records-hostess-after-permission-at-smokehouse.png",
       "sha256": "28531ee6b2282492793e53db9dc5263da89cf2b3edaa2c12e3ca95d88ccf7a92"
     },
+    "s25-alice-returns-eric-course-page-with-two-questions": {
+      "path": "assets/vis-s25-alice-returns-eric-course-page-with-two-questions.png",
+      "sha256": "002429a43d52d77b7aad62a8034a0263c4ebecfb81117f0c72577848b2aa64f1"
+    },
     "s25-damir-clarity-talk": {
       "path": "assets/vis-s25-damir-clarity-talk.png",
       "sha256": "445889b4e4ec41e45eab64c36d64c48283530e7d892336108a5c8ab37dc5518b"
@@ -5311,6 +5315,15 @@
       "portraitPath": "assets/vis-s25-nick-shows-alice-producer-reply-with-damir-portrait.png",
       "sha256": "3e2efb75dc56eb466544df28ea7626ffbb715005a6ae761aa5185ad68532ad9e",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s25-alice-returns-eric-course-page-with-two-questions-portrait": {
+      "desktopMediaId": "s25-alice-returns-eric-course-page-with-two-questions",
+      "desktopPath": "assets/vis-s25-alice-returns-eric-course-page-with-two-questions.png",
+      "portraitPath": "assets/vis-s25-alice-returns-eric-course-page-with-two-questions-portrait.png",
+      "sha256": "f53a0f18b6772cee78836dcfd22b194e429abb16f22fcf06aac432859c1bd53f",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

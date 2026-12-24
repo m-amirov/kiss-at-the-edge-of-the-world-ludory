@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s25-alice-returns-eric-course-page-with-two-questions', 'vis-s25-alice-returns-eric-course-page-with-two-questions-portrait.png'],
   ['s25-nick-shows-alice-producer-reply-with-damir', 'vis-s25-nick-shows-alice-producer-reply-with-damir-portrait.png'],
   ['s25-alice-records-hostess-after-permission-at-smokehouse', 'vis-s25-alice-records-hostess-after-permission-at-smokehouse-portrait.png'],
   ['s25-damir-holds-door-as-alice-reaches-for-jacket', 'vis-s25-damir-holds-door-as-alice-reaches-for-jacket-portrait.png'],
@@ -580,6 +581,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's25-alice-returns-eric-course-page-with-two-questions': 'vis-s25-alice-returns-eric-course-page-with-two-questions.png',
       's25-nick-shows-alice-producer-reply-with-damir': 'vis-s25-nick-shows-alice-producer-reply-with-damir.png',
       's25-alice-records-hostess-after-permission-at-smokehouse': 'vis-s25-alice-records-hostess-after-permission-at-smokehouse.png',
       's25-damir-holds-door-as-alice-reaches-for-jacket': 'vis-s25-damir-holds-door-as-alice-reaches-for-jacket.png',

@@ -3602,6 +3602,14 @@ export const presentationData = {
         "ru": "Ник показывает Алисе ответ продюсеру, Дамир сообщает свои новости",
         "en": "Nick shows Alice his reply to the producer while Damir shares his own news"
       }
+    },
+    "s25-alice-returns-eric-course-page-with-two-questions": {
+      "kind": "cg",
+      "src": "assets/vis-s25-alice-returns-eric-course-page-with-two-questions.png",
+      "alt": {
+        "ru": "За завтраком Алиса возвращает Эрику страницу с двумя вопросами на полях",
+        "en": "Over breakfast Alice returns Eric's course page with two questions in the margins"
+      }
     }
   },
   "beats": {
@@ -28413,6 +28421,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s25-nick-shows-alice-producer-reply-with-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-eric-page-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-alice-returns-eric-course-page-with-two-questions",
           "mode": "replace-stage"
         }
       }
