@@ -870,6 +870,10 @@
       "path": "assets/vis-s23-group-returns-to-van-bread-four-cups-gull-joke.png",
       "sha256": "3222a43463c9559be940850cd6bdb6b5d435de7aaa6514052fbb637ac50a2ce1"
     },
+    "s24-nick-brief-hand-assistance-off-low-pier-planks": {
+      "path": "assets/vis-s24-nick-brief-hand-assistance-off-low-pier-planks.png",
+      "sha256": "fa9d7b03219a6a5ffa34b684c2d8aa90553b1505b41574e2ffd4604a6f71c473"
+    },
     "s24-nick-pier-consent": {
       "path": "assets/vis-s24-nick-pier-consent.png",
       "sha256": "acd6f882a04dc2c35c509ee40eda183d531f6b8522afeb1b6a30f9a808b2e15a"
@@ -6000,6 +6004,15 @@
       "portraitPath": "assets/vis-s63-alice-notes-next-music-venue-from-local-woman-portrait.png",
       "sha256": "87f69ca249f8741c7ac820a62fa109be20e80abbaf2e6eda46bf53152b1de0f0",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s24-nick-brief-hand-assistance-off-low-pier-planks-portrait": {
+      "desktopMediaId": "s24-nick-brief-hand-assistance-off-low-pier-planks",
+      "desktopPath": "assets/vis-s24-nick-brief-hand-assistance-off-low-pier-planks.png",
+      "portraitPath": "assets/vis-s24-nick-brief-hand-assistance-off-low-pier-planks-portrait.png",
+      "sha256": "1aa288de2bf2d2eaa8784ee895c3077e1da9739de18c820afc73294a9a4bf622",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

@@ -4024,6 +4024,14 @@
         "ru": "Алиса записывает название будущей концертной площадки со слов женщины",
         "en": "Alice notes the next music venue from a local woman"
       }
+    },
+    "s24-nick-brief-hand-assistance-off-low-pier-planks": {
+      "kind": "cg",
+      "src": "assets/vis-s24-nick-brief-hand-assistance-off-low-pier-planks.png",
+      "alt": {
+        "ru": "Ник на мгновение подаёт Алисе руку, помогая встать с низких досок",
+        "en": "Nick briefly offers Alice a hand to stand from the low pier planks"
+      }
     }
   },
   "beats": {
@@ -29375,6 +29383,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s63-alice-notes-next-music-venue-from-local-woman",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-common-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-brief-hand-assistance-off-low-pier-planks",
           "mode": "replace-stage"
         }
       }
