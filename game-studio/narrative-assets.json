@@ -1222,6 +1222,10 @@
       "path": "assets/vis-s56-cafe-musicians.webp",
       "sha256": "50b6d978cdecba97e5bedc2badc6e635d38968065b325c5b5c79beb9c3fad590"
     },
+    "s57-alice-damir-return-with-no-new-promises": {
+      "path": "assets/vis-s57-alice-damir-return-with-no-new-promises.png",
+      "sha256": "d880b32f25062a7ba62de68581c12db57755b78be18c77b154f02cda85fa2e7b"
+    },
     "s57-alice-damir-stairway-morning-coffee": {
       "path": "assets/vis-s57-alice-damir-stairway-morning-coffee.png",
       "sha256": "d4f66ef4783904cf2acdc5fef4b2f7669261a22f56cb5f1e6ef9d9ba985f2746"
@@ -4310,6 +4314,15 @@
       "portraitPath": "assets/vis-s57-alice-hugs-damir-and-wants-to-meet-again-portrait.png",
       "sha256": "154117635dcfe7a55953229c3804d2a54340d936bbdba7b3c76d7a6ae0c0cc1a",
       "dimensions": "942x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s57-alice-damir-return-with-no-new-promises-portrait": {
+      "desktopMediaId": "s57-alice-damir-return-with-no-new-promises",
+      "desktopPath": "assets/vis-s57-alice-damir-return-with-no-new-promises.png",
+      "portraitPath": "assets/vis-s57-alice-damir-return-with-no-new-promises-portrait.png",
+      "sha256": "3fd1e1ba9da95dcf70ebaefd8309a4aca5a1fb7fdf8facaf7436510ae8fc57b4",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

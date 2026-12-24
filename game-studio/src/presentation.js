@@ -2986,6 +2986,14 @@ export const presentationData = {
         "ru": "Алиса обнимает Дамира и предлагает увидеться дома",
         "en": "Alice hugs Damir and suggests meeting again at home"
       }
+    },
+    "s57-alice-damir-return-with-no-new-promises": {
+      "kind": "cg",
+      "src": "assets/vis-s57-alice-damir-return-with-no-new-promises.png",
+      "alt": {
+        "ru": "Алиса и Дамир идут обратно без новых обещаний",
+        "en": "Alice and Damir walk back without new promises"
+      }
     }
   },
   "beats": {
@@ -26971,6 +26979,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s57-alice-hugs-damir-and-wants-to-meet-again",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s57-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s57-alice-damir-return-with-no-new-promises",
           "mode": "replace-stage"
         }
       }

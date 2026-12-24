@@ -12976,6 +12976,49 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s57-alice-damir-return-with-no-new-promises-portrait",
+      "desktopMediaId": "s57-alice-damir-return-with-no-new-promises",
+      "desktopPath": "assets/vis-s57-alice-damir-return-with-no-new-promises.png",
+      "portraitPath": "assets/vis-s57-alice-damir-return-with-no-new-promises-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "3fd1e1ba9da95dcf70ebaefd8309a4aca5a1fb7fdf8facaf7436510ae8fc57b4",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "3fd1e1ba9da95dcf70ebaefd8309a4aca5a1fb7fdf8facaf7436510ae8fc57b4"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s57-alice-damir-return-with-no-new-promises.png",
+          "sourceBlobSha": null,
+          "sha256": "d880b32f25062a7ba62de68581c12db57755b78be18c77b154f02cda85fa2e7b"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
