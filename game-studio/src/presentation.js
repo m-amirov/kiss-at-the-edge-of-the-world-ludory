@@ -3698,6 +3698,14 @@ export const presentationData = {
         "ru": "Алиса одна идёт по дождливой улице с кофе, телефон в кармане",
         "en": "Alice walks alone in the rain with coffee and her phone put away"
       }
+    },
+    "s34-damir-leaves-toward-stairs-alice-chosen-pause": {
+      "kind": "cg",
+      "src": "assets/vis-s34-damir-leaves-toward-stairs-alice-chosen-pause.png",
+      "alt": {
+        "ru": "Дамир уходит к лестнице, Алиса обдумывает выбранную паузу",
+        "en": "Damir walks toward the stairs while Alice considers her chosen pause"
+      }
     }
   },
   "beats": {
@@ -28617,6 +28625,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s34-alice-walks-alone-with-coffee-phone-pocket",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-c1-b-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-damir-leaves-toward-stairs-alice-chosen-pause",
           "mode": "replace-stage"
         }
       }

@@ -1058,6 +1058,10 @@
       "path": "assets/vis-s34-cancelled-evening.webp",
       "sha256": "7a3a2182aed85797e45d3268e590a88e7485017714cfdc38e5ef8f2fe1ee184b"
     },
+    "s34-damir-leaves-toward-stairs-alice-chosen-pause": {
+      "path": "assets/vis-s34-damir-leaves-toward-stairs-alice-chosen-pause.png",
+      "sha256": "57b631d573d40b05f15081dea5056a00399780ef09828133d8881ca5db7ff9e3"
+    },
     "s34-damir-shares-clinic-date-and-own-decision": {
       "path": "assets/vis-s34-damir-shares-clinic-date-and-own-decision.png",
       "sha256": "f2f9f1fb6eedc929ff612b218bb32f0f8f5511351a788a6e904f774a7ccba4df"
@@ -5467,6 +5471,15 @@
       "portraitPath": "assets/vis-s34-alice-walks-alone-with-coffee-phone-pocket-portrait.png",
       "sha256": "59e83e09e8c82c135b538b945ac27c9a757d95a846d812f5f1a8090325f3f5f6",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s34-damir-leaves-toward-stairs-alice-chosen-pause-portrait": {
+      "desktopMediaId": "s34-damir-leaves-toward-stairs-alice-chosen-pause",
+      "desktopPath": "assets/vis-s34-damir-leaves-toward-stairs-alice-chosen-pause.png",
+      "portraitPath": "assets/vis-s34-damir-leaves-toward-stairs-alice-chosen-pause-portrait.png",
+      "sha256": "ad4e1e5a38cafc8b326a02cb4c728aed4627c4182a8ca781d5c9fe4c488a28d8",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

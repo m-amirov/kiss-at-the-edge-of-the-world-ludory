@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s34-damir-leaves-toward-stairs-alice-chosen-pause', 'vis-s34-damir-leaves-toward-stairs-alice-chosen-pause-portrait.png'],
   ['s34-alice-walks-alone-with-coffee-phone-pocket', 'vis-s34-alice-walks-alone-with-coffee-phone-pocket-portrait.png'],
   ['s34-damir-shares-clinic-date-and-own-decision', 'vis-s34-damir-shares-clinic-date-and-own-decision-portrait.png'],
   ['s34-alice-reads-marina-morning-letter-uneasy', 'vis-s34-alice-reads-marina-morning-letter-uneasy-portrait.png'],
@@ -592,6 +593,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's34-damir-leaves-toward-stairs-alice-chosen-pause': 'vis-s34-damir-leaves-toward-stairs-alice-chosen-pause.png',
       's34-alice-walks-alone-with-coffee-phone-pocket': 'vis-s34-alice-walks-alone-with-coffee-phone-pocket.png',
       's34-damir-shares-clinic-date-and-own-decision': 'vis-s34-damir-shares-clinic-date-and-own-decision.png',
       's34-alice-reads-marina-morning-letter-uneasy': 'vis-s34-alice-reads-marina-morning-letter-uneasy.png',
