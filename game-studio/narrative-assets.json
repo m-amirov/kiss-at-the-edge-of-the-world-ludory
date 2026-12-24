@@ -1482,6 +1482,10 @@
       "path": "assets/vis-s44-reykjavik-harbour.webp",
       "sha256": "7737a290f8acf0240fb44520f75a6946769c937915683ac13bded53b7793b79b"
     },
+    "s45-alice-nick-consensual-forehead-touch-after-kiss": {
+      "path": "assets/vis-s45-alice-nick-consensual-forehead-touch-after-kiss.png",
+      "sha256": "f4ce360f49bc6b06219d6cdf2cb56153eebc419c771ac3f66abda64bf108eb64"
+    },
     "s45-nick-film-final": {
       "path": "assets/vis-s45-nick-film-final.webp",
       "sha256": "db1ac7683a73ae5acde33794d1635bad765ee5bc0c27114932972781cdedd89a"
@@ -6376,6 +6380,15 @@
       "desktopPath": "assets/vis-s31-alice-asks-host-and-saves-bakery-address.png",
       "portraitPath": "assets/vis-s31-alice-asks-host-and-saves-bakery-address-portrait.png",
       "sha256": "c4d443b2720ad45bfcc95c5c9810150e1638badf680b3ead8f78ab99ad62139a",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s45-alice-nick-consensual-forehead-touch-after-kiss-portrait": {
+      "desktopMediaId": "s45-alice-nick-consensual-forehead-touch-after-kiss",
+      "desktopPath": "assets/vis-s45-alice-nick-consensual-forehead-touch-after-kiss.png",
+      "portraitPath": "assets/vis-s45-alice-nick-consensual-forehead-touch-after-kiss-portrait.png",
+      "sha256": "cfd5d4b08977cc908ee2209770076e6e86b21f64fd47645adcd4e5187c4366b7",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

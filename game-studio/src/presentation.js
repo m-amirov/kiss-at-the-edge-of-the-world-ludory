@@ -4258,6 +4258,14 @@ export const presentationData = {
         "ru": "Алиса спрашивает хозяина гостевого дома о пекарне и сохраняет адрес",
         "en": "Alice asks the guesthouse host about the bakery and saves the address"
       }
+    },
+    "s45-alice-nick-consensual-forehead-touch-after-kiss": {
+      "kind": "cg",
+      "src": "assets/vis-s45-alice-nick-consensual-forehead-touch-after-kiss.png",
+      "alt": {
+        "ru": "После поцелуя по инициативе Алисы Ник и Алиса нежно касаются лбами",
+        "en": "After Alice initiates a kiss, she and Nick gently touch foreheads"
+      }
     }
   },
   "beats": {
@@ -29906,6 +29914,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s31-alice-asks-host-and-saves-bakery-address",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s45-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s45-alice-nick-consensual-forehead-touch-after-kiss",
           "mode": "replace-stage"
         }
       }

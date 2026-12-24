@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s45-alice-nick-consensual-forehead-touch-after-kiss', 'vis-s45-alice-nick-consensual-forehead-touch-after-kiss-portrait.png'],
   ['s31-alice-asks-host-and-saves-bakery-address', 'vis-s31-alice-asks-host-and-saves-bakery-address-portrait.png'],
   ['s17-alice-considers-four-coats-in-hofn-hall', 'vis-s17-alice-considers-four-coats-in-hofn-hall-portrait.png'],
   ['s02-nick-shares-half-bun-as-group-leaves-cafe', 'vis-s02-nick-shares-half-bun-as-group-leaves-cafe-portrait.png'],
@@ -662,6 +663,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's45-alice-nick-consensual-forehead-touch-after-kiss': 'vis-s45-alice-nick-consensual-forehead-touch-after-kiss.png',
       's31-alice-asks-host-and-saves-bakery-address': 'vis-s31-alice-asks-host-and-saves-bakery-address.png',
       's17-alice-considers-four-coats-in-hofn-hall': 'vis-s17-alice-considers-four-coats-in-hofn-hall.png',
       's02-nick-shares-half-bun-as-group-leaves-cafe': 'vis-s02-nick-shares-half-bun-as-group-leaves-cafe.png',
