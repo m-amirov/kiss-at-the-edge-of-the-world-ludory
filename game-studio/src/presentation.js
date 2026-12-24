@@ -3794,6 +3794,14 @@ export const presentationData = {
         "ru": "Алиса закрывает ноутбук после отправки абзаца и ответа Марины",
         "en": "Alice closes her laptop after sending the paragraph and receiving Marina's reply"
       }
+    },
+    "s23-alice-saves-draft-and-sets-tomorrow-reminder": {
+      "kind": "cg",
+      "src": "assets/vis-s23-alice-saves-draft-and-sets-tomorrow-reminder.png",
+      "alt": {
+        "ru": "Алиса оставляет абзац в черновике и ставит напоминание на завтра",
+        "en": "Alice saves her paragraph as a draft and sets a reminder for tomorrow"
+      }
     }
   },
   "beats": {
@@ -28839,6 +28847,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s23-alice-closes-laptop-after-marina-reply",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-repair-anger-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-alice-saves-draft-and-sets-tomorrow-reminder",
           "mode": "replace-stage"
         }
       }
