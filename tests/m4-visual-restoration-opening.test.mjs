@@ -1805,3 +1805,13 @@ test('new source-bound CG s41-alice-solo-hot-chocolate-without-editor-messages',
 test('new source-bound CG s41-alice-reflects-on-facts-before-editor-call',()=>{
  const row={"id": "s41-alice-reflects-on-facts-before-editor-call", "sha": "43da2030496015dc276befc16318124c3c92fd167d07c3e42d00c7bd8f1e639d", "portrait_sha": "d3b2c981d9fa4f8359fd97cbe2d882095a738211fcb249a0795e7f989617b4d7", "beats": ["s41-c90-echo-dispatch", "s41-c90-echo-a-01", "s41-c90-echo-b-01"], "boundaries": ["s41-intro-01", "s41-intro-02", "s02-c90-answer-a-01", "s02-c90-answer-b-01"]};const m=presentationData.media[row.id];assert.equal(m?.kind,'cg');const b=readFileSync(asset(m.src));const p=readFileSync(asset('assets/vis-'+row.id+'-portrait.png'));assert.equal(createHash('sha256').update(b).digest('hex'),row.sha);assert.equal(createHash('sha256').update(p).digest('hex'),row.portrait_sha);assert.deepEqual([b.readUInt32BE(16),b.readUInt32BE(20)],[1672, 941]);assert.deepEqual([p.readUInt32BE(16),p.readUInt32BE(20)],[941, 1671]);for(const beat of row.beats)assert.deepEqual(presentationData.beats[beat]?.[0]?.cg,{mediaId:row.id,mode:'replace-stage'},beat);for(const beat of row.boundaries)assert.notEqual(presentationData.beats[beat]?.[0]?.cg?.mediaId,row.id,beat);assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
 });
+
+
+test('S49 original invitation remains visible at prompt and both dispatch choices',()=>{
+ const media='s49-eric-invites-alice-before-dance'; const image=readFileSync(asset(presentationData.media[media].src)), portrait=readFileSync(asset('assets/vis-s49-eric-invites-alice-before-dance-portrait.png'));
+ assert.equal(createHash('sha256').update(image).digest('hex'),'7d3b76e71cc87b2950f322ab0c3e26fee8df35ebc35e2067df3bb0b7063166dc');
+ assert.equal(createHash('sha256').update(portrait).digest('hex'),'da6006c697ad635eabb548f880f7b7f247289c98edc8110e29e4d7d88afbcbf3');
+ for(const beat of ['s49-intro-01','s49-c90-prompt','s49-c90-choice','s49-callback-choice'])assert.equal(presentationData.beats[beat]?.[0]?.cg?.mediaId,media,beat);
+ for(const beat of ['s49-c90-answer-a-01','s49-c90-answer-b-01'])assert.equal(presentationData.beats[beat]?.[0]?.cg?.mediaId,'s49-reykjahlid-window-dance',beat);
+ assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
+});

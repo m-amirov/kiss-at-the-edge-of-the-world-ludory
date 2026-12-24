@@ -29115,6 +29115,33 @@ export const presentationData = {
           "mode": "replace-stage"
         }
       }
+    ],
+    "s49-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s49-eric-invites-alice-before-dance",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s49-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s49-eric-invites-alice-before-dance",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s49-callback-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s49-eric-invites-alice-before-dance",
+          "mode": "replace-stage"
+        }
+      }
     ]
   }
 };
