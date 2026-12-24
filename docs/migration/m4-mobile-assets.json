@@ -14970,6 +14970,49 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s18-eric-returns-scarf-and-notes-song-on-map-portrait",
+      "desktopMediaId": "s18-eric-returns-scarf-and-notes-song-on-map",
+      "desktopPath": "assets/vis-s18-eric-returns-scarf-and-notes-song-on-map.png",
+      "portraitPath": "assets/vis-s18-eric-returns-scarf-and-notes-song-on-map-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "9bacc8846d8cbfde466a22e9b939cf1959844bc0966585f120f4e0889c57a404",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "9bacc8846d8cbfde466a22e9b939cf1959844bc0966585f120f4e0889c57a404"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s18-eric-returns-scarf-and-notes-song-on-map.png",
+          "sourceBlobSha": null,
+          "sha256": "5defd6ff3606a218eeb1988b3c6238c474320bd416b47095596b20088be62eb6"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

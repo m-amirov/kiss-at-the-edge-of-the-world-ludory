@@ -3370,6 +3370,14 @@ export const presentationData = {
         "ru": "Эрик благодарит Алису за обнаруженную ошибку на схеме обхода",
         "en": "Eric thanks Alice for noticing the detour problem first"
       }
+    },
+    "s18-eric-returns-scarf-and-notes-song-on-map": {
+      "kind": "cg",
+      "src": "assets/vis-s18-eric-returns-scarf-and-notes-song-on-map.png",
+      "alt": {
+        "ru": "Эрик возвращает Алисе шарф и отмечает песню на своей карте",
+        "en": "Eric returns Alice's scarf and notes the song on his map"
+      }
     }
   },
   "beats": {
@@ -27865,6 +27873,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s18-eric-thanks-alice-for-detour-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-s-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s18-eric-returns-scarf-and-notes-song-on-map",
           "mode": "replace-stage"
         }
       }

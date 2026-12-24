@@ -610,6 +610,10 @@
       "path": "assets/vis-s18-eric-brings-two-thermoses.png",
       "sha256": "701d203397eb3b6b40131d015a2b432c10038e85b8169fa8a316550a5c169379"
     },
+    "s18-eric-returns-scarf-and-notes-song-on-map": {
+      "path": "assets/vis-s18-eric-returns-scarf-and-notes-song-on-map.png",
+      "sha256": "5defd6ff3606a218eeb1988b3c6238c474320bd416b47095596b20088be62eb6"
+    },
     "s18-eric-thanks-alice-for-detour-notebook": {
       "path": "assets/vis-s18-eric-thanks-alice-for-detour-notebook.png",
       "sha256": "c7d73014947f1cc375b617cd29faab3bf41693b249877669b77e229a38776b03"
@@ -4933,6 +4937,15 @@
       "desktopPath": "assets/vis-s18-eric-thanks-alice-for-detour-notebook.png",
       "portraitPath": "assets/vis-s18-eric-thanks-alice-for-detour-notebook-portrait.png",
       "sha256": "7a60fde73898bafa6802bfe840c44c0a4a90e5a740b4b9ca5bfd6fc031311274",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s18-eric-returns-scarf-and-notes-song-on-map-portrait": {
+      "desktopMediaId": "s18-eric-returns-scarf-and-notes-song-on-map",
+      "desktopPath": "assets/vis-s18-eric-returns-scarf-and-notes-song-on-map.png",
+      "portraitPath": "assets/vis-s18-eric-returns-scarf-and-notes-song-on-map-portrait.png",
+      "sha256": "9bacc8846d8cbfde466a22e9b939cf1959844bc0966585f120f4e0889c57a404",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
