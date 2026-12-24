@@ -1182,6 +1182,10 @@
       "path": "assets/vis-s34-damir-shares-clinic-date-and-own-decision.png",
       "sha256": "f2f9f1fb6eedc929ff612b218bb32f0f8f5511351a788a6e904f774a7ccba4df"
     },
+    "s35-alice-reads-problematic-editorial-draft-in-cafe": {
+      "path": "assets/vis-s35-alice-reads-problematic-editorial-draft-in-cafe.png",
+      "sha256": "97e20af6d8b9863d238e4aa7becdf6f48d87d05b99be853219d1aa9c7fcac703"
+    },
     "s36-alice-puts-found-glove-in-van-door-pocket": {
       "path": "assets/vis-s36-alice-puts-found-glove-in-van-door-pocket.png",
       "sha256": "8e7b45d9fe6ffa1e3e55a733426d464fb8870820d87ff04231b849d1d516e5a8"
@@ -6286,6 +6290,15 @@
       "portraitPath": "assets/vis-s08-alice-damir-laugh-with-two-coffee-mugs-by-window-portrait.png",
       "sha256": "795a18c8473817057b26a76edc5ac4b23010f0a0ae489055c7a6059210272991",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s35-alice-reads-problematic-editorial-draft-in-cafe-portrait": {
+      "desktopMediaId": "s35-alice-reads-problematic-editorial-draft-in-cafe",
+      "desktopPath": "assets/vis-s35-alice-reads-problematic-editorial-draft-in-cafe.png",
+      "portraitPath": "assets/vis-s35-alice-reads-problematic-editorial-draft-in-cafe-portrait.png",
+      "sha256": "139013dfd6958602a8c623459f993d9cb6023d431a5b55391832070b49cbc4c9",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

@@ -4202,6 +4202,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир смеются за двумя кружками кофе у окна",
         "en": "Alice and Damir laugh over two separate coffee mugs by the window"
       }
+    },
+    "s35-alice-reads-problematic-editorial-draft-in-cafe": {
+      "kind": "cg",
+      "src": "assets/vis-s35-alice-reads-problematic-editorial-draft-in-cafe.png",
+      "alt": {
+        "ru": "Алиса читает спорный редакционный заголовок в кафе",
+        "en": "Alice reads the problematic editorial draft headline in the cafe"
+      }
     }
   },
   "beats": {
@@ -29778,6 +29786,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s08-alice-damir-laugh-with-two-coffee-mugs-by-window",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s35-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s35-alice-reads-problematic-editorial-draft-in-cafe",
           "mode": "replace-stage"
         }
       }
