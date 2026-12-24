@@ -1242,6 +1242,10 @@
       "path": "assets/vis-s53-nick-shows-confirmation-of-private-footage-deletion.png",
       "sha256": "e06efc9bdb006428effd7e6f340e8651eb28bc01ffb050462834b43e52de503a"
     },
+    "s53-nick-tells-eric-lost-glove-story-at-dinner": {
+      "path": "assets/vis-s53-nick-tells-eric-lost-glove-story-at-dinner.png",
+      "sha256": "cd6b0fbb416d920b153c6eb33b9aca8352ad3dee735170a2d722255002034c13"
+    },
     "s54-alice-accepts-nick-invitation-camera-free": {
       "path": "assets/vis-s54-alice-accepts-nick-invitation-camera-free.png",
       "sha256": "ba52de611a4d2862e3782a842a6557f91b92f7eb7a5e9098311aa1c4e563d1fd"
@@ -4635,6 +4639,15 @@
       "portraitPath": "assets/vis-s53-alice-nick-choose-strange-city-postcard-portrait.png",
       "sha256": "541af1d1da690c3fcc2fd3edc33581200f3023e5184bafcc54d0046455bd656f",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s53-nick-tells-eric-lost-glove-story-at-dinner-portrait": {
+      "desktopMediaId": "s53-nick-tells-eric-lost-glove-story-at-dinner",
+      "desktopPath": "assets/vis-s53-nick-tells-eric-lost-glove-story-at-dinner.png",
+      "portraitPath": "assets/vis-s53-nick-tells-eric-lost-glove-story-at-dinner-portrait.png",
+      "sha256": "bc3195b18de88dcc56f80391f9143394c2cfff6c80843feb02a4ba7a6cd9852d",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

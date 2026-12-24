@@ -3184,6 +3184,14 @@
         "ru": "Алиса и Ник выбирают странную открытку с городом для его сестры",
         "en": "Alice and Nick choose a whimsical city postcard for his sister"
       }
+    },
+    "s53-nick-tells-eric-lost-glove-story-at-dinner": {
+      "kind": "cg",
+      "src": "assets/vis-s53-nick-tells-eric-lost-glove-story-at-dinner.png",
+      "alt": {
+        "ru": "За ужином Ник рассказывает Эрику историю о потерянной перчатке, Алиса слушает",
+        "en": "Nick tells Eric the lost glove story at dinner while Alice listens"
+      }
     }
   },
   "beats": {
@@ -27436,6 +27444,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s53-alice-nick-choose-strange-city-postcard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s53-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s53-nick-tells-eric-lost-glove-story-at-dinner",
           "mode": "replace-stage"
         }
       }
