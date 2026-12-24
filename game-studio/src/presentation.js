@@ -3642,6 +3642,14 @@ export const presentationData = {
         "ru": "Алиса одна дописывает в блокноте обещанное действие",
         "en": "Alice writes her promised follow-up action in her notebook alone"
       }
+    },
+    "s12-alice-notes-bus-route-after-damir-points": {
+      "kind": "cg",
+      "src": "assets/vis-s12-alice-notes-bus-route-after-damir-points.png",
+      "alt": {
+        "ru": "Дамир указывает на автобусную остановку, Алиса записывает маршрут в блокнот",
+        "en": "Damir points out the bus stop as Alice notes the route in her notebook"
+      }
     }
   },
   "beats": {
@@ -28498,6 +28506,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s12-alice-writes-promised-action-in-notebook-alone",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-private-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-alice-notes-bus-route-after-damir-points",
           "mode": "replace-stage"
         }
       }

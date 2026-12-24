@@ -21761,6 +21761,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s12-alice-notes-bus-route-after-damir-points",
+      "role": "cg",
+      "path": "assets/vis-s12-alice-notes-bus-route-after-damir-points.png",
+      "targetPath": "assets/vis-s12-alice-notes-bus-route-after-damir-points.png",
+      "sourceBlobSha": null,
+      "sha256": "84cc081a25d434d0b5f121a96d69625c8419dfaccfbc5f0f6f9e234b85313cf7",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s12-alice-notes-bus-route-after-damir-points.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "84cc081a25d434d0b5f121a96d69625c8419dfaccfbc5f0f6f9e234b85313cf7"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s12-alice-notes-bus-route-after-damir-points.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s12-vik-street-draft-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "edc199ec2cdd7dbd99f415f304a319727ee0e896b6b089b6a61ef7adeeedee28"
+        },
+        {
+          "path": "assets/vis-s12-vik-stationery-notebook.png",
+          "sourceBlobSha": null,
+          "sha256": "0ae0bef9ce585d66db0df839866bea25477559ea9cd63fd22706079e7811b8fc"
+        },
+        {
+          "path": "assets/vis-s12-vik-street-draft-conversation-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "3cef5aa81f19f0d016dd45c2da134d3589dc3e41e8ea2df7f91c0b88e5daad8f"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

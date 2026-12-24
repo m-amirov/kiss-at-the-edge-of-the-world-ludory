@@ -378,6 +378,10 @@
       "path": "assets/vis-s12-alice-damir-yield-at-shared-corridor-basin.png",
       "sha256": "3ef7426dd46ddb12239a319220aee00b371f471481600dae4cb0a49199a92940"
     },
+    "s12-alice-notes-bus-route-after-damir-points": {
+      "path": "assets/vis-s12-alice-notes-bus-route-after-damir-points.png",
+      "sha256": "84cc081a25d434d0b5f121a96d69625c8419dfaccfbc5f0f6f9e234b85313cf7"
+    },
     "s12-alice-writes-promised-action-in-notebook-alone": {
       "path": "assets/vis-s12-alice-writes-promised-action-in-notebook-alone.png",
       "sha256": "2bb5f673e5ffd3a90e1152363c901ff0235c4471d42776fabc59791f08b4cc55"
@@ -5375,6 +5379,15 @@
       "desktopPath": "assets/vis-s12-alice-writes-promised-action-in-notebook-alone.png",
       "portraitPath": "assets/vis-s12-alice-writes-promised-action-in-notebook-alone-portrait.png",
       "sha256": "9ed9d8dd16434ac760b288eb6b5f9f3dcb03c6d86e6dd9d1d8c1195ee4dab5b1",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s12-alice-notes-bus-route-after-damir-points-portrait": {
+      "desktopMediaId": "s12-alice-notes-bus-route-after-damir-points",
+      "desktopPath": "assets/vis-s12-alice-notes-bus-route-after-damir-points.png",
+      "portraitPath": "assets/vis-s12-alice-notes-bus-route-after-damir-points-portrait.png",
+      "sha256": "357e0f57406c74d5cbeabf1a259f9b48b948a4e849841f4df9b4a091c9b33775",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
