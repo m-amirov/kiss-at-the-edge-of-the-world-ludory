@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s53-nick-enjoys-warm-cinnamon-bun-without-phone', 'vis-s53-nick-enjoys-warm-cinnamon-bun-without-phone-portrait.png'],
   ['s38-alice-nick-camera-free-square-bench', 'vis-s38-alice-nick-camera-free-square-bench-portrait.png'],
   ['s39-damir-invites-alice-to-buy-bread', 'vis-s39-damir-invites-alice-to-buy-bread-portrait.png'],
   ['s39-alice-damir-musical-postcard-shop', 'vis-s39-alice-damir-musical-postcard-shop-portrait.png'],
@@ -524,6 +525,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's53-nick-enjoys-warm-cinnamon-bun-without-phone': 'vis-s53-nick-enjoys-warm-cinnamon-bun-without-phone.png',
       's38-alice-nick-camera-free-square-bench': 'vis-s38-alice-nick-camera-free-square-bench.png',
       's39-damir-invites-alice-to-buy-bread': 'vis-s39-damir-invites-alice-to-buy-bread.png',
       's39-alice-damir-musical-postcard-shop': 'vis-s39-alice-damir-musical-postcard-shop.png',

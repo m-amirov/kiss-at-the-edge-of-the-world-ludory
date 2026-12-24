@@ -3154,6 +3154,14 @@ export const presentationData = {
         "ru": "Алиса и Ник отдыхают на скамье после прогулки без камеры",
         "en": "Alice and Nick rest on the square bench after a camera-free walk"
       }
+    },
+    "s53-nick-enjoys-warm-cinnamon-bun-without-phone": {
+      "kind": "cg",
+      "src": "assets/vis-s53-nick-enjoys-warm-cinnamon-bun-without-phone.png",
+      "alt": {
+        "ru": "Ник ест тёплую булочку с корицей, не доставая телефон",
+        "en": "Nick enjoys a warm cinnamon bun without taking out his phone"
+      }
     }
   },
   "beats": {
@@ -27352,6 +27360,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s39-alice-damir-repeat-unfamiliar-refrain",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s53-active-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s53-nick-enjoys-warm-cinnamon-bun-without-phone",
           "mode": "replace-stage"
         }
       }
