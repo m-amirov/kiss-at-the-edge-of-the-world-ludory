@@ -3738,6 +3738,14 @@ export const presentationData = {
         "ru": "Алиса перечитывает и завершает письмо редактору о новой серии",
         "en": "Alice reviews and completes her editorial letter about a new series"
       }
+    },
+    "s43-group-dinner-empty-harbor-frame-and-tea": {
+      "kind": "cg",
+      "src": "assets/vis-s43-group-dinner-empty-harbor-frame-and-tea.png",
+      "alt": {
+        "ru": "За общим ужином Ник показывает пустую гавань, Эрик обсуждает выезд, Дамир предлагает чай",
+        "en": "At group dinner Nick shows an empty harbor frame, Eric discusses departure and Damir offers tea"
+      }
     }
   },
   "beats": {
@@ -28702,6 +28710,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s43-alice-reviews-and-finishes-editorial-letter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s43-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s43-group-dinner-empty-harbor-frame-and-tea",
           "mode": "replace-stage"
         }
       }

@@ -22401,6 +22401,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s43-group-dinner-empty-harbor-frame-and-tea",
+      "role": "cg",
+      "path": "assets/vis-s43-group-dinner-empty-harbor-frame-and-tea.png",
+      "targetPath": "assets/vis-s43-group-dinner-empty-harbor-frame-and-tea.png",
+      "sourceBlobSha": null,
+      "sha256": "cd564bc96413eabde6daa28ff690ee01c7ae8c054c2c0ec28e9c27358f6ebdaf",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s43-group-dinner-empty-harbor-frame-and-tea.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "cd564bc96413eabde6daa28ff690ee01c7ae8c054c2c0ec28e9c27358f6ebdaf"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s43-group-dinner-empty-harbor-frame-and-tea.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s42-group-laughs-together-at-evening-table.png",
+          "sourceBlobSha": null,
+          "sha256": "a8b722dfd66973a2d54394b054cd0491e5558f55665445321f7b865f98d5ebc0"
+        },
+        {
+          "path": "assets/vis-s34-closed-route-group-discusses-tomorrow-opposite-sides.png",
+          "sourceBlobSha": null,
+          "sha256": "ce2c0210d9774758db82f29246fcf107cb11d0903572dd0c7944413589a97a72"
+        },
+        {
+          "path": "assets/vis-s43-alice-reviews-and-finishes-editorial-letter.png",
+          "sourceBlobSha": null,
+          "sha256": "5b2ce110bb9e9dc7cea118f311eec76e936a220102625c4c05a39f580bda807d"
+        },
+        {
+          "path": "assets/vis-s34-closed-route-group-discusses-tomorrow-opposite-sides-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "b5ff885835efc3b0e977e9ee37196686d04eab2cd1425481a1e2b0ddd1a4ef41"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

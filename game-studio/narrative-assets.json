@@ -1302,6 +1302,10 @@
       "path": "assets/vis-s43-alice-reviews-and-finishes-editorial-letter.png",
       "sha256": "5b2ce110bb9e9dc7cea118f311eec76e936a220102625c4c05a39f580bda807d"
     },
+    "s43-group-dinner-empty-harbor-frame-and-tea": {
+      "path": "assets/vis-s43-group-dinner-empty-harbor-frame-and-tea.png",
+      "sha256": "cd564bc96413eabde6daa28ff690ee01c7ae8c054c2c0ec28e9c27358f6ebdaf"
+    },
     "s44-eric-epilogue-month-later": {
       "path": "assets/vis-s44-eric-epilogue-month-later.png",
       "sha256": "d1987ead5dac9fd26c74694c8d64dadf73c6a79066c8c1c829f426cbf520a03b"
@@ -5532,6 +5536,15 @@
       "portraitPath": "assets/vis-s43-alice-reviews-and-finishes-editorial-letter-portrait.png",
       "sha256": "7cf61632e30cfae6b9b05cdd4527e1d17bef715e9819b97e9d72261239b36efc",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s43-group-dinner-empty-harbor-frame-and-tea-portrait": {
+      "desktopMediaId": "s43-group-dinner-empty-harbor-frame-and-tea",
+      "desktopPath": "assets/vis-s43-group-dinner-empty-harbor-frame-and-tea.png",
+      "portraitPath": "assets/vis-s43-group-dinner-empty-harbor-frame-and-tea-portrait.png",
+      "sha256": "ba3344ce434f1046dbbb49691735bd02ce9351527664c1009f7b77e83261c180",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

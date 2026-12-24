@@ -16788,6 +16788,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s43-group-dinner-empty-harbor-frame-and-tea-portrait",
+      "desktopMediaId": "s43-group-dinner-empty-harbor-frame-and-tea",
+      "desktopPath": "assets/vis-s43-group-dinner-empty-harbor-frame-and-tea.png",
+      "portraitPath": "assets/vis-s43-group-dinner-empty-harbor-frame-and-tea-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "ba3344ce434f1046dbbb49691735bd02ce9351527664c1009f7b77e83261c180",
+      "dimensions": "941x1671",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "ba3344ce434f1046dbbb49691735bd02ce9351527664c1009f7b77e83261c180"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s43-group-dinner-empty-harbor-frame-and-tea.png",
+          "sourceBlobSha": null,
+          "sha256": "cd564bc96413eabde6daa28ff690ee01c7ae8c054c2c0ec28e9c27358f6ebdaf"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
