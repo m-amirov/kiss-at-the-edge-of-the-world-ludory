@@ -2882,6 +2882,14 @@ export const presentationData = {
         "ru": "Последний общий завтрак с книгой об исландской кухне",
         "en": "Final shared breakfast with the Icelandic kitchen book"
       }
+    },
+    "s48-third-candid-group-self-timer-photo": {
+      "kind": "cg",
+      "src": "assets/vis-s48-third-candid-group-self-timer-photo.png",
+      "alt": {
+        "ru": "Третий общий снимок на таймере",
+        "en": "The third candid group self-timer photo"
+      }
     }
   },
   "beats": {
@@ -26705,6 +26713,42 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s48-final-breakfast-with-icelandic-cookbook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s48-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s48-third-candid-group-self-timer-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s48-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s48-third-candid-group-self-timer-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s48-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s48-third-candid-group-self-timer-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s48-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s48-third-candid-group-self-timer-photo",
           "mode": "replace-stage"
         }
       }

@@ -1102,6 +1102,10 @@
       "path": "assets/vis-s48-guesthouse-exit-morning.png",
       "sha256": "9548fc8a82ac62142694d65d182f7a6f6b799efffc0e564f8ebf8175c1ff2d37"
     },
+    "s48-third-candid-group-self-timer-photo": {
+      "path": "assets/vis-s48-third-candid-group-self-timer-photo.png",
+      "sha256": "b501e463f7757f4181d61a7007a20cf4d2832baa2be8d70100670f7e02deb9fb"
+    },
     "s49-eric-invites-alice-before-dance": {
       "path": "assets/vis-s49-eric-invites-alice-before-dance.png",
       "sha256": "7d3b76e71cc87b2950f322ab0c3e26fee8df35ebc35e2067df3bb0b7063166dc"
@@ -4140,6 +4144,15 @@
       "desktopPath": "assets/vis-s48-final-breakfast-with-icelandic-cookbook.png",
       "portraitPath": "assets/vis-s48-final-breakfast-with-icelandic-cookbook-portrait.png",
       "sha256": "281b904f49e8da107c5cdc985be6284b340550d385b20d8d39ea78e487a283b5",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s48-third-candid-group-self-timer-photo-portrait": {
+      "desktopMediaId": "s48-third-candid-group-self-timer-photo",
+      "desktopPath": "assets/vis-s48-third-candid-group-self-timer-photo.png",
+      "portraitPath": "assets/vis-s48-third-candid-group-self-timer-photo-portrait.png",
+      "sha256": "ea761c74c2a2bc07640b95cc869a95aa486b8dc74706d22ed8534814ffa29433",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
