@@ -4106,6 +4106,14 @@ export const presentationData = {
         "ru": "Алиса сама снимает сосредоточенное лицо Ника на ветру",
         "en": "Alice controls the camera and films Nick's unposed concentrated face"
       }
+    },
+    "s52-cafe-owner-offers-unrelated-small-child-mitten": {
+      "kind": "cg",
+      "src": "assets/vis-s52-cafe-owner-offers-unrelated-small-child-mitten.png",
+      "alt": {
+        "ru": "Хозяйка кафе предлагает чужую детскую варежку с оторванной резинкой",
+        "en": "Cafe owner offers an unrelated child's mitten with a broken elastic"
+      }
     }
   },
   "beats": {
@@ -29574,6 +29582,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s29-alice-films-nick-unposed-face-in-wind",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s52-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s52-cafe-owner-offers-unrelated-small-child-mitten",
           "mode": "replace-stage"
         }
       }
