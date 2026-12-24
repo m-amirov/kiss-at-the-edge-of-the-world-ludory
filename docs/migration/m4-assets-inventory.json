@@ -24576,6 +24576,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s22-alice-quiet-road-request-after-dinner-memory",
+      "role": "cg",
+      "path": "assets/vis-s22-alice-quiet-road-request-after-dinner-memory.png",
+      "targetPath": "assets/vis-s22-alice-quiet-road-request-after-dinner-memory.png",
+      "sourceBlobSha": null,
+      "sha256": "1fe58795c1ed4a4657e086a0dd5ceaadb3430d02d13fcc543bfa2b04037ac6aa",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s22-alice-quiet-road-request-after-dinner-memory.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "1fe58795c1ed4a4657e086a0dd5ceaadb3430d02d13fcc543bfa2b04037ac6aa"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s22-alice-quiet-road-request-after-dinner-memory.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s09-van-morning-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "a8a77932fc198c87d8380f7b3980fa62c0d8199443de9e97204fe1b6bfc74071"
+        },
+        {
+          "path": "assets/vis-s15-alice-closes-private-draft-in-van.png",
+          "sourceBlobSha": null,
+          "sha256": "184a8e5a185c89ab8163ba16d8d6c59a2066b654fafe507490b43bcf2468ae3c"
+        },
+        {
+          "path": "assets/backgrounds/eastfjords-road-master.png",
+          "sourceBlobSha": "00ebd33ca3e772cb2cedacf70416143f80a1f085",
+          "sha256": "36a4f35cc18eae9d2ba9f9d613096ad6963991311444610599dbdb0d2f30b810"
+        },
+        {
+          "path": "assets/vis-s15-alice-closes-private-draft-in-van-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "637ad893ac73f49fbb765041b329151a97f312f28857de64a5669ed58159deca"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

@@ -4066,6 +4066,14 @@ export const presentationData = {
         "ru": "Алиса и Эрик гуляют у рыбной гавани до заселения",
         "en": "Alice and Eric walk along the fishing harbor before check-in"
       }
+    },
+    "s22-alice-quiet-road-request-after-dinner-memory": {
+      "kind": "cg",
+      "src": "assets/vis-s22-alice-quiet-road-request-after-dinner-memory.png",
+      "alt": {
+        "ru": "Алиса спокойно формулирует просьбу в машине после воспоминания о вечере",
+        "en": "Alice calmly considers her request in the van after remembering the evening"
+      }
     }
   },
   "beats": {
@@ -29471,6 +29479,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s22-s17-c90-echo-dispatch-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s22-alice-quiet-road-request-after-dinner-memory",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s22-s17-c90-echo-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s22-alice-quiet-road-request-after-dinner-memory",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s22-s17-c90-echo-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s22-alice-quiet-road-request-after-dinner-memory",
           "mode": "replace-stage"
         }
       }
