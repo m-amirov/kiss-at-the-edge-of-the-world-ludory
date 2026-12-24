@@ -3842,6 +3842,14 @@ export const presentationData = {
         "ru": "Алиса записывает только время, место и остывшую булочку, не слова Эрика",
         "en": "Alice notes only time, place and the cooled bun, not Eric's private words"
       }
+    },
+    "s33-alice-nick-review-earlier-edit-and-set-limits": {
+      "kind": "cg",
+      "src": "assets/vis-s33-alice-nick-review-earlier-edit-and-set-limits.png",
+      "alt": {
+        "ru": "Алиса и Ник обсуждают предварительный монтаж и границы использования кадров",
+        "en": "Alice and Nick review the earlier edit and discuss footage boundaries"
+      }
     }
   },
   "beats": {
@@ -28941,6 +28949,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s32-alice-notes-time-place-and-cooled-bun-only",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-alice-nick-review-earlier-edit-and-set-limits",
           "mode": "replace-stage"
         }
       }

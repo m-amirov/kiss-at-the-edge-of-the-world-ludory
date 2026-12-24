@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s33-alice-nick-review-earlier-edit-and-set-limits', 'vis-s33-alice-nick-review-earlier-edit-and-set-limits-portrait.png'],
   ['s32-alice-notes-time-place-and-cooled-bun-only', 'vis-s32-alice-notes-time-place-and-cooled-bun-only-portrait.png'],
   ['s32-eric-leaves-forgotten-scarf-by-closed-door', 'vis-s32-eric-leaves-forgotten-scarf-by-closed-door-portrait.png'],
   ['s32-alice-honest-ending-no-shared-winter-promise', 'vis-s32-alice-honest-ending-no-shared-winter-promise-portrait.png'],
@@ -610,6 +611,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's33-alice-nick-review-earlier-edit-and-set-limits': 'vis-s33-alice-nick-review-earlier-edit-and-set-limits.png',
       's32-alice-notes-time-place-and-cooled-bun-only': 'vis-s32-alice-notes-time-place-and-cooled-bun-only.png',
       's32-eric-leaves-forgotten-scarf-by-closed-door': 'vis-s32-eric-leaves-forgotten-scarf-by-closed-door.png',
       's32-alice-honest-ending-no-shared-winter-promise': 'vis-s32-alice-honest-ending-no-shared-winter-promise.png',
