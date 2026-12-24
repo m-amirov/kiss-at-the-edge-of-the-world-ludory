@@ -1502,6 +1502,10 @@
       "path": "assets/vis-s62-alice-bookstore-choice-corrected.png",
       "sha256": "aa72660ff10a43bf2a3c1a16c5f1cb51bc696cb12d8b8eafbab84ee442373dd1"
     },
+    "s62-alice-enjoys-hot-bun-with-phone-put-away": {
+      "path": "assets/vis-s62-alice-enjoys-hot-bun-with-phone-put-away.png",
+      "sha256": "e475108479af29935e1619ed5712be7b033f21aed4259f3b828c244a2314dbae"
+    },
     "s62-alice-has-unhurried-breakfast-before-bookstore": {
       "path": "assets/vis-s62-alice-has-unhurried-breakfast-before-bookstore.png",
       "sha256": "52db9f9e7c2bd8ad9550dde38fa1c6f75e5c856753e4ba102bd6157464b614d0"
@@ -4764,6 +4768,15 @@
       "desktopPath": "assets/vis-s62-alice-receives-friends-new-kettle-photo.png",
       "portraitPath": "assets/vis-s62-alice-receives-friends-new-kettle-photo-portrait.png",
       "sha256": "62d5bf6789555438aa43a722e9c07770b498e98520ab2f64cb6c53917b6a33f7",
+      "dimensions": "942x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s62-alice-enjoys-hot-bun-with-phone-put-away-portrait": {
+      "desktopMediaId": "s62-alice-enjoys-hot-bun-with-phone-put-away",
+      "desktopPath": "assets/vis-s62-alice-enjoys-hot-bun-with-phone-put-away.png",
+      "portraitPath": "assets/vis-s62-alice-enjoys-hot-bun-with-phone-put-away-portrait.png",
+      "sha256": "0feb56b716b6a6a61af689b3760f90844b5459596ee26edb4c33247115e02aa7",
       "dimensions": "942x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

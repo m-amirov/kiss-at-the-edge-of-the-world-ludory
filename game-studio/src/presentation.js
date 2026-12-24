@@ -3266,6 +3266,14 @@ export const presentationData = {
         "ru": "Алиса получает фото нового чайника подруги",
         "en": "Alice receives a photo of her friend's new kettle"
       }
+    },
+    "s62-alice-enjoys-hot-bun-with-phone-put-away": {
+      "kind": "cg",
+      "src": "assets/vis-s62-alice-enjoys-hot-bun-with-phone-put-away.png",
+      "alt": {
+        "ru": "Алиса ест горячую булочку, убрав телефон",
+        "en": "Alice enjoys a hot cinnamon bun with her phone put away"
+      }
     }
   },
   "beats": {
@@ -27626,6 +27634,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s62-alice-receives-friends-new-kettle-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s62-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s62-alice-enjoys-hot-bun-with-phone-put-away",
           "mode": "replace-stage"
         }
       }
