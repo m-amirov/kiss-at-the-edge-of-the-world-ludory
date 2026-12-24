@@ -46,12 +46,14 @@ jobs:
     name: narrative shard ${{ matrix.shard }}
     if: github.event.pull_request.draft != true || contains(github.event.pull_request.labels.*.name, 'full-ci')
     runs-on: ubuntu-latest
-    # Full route matrices exhausted the former 60-minute job limit.
-    timeout-minutes: 90
+    # Run 51626704487 exhausted 90 minutes on shard 4 before the long
+    # cross-chapter matrices reported results. Isolate those files with
+    # bounded extra time; no route, assertion or test file is skipped.
+    timeout-minutes: ${{ matrix.shard == 'interactions-early' && 240 || matrix.shard == 'interactions-late' && 180 || 90 }}
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4, finale]
+        shard: [1, 2, 3, 4, finale, interactions-early, interactions-late]
     steps:
       - uses: actions/checkout@v4
         with:

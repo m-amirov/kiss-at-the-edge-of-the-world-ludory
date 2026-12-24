@@ -3,16 +3,25 @@ import { spawnSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 import { prepareHistoricalRightsSource } from './ci-historical-rights-source.mjs';
 
-const finaleFile = 'tests/m4-finale-pacing.test.mjs';
+// Long cross-chapter matrices run separately; each file still runs in full,
+// exactly once. Keep the four ordinary modulo assignments stable.
+const dedicatedFiles = new Map([
+  ['finale', 'tests/m4-finale-pacing.test.mjs'],
+  ['interactions-early', 'tests/m4-s06-s07-original-interactions.test.mjs'],
+  ['interactions-late', 'tests/m4-s18-s61-original-interactions.test.mjs'],
+]);
 
 export function selectFullShard(testFiles, shard) {
   const files = [...testFiles].sort();
-  if (new Set(files).size !== files.length || !files.includes(finaleFile)) {
-    throw new Error('Invalid full CI inventory: duplicate files or missing finale');
+  if (new Set(files).size !== files.length) {
+    throw new Error('Invalid full CI inventory: duplicate files');
   }
-  if (shard === 'finale') return [finaleFile];
+  for (const [name, file] of dedicatedFiles) {
+    if (!files.includes(file)) throw new Error('Invalid full CI inventory: missing ' + name);
+  }
+  if (dedicatedFiles.has(shard)) return [dedicatedFiles.get(shard)];
   if (!/^[1-4]$/.test(shard)) throw new Error('Invalid full CI shard: ' + shard);
-  return files.filter((file, index) => index % 4 === Number(shard) - 1 && file !== finaleFile);
+  return files.filter((file, index) => index % 4 === Number(shard) - 1 && ![...dedicatedFiles.values()].includes(file));
 }
 
 function main() {

@@ -18,7 +18,7 @@ test('both workflows reopen their exact-head full gates on ready or explicit ful
 
 test('full narrative suite runs once and Chromium has independent full and draft evidence', () => {
   const matrix = m3.match(/shard: \[([^\]]+)\]/)?.[1]?.split(', ');
-  assert.deepEqual(matrix, ['1', '2', '3', '4', 'finale']);
+  assert.deepEqual(matrix, ['1', '2', '3', '4', 'finale', 'interactions-early', 'interactions-late']);
   assert.match(m3, /run: node tools\/ci-full-shard\.mjs "\$SHARD"/);
   assert.match(m3, /needs: narrative-shard/);
   assert.match(m3, /SHARD_RESULT: \$\{\{ needs\.narrative-shard\.result \}\}/);
@@ -53,10 +53,16 @@ test('full CI assigns every test file exactly once and fails closed if finale is
   const files = readdirSync(new URL('../tests/', import.meta.url), { withFileTypes: true })
     .filter(entry => entry.isFile() && entry.name.endsWith('.test.mjs'))
     .map(entry => 'tests/' + entry.name);
-  const sets = ['1', '2', '3', '4', 'finale'].map(shard => selectFullShard(files, shard));
+  const sets = ['1', '2', '3', '4', 'finale', 'interactions-early', 'interactions-late'].map(shard => selectFullShard(files, shard));
   assert.ok(sets.every(set => set.length));
   assert.deepEqual(sets.flat().sort(), [...files].sort());
   assert.deepEqual(sets[4], ['tests/m4-finale-pacing.test.mjs']);
+  assert.deepEqual(sets[5], ['tests/m4-s06-s07-original-interactions.test.mjs']);
+  assert.deepEqual(sets[6], ['tests/m4-s18-s61-original-interactions.test.mjs']);
+  for (const [shard, name] of [['interactions-early', sets[5][0]], ['interactions-late', sets[6][0]]]) {
+    assert.throws(() => selectFullShard(files.filter(file => file !== name), shard), /missing/);
+  }
+  assert.match(m3, /timeout-minutes: \$\{\{ matrix\.shard == 'interactions-early' && 240 \|\| matrix\.shard == 'interactions-late' && 180 \|\| 90 \}\}/);
   assert.throws(() => selectFullShard(files.filter(file => file !== sets[4][0]), '1'), /missing finale/);
   assert.throws(() => selectFullShard([...files, files[0]], '2'), /duplicate files/);
   assert.throws(() => selectFullShard(files, '5'), /Invalid full CI shard/);
