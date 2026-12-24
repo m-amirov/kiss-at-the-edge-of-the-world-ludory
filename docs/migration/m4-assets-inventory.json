@@ -20956,6 +20956,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s56-alice-keeps-new-evening-without-promises",
+      "role": "cg",
+      "path": "assets/vis-s56-alice-keeps-new-evening-without-promises.png",
+      "targetPath": "assets/vis-s56-alice-keeps-new-evening-without-promises.png",
+      "sourceBlobSha": null,
+      "sha256": "ada9af4f2b307b8d13024325117bdaece7ebe2f5df249ae0e9b5647fd6ad7509",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s56-alice-keeps-new-evening-without-promises.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "ada9af4f2b307b8d13024325117bdaece7ebe2f5df249ae0e9b5647fd6ad7509"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s56-alice-keeps-new-evening-without-promises.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/cg/s56-cafe-musicians.webp",
+          "sourceBlobSha": "462e218ccec9cc0c12146f0bcf40b64ed3d1bbb7",
+          "sha256": "50b6d978cdecba97e5bedc2badc6e635d38968065b325c5b5c79beb9c3fad590"
+        },
+        {
+          "path": "assets/vis-s53-alice-reflects-without-new-promises.png",
+          "sourceBlobSha": null,
+          "sha256": "07ee570e03041d1d4578c2b92e2f1057fe39998d0ade1b96be7b3ba2d6b894b1"
+        },
+        {
+          "path": "assets/vis-s53-alice-reflects-without-new-promises-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "cea27af750fe773c92cf40ee8bc5689adaa3f46ccdc9656668731373687649df"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

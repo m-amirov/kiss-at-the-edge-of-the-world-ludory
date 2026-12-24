@@ -3520,6 +3520,14 @@
         "ru": "Алиса сама кладёт руку на плечо Дамира, выбирая медленный танец",
         "en": "Alice chooses the slow dance with Damir and places her hand on his shoulder"
       }
+    },
+    "s56-alice-keeps-new-evening-without-promises": {
+      "kind": "cg",
+      "src": "assets/vis-s56-alice-keeps-new-evening-without-promises.png",
+      "alt": {
+        "ru": "Алиса сохраняет впечатление от вечера без новых обещаний",
+        "en": "Alice keeps the impression of the new evening without new promises"
+      }
     }
   },
   "beats": {
@@ -28213,6 +28221,33 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s56-alice-chooses-slow-dance-with-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s56-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s56-alice-keeps-new-evening-without-promises",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s56-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s56-alice-keeps-new-evening-without-promises",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s56-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s56-alice-keeps-new-evening-without-promises",
           "mode": "replace-stage"
         }
       }

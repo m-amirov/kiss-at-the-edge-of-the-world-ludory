@@ -1418,6 +1418,10 @@
       "path": "assets/vis-s56-alice-chooses-slow-dance-with-damir.png",
       "sha256": "89fbfe6dd9e310a11979ca8199bf3dfd898940d2a84066f7a0aabb6eecefe71b"
     },
+    "s56-alice-keeps-new-evening-without-promises": {
+      "path": "assets/vis-s56-alice-keeps-new-evening-without-promises.png",
+      "sha256": "ada9af4f2b307b8d13024325117bdaece7ebe2f5df249ae0e9b5647fd6ad7509"
+    },
     "s56-cafe-musicians": {
       "path": "assets/vis-s56-cafe-musicians.webp",
       "sha256": "50b6d978cdecba97e5bedc2badc6e635d38968065b325c5b5c79beb9c3fad590"
@@ -5181,6 +5185,15 @@
       "portraitPath": "assets/vis-s56-alice-chooses-slow-dance-with-damir-portrait.png",
       "sha256": "c7003e803a59c66e54b323b206ef8d314a7c26906525bcdfa6384ed84235dff8",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s56-alice-keeps-new-evening-without-promises-portrait": {
+      "desktopMediaId": "s56-alice-keeps-new-evening-without-promises",
+      "desktopPath": "assets/vis-s56-alice-keeps-new-evening-without-promises.png",
+      "portraitPath": "assets/vis-s56-alice-keeps-new-evening-without-promises-portrait.png",
+      "sha256": "9c6d951342b217a1287b499e61e768546f2a337ba67517a615da6d1452d7cdfe",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
