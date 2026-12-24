@@ -382,6 +382,10 @@
       "path": "assets/vis-s12-alice-notes-bus-route-after-damir-points.png",
       "sha256": "84cc081a25d434d0b5f121a96d69625c8419dfaccfbc5f0f6f9e234b85313cf7"
     },
+    "s12-alice-walks-back-to-guesthouse-alone": {
+      "path": "assets/vis-s12-alice-walks-back-to-guesthouse-alone.png",
+      "sha256": "e16bdee4df8f1ae8c8628faf57679719e7b82f65391d75e2a1873f074e29695f"
+    },
     "s12-alice-writes-promised-action-in-notebook-alone": {
       "path": "assets/vis-s12-alice-writes-promised-action-in-notebook-alone.png",
       "sha256": "2bb5f673e5ffd3a90e1152363c901ff0235c4471d42776fabc59791f08b4cc55"
@@ -5402,6 +5406,15 @@
       "portraitPath": "assets/vis-s12-damir-holds-cafe-door-alice-zips-jacket-portrait.png",
       "sha256": "650f0eb5043dece29e26be69665dac9299fbc2bd424bef62699a07a091c448ea",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s12-alice-walks-back-to-guesthouse-alone-portrait": {
+      "desktopMediaId": "s12-alice-walks-back-to-guesthouse-alone",
+      "desktopPath": "assets/vis-s12-alice-walks-back-to-guesthouse-alone.png",
+      "portraitPath": "assets/vis-s12-alice-walks-back-to-guesthouse-alone-portrait.png",
+      "sha256": "9d157f850f0f6f92cdf69313b58159df934ad7b54f095f589c9c701cd6c40fd3",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

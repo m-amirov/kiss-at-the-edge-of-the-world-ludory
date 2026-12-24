@@ -3658,6 +3658,14 @@ export const presentationData = {
         "ru": "Дамир придерживает дверь кафе, пока Алиса сама застёгивает куртку",
         "en": "Damir holds the cafe door while Alice fastens her own jacket"
       }
+    },
+    "s12-alice-walks-back-to-guesthouse-alone": {
+      "kind": "cg",
+      "src": "assets/vis-s12-alice-walks-back-to-guesthouse-alone.png",
+      "alt": {
+        "ru": "Алиса спокойно возвращается в гостевой дом одна",
+        "en": "Alice walks calmly to the guesthouse alone"
+      }
     }
   },
   "beats": {
@@ -28532,6 +28540,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s12-damir-holds-cafe-door-alice-zips-jacket",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-return-alone-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-alice-walks-back-to-guesthouse-alone",
           "mode": "replace-stage"
         }
       }

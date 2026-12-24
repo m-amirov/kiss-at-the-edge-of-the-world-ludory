@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s12-alice-walks-back-to-guesthouse-alone', 'vis-s12-alice-walks-back-to-guesthouse-alone-portrait.png'],
   ['s12-damir-holds-cafe-door-alice-zips-jacket', 'vis-s12-damir-holds-cafe-door-alice-zips-jacket-portrait.png'],
   ['s12-alice-notes-bus-route-after-damir-points', 'vis-s12-alice-notes-bus-route-after-damir-points-portrait.png'],
   ['s12-alice-writes-promised-action-in-notebook-alone', 'vis-s12-alice-writes-promised-action-in-notebook-alone-portrait.png'],
@@ -587,6 +588,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's12-alice-walks-back-to-guesthouse-alone': 'vis-s12-alice-walks-back-to-guesthouse-alone.png',
       's12-damir-holds-cafe-door-alice-zips-jacket': 'vis-s12-damir-holds-cafe-door-alice-zips-jacket.png',
       's12-alice-notes-bus-route-after-damir-points': 'vis-s12-alice-notes-bus-route-after-damir-points.png',
       's12-alice-writes-promised-action-in-notebook-alone': 'vis-s12-alice-writes-promised-action-in-notebook-alone.png',
