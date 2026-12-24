@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s34-alice-rewrites-article-on-floor-beside-suitcase', 'vis-s34-alice-rewrites-article-on-floor-beside-suitcase-portrait.png'],
   ['s34-closed-route-group-discusses-tomorrow-opposite-sides', 'vis-s34-closed-route-group-discusses-tomorrow-opposite-sides-portrait.png'],
   ['s34-damir-leaves-toward-stairs-alice-chosen-pause', 'vis-s34-damir-leaves-toward-stairs-alice-chosen-pause-portrait.png'],
   ['s34-alice-walks-alone-with-coffee-phone-pocket', 'vis-s34-alice-walks-alone-with-coffee-phone-pocket-portrait.png'],
@@ -594,6 +595,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's34-alice-rewrites-article-on-floor-beside-suitcase': 'vis-s34-alice-rewrites-article-on-floor-beside-suitcase.png',
       's34-closed-route-group-discusses-tomorrow-opposite-sides': 'vis-s34-closed-route-group-discusses-tomorrow-opposite-sides.png',
       's34-damir-leaves-toward-stairs-alice-chosen-pause': 'vis-s34-damir-leaves-toward-stairs-alice-chosen-pause.png',
       's34-alice-walks-alone-with-coffee-phone-pocket': 'vis-s34-alice-walks-alone-with-coffee-phone-pocket.png',

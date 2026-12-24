@@ -1050,6 +1050,10 @@
       "path": "assets/vis-s34-alice-reads-marina-morning-letter-uneasy.png",
       "sha256": "ba41507bf7e411fb465b9a7eee57484e9b6d20a4894febbcf229fc9e3b5b8b54"
     },
+    "s34-alice-rewrites-article-on-floor-beside-suitcase": {
+      "path": "assets/vis-s34-alice-rewrites-article-on-floor-beside-suitcase.png",
+      "sha256": "655a5d6a41ae2d0e44fa445970104059df4d00209e03e2c81d3bf6dc80bb3bb6"
+    },
     "s34-alice-walks-alone-with-coffee-phone-pocket": {
       "path": "assets/vis-s34-alice-walks-alone-with-coffee-phone-pocket.png",
       "sha256": "cc45765e9e27e636aeab9d1646ecc7e821ffc77a525b6981b30b99e47b0a70ee"
@@ -5492,6 +5496,15 @@
       "desktopPath": "assets/vis-s34-closed-route-group-discusses-tomorrow-opposite-sides.png",
       "portraitPath": "assets/vis-s34-closed-route-group-discusses-tomorrow-opposite-sides-portrait.png",
       "sha256": "b5ff885835efc3b0e977e9ee37196686d04eab2cd1425481a1e2b0ddd1a4ef41",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s34-alice-rewrites-article-on-floor-beside-suitcase-portrait": {
+      "desktopMediaId": "s34-alice-rewrites-article-on-floor-beside-suitcase",
+      "desktopPath": "assets/vis-s34-alice-rewrites-article-on-floor-beside-suitcase.png",
+      "portraitPath": "assets/vis-s34-alice-rewrites-article-on-floor-beside-suitcase-portrait.png",
+      "sha256": "52e94a5c970d1fea994fb131a176038efc93289bafc98207b6e3f6e1bbd33337",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -3714,6 +3714,14 @@ export const presentationData = {
         "ru": "После отказа от романтического продолжения Алиса и Дамир сидят напротив за общим столом",
         "en": "After closing their romantic relationship Alice and Damir sit opposite at the group table"
       }
+    },
+    "s34-alice-rewrites-article-on-floor-beside-suitcase": {
+      "kind": "cg",
+      "src": "assets/vis-s34-alice-rewrites-article-on-floor-beside-suitcase.png",
+      "alt": {
+        "ru": "Алиса одна на полу возле чемодана переписывает абзац статьи",
+        "en": "Alice rewrites a paragraph of her article alone on the floor beside her suitcase"
+      }
     }
   },
   "beats": {
@@ -28651,6 +28659,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s34-closed-route-group-discusses-tomorrow-opposite-sides",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-alice-rewrites-article-on-floor-beside-suitcase",
           "mode": "replace-stage"
         }
       }
