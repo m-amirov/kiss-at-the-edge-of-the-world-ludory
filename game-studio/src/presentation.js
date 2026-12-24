@@ -3866,6 +3866,14 @@ export const presentationData = {
         "ru": "Алиса сама выбирает момент прочитать подтверждение закрытого доступа",
         "en": "Alice reads the closed-access confirmation on her own time"
       }
+    },
+    "s33-alice-nick-silent-shared-van-after-deletion": {
+      "kind": "cg",
+      "src": "assets/vis-s33-alice-nick-silent-shared-van-after-deletion.png",
+      "alt": {
+        "ru": "После удаления личных записей Алиса и Ник едут в общей машине молча",
+        "en": "After deletion of personal recordings Alice and Nick ride silently in the shared van"
+      }
     }
   },
   "beats": {
@@ -28992,6 +29000,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s33-alice-reads-closed-access-confirmation-on-own-time",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-c1-c-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-alice-nick-silent-shared-van-after-deletion",
           "mode": "replace-stage"
         }
       }
