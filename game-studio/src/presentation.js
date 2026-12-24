@@ -3298,6 +3298,14 @@ export const presentationData = {
         "ru": "Алиса просит Эрика вести на обратном пути",
         "en": "Alice asks Eric to lead on the return path"
       }
+    },
+    "s28-eric-reveals-folded-backup-map": {
+      "kind": "cg",
+      "src": "assets/vis-s28-eric-reveals-folded-backup-map.png",
+      "alt": {
+        "ru": "Эрик достаёт маленькую сложенную запасную карту",
+        "en": "Eric reveals his small folded backup map"
+      }
     }
   },
   "beats": {
@@ -27712,6 +27720,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s28-alice-asks-eric-to-lead-return-path",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-c1-a-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-eric-reveals-folded-backup-map",
           "mode": "replace-stage"
         }
       }

@@ -890,6 +890,10 @@
       "path": "assets/vis-s28-alice-leads-marked-trail-at-fork.png",
       "sha256": "86cdaad4bfacf52a84893d66bff44daabfe62990c5daf067701f0d035b6c49f6"
     },
+    "s28-eric-reveals-folded-backup-map": {
+      "path": "assets/vis-s28-eric-reveals-folded-backup-map.png",
+      "sha256": "17aebf01e4b0380e03d804f5d78919bc84b3c8adec4194ac066bc8bffbb473d9"
+    },
     "s28-hverfjall-hood": {
       "path": "assets/vis-s28-hverfjall-hood.png",
       "sha256": "0627fea5615891262a1393b011eb4549b3130952ff55233f3e0d6c2f8825bb5c"
@@ -4816,6 +4820,15 @@
       "desktopPath": "assets/vis-s28-alice-asks-eric-to-lead-return-path.png",
       "portraitPath": "assets/vis-s28-alice-asks-eric-to-lead-return-path-portrait.png",
       "sha256": "962acda2eb33f39a457d67e4f70631cc16684939f35d2fb2f911a35d702032cf",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s28-eric-reveals-folded-backup-map-portrait": {
+      "desktopMediaId": "s28-eric-reveals-folded-backup-map",
+      "desktopPath": "assets/vis-s28-eric-reveals-folded-backup-map.png",
+      "portraitPath": "assets/vis-s28-eric-reveals-folded-backup-map-portrait.png",
+      "sha256": "aa34ea66a592e67b5ee82b071ea0b7deff608fbd99595f19f5f88a8074f249e0",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
