@@ -3106,6 +3106,14 @@ export const presentationData = {
         "ru": "Дамир заранее говорит Алисе о своих планах",
         "en": "Damir lets Alice know his plans in advance"
       }
+    },
+    "s39-damir-offers-separate-day-without-reproach": {
+      "kind": "cg",
+      "src": "assets/vis-s39-damir-offers-separate-day-without-reproach.png",
+      "alt": {
+        "ru": "Дамир без упрёка предлагает провести день отдельно",
+        "en": "Damir offers a separate day without reproach"
+      }
     }
   },
   "beats": {
@@ -27271,6 +27279,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s39-damir-gives-plans-in-advance",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-s34-c90-echo-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-damir-offers-separate-day-without-reproach",
           "mode": "replace-stage"
         }
       }
