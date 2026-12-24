@@ -18776,6 +18776,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s53-alice-receives-photo-of-empty-memory-card-at-night",
+      "role": "cg",
+      "path": "assets/vis-s53-alice-receives-photo-of-empty-memory-card-at-night.png",
+      "targetPath": "assets/vis-s53-alice-receives-photo-of-empty-memory-card-at-night.png",
+      "sourceBlobSha": null,
+      "sha256": "4cf527f37453ad7f7025de4c91e73c8f41206f1748a96e0a9681238b9e5f2b7c",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s53-alice-receives-photo-of-empty-memory-card-at-night.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "4cf527f37453ad7f7025de4c91e73c8f41206f1748a96e0a9681238b9e5f2b7c"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s53-alice-receives-photo-of-empty-memory-card-at-night.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s03-alice-private-message-entry.png",
+          "sourceBlobSha": null,
+          "sha256": "a1f143f6f2928435d2aa6ae26e742e53618c14bc5343ed8b93c6dbfc807d5cbb"
+        },
+        {
+          "path": "assets/vis-s61-alice-messages-group-before-solo-walk.png",
+          "sourceBlobSha": null,
+          "sha256": "3a9cc364075c027aef7dd2300c24f24ae0abb64e68b4ffcbd4203fa26aa69b1c"
+        },
+        {
+          "path": "assets/vis-s03-alice-private-message-entry-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "7f13e9b837de6f28e7729b0ad4560f99bf71e708f6852b692c527a581c44793f"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

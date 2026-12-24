@@ -3194,6 +3194,14 @@ export const presentationData = {
         "ru": "За ужином Ник рассказывает Эрику историю о потерянной перчатке, Алиса слушает",
         "en": "Nick tells Eric the lost glove story at dinner while Alice listens"
       }
+    },
+    "s53-alice-receives-photo-of-empty-memory-card-at-night": {
+      "kind": "cg",
+      "src": "assets/vis-s53-alice-receives-photo-of-empty-memory-card-at-night.png",
+      "alt": {
+        "ru": "Ночью Алиса получает фото пустой карты памяти от Ника",
+        "en": "Alice receives Nick's empty memory card photograph at night"
+      }
     }
   },
   "beats": {
@@ -27455,6 +27463,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s53-nick-tells-eric-lost-glove-story-at-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s53-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s53-alice-receives-photo-of-empty-memory-card-at-night",
           "mode": "replace-stage"
         }
       }

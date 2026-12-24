@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s53-alice-receives-photo-of-empty-memory-card-at-night', 'vis-s53-alice-receives-photo-of-empty-memory-card-at-night-portrait.png'],
   ['s53-nick-tells-eric-lost-glove-story-at-dinner', 'vis-s53-nick-tells-eric-lost-glove-story-at-dinner-portrait.png'],
   ['s53-alice-nick-choose-strange-city-postcard', 'vis-s53-alice-nick-choose-strange-city-postcard-portrait.png'],
   ['s53-alice-reflects-without-new-promises', 'vis-s53-alice-reflects-without-new-promises-portrait.png'],
@@ -529,6 +530,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's53-alice-receives-photo-of-empty-memory-card-at-night': 'vis-s53-alice-receives-photo-of-empty-memory-card-at-night.png',
       's53-nick-tells-eric-lost-glove-story-at-dinner': 'vis-s53-nick-tells-eric-lost-glove-story-at-dinner.png',
       's53-alice-nick-choose-strange-city-postcard': 'vis-s53-alice-nick-choose-strange-city-postcard.png',
       's53-alice-reflects-without-new-promises': 'vis-s53-alice-reflects-without-new-promises.png',

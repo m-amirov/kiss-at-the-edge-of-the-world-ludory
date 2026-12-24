@@ -1226,6 +1226,10 @@
       "path": "assets/vis-s53-alice-nick-choose-strange-city-postcard.png",
       "sha256": "d1495529363f2bb25b985655519bcf3d24076a65100809cbcfa995003c8543fa"
     },
+    "s53-alice-receives-photo-of-empty-memory-card-at-night": {
+      "path": "assets/vis-s53-alice-receives-photo-of-empty-memory-card-at-night.png",
+      "sha256": "4cf527f37453ad7f7025de4c91e73c8f41206f1748a96e0a9681238b9e5f2b7c"
+    },
     "s53-alice-reflects-without-new-promises": {
       "path": "assets/vis-s53-alice-reflects-without-new-promises.png",
       "sha256": "07ee570e03041d1d4578c2b92e2f1057fe39998d0ade1b96be7b3ba2d6b894b1"
@@ -4647,6 +4651,15 @@
       "desktopPath": "assets/vis-s53-nick-tells-eric-lost-glove-story-at-dinner.png",
       "portraitPath": "assets/vis-s53-nick-tells-eric-lost-glove-story-at-dinner-portrait.png",
       "sha256": "bc3195b18de88dcc56f80391f9143394c2cfff6c80843feb02a4ba7a6cd9852d",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s53-alice-receives-photo-of-empty-memory-card-at-night-portrait": {
+      "desktopMediaId": "s53-alice-receives-photo-of-empty-memory-card-at-night",
+      "desktopPath": "assets/vis-s53-alice-receives-photo-of-empty-memory-card-at-night.png",
+      "portraitPath": "assets/vis-s53-alice-receives-photo-of-empty-memory-card-at-night-portrait.png",
+      "sha256": "9aa11761dcb202c69366e8ea66a62f101254dfe8a51883f229d51c15bac42bd4",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
