@@ -3666,6 +3666,14 @@ export const presentationData = {
         "ru": "Алиса спокойно возвращается в гостевой дом одна",
         "en": "Alice walks calmly to the guesthouse alone"
       }
+    },
+    "s12-alice-damir-chosen-ten-minute-hot-chocolate": {
+      "kind": "cg",
+      "src": "assets/vis-s12-alice-damir-chosen-ten-minute-hot-chocolate.png",
+      "alt": {
+        "ru": "Алиса и Дамир на десять минут заходят за горячим шоколадом",
+        "en": "Alice and Damir choose a ten-minute hot chocolate conversation"
+      }
     }
   },
   "beats": {
@@ -28549,6 +28557,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s12-alice-walks-back-to-guesthouse-alone",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-return-chocolate-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-alice-damir-chosen-ten-minute-hot-chocolate",
           "mode": "replace-stage"
         }
       }
