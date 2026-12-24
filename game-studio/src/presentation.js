@@ -3970,6 +3970,14 @@ export const presentationData = {
         "ru": "Эрик убирает бумажную закладку с рисунком птицы во внутренний карман",
         "en": "Eric keeps the paper bookmark with a bird motif in his jacket pocket"
       }
+    },
+    "s50-eric-recalls-sister-changing-game-rules": {
+      "kind": "cg",
+      "src": "assets/vis-s50-eric-recalls-sister-changing-game-rules.png",
+      "alt": {
+        "ru": "Эрик вспоминает детскую игру с сестрой, Алиса смеётся",
+        "en": "Eric remembers his sister changing board game rules, and Alice laughs"
+      }
     }
   },
   "beats": {
@@ -29258,6 +29266,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s50-eric-keeps-paper-bird-motif-bookmark",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s50-c2-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s50-eric-recalls-sister-changing-game-rules",
           "mode": "replace-stage"
         }
       }

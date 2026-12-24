@@ -1498,6 +1498,10 @@
       "path": "assets/vis-s50-eric-keeps-paper-bird-motif-bookmark.png",
       "sha256": "2b4fc7e1a667471416a3ba0a0090f62852f1afbab9edeffe84d8179f5f94d2a4"
     },
+    "s50-eric-recalls-sister-changing-game-rules": {
+      "path": "assets/vis-s50-eric-recalls-sister-changing-game-rules.png",
+      "sha256": "0a0bfb38d5f088628b0aa46856f6a2fce26f76ec45a4e1fe3b6dff84a56f7380"
+    },
     "s50-eric-shows-childhood-potato-flatbread-recipe": {
       "path": "assets/vis-s50-eric-shows-childhood-potato-flatbread-recipe.png",
       "sha256": "a440b35709a139a4633630d2ab4549308145687489635f2aa18548084bc6b91d"
@@ -5908,6 +5912,15 @@
       "desktopPath": "assets/vis-s50-eric-keeps-paper-bird-motif-bookmark.png",
       "portraitPath": "assets/vis-s50-eric-keeps-paper-bird-motif-bookmark-portrait.png",
       "sha256": "4c9d4b2464b80ad2cde5160cec74891e81a41d30e4fda0bef328b442ecfa5f8c",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s50-eric-recalls-sister-changing-game-rules-portrait": {
+      "desktopMediaId": "s50-eric-recalls-sister-changing-game-rules",
+      "desktopPath": "assets/vis-s50-eric-recalls-sister-changing-game-rules.png",
+      "portraitPath": "assets/vis-s50-eric-recalls-sister-changing-game-rules-portrait.png",
+      "sha256": "65538cb9072b1f9e44d3619abd58bcbd9a6c0af6a68ffaca8d78ddfd0f1b248f",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
