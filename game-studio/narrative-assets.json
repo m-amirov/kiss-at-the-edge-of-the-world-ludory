@@ -1078,6 +1078,10 @@
       "path": "assets/vis-s33-alice-nick-review-earlier-edit-and-set-limits.png",
       "sha256": "a34be38e4320c11e7fbb612355cb80f31facf5ff62055254666299552024226b"
     },
+    "s33-alice-reads-closed-access-confirmation-on-own-time": {
+      "path": "assets/vis-s33-alice-reads-closed-access-confirmation-on-own-time.png",
+      "sha256": "c538877a53ba2adce1528d69c433fc5ae66d9f0d0642dabe26f919b5f323829b"
+    },
     "s33-nick-closes-laptop-before-rework": {
       "path": "assets/vis-s33-nick-closes-laptop-before-rework.png",
       "sha256": "8e00c513496909941a41ecdc0696b69d07493f9303e0dea18d38ae321e3f545a"
@@ -5727,6 +5731,15 @@
       "portraitPath": "assets/vis-s33-nick-closes-laptop-before-rework-portrait.png",
       "sha256": "5e44af5c3aaa6549d0e654a27d2b8345ae9e02423d478a6bb353d41a253a2370",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s33-alice-reads-closed-access-confirmation-on-own-time-portrait": {
+      "desktopMediaId": "s33-alice-reads-closed-access-confirmation-on-own-time",
+      "desktopPath": "assets/vis-s33-alice-reads-closed-access-confirmation-on-own-time.png",
+      "portraitPath": "assets/vis-s33-alice-reads-closed-access-confirmation-on-own-time-portrait.png",
+      "sha256": "a44ea5d97835a991eac5d28ed3a8e9174a355036c64ebe6a9109ae17371c4455",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

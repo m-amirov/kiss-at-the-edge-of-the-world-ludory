@@ -3858,6 +3858,14 @@ export const presentationData = {
         "ru": "Ник закрывает ноутбук перед переделкой, Алиса может выйти",
         "en": "Nick closes his laptop before reworking the edit and Alice can step outside"
       }
+    },
+    "s33-alice-reads-closed-access-confirmation-on-own-time": {
+      "kind": "cg",
+      "src": "assets/vis-s33-alice-reads-closed-access-confirmation-on-own-time.png",
+      "alt": {
+        "ru": "Алиса сама выбирает момент прочитать подтверждение закрытого доступа",
+        "en": "Alice reads the closed-access confirmation on her own time"
+      }
     }
   },
   "beats": {
@@ -28975,6 +28983,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s33-nick-closes-laptop-before-rework",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s33-c1-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-alice-reads-closed-access-confirmation-on-own-time",
           "mode": "replace-stage"
         }
       }
