@@ -25196,6 +25196,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s40-alice-smiles-and-closes-laptop-after-writing",
+      "role": "cg",
+      "path": "assets/vis-s40-alice-smiles-and-closes-laptop-after-writing.png",
+      "targetPath": "assets/vis-s40-alice-smiles-and-closes-laptop-after-writing.png",
+      "sourceBlobSha": null,
+      "sha256": "144cd25686506caba70a42583a5d8915f25ad9c1404bdeaef157c8b82305ac37",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s40-alice-smiles-and-closes-laptop-after-writing.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "144cd25686506caba70a42583a5d8915f25ad9c1404bdeaef157c8b82305ac37"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s40-alice-smiles-and-closes-laptop-after-writing.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/cg/s40-alice-laptop-window.png",
+          "sourceBlobSha": "d2d1a82625af2f672eb6603a5abcde0e8eeb5148",
+          "sha256": "8192692fe1b4baf4d0ec1228349a9732aa462b0079f0e11b01271983d656969c"
+        },
+        {
+          "path": "assets/backgrounds/s40-alice-room-laptop-window.png",
+          "sourceBlobSha": "4da1b19a3afcc96cd273a929ed85516b4a54aaf2",
+          "sha256": "7687839e21f6c71266779e7b2da273beec93b45985be7357fb3cc14399529a48"
+        },
+        {
+          "path": "assets/vis-s64-alice-rereads-proposal-at-guesthouse-before-send-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "8e9a4921658876e5d4ff6a996fa32cb79dca22861160ee4b137591bb90471d03"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

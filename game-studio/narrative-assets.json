@@ -1362,6 +1362,10 @@
       "path": "assets/vis-s40-alice-room-laptop-window.png",
       "sha256": "7687839e21f6c71266779e7b2da273beec93b45985be7357fb3cc14399529a48"
     },
+    "s40-alice-smiles-and-closes-laptop-after-writing": {
+      "path": "assets/vis-s40-alice-smiles-and-closes-laptop-after-writing.png",
+      "sha256": "144cd25686506caba70a42583a5d8915f25ad9c1404bdeaef157c8b82305ac37"
+    },
     "s41-alice-reflects-on-facts-before-editor-call": {
       "path": "assets/vis-s41-alice-reflects-on-facts-before-editor-call.png",
       "sha256": "43da2030496015dc276befc16318124c3c92fd167d07c3e42d00c7bd8f1e639d"
@@ -6208,6 +6212,15 @@
       "portraitPath": "assets/vis-s64-nick-passes-hostess-note-alice-keeps-her-book-portrait.png",
       "sha256": "c4ae1633953a3ee48d67e2f132fd080f9db95707700366d7be00d8f25335dfac",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s40-alice-smiles-and-closes-laptop-after-writing-portrait": {
+      "desktopMediaId": "s40-alice-smiles-and-closes-laptop-after-writing",
+      "desktopPath": "assets/vis-s40-alice-smiles-and-closes-laptop-after-writing.png",
+      "portraitPath": "assets/vis-s40-alice-smiles-and-closes-laptop-after-writing-portrait.png",
+      "sha256": "ebe925e38cd1125eb9218884b9067a8de67543b9371c0ed4d046e572ef705f28",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

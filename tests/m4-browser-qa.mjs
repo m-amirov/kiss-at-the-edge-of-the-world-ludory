@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s40-alice-smiles-and-closes-laptop-after-writing', 'vis-s40-alice-smiles-and-closes-laptop-after-writing-portrait.png'],
   ['s64-nick-passes-hostess-note-alice-keeps-her-book', 'vis-s64-nick-passes-hostess-note-alice-keeps-her-book-portrait.png'],
   ['s64-alice-marks-week-without-travel-on-trail', 'vis-s64-alice-marks-week-without-travel-on-trail-portrait.png'],
   ['s64-alice-rereads-proposal-at-guesthouse-before-send', 'vis-s64-alice-rereads-proposal-at-guesthouse-before-send-portrait.png'],
@@ -649,6 +650,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's40-alice-smiles-and-closes-laptop-after-writing': 'vis-s40-alice-smiles-and-closes-laptop-after-writing.png',
       's64-nick-passes-hostess-note-alice-keeps-her-book': 'vis-s64-nick-passes-hostess-note-alice-keeps-her-book.png',
       's64-alice-marks-week-without-travel-on-trail': 'vis-s64-alice-marks-week-without-travel-on-trail.png',
       's64-alice-rereads-proposal-at-guesthouse-before-send': 'vis-s64-alice-rereads-proposal-at-guesthouse-before-send.png',

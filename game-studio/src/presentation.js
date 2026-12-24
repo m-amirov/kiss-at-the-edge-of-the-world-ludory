@@ -4154,6 +4154,14 @@ export const presentationData = {
         "ru": "Ник передаёт записку хозяйки, Алиса решает оставить книгу себе",
         "en": "Nick passes the hostess note and Alice decides to keep her book"
       }
+    },
+    "s40-alice-smiles-and-closes-laptop-after-writing": {
+      "kind": "cg",
+      "src": "assets/vis-s40-alice-smiles-and-closes-laptop-after-writing.png",
+      "alt": {
+        "ru": "Алиса улыбается голосам друзей и закрывает ноутбук",
+        "en": "Alice smiles at her friends outside and closes her laptop"
+      }
     }
   },
   "beats": {
@@ -29676,6 +29684,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s64-nick-passes-hostess-note-alice-keeps-her-book",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-smiles-and-closes-laptop-after-writing",
           "mode": "replace-stage"
         }
       }
