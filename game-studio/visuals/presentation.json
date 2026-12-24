@@ -3624,6 +3624,14 @@
         "ru": "Алиса и Дамир уступают друг другу место у общей раковины",
         "en": "Alice and Damir make space for each other at the shared corridor washbasin"
       }
+    },
+    "s12-nick-places-folded-towels-and-hostess-thanks": {
+      "kind": "cg",
+      "src": "assets/vis-s12-nick-places-folded-towels-and-hostess-thanks.png",
+      "alt": {
+        "ru": "Ник ставит стопку сложенных полотенец, хозяйка благодарит, Эрик скромно пожимает плечами",
+        "en": "Nick puts three folded towels on the shelf as the hostess thanks them and Eric shrugs"
+      }
     }
   },
   "beats": {
@@ -28462,6 +28470,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s12-alice-damir-yield-at-shared-corridor-basin",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-17": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-nick-places-folded-towels-and-hostess-thanks",
           "mode": "replace-stage"
         }
       }

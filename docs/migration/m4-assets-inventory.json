@@ -21651,6 +21651,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s12-nick-places-folded-towels-and-hostess-thanks",
+      "role": "cg",
+      "path": "assets/vis-s12-nick-places-folded-towels-and-hostess-thanks.png",
+      "targetPath": "assets/vis-s12-nick-places-folded-towels-and-hostess-thanks.png",
+      "sourceBlobSha": null,
+      "sha256": "d3de2c314cae4602020f930abd7e60cfb05ffe0ee92b0f618bcc8b57b40427fa",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s12-nick-places-folded-towels-and-hostess-thanks.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "d3de2c314cae4602020f930abd7e60cfb05ffe0ee92b0f618bcc8b57b40427fa"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s12-nick-places-folded-towels-and-hostess-thanks.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s12-vik-guesthouse-towel-game.png",
+          "sourceBlobSha": null,
+          "sha256": "ac80a706608e60be0721ace52dadb2c466ab516fc2820f6ebf73589b61feb8d1"
+        },
+        {
+          "path": "assets/vis-s12-alice-damir-yield-at-shared-corridor-basin.png",
+          "sourceBlobSha": null,
+          "sha256": "3ef7426dd46ddb12239a319220aee00b371f471481600dae4cb0a49199a92940"
+        },
+        {
+          "path": "assets/vis-s12-vik-guesthouse-towel-game-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "33eb819615ac50853dc50c1cc649d3147eed4fa21b8958ec228d6b9e65e59bad"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

@@ -378,6 +378,10 @@
       "path": "assets/vis-s12-alice-damir-yield-at-shared-corridor-basin.png",
       "sha256": "3ef7426dd46ddb12239a319220aee00b371f471481600dae4cb0a49199a92940"
     },
+    "s12-nick-places-folded-towels-and-hostess-thanks": {
+      "path": "assets/vis-s12-nick-places-folded-towels-and-hostess-thanks.png",
+      "sha256": "d3de2c314cae4602020f930abd7e60cfb05ffe0ee92b0f618bcc8b57b40427fa"
+    },
     "s12-vik-cafe-damir": {
       "path": "assets/vis-s12-vik-cafe-damir.png",
       "sha256": "7344fdda79eea8bf02bc3fb49e79bb94df78e93e387bd2a198a610cd648be99e"
@@ -5349,6 +5353,15 @@
       "desktopPath": "assets/vis-s12-alice-damir-yield-at-shared-corridor-basin.png",
       "portraitPath": "assets/vis-s12-alice-damir-yield-at-shared-corridor-basin-portrait.png",
       "sha256": "65464fd6ab48b42658a16cb3c97a2555dae16ad211b4f32fcc0f29ff846751a1",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s12-nick-places-folded-towels-and-hostess-thanks-portrait": {
+      "desktopMediaId": "s12-nick-places-folded-towels-and-hostess-thanks",
+      "desktopPath": "assets/vis-s12-nick-places-folded-towels-and-hostess-thanks.png",
+      "portraitPath": "assets/vis-s12-nick-places-folded-towels-and-hostess-thanks-portrait.png",
+      "sha256": "a17afdd43065849be9e2a5e42c5d3bcc203ba2f7eeb189fb0ff3ed7aae2f1de2",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
