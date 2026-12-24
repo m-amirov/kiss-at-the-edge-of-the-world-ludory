@@ -23736,6 +23736,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x940, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s49-eric-invites-alice-to-window-seat-quiet-callback",
+      "role": "cg",
+      "path": "assets/vis-s49-eric-invites-alice-to-window-seat-quiet-callback.png",
+      "targetPath": "assets/vis-s49-eric-invites-alice-to-window-seat-quiet-callback.png",
+      "sourceBlobSha": null,
+      "sha256": "8f93322117f055983584ed12b91aef7d4ffab26b47f7d93c036eff4197c75491",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s49-eric-invites-alice-to-window-seat-quiet-callback.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "8f93322117f055983584ed12b91aef7d4ffab26b47f7d93c036eff4197c75491"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s49-eric-invites-alice-to-window-seat-quiet-callback.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s49-eric-invites-alice-before-dance.png",
+          "sourceBlobSha": null,
+          "sha256": "7d3b76e71cc87b2950f322ab0c3e26fee8df35ebc35e2067df3bb0b7063166dc"
+        },
+        {
+          "path": "assets/vis-s28-alice-eric-sit-quietly-beside-car.png",
+          "sourceBlobSha": null,
+          "sha256": "1ac288e835cef7e8f4a02faedc47e6ba07f13c762320e20f09caaad505880969"
+        },
+        {
+          "path": "assets/vis-s49-alice-initiates-dance-familiar-melody-callback-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "d931be250e454c0300d356277cc9703c64503009ef89d0dd9c26620d05cf8c67"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

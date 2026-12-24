@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s49-eric-invites-alice-to-window-seat-quiet-callback', 'vis-s49-eric-invites-alice-to-window-seat-quiet-callback-portrait.png'],
   ['s49-alice-initiates-dance-familiar-melody-callback', 'vis-s49-alice-initiates-dance-familiar-melody-callback-portrait.png'],
   ['s49-eric-returns-alices-scarf-at-stairs-goodnight', 'vis-s49-eric-returns-alices-scarf-at-stairs-goodnight-portrait.png'],
   ['s49-alice-eric-cold-lakeshore-single-lamp-reflection', 'vis-s49-alice-eric-cold-lakeshore-single-lamp-reflection-portrait.png'],
@@ -622,6 +623,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's49-eric-invites-alice-to-window-seat-quiet-callback': 'vis-s49-eric-invites-alice-to-window-seat-quiet-callback.png',
       's49-alice-initiates-dance-familiar-melody-callback': 'vis-s49-alice-initiates-dance-familiar-melody-callback.png',
       's49-eric-returns-alices-scarf-at-stairs-goodnight': 'vis-s49-eric-returns-alices-scarf-at-stairs-goodnight.png',
       's49-alice-eric-cold-lakeshore-single-lamp-reflection': 'vis-s49-alice-eric-cold-lakeshore-single-lamp-reflection.png',

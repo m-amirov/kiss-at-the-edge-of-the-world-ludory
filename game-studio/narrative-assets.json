@@ -1478,6 +1478,10 @@
       "path": "assets/vis-s49-eric-invites-alice-before-dance.png",
       "sha256": "7d3b76e71cc87b2950f322ab0c3e26fee8df35ebc35e2067df3bb0b7063166dc"
     },
+    "s49-eric-invites-alice-to-window-seat-quiet-callback": {
+      "path": "assets/vis-s49-eric-invites-alice-to-window-seat-quiet-callback.png",
+      "sha256": "8f93322117f055983584ed12b91aef7d4ffab26b47f7d93c036eff4197c75491"
+    },
     "s49-eric-returns-alices-scarf-at-stairs-goodnight": {
       "path": "assets/vis-s49-eric-returns-alices-scarf-at-stairs-goodnight.png",
       "sha256": "651973fb68d29c0b609ef81289de1250464ba4c523ec5753e48b04a82e34f92e"
@@ -5857,6 +5861,15 @@
       "portraitPath": "assets/vis-s49-alice-initiates-dance-familiar-melody-callback-portrait.png",
       "sha256": "d931be250e454c0300d356277cc9703c64503009ef89d0dd9c26620d05cf8c67",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s49-eric-invites-alice-to-window-seat-quiet-callback-portrait": {
+      "desktopMediaId": "s49-eric-invites-alice-to-window-seat-quiet-callback",
+      "desktopPath": "assets/vis-s49-eric-invites-alice-to-window-seat-quiet-callback.png",
+      "portraitPath": "assets/vis-s49-eric-invites-alice-to-window-seat-quiet-callback-portrait.png",
+      "sha256": "7148772a86c31c5d173b60a4ad37399c4b9527dbb9678717ad60fc3a972dad25",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

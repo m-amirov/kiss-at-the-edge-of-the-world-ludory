@@ -3938,6 +3938,14 @@ export const presentationData = {
         "ru": "Алиса первой узнаёт знакомую мелодию и протягивает Эрику руку",
         "en": "Alice recognizes the familiar melody first and offers Eric her hand"
       }
+    },
+    "s49-eric-invites-alice-to-window-seat-quiet-callback": {
+      "kind": "cg",
+      "src": "assets/vis-s49-eric-invites-alice-to-window-seat-quiet-callback.png",
+      "alt": {
+        "ru": "Эрик предлагает Алисе сесть у окна до начала музыки",
+        "en": "Eric invites Alice to sit by the window before the music begins"
+      }
     }
   },
   "beats": {
@@ -29190,6 +29198,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s49-alice-initiates-dance-familiar-melody-callback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s49-callback-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s49-eric-invites-alice-to-window-seat-quiet-callback",
           "mode": "replace-stage"
         }
       }
