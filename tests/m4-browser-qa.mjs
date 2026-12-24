@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s57-alice-suggests-breakfast-together', 'vis-s57-alice-suggests-breakfast-together-portrait.png'],
   ['s57-alice-damir-watch-sunrise-on-stone-step', 'vis-s57-alice-damir-watch-sunrise-on-stone-step-portrait.png'],
   ['s57-alice-damir-walk-to-harbor-at-dawn', 'vis-s57-alice-damir-walk-to-harbor-at-dawn-portrait.png'],
   ['s57-alice-damir-stairway-morning-coffee', 'vis-s57-alice-damir-stairway-morning-coffee-portrait.png'],
@@ -497,6 +498,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's57-alice-suggests-breakfast-together': 'vis-s57-alice-suggests-breakfast-together.png',
       's57-alice-damir-watch-sunrise-on-stone-step': 'vis-s57-alice-damir-watch-sunrise-on-stone-step.png',
       's57-alice-damir-walk-to-harbor-at-dawn': 'vis-s57-alice-damir-walk-to-harbor-at-dawn.png',
       's57-alice-damir-stairway-morning-coffee': 'vis-s57-alice-damir-stairway-morning-coffee.png',

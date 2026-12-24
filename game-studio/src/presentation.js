@@ -2962,6 +2962,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир встречают рассвет на холодной ступеньке",
         "en": "Alice and Damir watch the sunrise from the stone step"
       }
+    },
+    "s57-alice-suggests-breakfast-together": {
+      "kind": "cg",
+      "src": "assets/vis-s57-alice-suggests-breakfast-together.png",
+      "alt": {
+        "ru": "Алиса предлагает Дамиру просто позавтракать вместе",
+        "en": "Alice suggests simply having breakfast together"
+      }
     }
   },
   "beats": {
@@ -26920,6 +26928,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s57-alice-damir-watch-sunrise-on-stone-step",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s57-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s57-alice-suggests-breakfast-together",
           "mode": "replace-stage"
         }
       }
