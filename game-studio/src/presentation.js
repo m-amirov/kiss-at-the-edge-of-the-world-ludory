@@ -3954,6 +3954,14 @@ export const presentationData = {
         "ru": "Эрик показывает Алисе рецепт картофельной лепёшки в книжном магазине",
         "en": "Eric shows Alice his childhood potato flatbread recipe; the clerk sets two plain paper bookmarks"
       }
+    },
+    "s50-alice-writes-private-line-on-postcard": {
+      "kind": "cg",
+      "src": "assets/vis-s50-alice-writes-private-line-on-postcard.png",
+      "alt": {
+        "ru": "Алиса пишет личную строку на открытке и оставляет её в книге",
+        "en": "Alice writes a private line on the postcard to keep in her book"
+      }
     }
   },
   "beats": {
@@ -29224,6 +29232,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s50-eric-shows-childhood-potato-flatbread-recipe",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s50-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s50-alice-writes-private-line-on-postcard",
           "mode": "replace-stage"
         }
       }
