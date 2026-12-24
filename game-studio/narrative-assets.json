@@ -1370,6 +1370,10 @@
       "path": "assets/vis-s40-alice-smiles-and-closes-laptop-after-writing.png",
       "sha256": "144cd25686506caba70a42583a5d8915f25ad9c1404bdeaef157c8b82305ac37"
     },
+    "s40-alice-smiles-at-friends-walk-coffee-reply": {
+      "path": "assets/vis-s40-alice-smiles-at-friends-walk-coffee-reply.png",
+      "sha256": "c947650e27136193e4dfb69787283df6428bcf6f010fcd433819b717eb0d5a8b"
+    },
     "s41-alice-reflects-on-facts-before-editor-call": {
       "path": "assets/vis-s41-alice-reflects-on-facts-before-editor-call.png",
       "sha256": "43da2030496015dc276befc16318124c3c92fd167d07c3e42d00c7bd8f1e639d"
@@ -6233,6 +6237,15 @@
       "desktopPath": "assets/vis-s40-alice-notes-band-name-for-herself.png",
       "portraitPath": "assets/vis-s40-alice-notes-band-name-for-herself-portrait.png",
       "sha256": "e987cd9f2c6ad249c92973063415391167333afac0561772ae66094603403c37",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s40-alice-smiles-at-friends-walk-coffee-reply-portrait": {
+      "desktopMediaId": "s40-alice-smiles-at-friends-walk-coffee-reply",
+      "desktopPath": "assets/vis-s40-alice-smiles-at-friends-walk-coffee-reply.png",
+      "portraitPath": "assets/vis-s40-alice-smiles-at-friends-walk-coffee-reply-portrait.png",
+      "sha256": "45f1223b780e18f1f448cc06225eb8fa473aae0aa11fd1ab28d64caf8afed118",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

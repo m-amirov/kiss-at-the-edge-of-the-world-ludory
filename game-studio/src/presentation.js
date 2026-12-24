@@ -4170,6 +4170,14 @@ export const presentationData = {
         "ru": "После концерта Алиса сохраняет название группы только для себя",
         "en": "Alice privately notes the band name after the concert"
       }
+    },
+    "s40-alice-smiles-at-friends-walk-coffee-reply": {
+      "kind": "cg",
+      "src": "assets/vis-s40-alice-smiles-at-friends-walk-coffee-reply.png",
+      "alt": {
+        "ru": "Алиса улыбается ответу подруги о встрече после поездки",
+        "en": "Alice smiles at her friend's reply about a walk and coffee after the trip"
+      }
     }
   },
   "beats": {
@@ -29710,6 +29718,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s40-alice-notes-band-name-for-herself",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-c2-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-smiles-at-friends-walk-coffee-reply",
           "mode": "replace-stage"
         }
       }
