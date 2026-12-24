@@ -3554,6 +3554,14 @@ export const presentationData = {
         "ru": "Дамир показывает Алисе кафе для возможной завтрашней встречи за новым блюдом",
         "en": "Damir points out a possible cafe for trying a new dish tomorrow"
       }
+    },
+    "s56-alice-damir-laugh-about-new-chorus": {
+      "kind": "cg",
+      "src": "assets/vis-s56-alice-damir-laugh-about-new-chorus.png",
+      "alt": {
+        "ru": "Алиса и Дамир смеются над неудачной попыткой повторить новый припев",
+        "en": "Alice and Damir laugh about their unsuccessful attempt at the new chorus"
+      }
     }
   },
   "beats": {
@@ -28301,6 +28309,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s56-damir-points-out-cafe-for-future-food-stop",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s56-c2-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s56-alice-damir-laugh-about-new-chorus",
           "mode": "replace-stage"
         }
       }
