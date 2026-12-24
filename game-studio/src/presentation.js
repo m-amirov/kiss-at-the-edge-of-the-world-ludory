@@ -3490,6 +3490,14 @@ export const presentationData = {
         "ru": "Друзья устраиваются в зоне ожидания, Дамир находит горячую воду, Эрик разговаривает с мастером",
         "en": "Friends organize a waiting table and hot water while Eric talks to the mechanic"
       }
+    },
+    "s36-alice-writes-private-observations-during-repair-wait": {
+      "kind": "cg",
+      "src": "assets/vis-s36-alice-writes-private-observations-during-repair-wait.png",
+      "alt": {
+        "ru": "Алиса записывает несколько личных наблюдений в ожидании ремонта",
+        "en": "Alice writes a few private observations during the repair wait"
+      }
     }
   },
   "beats": {
@@ -28147,6 +28155,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s36-group-organizes-coffee-while-eric-talks-to-mechanic",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s36-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s36-alice-writes-private-observations-during-repair-wait",
           "mode": "replace-stage"
         }
       }

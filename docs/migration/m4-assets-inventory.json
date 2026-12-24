@@ -20756,6 +20756,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s36-alice-writes-private-observations-during-repair-wait",
+      "role": "cg",
+      "path": "assets/vis-s36-alice-writes-private-observations-during-repair-wait.png",
+      "targetPath": "assets/vis-s36-alice-writes-private-observations-during-repair-wait.png",
+      "sourceBlobSha": null,
+      "sha256": "97edacab805e92b7d12d5061eadb31bd6139710e559b73b7c7029cd508a1f50c",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s36-alice-writes-private-observations-during-repair-wait.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "97edacab805e92b7d12d5061eadb31bd6139710e559b73b7c7029cd508a1f50c"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s36-alice-writes-private-observations-during-repair-wait.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s36-alice-reflects-how-to-spend-repair-wait.png",
+          "sourceBlobSha": null,
+          "sha256": "b3f054eb75b79612f5efb4f35f6747629e31a6efabca66e85e38a989f601aba9"
+        },
+        {
+          "path": "assets/vis-s36-group-organizes-coffee-while-eric-talks-to-mechanic.png",
+          "sourceBlobSha": null,
+          "sha256": "17f9e0df6d35d2eaa16472be1048c12c639240869ad6831c85c12cc2b023b7d5"
+        },
+        {
+          "path": "assets/vis-s62-alice-adds-line-to-unsent-letter-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "03d55d948e2654367bb32b9af3cb4a6ad1892ecde5ce26c1b9754be4ce17bbfe"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
