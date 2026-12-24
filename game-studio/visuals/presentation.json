@@ -29924,6 +29924,1763 @@
           "mode": "replace-stage"
         }
       }
+    ],
+    "s07-archive-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-yellow-hat-signal-equipment",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-return-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-alice-writes-promised-action-in-notebook-alone",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-gesture-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-van-damir-front-nick-headphones-alice-notebook",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-letter-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s21-alice-hofn-room",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-day-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-alice-pauses-at-guesthouse-choice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s22-stop-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-c2-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-eric-offers-alice-dry-socks-at-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-c2-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-nick-offers-alice-usb-card-reader-at-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-c2-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-damir-corrects-chocolate-filling",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s63-c2-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s63-alice-sets-alarm-after-group-departure-message",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-c2-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s40-alice-smiles-and-closes-laptop-after-writing",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s41-c2-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s26-c91-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-reflects-on-own-principle",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s59-song-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s59-group-sings-childhood-tunes",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-lunch-no-premature-promise",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s30-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s30-alice-damir-clinic-interview-letter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-damir-adjusts-shum-saddle",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-alice-damir-water-pause-after-riding",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s62-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s62-alice-reflects-on-choosing-her-own-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s53-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s53-alice-reflects-without-new-promises",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s56-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s56-alice-keeps-new-evening-without-promises",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s36-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s36-mechanic-explains-resolved-tire-puncture",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s36-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s36-alice-reflects-how-to-spend-repair-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s51-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s54-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s54-nick-confesses-on-guesthouse-porch",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s54-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s54-nick-confesses-on-guesthouse-porch",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s57-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s57-alice-initiates-harbor-kiss",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s57-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s57-alice-damir-walk-to-harbor-at-dawn",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s60-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s60-group-reacts-to-intact-wooden-bird-talisman",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-alice-reflects-after-honest-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-alice-reflects-without-rewriting-the-past",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-reflects-on-ordinary-day",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s48-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s48-third-candid-group-self-timer-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s42-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s42-alice-reflects-before-future-decision",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s03-after-pharmacy-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s03-damir-alice-separate-walk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s06-eric-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s09-voice-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-alice-records-different-observations",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s11-safety-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s13-work-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-alice-unsent-draft",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s22-repair-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s10-tone-choice": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s44-end-route": [
+      {
+        "id": "visual-s44-eric-epilogue-month-later-1",
+        "cg": {
+          "mediaId": "s44-eric-epilogue-month-later",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s45-end-route": [
+      {
+        "id": "visual-s45-nick-home-epilogue-month-later-1",
+        "cg": {
+          "mediaId": "s45-nick-home-epilogue-month-later",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s46-end-route": [
+      {
+        "id": "visual-s46-damir-epilogue-month-later-1",
+        "cg": {
+          "mediaId": "s46-damir-epilogue-month-later",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s62-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s62-alice-reflects-on-choosing-her-own-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s64-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s64-alice-snaefellsnes-trail",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s60-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s60-group-reacts-to-intact-wooden-bird-talisman",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s05-weather-choice": [
+      {
+        "id": "original-s05-c90-continuity",
+        "background": "s05-hveragerdi-road"
+      }
+    ],
+    "s06-weather-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-seat-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s07-weather-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-nick-announces-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-s06-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s07-nick-asks-before-camera",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s09-career-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s09-alice-writes-editor-draft-in-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s11-consent-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s12-care-dispatch": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-voice-dispatch": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-return-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-eric-checks-return-sign",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s14-tone-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s14-group-agrees-return-time-at-bench",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-voice-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-gesture-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-alice-closes-private-draft-in-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-n-dispatch": [
+      {
+        "id": "s17-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-d-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-payoff-dispatch-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s18-four-friends-pack-in-hall-before-morning-departure",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-photo-payoff-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-group-breakfast-ordinary-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-contact-payoff-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s19-nick-offers-tea-laptop-closed",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s20-payoff-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s20-damir-alice-bag-space",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-reply-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s21-alice-reads-marinas-morning-reply",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-followup-payoff-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s61-alice-packs-blue-cup-and-sends-paragraph",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s22-weather-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s23-evening-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-contact-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-repair-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-alice-confirms-tomorrow-smokehouse-visit-by-phone",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-followup-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-evening-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-followup-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-alice-confirms-smokehouse-question-on-walk-home",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-evening-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-contact-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-eric-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-nick-shows-alice-producer-reply-with-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-payoff-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s59-route-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s59-alice-saves-inga-repaired-boardwalk-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-status-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-alice-notes-time-place-and-cooled-bun-only",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s52-callback-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "s52-hofn-streets-post-workshop"
+      }
+    ],
+    "s33-status-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s33-alice-takes-time-before-group-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s55-callback-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s55-group-reunites-at-farm-gates",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-status-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-alice-rewrites-article-on-floor-beside-suitcase",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s62-callback-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s62-alice-shows-group-cookbook-recipe-at-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s36-route-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "s36-snaefellsnes-drive"
+      }
+    ],
+    "s51-s37-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s51-alice-reflects-before-return-to-reykjavik",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s54-s38-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s54-group-applauds-at-karaoke-table",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s57-s39-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s57-nick-finds-charger-in-guesthouse-hall",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s64-s40-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s64-nick-passes-hostess-note-alice-keeps-her-book",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s41-career-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "small-icelandic-cafe-rain"
+      }
+    ],
+    "s48-c2-route": [
+      {
+        "id": "visual-s48-guesthouse-exit-group-1",
+        "cg": {
+          "mediaId": "s48-guesthouse-exit-group",
+          "mode": "replace-stage"
+        },
+        "background": "s48-guesthouse-exit-morning"
+      }
+    ],
+    "s08-s07-c90-echo-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-alice-returns-to-private-notebook-two-observations",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-c90-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-after-common-five-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-after-common-eight-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-choice-limited-after-one-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-choice-no-review-after-one-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-c91-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-c90-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-after-common-four-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-after-common-six-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-choice-scheduled-after-two-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-choice-wait-after-two-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-after-common-b-one-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-three-friends-offer-alice-independent-trip",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-c91-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-clarity-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-c90-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s58-seydisfjordur-group-grocery-shopping",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s58-after-common-one-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-after-common-two-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-after-common-seven-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s58-c91-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "guesthouse-common-kitchen-evening"
+      }
+    ],
+    "s26-c91-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-reflects-on-own-principle",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s27-s26-c90-echo-dispatch-choice": [
+      {
+        "id": "visual-s27-egilsstadir-boardwalk-1",
+        "background": "lagarfljot-volunteer-trail"
+      }
+    ],
+    "s50-after-common-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "akureyri-street-master"
+      }
+    ],
+    "s50-c90-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "akureyri-street-master"
+      }
+    ],
+    "s53-after-common-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s53-alice-receives-photo-of-empty-memory-card-at-night",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s53-c90-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s53-alice-reflects-without-new-promises",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s56-after-common-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s56-alice-damir-pause-at-hotel-door-without-promises",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s56-c90-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s56-alice-keeps-new-evening-without-promises",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-s32-c90-echo-dispatch-choice": [
+      {
+        "id": "visual-s37-snaefellsnes-guesthouse-day-1",
+        "background": "s37-snaefellsnes-guesthouse-day"
+      }
+    ],
+    "s38-s33-c90-echo-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-nick-respect-recording-boundary",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s40-s35-c90-echo-dispatch-choice": [
+      {
+        "id": "visual-s40-alice-laptop-window-1",
+        "cg": {
+          "mediaId": "s40-alice-laptop-window",
+          "mode": "replace-stage"
+        },
+        "background": "s40-alice-room-laptop-window"
+      }
+    ],
+    "s37-c1-a-after-one-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-eric-alice-cafe",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-c1-b-after-one-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-eric-alice-cafe",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-after-common-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-friends-laugh-over-missing-hat",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-c90-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-alice-reflects-after-honest-conversation",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-c1-a-after-one-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-alice-damir-cafe",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-c1-b-after-one-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-alice-damir-cafe",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-after-common-choice": [
+      {
+        "id": "visual-s39-alice-damir-cafe-walk-1",
+        "cg": {
+          "mediaId": "s39-damir-invites-alice-to-buy-bread",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-c90-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-alice-reflects-without-rewriting-the-past",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-after-common-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-nick-posts-glove-alice-keeps-receipt",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s38-c90-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s38-alice-reflects-on-ordinary-day",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s48-route-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s48-third-candid-group-self-timer-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s42-c90-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s42-alice-reflects-before-future-decision",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-s03-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s04-alice-guesthouse-empty-draft",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s04-pacing-enter-90-choice": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-pacing-after-24-choice": [
+      {
+        "id": "s04-authored-visual-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-pacing-resume-90-choice": [
+      {
+        "id": "original-s04-c90-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s04-pacing-enter-91-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s04-pacing-after-67-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "s01-road-trip-van-interior"
+      }
+    ],
+    "s04-pacing-resume-91-choice": [
+      {
+        "id": "original-s04-c91-continuity",
+        "background": "s04-thingvellir-trail"
+      }
+    ],
+    "s06-pacing-enter-90-choice": [
+      {
+        "id": "s06-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s06-hveragerdi-eric-alice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s06-pacing-after-20-choice": [
+      {
+        "id": "s06-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s06-hveragerdi-eric-alice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s06-pacing-resume-90-choice": [
+      {
+        "id": "source-restored-s06-c90",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-pacing-enter-91-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-pacing-after-52-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s06-pacing-resume-91-choice": [
+      {
+        "id": "source-restored-s06-c91",
+        "background": "s06-hveragerdi-geothermal-day"
+      }
+    ],
+    "s07-pacing-at-32-choice": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-pacing-at-33-choice": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-pacing-at-36-choice": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-pacing-at-37-choice": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-c90-resume-choice": [
+      {
+        "id": "source-restored-s07-c90",
+        "cg": {
+          "mediaId": "s07-kitchen-pasta",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-pacing-at-70-choice": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-pacing-at-71-choice": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-pacing-at-74-choice": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-pacing-at-75-choice": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-c91-resume-choice": [
+      {
+        "id": "source-restored-s07-c91",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s07-consent-dispatch": [
+      {
+        "id": "s07-authored-kitchen-continuity",
+        "cg": {
+          "mediaId": "s07-kitchen-cards",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-pacing-at-28-choice": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-pacing-at-30-choice": [
+      {
+        "id": "s08-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-c90-resume-choice": [
+      {
+        "id": "original-s08-c90-art",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-pacing-at-60-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-pacing-at-62-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s08-c91-resume-choice": [
+      {
+        "id": "original-s08-c91-art",
+        "cg": {
+          "mediaId": "s08-roadside-object-interviews",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s66-damir-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s66-alice-sugar-nick-yellow-hat",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s10-seat-dispatch": [
+      {
+        "id": "s10-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s10-vik-road-song",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s11-common-a-pacing-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-common-a-after-window-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-c90-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-safe-point-pacing-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-safe-point-after-window-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-leave-water-pacing-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-leave-water-after-window-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-check-rules-pacing-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-check-rules-after-window-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s11-c91-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "reynisfjara-master"
+      }
+    ],
+    "s12-pacing-at-7-choice": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-pacing-at-8-choice": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-c90-resume-choice": [
+      {
+        "id": "source-restored-s12-c90",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-draft-private-pacing-4-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-alice-notes-bus-route-after-damir-points",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-c91-resume-choice": [
+      {
+        "id": "source-restored-s12-c91",
+        "background": "s12-vik-street-day"
+      }
+    ],
+    "s13-voice-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-notebook-remembered-voices",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-pacing-39-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-skaftafell-alice-unsent-draft",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-editor-pacing-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-work-shared-pacing-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s13-trail-team-discussion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s13-c91-resume-choice": [
+      {
+        "id": "source-restored-s13-c91",
+        "cg": {
+          "mediaId": "s13-skaftafell-travelers",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-pacing-at-3-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-c90-resume-choice": [
+      {
+        "id": "authored-s15-c90-original",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-pacing-at-20-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-pacing-at-23-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s15-c91-resume-choice": [
+      {
+        "id": "authored-s15-c91-original",
+        "cg": {
+          "mediaId": "s15-lagoon-nick-talk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s16-c91-resume-choice": [
+      {
+        "id": "original-s16-c91-source-art",
+        "cg": {
+          "mediaId": "s16-kitchen-soup",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-pacing-common-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-e-a-pacing-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-e-b-pacing-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s17-c91-resume-choice": [
+      {
+        "id": "original-s17-c91-source-art",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s19-c91-resume-choice": [
+      {
+        "id": "source-original-s19-c91-art",
+        "cg": {
+          "mediaId": "s19-pool-lobby-reflections",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-c91-resume-choice": [
+      {
+        "id": "source-original-s21-c91-art",
+        "cg": {
+          "mediaId": "s21-alice-hofn-room",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s61-c91-resume-choice": [
+      {
+        "id": "source-original-s61-c91-art",
+        "background": "s61-hofn-streets"
+      }
+    ],
+    "s22-c90-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-at-13-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-at-14-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s22-c91-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "eastfjords-road-master"
+      }
+    ],
+    "s23-c90-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-at-8-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-at-10-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-at-11-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-choice-read-pacing-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-choice-trial-pacing-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s23-c91-resume-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s23-eric-harbor-plan",
+          "mode": "replace-stage"
+        }
+      }
     ]
   }
 }
