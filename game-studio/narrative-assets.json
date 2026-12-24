@@ -378,6 +378,10 @@
       "path": "assets/vis-s12-alice-damir-yield-at-shared-corridor-basin.png",
       "sha256": "3ef7426dd46ddb12239a319220aee00b371f471481600dae4cb0a49199a92940"
     },
+    "s12-alice-writes-promised-action-in-notebook-alone": {
+      "path": "assets/vis-s12-alice-writes-promised-action-in-notebook-alone.png",
+      "sha256": "2bb5f673e5ffd3a90e1152363c901ff0235c4471d42776fabc59791f08b4cc55"
+    },
     "s12-nick-places-folded-towels-and-hostess-thanks": {
       "path": "assets/vis-s12-nick-places-folded-towels-and-hostess-thanks.png",
       "sha256": "d3de2c314cae4602020f930abd7e60cfb05ffe0ee92b0f618bcc8b57b40427fa"
@@ -5362,6 +5366,15 @@
       "desktopPath": "assets/vis-s12-nick-places-folded-towels-and-hostess-thanks.png",
       "portraitPath": "assets/vis-s12-nick-places-folded-towels-and-hostess-thanks-portrait.png",
       "sha256": "a17afdd43065849be9e2a5e42c5d3bcc203ba2f7eeb189fb0ff3ed7aae2f1de2",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s12-alice-writes-promised-action-in-notebook-alone-portrait": {
+      "desktopMediaId": "s12-alice-writes-promised-action-in-notebook-alone",
+      "desktopPath": "assets/vis-s12-alice-writes-promised-action-in-notebook-alone.png",
+      "portraitPath": "assets/vis-s12-alice-writes-promised-action-in-notebook-alone-portrait.png",
+      "sha256": "9ed9d8dd16434ac760b288eb6b5f9f3dcb03c6d86e6dd9d1d8c1195ee4dab5b1",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

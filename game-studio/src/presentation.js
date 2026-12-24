@@ -3634,6 +3634,14 @@ export const presentationData = {
         "ru": "Ник ставит стопку сложенных полотенец, хозяйка благодарит, Эрик скромно пожимает плечами",
         "en": "Nick puts three folded towels on the shelf as the hostess thanks them and Eric shrugs"
       }
+    },
+    "s12-alice-writes-promised-action-in-notebook-alone": {
+      "kind": "cg",
+      "src": "assets/vis-s12-alice-writes-promised-action-in-notebook-alone.png",
+      "alt": {
+        "ru": "Алиса одна дописывает в блокноте обещанное действие",
+        "en": "Alice writes her promised follow-up action in her notebook alone"
+      }
     }
   },
   "beats": {
@@ -28481,6 +28489,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s12-nick-places-folded-towels-and-hostess-thanks",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-common-d-18": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-alice-writes-promised-action-in-notebook-alone",
           "mode": "replace-stage"
         }
       }
