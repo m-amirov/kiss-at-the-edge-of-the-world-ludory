@@ -914,6 +914,10 @@
       "path": "assets/vis-s36-snaefellsnes-drive.webp",
       "sha256": "6949555cabd32c01bb5c8e9ea9f87ee5e0bc5fc94b2b05589ca817bd50e102ce"
     },
+    "s37-alice-eric-discuss-shared-day-expectations": {
+      "path": "assets/vis-s37-alice-eric-discuss-shared-day-expectations.png",
+      "sha256": "5618da5468f36526f33247d448c69e624d7aa235bb5a730adc0c1a87d5c58d48"
+    },
     "s37-alice-eric-early-walk-with-one-thermos": {
       "path": "assets/vis-s37-alice-eric-early-walk-with-one-thermos.png",
       "sha256": "eba8aae22740ed704290713088f63fab3f932ff5cf286d9cf4e800406e80e3e2"
@@ -4088,6 +4092,15 @@
       "desktopPath": "assets/vis-s37-eric-asks-when-alice-is-ready.png",
       "portraitPath": "assets/vis-s37-eric-asks-when-alice-is-ready-portrait.png",
       "sha256": "f3ab339f282e7b4b8557935367c4084906b0c5ac6a3f3c547d84a8f82b7c175f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s37-alice-eric-discuss-shared-day-expectations-portrait": {
+      "desktopMediaId": "s37-alice-eric-discuss-shared-day-expectations",
+      "desktopPath": "assets/vis-s37-alice-eric-discuss-shared-day-expectations.png",
+      "portraitPath": "assets/vis-s37-alice-eric-discuss-shared-day-expectations-portrait.png",
+      "sha256": "3c16c3a0d575d32d0cb17d0a157868bab186d039698ee639adae8c8fa425a01b",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

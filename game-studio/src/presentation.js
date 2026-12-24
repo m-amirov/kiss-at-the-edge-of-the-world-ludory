@@ -2850,6 +2850,14 @@ export const presentationData = {
         "ru": "Эрик спрашивает Алису, когда ей удобно выйти",
         "en": "Eric asks when Alice is ready to go out"
       }
+    },
+    "s37-alice-eric-discuss-shared-day-expectations": {
+      "kind": "cg",
+      "src": "assets/vis-s37-alice-eric-discuss-shared-day-expectations.png",
+      "alt": {
+        "ru": "Алиса и Эрик договариваются о свободном дне",
+        "en": "Alice and Eric discuss their hopes for the free day"
+      }
     }
   },
   "beats": {
@@ -26637,6 +26645,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s37-eric-asks-when-alice-is-ready",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-s32-c90-echo-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-alice-eric-discuss-shared-day-expectations",
           "mode": "replace-stage"
         }
       }
