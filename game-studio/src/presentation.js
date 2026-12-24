@@ -3170,6 +3170,14 @@ export const presentationData = {
         "ru": "Ник показывает Алисе подтверждение удаления личного фрагмента",
         "en": "Nick shows Alice confirmation of deletion of the private footage"
       }
+    },
+    "s53-alice-reflects-without-new-promises": {
+      "kind": "cg",
+      "src": "assets/vis-s53-alice-reflects-without-new-promises.png",
+      "alt": {
+        "ru": "Алиса размышляет о спокойном дне без новых обещаний",
+        "en": "Alice reflects on a calm day without new promises"
+      }
     }
   },
   "beats": {
@@ -27386,6 +27394,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s53-nick-shows-confirmation-of-private-footage-deletion",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s53-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s53-alice-reflects-without-new-promises",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s53-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s53-alice-reflects-without-new-promises",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s53-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s53-alice-reflects-without-new-promises",
           "mode": "replace-stage"
         }
       }
