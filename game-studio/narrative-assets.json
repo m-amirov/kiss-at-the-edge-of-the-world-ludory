@@ -918,6 +918,10 @@
       "path": "assets/vis-s37-eric-alice-cafe.webp",
       "sha256": "8e067e89e6123bfb1749e7eb9822bbdd1ed4ffe0adc07dd17aaec73ed9c5a92c"
     },
+    "s37-eric-explains-weather-log-in-fishing-museum": {
+      "path": "assets/vis-s37-eric-explains-weather-log-in-fishing-museum.png",
+      "sha256": "d5fd85433c36d4130c2373842e14cd3ea841818a2089b30a50e3420830a21f0b"
+    },
     "s37-snaefellsnes-guesthouse-day": {
       "path": "assets/vis-s37-snaefellsnes-guesthouse-day.png",
       "sha256": "eaef888cc0f4d38058c4f8c58eba13818903dc1e26a264ae65fabd28050f60df"
@@ -3998,6 +4002,15 @@
       "portraitPath": "assets/vis-s54-nick-shows-bookmark-in-bird-book-portrait.png",
       "sha256": "8a1b262a30af483c47e6638d9f500108c29cabcab6747858fb1305ce8eaeb964",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s37-eric-explains-weather-log-in-fishing-museum-portrait": {
+      "desktopMediaId": "s37-eric-explains-weather-log-in-fishing-museum",
+      "desktopPath": "assets/vis-s37-eric-explains-weather-log-in-fishing-museum.png",
+      "portraitPath": "assets/vis-s37-eric-explains-weather-log-in-fishing-museum-portrait.png",
+      "sha256": "45f11a50862b19ac6a5341d90cba63b1184ff21468df73e0506e24753c1befaf",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

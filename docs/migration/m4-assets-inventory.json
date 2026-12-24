@@ -16076,6 +16076,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s37-eric-explains-weather-log-in-fishing-museum",
+      "role": "cg",
+      "path": "assets/vis-s37-eric-explains-weather-log-in-fishing-museum.png",
+      "targetPath": "assets/vis-s37-eric-explains-weather-log-in-fishing-museum.png",
+      "sourceBlobSha": null,
+      "sha256": "d5fd85433c36d4130c2373842e14cd3ea841818a2089b30a50e3420830a21f0b",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s37-eric-explains-weather-log-in-fishing-museum.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "d5fd85433c36d4130c2373842e14cd3ea841818a2089b30a50e3420830a21f0b"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s37-eric-explains-weather-log-in-fishing-museum.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s38-alice-nick-museum-family-photo.png",
+          "sourceBlobSha": null,
+          "sha256": "146319dc5078a68c253afa48410b5ca7ddef44a300b9129832d8819d464254f5"
+        },
+        {
+          "path": "assets/vis-s38-alice-nick-museum-family-photo-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "6eceb4956e3807efd711cfbd2b140f3ec82d03c8ccc151b0222b6746303b8981"
+        },
+        {
+          "path": "assets/cg/s37-eric-alice-cafe-portrait.png",
+          "sourceBlobSha": "51cf93c70da6278163af693fddd77bdcfba168a9",
+          "sha256": "d006a0fa4385d4a0bf6d146187801e34b765a6a4a32a7569cc113ed8d1e3a14c"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

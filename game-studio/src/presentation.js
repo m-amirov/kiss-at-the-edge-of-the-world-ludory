@@ -2794,6 +2794,14 @@ export const presentationData = {
         "ru": "Ник показывает Алисе закладку в книге о птицах",
         "en": "Nick shows Alice his bookmark in the bird book"
       }
+    },
+    "s37-eric-explains-weather-log-in-fishing-museum": {
+      "kind": "cg",
+      "src": "assets/vis-s37-eric-explains-weather-log-in-fishing-museum.png",
+      "alt": {
+        "ru": "Эрик рассказывает Алисе историю журнала погоды в музее рыболовства",
+        "en": "Eric explains the weather log's history in the fishing museum"
+      }
     }
   },
   "beats": {
@@ -26500,6 +26508,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s54-nick-shows-bookmark-in-bird-book",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-active-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-eric-explains-weather-log-in-fishing-museum",
           "mode": "replace-stage"
         }
       }
