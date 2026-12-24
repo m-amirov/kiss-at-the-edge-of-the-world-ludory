@@ -1474,6 +1474,10 @@
       "path": "assets/vis-s49-eric-invites-alice-before-dance.png",
       "sha256": "7d3b76e71cc87b2950f322ab0c3e26fee8df35ebc35e2067df3bb0b7063166dc"
     },
+    "s49-eric-returns-alices-scarf-at-stairs-goodnight": {
+      "path": "assets/vis-s49-eric-returns-alices-scarf-at-stairs-goodnight.png",
+      "sha256": "651973fb68d29c0b609ef81289de1250464ba4c523ec5753e48b04a82e34f92e"
+    },
     "s49-reykjahlid-window-dance": {
       "path": "assets/vis-s49-reykjahlid-window-dance.png",
       "sha256": "35c546c606ed7d11be5ae5e3fad8bf737f52feae9e92e9fd334abe556c38b34f"
@@ -5830,6 +5834,15 @@
       "desktopPath": "assets/vis-s49-alice-eric-cold-lakeshore-single-lamp-reflection.png",
       "portraitPath": "assets/vis-s49-alice-eric-cold-lakeshore-single-lamp-reflection-portrait.png",
       "sha256": "1441061dee44e780942ea01530d89c5287b7b29d7fe6982130fc6f00d54e5efb",
+      "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s49-eric-returns-alices-scarf-at-stairs-goodnight-portrait": {
+      "desktopMediaId": "s49-eric-returns-alices-scarf-at-stairs-goodnight",
+      "desktopPath": "assets/vis-s49-eric-returns-alices-scarf-at-stairs-goodnight.png",
+      "portraitPath": "assets/vis-s49-eric-returns-alices-scarf-at-stairs-goodnight-portrait.png",
+      "sha256": "cc0240b2338a1ce82a06e42a4b1f049b137401fbc049ec04c4a1264931d2e9ec",
       "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

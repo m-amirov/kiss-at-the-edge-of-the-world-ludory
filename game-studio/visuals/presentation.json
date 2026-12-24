@@ -3920,6 +3920,14 @@
         "ru": "Алиса и Эрик ненадолго выходят к тёмному озеру и смотрят на отражение фонаря",
         "en": "Alice and Eric briefly walk to the dark lakeshore and watch the single lamp reflection"
       }
+    },
+    "s49-eric-returns-alices-scarf-at-stairs-goodnight": {
+      "kind": "cg",
+      "src": "assets/vis-s49-eric-returns-alices-scarf-at-stairs-goodnight.png",
+      "alt": {
+        "ru": "Эрик возвращает Алисе забытый в зале шарф у лестницы и желает спокойной ночи",
+        "en": "Eric returns Alice's scarf at the stairs and says goodnight"
+      }
     }
   },
   "beats": {
@@ -29154,6 +29162,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s49-alice-eric-cold-lakeshore-single-lamp-reflection",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s49-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s49-eric-returns-alices-scarf-at-stairs-goodnight",
           "mode": "replace-stage"
         }
       }
