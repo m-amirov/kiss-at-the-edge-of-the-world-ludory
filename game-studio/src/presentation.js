@@ -3650,6 +3650,14 @@ export const presentationData = {
         "ru": "Дамир указывает на автобусную остановку, Алиса записывает маршрут в блокнот",
         "en": "Damir points out the bus stop as Alice notes the route in her notebook"
       }
+    },
+    "s12-damir-holds-cafe-door-alice-zips-jacket": {
+      "kind": "cg",
+      "src": "assets/vis-s12-damir-holds-cafe-door-alice-zips-jacket.png",
+      "alt": {
+        "ru": "Дамир придерживает дверь кафе, пока Алиса сама застёгивает куртку",
+        "en": "Damir holds the cafe door while Alice fastens her own jacket"
+      }
     }
   },
   "beats": {
@@ -28515,6 +28523,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s12-alice-notes-bus-route-after-damir-points",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s12-past-pause-09": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s12-damir-holds-cafe-door-alice-zips-jacket",
           "mode": "replace-stage"
         }
       }
