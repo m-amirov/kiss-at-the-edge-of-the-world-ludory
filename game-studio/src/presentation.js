@@ -3474,6 +3474,14 @@ export const presentationData = {
         "ru": "Мастер рассказывает о небольшом металлическом предмете после ремонта шины",
         "en": "The mechanic explains the small metal fragment after the tire repair"
       }
+    },
+    "s36-alice-reflects-how-to-spend-repair-wait": {
+      "kind": "cg",
+      "src": "assets/vis-s36-alice-reflects-how-to-spend-repair-wait.png",
+      "alt": {
+        "ru": "Алиса спокойно размышляет, как провести ожидание ремонта",
+        "en": "Alice quietly reflects on how to spend the repair wait"
+      }
     }
   },
   "beats": {
@@ -28113,6 +28121,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s36-mechanic-explains-resolved-tire-puncture",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s36-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s36-alice-reflects-how-to-spend-repair-wait",
           "mode": "replace-stage"
         }
       }

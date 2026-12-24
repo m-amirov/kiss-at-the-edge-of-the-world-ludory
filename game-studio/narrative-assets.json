@@ -1002,6 +1002,10 @@
       "path": "assets/vis-s36-alice-puts-found-glove-in-van-door-pocket.png",
       "sha256": "8e7b45d9fe6ffa1e3e55a733426d464fb8870820d87ff04231b849d1d516e5a8"
     },
+    "s36-alice-reflects-how-to-spend-repair-wait": {
+      "path": "assets/vis-s36-alice-reflects-how-to-spend-repair-wait.png",
+      "sha256": "b3f054eb75b79612f5efb4f35f6747629e31a6efabca66e85e38a989f601aba9"
+    },
     "s36-damir-brings-coffee-while-eric-rests-at-garage": {
       "path": "assets/vis-s36-damir-brings-coffee-while-eric-rests-at-garage.png",
       "sha256": "7a6f5058b47fe283ff9e673514d8be68963c8a808218bb0f9e460eae7b336745"
@@ -5102,6 +5106,15 @@
       "desktopPath": "assets/vis-s36-mechanic-explains-resolved-tire-puncture.png",
       "portraitPath": "assets/vis-s36-mechanic-explains-resolved-tire-puncture-portrait.png",
       "sha256": "1bc36c31bac9f70104fe6eaea7ecdb52a43701dfed2ef57a04fb2a122e7313fa",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s36-alice-reflects-how-to-spend-repair-wait-portrait": {
+      "desktopMediaId": "s36-alice-reflects-how-to-spend-repair-wait",
+      "desktopPath": "assets/vis-s36-alice-reflects-how-to-spend-repair-wait.png",
+      "portraitPath": "assets/vis-s36-alice-reflects-how-to-spend-repair-wait-portrait.png",
+      "sha256": "35df1f652a1b14e1e532de7170ec2b08bccdfe901c359442f05856cf4b13d4c4",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
