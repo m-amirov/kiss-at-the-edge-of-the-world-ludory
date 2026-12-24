@@ -3802,6 +3802,14 @@ export const presentationData = {
         "ru": "Алиса оставляет абзац в черновике и ставит напоминание на завтра",
         "en": "Alice saves her paragraph as a draft and sets a reminder for tomorrow"
       }
+    },
+    "s32-alice-asks-time-apart-eric-listens": {
+      "kind": "cg",
+      "src": "assets/vis-s32-alice-asks-time-apart-eric-listens.png",
+      "alt": {
+        "ru": "Алиса просит немного побыть отдельно, Эрик внимательно слушает",
+        "en": "Alice asks for time apart while Eric listens respectfully"
+      }
     }
   },
   "beats": {
@@ -28856,6 +28864,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s23-alice-saves-draft-and-sets-tomorrow-reminder",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-alice-asks-time-apart-eric-listens",
           "mode": "replace-stage"
         }
       }

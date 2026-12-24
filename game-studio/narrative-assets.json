@@ -1050,6 +1050,10 @@
       "path": "assets/vis-s31-alice-independent-evening.webp",
       "sha256": "b6e79093d164c19aa7333aff81589d9ef50da26a1fa64887f379938586d0c7c2"
     },
+    "s32-alice-asks-time-apart-eric-listens": {
+      "path": "assets/vis-s32-alice-asks-time-apart-eric-listens.png",
+      "sha256": "a6415af324c6a80c33f64465fe3bfbcf9eef6f5b7477b3ab1a270fe1637cf2b1"
+    },
     "s32-eric-calendar-crossroads": {
       "path": "assets/vis-s32-eric-calendar-crossroads.png",
       "sha256": "2c24734a24b7fbf58ea281e52f230813a9b07c5747dd7c590bc40a8800f1da92"
@@ -5636,6 +5640,15 @@
       "portraitPath": "assets/vis-s23-alice-saves-draft-and-sets-tomorrow-reminder-portrait.png",
       "sha256": "d586d4bd531528417f952ba84171d59db069a0b9621f3ab7aa5ce5835e87b2c4",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s32-alice-asks-time-apart-eric-listens-portrait": {
+      "desktopMediaId": "s32-alice-asks-time-apart-eric-listens",
+      "desktopPath": "assets/vis-s32-alice-asks-time-apart-eric-listens.png",
+      "portraitPath": "assets/vis-s32-alice-asks-time-apart-eric-listens-portrait.png",
+      "sha256": "494862a5cc7dff5b79350d21e27f096e4c2eb291a90d5f16626e0019b11fb832",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
