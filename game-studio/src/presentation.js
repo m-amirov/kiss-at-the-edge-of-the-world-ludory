@@ -2834,6 +2834,14 @@ export const presentationData = {
         "ru": "Ник просит добавки за запоздалым завтраком",
         "en": "Nick asks for a second helping at the late breakfast"
       }
+    },
+    "s37-friends-laugh-over-missing-hat": {
+      "kind": "cg",
+      "src": "assets/vis-s37-friends-laugh-over-missing-hat.png",
+      "alt": {
+        "ru": "Друзья смеются над историей пропавшей шапки",
+        "en": "Friends laugh over the missing hat"
+      }
     }
   },
   "beats": {
@@ -26603,6 +26611,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s37-nick-asks-for-more-late-breakfast",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-friends-laugh-over-missing-hat",
           "mode": "replace-stage"
         }
       }
