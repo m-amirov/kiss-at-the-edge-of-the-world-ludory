@@ -1954,6 +1954,10 @@
       "path": "assets/vis-s63-violinist-writes-melody-on-alice-ticket.png",
       "sha256": "c6aa0bc46c98da907b1f53c098b68fa7efe92521e556ae462eeeaf6f35b37caf"
     },
+    "s64-alice-rereads-proposal-at-guesthouse-before-send": {
+      "path": "assets/vis-s64-alice-rereads-proposal-at-guesthouse-before-send.png",
+      "sha256": "6b06a39598db955fe84e61ecd1aa74ef5f0b473ad1ebdb6f4e5421924a40161b"
+    },
     "s64-alice-snaefellsnes-trail": {
       "path": "assets/vis-s64-alice-snaefellsnes-trail.png",
       "sha256": "697c61cfc89eae4fb8494dd15dd223258c920e7c6bfa940c55bd626819e0aab1"
@@ -6169,6 +6173,15 @@
       "portraitPath": "assets/vis-s52-nick-sees-small-empty-photo-frame-silent-film-callback-portrait.png",
       "sha256": "a450a68330e3c80f722274ae7644fc4b9f3596bfe48f6c873d09aa7b75355f26",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s64-alice-rereads-proposal-at-guesthouse-before-send-portrait": {
+      "desktopMediaId": "s64-alice-rereads-proposal-at-guesthouse-before-send",
+      "desktopPath": "assets/vis-s64-alice-rereads-proposal-at-guesthouse-before-send.png",
+      "portraitPath": "assets/vis-s64-alice-rereads-proposal-at-guesthouse-before-send-portrait.png",
+      "sha256": "8e9a4921658876e5d4ff6a996fa32cb79dca22861160ee4b137591bb90471d03",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

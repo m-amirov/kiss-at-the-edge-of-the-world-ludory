@@ -4128,6 +4128,14 @@
         "ru": "Ник находит маленькую фоторамку, Алиса вспоминает его лицо в немом фильме",
         "en": "Nick sees a small photo frame and Alice remembers his face in her silent film"
       }
+    },
+    "s64-alice-rereads-proposal-at-guesthouse-before-send": {
+      "kind": "cg",
+      "src": "assets/vis-s64-alice-rereads-proposal-at-guesthouse-before-send.png",
+      "alt": {
+        "ru": "Алиса перечитывает предложение редакции в гостевом доме перед отправкой",
+        "en": "Alice rereads her editorial proposal at the guesthouse before sending"
+      }
     }
   },
   "beats": {
@@ -29623,6 +29631,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s52-nick-sees-small-empty-photo-frame-silent-film-callback",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s64-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s64-alice-rereads-proposal-at-guesthouse-before-send",
           "mode": "replace-stage"
         }
       }

@@ -18750,6 +18750,44 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s64-alice-rereads-proposal-at-guesthouse-before-send-portrait",
+      "desktopMediaId": "s64-alice-rereads-proposal-at-guesthouse-before-send",
+      "desktopPath": "assets/vis-s64-alice-rereads-proposal-at-guesthouse-before-send.png",
+      "portraitPath": "assets/vis-s64-alice-rereads-proposal-at-guesthouse-before-send-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "8e9a4921658876e5d4ff6a996fa32cb79dca22861160ee4b137591bb90471d03",
+      "dimensions": "941x1671",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "8e9a4921658876e5d4ff6a996fa32cb79dca22861160ee4b137591bb90471d03"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s64-alice-rereads-proposal-at-guesthouse-before-send.png",
+          "sourceBlobSha": null,
+          "sha256": "6b06a39598db955fe84e61ecd1aa74ef5f0b473ad1ebdb6f4e5421924a40161b"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

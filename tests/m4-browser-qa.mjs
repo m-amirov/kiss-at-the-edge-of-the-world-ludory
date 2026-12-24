@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s64-alice-rereads-proposal-at-guesthouse-before-send', 'vis-s64-alice-rereads-proposal-at-guesthouse-before-send-portrait.png'],
   ['s52-nick-sees-small-empty-photo-frame-silent-film-callback', 'vis-s52-nick-sees-small-empty-photo-frame-silent-film-callback-portrait.png'],
   ['s52-alice-recognizes-similar-puffin-postcard-callback', 'vis-s52-alice-recognizes-similar-puffin-postcard-callback-portrait.png'],
   ['s52-cafe-owner-offers-unrelated-small-child-mitten', 'vis-s52-cafe-owner-offers-unrelated-small-child-mitten-portrait.png'],
@@ -646,6 +647,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's64-alice-rereads-proposal-at-guesthouse-before-send': 'vis-s64-alice-rereads-proposal-at-guesthouse-before-send.png',
       's52-nick-sees-small-empty-photo-frame-silent-film-callback': 'vis-s52-nick-sees-small-empty-photo-frame-silent-film-callback.png',
       's52-alice-recognizes-similar-puffin-postcard-callback': 'vis-s52-alice-recognizes-similar-puffin-postcard-callback.png',
       's52-cafe-owner-offers-unrelated-small-child-mitten': 'vis-s52-cafe-owner-offers-unrelated-small-child-mitten.png',
