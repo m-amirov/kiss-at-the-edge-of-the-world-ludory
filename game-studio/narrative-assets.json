@@ -874,6 +874,10 @@
       "path": "assets/vis-s24-nick-brief-hand-assistance-off-low-pier-planks.png",
       "sha256": "fa9d7b03219a6a5ffa34b684c2d8aa90553b1505b41574e2ffd4604a6f71c473"
     },
+    "s24-nick-invites-camera-free-evening-without-answer-now": {
+      "path": "assets/vis-s24-nick-invites-camera-free-evening-without-answer-now.png",
+      "sha256": "ece0f7df1320bf6b975622233d1db2a4c570df6fae014bc2b6bbb1c3dfd169f6"
+    },
     "s24-nick-pier-consent": {
       "path": "assets/vis-s24-nick-pier-consent.png",
       "sha256": "acd6f882a04dc2c35c509ee40eda183d531f6b8522afeb1b6a30f9a808b2e15a"
@@ -6012,6 +6016,15 @@
       "desktopPath": "assets/vis-s24-nick-brief-hand-assistance-off-low-pier-planks.png",
       "portraitPath": "assets/vis-s24-nick-brief-hand-assistance-off-low-pier-planks-portrait.png",
       "sha256": "1aa288de2bf2d2eaa8784ee895c3077e1da9739de18c820afc73294a9a4bf622",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s24-nick-invites-camera-free-evening-without-answer-now-portrait": {
+      "desktopMediaId": "s24-nick-invites-camera-free-evening-without-answer-now",
+      "desktopPath": "assets/vis-s24-nick-invites-camera-free-evening-without-answer-now.png",
+      "portraitPath": "assets/vis-s24-nick-invites-camera-free-evening-without-answer-now-portrait.png",
+      "sha256": "1b0df9cec464701dbfd83c2e8930539ecdc977a8fcc43369bde86ce146003a49",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s24-nick-invites-camera-free-evening-without-answer-now', 'vis-s24-nick-invites-camera-free-evening-without-answer-now-portrait.png'],
   ['s24-nick-brief-hand-assistance-off-low-pier-planks', 'vis-s24-nick-brief-hand-assistance-off-low-pier-planks-portrait.png'],
   ['s63-alice-notes-next-music-venue-from-local-woman', 'vis-s63-alice-notes-next-music-venue-from-local-woman-portrait.png'],
   ['s63-alice-keeps-concert-ticket-in-book-private-note', 'vis-s63-alice-keeps-concert-ticket-in-book-private-note-portrait.png'],
@@ -634,6 +635,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's24-nick-invites-camera-free-evening-without-answer-now': 'vis-s24-nick-invites-camera-free-evening-without-answer-now.png',
       's24-nick-brief-hand-assistance-off-low-pier-planks': 'vis-s24-nick-brief-hand-assistance-off-low-pier-planks.png',
       's63-alice-notes-next-music-venue-from-local-woman': 'vis-s63-alice-notes-next-music-venue-from-local-woman.png',
       's63-alice-keeps-concert-ticket-in-book-private-note': 'vis-s63-alice-keeps-concert-ticket-in-book-private-note.png',

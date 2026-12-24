@@ -4034,6 +4034,14 @@ export const presentationData = {
         "ru": "Ник на мгновение подаёт Алисе руку, помогая встать с низких досок",
         "en": "Nick briefly offers Alice a hand to stand from the low pier planks"
       }
+    },
+    "s24-nick-invites-camera-free-evening-without-answer-now": {
+      "kind": "cg",
+      "src": "assets/vis-s24-nick-invites-camera-free-evening-without-answer-now.png",
+      "alt": {
+        "ru": "Ник предлагает вечер без камеры и оставляет Алисе время для ответа",
+        "en": "Nick invites Alice to a camera-free evening without demanding an answer"
+      }
     }
   },
   "beats": {
@@ -29394,6 +29402,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s24-nick-brief-hand-assistance-off-low-pier-planks",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-common-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-invites-camera-free-evening-without-answer-now",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s24-common-b-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-invites-camera-free-evening-without-answer-now",
           "mode": "replace-stage"
         }
       }
