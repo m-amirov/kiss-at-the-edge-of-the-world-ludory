@@ -3032,6 +3032,14 @@
         "ru": "Друзья заняты своими делами после прогулки Алисы",
         "en": "Friends attend to their own things after Alice's walk"
       }
+    },
+    "s21-alice-reads-marinas-morning-reply": {
+      "kind": "cg",
+      "src": "assets/vis-s21-alice-reads-marinas-morning-reply.png",
+      "alt": {
+        "ru": "Алиса читает утренний ответ Марины",
+        "en": "Alice reads Marina's morning reply"
+      }
     }
   },
   "beats": {
@@ -27080,6 +27088,33 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s21-four-friends-own-activities-after-alices-walk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-common-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s21-alice-reads-marinas-morning-reply",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-m-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s21-alice-reads-marinas-morning-reply",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-m-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s21-alice-reads-marinas-morning-reply",
           "mode": "replace-stage"
         }
       }

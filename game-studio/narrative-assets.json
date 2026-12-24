@@ -766,6 +766,10 @@
       "path": "assets/vis-s21-alice-hofn-room.png",
       "sha256": "0039e3ec3ddea4d771bb7b844d06a23f6c92a0ac1fc0ad42f0a2ffd64ce97683"
     },
+    "s21-alice-reads-marinas-morning-reply": {
+      "path": "assets/vis-s21-alice-reads-marinas-morning-reply.png",
+      "sha256": "3e54fc93747095e4834ffd7396ef5a61f76f2e6c088b9976e0bfd21e2a108934"
+    },
     "s21-four-friends-own-activities-after-alices-walk": {
       "path": "assets/vis-s21-four-friends-own-activities-after-alices-walk.png",
       "sha256": "cc1c6a79f06f3a0c4cac688aa70ecd1ed86f9d7e77f2400ec03a6e67a4825d42"
@@ -4388,6 +4392,15 @@
       "portraitPath": "assets/vis-s21-four-friends-own-activities-after-alices-walk-portrait.png",
       "sha256": "4a14677a7eba3a182ebc83093b950276712101becc686b6cfe67be6e53a0d572",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s21-alice-reads-marinas-morning-reply-portrait": {
+      "desktopMediaId": "s21-alice-reads-marinas-morning-reply",
+      "desktopPath": "assets/vis-s21-alice-reads-marinas-morning-reply.png",
+      "portraitPath": "assets/vis-s21-alice-reads-marinas-morning-reply-portrait.png",
+      "sha256": "cd823ea3b9ca437d20388ee68019f4a6a0f3a012a24d7e6e062469ad7b224bc7",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
