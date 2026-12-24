@@ -3962,6 +3962,14 @@ export const presentationData = {
         "ru": "Алиса пишет личную строку на открытке и оставляет её в книге",
         "en": "Alice writes a private line on the postcard to keep in her book"
       }
+    },
+    "s50-eric-keeps-paper-bird-motif-bookmark": {
+      "kind": "cg",
+      "src": "assets/vis-s50-eric-keeps-paper-bird-motif-bookmark.png",
+      "alt": {
+        "ru": "Эрик убирает бумажную закладку с рисунком птицы во внутренний карман",
+        "en": "Eric keeps the paper bookmark with a bird motif in his jacket pocket"
+      }
     }
   },
   "beats": {
@@ -29241,6 +29249,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s50-alice-writes-private-line-on-postcard",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s50-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s50-eric-keeps-paper-bird-motif-bookmark",
           "mode": "replace-stage"
         }
       }
