@@ -2930,6 +2930,14 @@ export const presentationData = {
         "ru": "Друзья вспоминают прогулку без камеры перед отъездом",
         "en": "Friends remember the camera-free walk before departure"
       }
+    },
+    "s48-eric-asks-about-alices-solo-cafe-hour": {
+      "kind": "cg",
+      "src": "assets/vis-s48-eric-asks-about-alices-solo-cafe-hour.png",
+      "alt": {
+        "ru": "Эрик спрашивает Алису о её часе в кофейне",
+        "en": "Eric asks Alice about her solo cafe hour"
+      }
     }
   },
   "beats": {
@@ -26834,6 +26842,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s48-group-laughs-camera-free-walk-memory",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s48-c2-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s48-eric-asks-about-alices-solo-cafe-hour",
           "mode": "replace-stage"
         }
       }

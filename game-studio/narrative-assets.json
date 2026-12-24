@@ -1102,6 +1102,10 @@
       "path": "assets/vis-s48-alice-shows-shum-photo-to-nick-and-damir.png",
       "sha256": "8b64162b24c907e84d7f02937e326277e6c9530feb927b076b06209dbe8f2825"
     },
+    "s48-eric-asks-about-alices-solo-cafe-hour": {
+      "path": "assets/vis-s48-eric-asks-about-alices-solo-cafe-hour.png",
+      "sha256": "9026ee170e43161ad61c83c052aac6b5f7ec8c2070b2ca38b4d6057a65dbbc59"
+    },
     "s48-eric-returns-alices-paper-bookmark": {
       "path": "assets/vis-s48-eric-returns-alices-paper-bookmark.png",
       "sha256": "1252997f6a509c10b4586705aae2fe95b93232e4dbe585d8a83099b050be8954"
@@ -4219,6 +4223,15 @@
       "portraitPath": "assets/vis-s48-group-laughs-camera-free-walk-memory-portrait.png",
       "sha256": "2cc0d06e782297326122f13f60f69559240f8620036dde4fc728832cad3657e5",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s48-eric-asks-about-alices-solo-cafe-hour-portrait": {
+      "desktopMediaId": "s48-eric-asks-about-alices-solo-cafe-hour",
+      "desktopPath": "assets/vis-s48-eric-asks-about-alices-solo-cafe-hour.png",
+      "portraitPath": "assets/vis-s48-eric-asks-about-alices-solo-cafe-hour-portrait.png",
+      "sha256": "0edd2f586a640ae5d9b1c501f9aa833acfe068f23003bad7744a99052c25d698",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
