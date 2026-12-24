@@ -3610,6 +3610,14 @@ export const presentationData = {
         "ru": "За завтраком Алиса возвращает Эрику страницу с двумя вопросами на полях",
         "en": "Over breakfast Alice returns Eric's course page with two questions in the margins"
       }
+    },
+    "s25-eric-shows-alice-two-course-testing-messages": {
+      "kind": "cg",
+      "src": "assets/vis-s25-eric-shows-alice-two-course-testing-messages.png",
+      "alt": {
+        "ru": "Эрик показывает Алисе два сообщения о пробной программе",
+        "en": "Eric shows Alice two messages about testing his course"
+      }
     }
   },
   "beats": {
@@ -28430,6 +28438,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s25-alice-returns-eric-course-page-with-two-questions",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-eric-readers-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-eric-shows-alice-two-course-testing-messages",
           "mode": "replace-stage"
         }
       }

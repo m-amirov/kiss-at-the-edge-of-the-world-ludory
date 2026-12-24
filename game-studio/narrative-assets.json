@@ -846,6 +846,10 @@
       "path": "assets/vis-s25-damir-holds-door-as-alice-reaches-for-jacket.png",
       "sha256": "0f255296a4584cacaee6ba6e276e6d3d116eea7ae05f9acb60d7056fe77e7fa7"
     },
+    "s25-eric-shows-alice-two-course-testing-messages": {
+      "path": "assets/vis-s25-eric-shows-alice-two-course-testing-messages.png",
+      "sha256": "2d9bb21d192ba310c6668167aba1bc545456d050d57d9886a1b26b166426f9b1"
+    },
     "s25-nick-shows-alice-producer-reply-with-damir": {
       "path": "assets/vis-s25-nick-shows-alice-producer-reply-with-damir.png",
       "sha256": "a7b9c4ddce5be0dd58c4df709d8e56c08bd5fba04ad80e15390c4bbbee9de3f1"
@@ -5323,6 +5327,15 @@
       "desktopPath": "assets/vis-s25-alice-returns-eric-course-page-with-two-questions.png",
       "portraitPath": "assets/vis-s25-alice-returns-eric-course-page-with-two-questions-portrait.png",
       "sha256": "f53a0f18b6772cee78836dcfd22b194e429abb16f22fcf06aac432859c1bd53f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s25-eric-shows-alice-two-course-testing-messages-portrait": {
+      "desktopMediaId": "s25-eric-shows-alice-two-course-testing-messages",
+      "desktopPath": "assets/vis-s25-eric-shows-alice-two-course-testing-messages.png",
+      "portraitPath": "assets/vis-s25-eric-shows-alice-two-course-testing-messages-portrait.png",
+      "sha256": "357cf3b5493b97fa893325ad242240378841f88e7b7b91df58c32c811ac24993",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
