@@ -1882,6 +1882,10 @@
       "path": "assets/vis-s63-alice-solo-concert.webp",
       "sha256": "215afee53da5ff0fe1f9f4ccb2bdb3cc43449cec2dfee1a32f33126efb69660e"
     },
+    "s63-nick-smiles-alice-returns-concert-with-tea": {
+      "path": "assets/vis-s63-nick-smiles-alice-returns-concert-with-tea.png",
+      "sha256": "c1772cf951f7f4225a6140a2b552d01e1d75e6d8d01e8bc2f46843482541428e"
+    },
     "s63-violinist-writes-melody-on-alice-ticket": {
       "path": "assets/vis-s63-violinist-writes-melody-on-alice-ticket.png",
       "sha256": "c6aa0bc46c98da907b1f53c098b68fa7efe92521e556ae462eeeaf6f35b37caf"
@@ -5948,6 +5952,15 @@
       "portraitPath": "assets/vis-s63-violinist-writes-melody-on-alice-ticket-portrait.png",
       "sha256": "4c5eb022123943c6f831503efa7eed32ef1548b34127cef2059f0efbe6676d70",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s63-nick-smiles-alice-returns-concert-with-tea-portrait": {
+      "desktopMediaId": "s63-nick-smiles-alice-returns-concert-with-tea",
+      "desktopPath": "assets/vis-s63-nick-smiles-alice-returns-concert-with-tea.png",
+      "portraitPath": "assets/vis-s63-nick-smiles-alice-returns-concert-with-tea-portrait.png",
+      "sha256": "82073dddb6540d997da1592bdb39021be547830d2b0bbc28b6f6d2c058e075bb",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

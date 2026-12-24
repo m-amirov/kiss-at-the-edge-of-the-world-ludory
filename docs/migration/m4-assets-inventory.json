@@ -24096,6 +24096,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s63-nick-smiles-alice-returns-concert-with-tea",
+      "role": "cg",
+      "path": "assets/vis-s63-nick-smiles-alice-returns-concert-with-tea.png",
+      "targetPath": "assets/vis-s63-nick-smiles-alice-returns-concert-with-tea.png",
+      "sourceBlobSha": null,
+      "sha256": "c1772cf951f7f4225a6140a2b552d01e1d75e6d8d01e8bc2f46843482541428e",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s63-nick-smiles-alice-returns-concert-with-tea.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "c1772cf951f7f4225a6140a2b552d01e1d75e6d8d01e8bc2f46843482541428e"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s63-nick-smiles-alice-returns-concert-with-tea.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/vis-s62-alice-announces-a-day-of-her-own-to-group.png",
+          "sourceBlobSha": null,
+          "sha256": "5df2b84357fbbc35ea276f42c4a2e62d1fa7e946b3b177633e92155713ae9064"
+        },
+        {
+          "path": "assets/cg/s63-alice-solo-concert.webp",
+          "sourceBlobSha": "d24ec70cf71df2ff65ea87504cc84b2940829ede",
+          "sha256": "215afee53da5ff0fe1f9f4ccb2bdb3cc43449cec2dfee1a32f33126efb69660e"
+        },
+        {
+          "path": "assets/vis-s63-violinist-writes-melody-on-alice-ticket-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "4c5eb022123943c6f831503efa7eed32ef1548b34127cef2059f0efbe6676d70"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

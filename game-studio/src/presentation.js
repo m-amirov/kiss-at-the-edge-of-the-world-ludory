@@ -3994,6 +3994,14 @@ export const presentationData = {
         "ru": "Скрипачка записывает название мелодии на билете Алисы",
         "en": "The violinist writes the melody title on Alice’s ticket"
       }
+    },
+    "s63-nick-smiles-alice-returns-concert-with-tea": {
+      "kind": "cg",
+      "src": "assets/vis-s63-nick-smiles-alice-returns-concert-with-tea.png",
+      "alt": {
+        "ru": "Алиса возвращается с концерта с чаем, Ник улыбается на ресепшене",
+        "en": "Alice returns from her concert with tea and Nick smiles at the reception"
+      }
     }
   },
   "beats": {
@@ -29309,6 +29317,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s63-violinist-writes-melody-on-alice-ticket",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s63-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s63-nick-smiles-alice-returns-concert-with-tea",
           "mode": "replace-stage"
         }
       }
