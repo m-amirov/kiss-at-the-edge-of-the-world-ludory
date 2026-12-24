@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s56-alice-chooses-slow-dance-with-damir', 'vis-s56-alice-chooses-slow-dance-with-damir-portrait.png'],
   ['s36-group-talks-about-radio-with-repair-receipt', 'vis-s36-group-talks-about-radio-with-repair-receipt-portrait.png'],
   ['s36-group-visits-small-cafe-after-repair-walk', 'vis-s36-group-visits-small-cafe-after-repair-walk-portrait.png'],
   ['s36-alice-writes-private-observations-during-repair-wait', 'vis-s36-alice-writes-private-observations-during-repair-wait-portrait.png'],
@@ -569,6 +570,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's56-alice-chooses-slow-dance-with-damir': 'vis-s56-alice-chooses-slow-dance-with-damir.png',
       's36-group-talks-about-radio-with-repair-receipt': 'vis-s36-group-talks-about-radio-with-repair-receipt.png',
       's36-group-visits-small-cafe-after-repair-walk': 'vis-s36-group-visits-small-cafe-after-repair-walk.png',
       's36-alice-writes-private-observations-during-repair-wait': 'vis-s36-alice-writes-private-observations-during-repair-wait.png',

@@ -1414,6 +1414,10 @@
       "path": "assets/vis-s55-shum-first-step-original.webp",
       "sha256": "24063b015131a27b345da15398f91b79e5ff2ee2790f218d3ec604411a81ae96"
     },
+    "s56-alice-chooses-slow-dance-with-damir": {
+      "path": "assets/vis-s56-alice-chooses-slow-dance-with-damir.png",
+      "sha256": "89fbfe6dd9e310a11979ca8199bf3dfd898940d2a84066f7a0aabb6eecefe71b"
+    },
     "s56-cafe-musicians": {
       "path": "assets/vis-s56-cafe-musicians.webp",
       "sha256": "50b6d978cdecba97e5bedc2badc6e635d38968065b325c5b5c79beb9c3fad590"
@@ -5168,6 +5172,15 @@
       "portraitPath": "assets/vis-s36-group-talks-about-radio-with-repair-receipt-portrait.png",
       "sha256": "2d8a1e0b385b7fd2b31ac87c7d69ddda4e6bbe5386c66482a84cdc899e8afa52",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s56-alice-chooses-slow-dance-with-damir-portrait": {
+      "desktopMediaId": "s56-alice-chooses-slow-dance-with-damir",
+      "desktopPath": "assets/vis-s56-alice-chooses-slow-dance-with-damir.png",
+      "portraitPath": "assets/vis-s56-alice-chooses-slow-dance-with-damir-portrait.png",
+      "sha256": "c7003e803a59c66e54b323b206ef8d314a7c26906525bcdfa6384ed84235dff8",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

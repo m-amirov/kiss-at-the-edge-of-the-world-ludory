@@ -3514,6 +3514,14 @@ export const presentationData = {
         "ru": "Друзья у окна кафе обсуждают музыку, Эрик показывает чек за ремонт",
         "en": "Friends talk about the radio by the cafe window as Eric shows the repair receipt"
       }
+    },
+    "s56-alice-chooses-slow-dance-with-damir": {
+      "kind": "cg",
+      "src": "assets/vis-s56-alice-chooses-slow-dance-with-damir.png",
+      "alt": {
+        "ru": "Алиса сама кладёт руку на плечо Дамира, выбирая медленный танец",
+        "en": "Alice chooses the slow dance with Damir and places her hand on his shoulder"
+      }
     }
   },
   "beats": {
@@ -28198,6 +28206,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s36-group-talks-about-radio-with-repair-receipt",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s56-active-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s56-alice-chooses-slow-dance-with-damir",
           "mode": "replace-stage"
         }
       }
