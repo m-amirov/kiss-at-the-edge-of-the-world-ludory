@@ -1490,6 +1490,10 @@
       "path": "assets/vis-s60-alice-repairs-wooden-bird-head-with-tape.png",
       "sha256": "59859b3bc87883c1328c49d34a0c390edef7a2cf7d9a2154fa2227f3b10894e0"
     },
+    "s60-alice-shares-four-uneven-chocolate-pieces": {
+      "path": "assets/vis-s60-alice-shares-four-uneven-chocolate-pieces.png",
+      "sha256": "3cfc423785ed8f2140858f71277d6bdd35480ee4a0b2326af9e6c7045c75db43"
+    },
     "s60-blackout-dinner-damir-discovers-lemon-on-bread": {
       "path": "assets/vis-s60-blackout-dinner-damir-discovers-lemon-on-bread.png",
       "sha256": "419dc03ca7337ddd691dfd0e09a0a9f9b07c0bab052b4542dc2ca315766f0d8d"
@@ -5050,6 +5054,15 @@
       "desktopPath": "assets/vis-s60-nick-presents-crooked-napkin-route-to-alice.png",
       "portraitPath": "assets/vis-s60-nick-presents-crooked-napkin-route-to-alice-portrait.png",
       "sha256": "9b644163c67608799a0681e298eedc4b57a55ec328ee948e1bf0e8097d95a289",
+      "dimensions": "942x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s60-alice-shares-four-uneven-chocolate-pieces-portrait": {
+      "desktopMediaId": "s60-alice-shares-four-uneven-chocolate-pieces",
+      "desktopPath": "assets/vis-s60-alice-shares-four-uneven-chocolate-pieces.png",
+      "portraitPath": "assets/vis-s60-alice-shares-four-uneven-chocolate-pieces-portrait.png",
+      "sha256": "fe91753e6d19d4016aa37c6066a041438348c013c6c533a8ef671db84fbb1252",
       "dimensions": "942x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

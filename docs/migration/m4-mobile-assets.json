@@ -15307,6 +15307,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s60-alice-shares-four-uneven-chocolate-pieces-portrait",
+      "desktopMediaId": "s60-alice-shares-four-uneven-chocolate-pieces",
+      "desktopPath": "assets/vis-s60-alice-shares-four-uneven-chocolate-pieces.png",
+      "portraitPath": "assets/vis-s60-alice-shares-four-uneven-chocolate-pieces-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "fe91753e6d19d4016aa37c6066a041438348c013c6c533a8ef671db84fbb1252",
+      "dimensions": "942x1670",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "fe91753e6d19d4016aa37c6066a041438348c013c6c533a8ef671db84fbb1252"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s60-alice-shares-four-uneven-chocolate-pieces.png",
+          "sourceBlobSha": null,
+          "sha256": "3cfc423785ed8f2140858f71277d6bdd35480ee4a0b2326af9e6c7045c75db43"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

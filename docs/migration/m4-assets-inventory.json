@@ -20431,6 +20431,51 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s60-alice-shares-four-uneven-chocolate-pieces",
+      "role": "cg",
+      "path": "assets/vis-s60-alice-shares-four-uneven-chocolate-pieces.png",
+      "targetPath": "assets/vis-s60-alice-shares-four-uneven-chocolate-pieces.png",
+      "sourceBlobSha": null,
+      "sha256": "3cfc423785ed8f2140858f71277d6bdd35480ee4a0b2326af9e6c7045c75db43",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s60-alice-shares-four-uneven-chocolate-pieces.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "3cfc423785ed8f2140858f71277d6bdd35480ee4a0b2326af9e6c7045c75db43"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s60-alice-shares-four-uneven-chocolate-pieces.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s60-four-friends-show-intact-souvenirs-during-blackout.png",
+          "sourceBlobSha": null,
+          "sha256": "010063bf518176b2fa1136401508c2bef3579e289f680efbb68ebe09ef8e4abd"
+        },
+        {
+          "path": "assets/vis-s60-group-reacts-to-intact-wooden-bird-talisman.png",
+          "sourceBlobSha": null,
+          "sha256": "ba53bac980d91ce34ff2c61bc72655f4b4059d33eb04cd21131376de08233986"
+        },
+        {
+          "path": "assets/vis-s60-group-reacts-to-intact-wooden-bird-talisman-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "8fdcc942b2ca93d935ba93bce3be742ca7a73d438a197099d72821f4695b68e5"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

@@ -3442,6 +3442,14 @@ export const presentationData = {
         "ru": "Ник торжественно вручает Алисе салфетку с кривой картой маршрута",
         "en": "Nick ceremoniously presents the crooked napkin route map to Alice"
       }
+    },
+    "s60-alice-shares-four-uneven-chocolate-pieces": {
+      "kind": "cg",
+      "src": "assets/vis-s60-alice-shares-four-uneven-chocolate-pieces.png",
+      "alt": {
+        "ru": "Алиса делит шоколадку на четыре неровные части для друзей",
+        "en": "Alice shares the chocolate bar in four uneven pieces with her friends"
+      }
     }
   },
   "beats": {
@@ -28045,6 +28053,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s60-nick-presents-crooked-napkin-route-to-alice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s60-c1-c-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s60-alice-shares-four-uneven-chocolate-pieces",
           "mode": "replace-stage"
         }
       }
