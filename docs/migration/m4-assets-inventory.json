@@ -25666,6 +25666,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s51-alice-reflects-before-return-to-reykjavik",
+      "role": "cg",
+      "path": "assets/vis-s51-alice-reflects-before-return-to-reykjavik.png",
+      "targetPath": "assets/vis-s51-alice-reflects-before-return-to-reykjavik.png",
+      "sourceBlobSha": null,
+      "sha256": "c25e64f766e8790a0615d00574333c1244a34e064bab41a0a307daae42cea5c5",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s51-alice-reflects-before-return-to-reykjavik.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "c25e64f766e8790a0615d00574333c1244a34e064bab41a0a307daae42cea5c5"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s51-alice-reflects-before-return-to-reykjavik.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s51-alice-finds-handdrawn-honest-card-agreement.png",
+          "sourceBlobSha": null,
+          "sha256": "2b4c8114029d830123f21bda90032e0722392719bc044bdbc7cb41b033cb4ad8"
+        },
+        {
+          "path": "assets/backgrounds/s40-alice-room-laptop-window.png",
+          "sourceBlobSha": "4da1b19a3afcc96cd273a929ed85516b4a54aaf2",
+          "sha256": "7687839e21f6c71266779e7b2da273beec93b45985be7357fb3cc14399529a48"
+        },
+        {
+          "path": "assets/vis-s51-alice-finds-handdrawn-honest-card-agreement-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "f2d318dacff5752aaa3e3986c6ea4c68ba8beac8522e2c64d238b50657a722f5"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

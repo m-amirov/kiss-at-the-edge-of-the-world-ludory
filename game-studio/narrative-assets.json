@@ -1586,6 +1586,10 @@
       "path": "assets/vis-s51-alice-finds-handdrawn-honest-card-agreement.png",
       "sha256": "2b4c8114029d830123f21bda90032e0722392719bc044bdbc7cb41b033cb4ad8"
     },
+    "s51-alice-reflects-before-return-to-reykjavik": {
+      "path": "assets/vis-s51-alice-reflects-before-return-to-reykjavik.png",
+      "sha256": "c25e64f766e8790a0615d00574333c1244a34e064bab41a0a307daae42cea5c5"
+    },
     "s52-alice-recognizes-similar-puffin-postcard-callback": {
       "path": "assets/vis-s52-alice-recognizes-similar-puffin-postcard-callback.png",
       "sha256": "8002539be9f0e08132713885d3443349e76772d5ca061b61073926d747eb24be"
@@ -6324,6 +6328,15 @@
       "desktopPath": "assets/vis-s51-alice-finds-handdrawn-honest-card-agreement.png",
       "portraitPath": "assets/vis-s51-alice-finds-handdrawn-honest-card-agreement-portrait.png",
       "sha256": "f2d318dacff5752aaa3e3986c6ea4c68ba8beac8522e2c64d238b50657a722f5",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s51-alice-reflects-before-return-to-reykjavik-portrait": {
+      "desktopMediaId": "s51-alice-reflects-before-return-to-reykjavik",
+      "desktopPath": "assets/vis-s51-alice-reflects-before-return-to-reykjavik.png",
+      "portraitPath": "assets/vis-s51-alice-reflects-before-return-to-reykjavik-portrait.png",
+      "sha256": "47607ddb22fd43af07dfff0a26beea103b78184d8fb9f7060982c27cdaf99a8f",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

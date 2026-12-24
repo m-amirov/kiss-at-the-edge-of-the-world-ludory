@@ -4226,6 +4226,14 @@ export const presentationData = {
         "ru": "Алиса у себя в комнате находит салфетку с нарисованным договором о честной игре",
         "en": "In her room Alice finds the napkin with the playful honest-card-game agreement"
       }
+    },
+    "s51-alice-reflects-before-return-to-reykjavik": {
+      "kind": "cg",
+      "src": "assets/vis-s51-alice-reflects-before-return-to-reykjavik.png",
+      "alt": {
+        "ru": "Алиса спокойно размышляет о будущем накануне возвращения в Рейкьявик",
+        "en": "Alice quietly reflects before returning to Reykjavík"
+      }
     }
   },
   "beats": {
@@ -29829,6 +29837,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s51-alice-finds-handdrawn-honest-card-agreement",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s51-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s51-alice-reflects-before-return-to-reykjavik",
           "mode": "replace-stage"
         }
       }
