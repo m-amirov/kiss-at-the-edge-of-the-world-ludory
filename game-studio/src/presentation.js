@@ -3594,6 +3594,14 @@ export const presentationData = {
         "ru": "Алиса записывает рассказ хозяйки в коптильне после согласия",
         "en": "Alice records the hostess at the smokehouse after receiving permission"
       }
+    },
+    "s25-nick-shows-alice-producer-reply-with-damir": {
+      "kind": "cg",
+      "src": "assets/vis-s25-nick-shows-alice-producer-reply-with-damir.png",
+      "alt": {
+        "ru": "Ник показывает Алисе ответ продюсеру, Дамир сообщает свои новости",
+        "en": "Nick shows Alice his reply to the producer while Damir shares his own news"
+      }
     }
   },
   "beats": {
@@ -28396,6 +28404,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s25-alice-records-hostess-after-permission-at-smokehouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-common-b-05": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-nick-shows-alice-producer-reply-with-damir",
           "mode": "replace-stage"
         }
       }
