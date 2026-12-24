@@ -23461,6 +23461,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s41-alice-solo-hot-chocolate-without-editor-messages",
+      "role": "cg",
+      "path": "assets/vis-s41-alice-solo-hot-chocolate-without-editor-messages.png",
+      "targetPath": "assets/vis-s41-alice-solo-hot-chocolate-without-editor-messages.png",
+      "sourceBlobSha": null,
+      "sha256": "d6bc9ebb677218c4f45066d643082082bf43d762fc3e91f15e15363bcff07b96",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s41-alice-solo-hot-chocolate-without-editor-messages.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "d6bc9ebb677218c4f45066d643082082bf43d762fc3e91f15e15363bcff07b96"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s41-alice-solo-hot-chocolate-without-editor-messages.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s41-four-friends-arrive-reykjavik-luggage-thermos.png",
+          "sourceBlobSha": null,
+          "sha256": "398d13f4af9176012754d5fa4e2aa89da2d6e1a15c32c6cc9d80ca73e8bc13d6"
+        },
+        {
+          "path": "assets/vis-s43-alice-independent-evening-before-choice.png",
+          "sourceBlobSha": null,
+          "sha256": "98956ab339e155896d7b8e90432ff0628776af2d1cdd3c749c31045d3c8c4775"
+        },
+        {
+          "path": "assets/vis-s12-alice-damir-chosen-ten-minute-hot-chocolate.png",
+          "sourceBlobSha": null,
+          "sha256": "ec0463812cf0f28ae49603f1ddbd712f1875a74ca96fcffb0b828ebfff3fc9ce"
+        },
+        {
+          "path": "assets/vis-s43-alice-independent-evening-before-choice-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "2a07a17c9b294637690812db9d9117d42bdc79c6f3f64b50201f8631cbca3b74"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

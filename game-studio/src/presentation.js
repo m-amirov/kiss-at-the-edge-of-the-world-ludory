@@ -3898,6 +3898,14 @@ export const presentationData = {
         "ru": "Четверо друзей гуляют по набережной без камеры и статьи",
         "en": "The four friends walk along the waterfront without camera or article"
       }
+    },
+    "s41-alice-solo-hot-chocolate-without-editor-messages": {
+      "kind": "cg",
+      "src": "assets/vis-s41-alice-solo-hot-chocolate-without-editor-messages.png",
+      "alt": {
+        "ru": "Алиса одна отдыхает за горячим шоколадом, не проверяя редакторскую переписку",
+        "en": "Alice rests alone over hot chocolate without checking editorial messages"
+      }
     }
   },
   "beats": {
@@ -29060,6 +29068,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s41-four-friends-camera-free-waterfront-walk",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s41-c2-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s41-alice-solo-hot-chocolate-without-editor-messages",
           "mode": "replace-stage"
         }
       }

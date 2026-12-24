@@ -1322,6 +1322,10 @@
       "path": "assets/vis-s40-alice-room-laptop-window.png",
       "sha256": "7687839e21f6c71266779e7b2da273beec93b45985be7357fb3cc14399529a48"
     },
+    "s41-alice-solo-hot-chocolate-without-editor-messages": {
+      "path": "assets/vis-s41-alice-solo-hot-chocolate-without-editor-messages.png",
+      "sha256": "d6bc9ebb677218c4f45066d643082082bf43d762fc3e91f15e15363bcff07b96"
+    },
     "s41-four-friends-arrive-reykjavik-luggage-thermos": {
       "path": "assets/vis-s41-four-friends-arrive-reykjavik-luggage-thermos.png",
       "sha256": "398d13f4af9176012754d5fa4e2aa89da2d6e1a15c32c6cc9d80ca73e8bc13d6"
@@ -5792,6 +5796,15 @@
       "portraitPath": "assets/vis-s41-four-friends-camera-free-waterfront-walk-portrait.png",
       "sha256": "e7fcb3fddc50787cda4b7a8c74efe6a9d3d14bdae494b113c0bdf0ea8d979490",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s41-alice-solo-hot-chocolate-without-editor-messages-portrait": {
+      "desktopMediaId": "s41-alice-solo-hot-chocolate-without-editor-messages",
+      "desktopPath": "assets/vis-s41-alice-solo-hot-chocolate-without-editor-messages.png",
+      "portraitPath": "assets/vis-s41-alice-solo-hot-chocolate-without-editor-messages-portrait.png",
+      "sha256": "6b0b1ac68490f01ee4f47c5a30484a7342416cd5fcec61a5e689700f46028cf8",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
