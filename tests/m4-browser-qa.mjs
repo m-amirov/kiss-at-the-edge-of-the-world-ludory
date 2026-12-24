@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s60-nick-presents-crooked-napkin-route-to-alice', 'vis-s60-nick-presents-crooked-napkin-route-to-alice-portrait.png'],
   ['s60-alice-repairs-wooden-bird-head-with-tape', 'vis-s60-alice-repairs-wooden-bird-head-with-tape-portrait.png'],
   ['s60-group-reacts-to-intact-wooden-bird-talisman', 'vis-s60-group-reacts-to-intact-wooden-bird-talisman-portrait.png'],
   ['s60-four-friends-show-intact-souvenirs-during-blackout', 'vis-s60-four-friends-show-intact-souvenirs-during-blackout-portrait.png'],
@@ -559,6 +560,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's60-nick-presents-crooked-napkin-route-to-alice': 'vis-s60-nick-presents-crooked-napkin-route-to-alice.png',
       's60-alice-repairs-wooden-bird-head-with-tape': 'vis-s60-alice-repairs-wooden-bird-head-with-tape.png',
       's60-group-reacts-to-intact-wooden-bird-talisman': 'vis-s60-group-reacts-to-intact-wooden-bird-talisman.png',
       's60-four-friends-show-intact-souvenirs-during-blackout': 'vis-s60-four-friends-show-intact-souvenirs-during-blackout.png',

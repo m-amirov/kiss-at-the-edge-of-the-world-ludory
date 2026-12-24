@@ -1502,6 +1502,10 @@
       "path": "assets/vis-s60-group-reacts-to-intact-wooden-bird-talisman.png",
       "sha256": "ba53bac980d91ce34ff2c61bc72655f4b4059d33eb04cd21131376de08233986"
     },
+    "s60-nick-presents-crooked-napkin-route-to-alice": {
+      "path": "assets/vis-s60-nick-presents-crooked-napkin-route-to-alice.png",
+      "sha256": "a4e6a486eac0fcafc7ec855c91084cfa211570af8727a11cde54e398cf436aaa"
+    },
     "s61-alice-browses-used-book-shelf": {
       "path": "assets/vis-s61-alice-browses-used-book-shelf.png",
       "sha256": "b63d7f35d90c224d2922e6cc73e7ff38591e386ba2fb2ae2bb3fed5da4390e3b"
@@ -5037,6 +5041,15 @@
       "desktopPath": "assets/vis-s60-alice-repairs-wooden-bird-head-with-tape.png",
       "portraitPath": "assets/vis-s60-alice-repairs-wooden-bird-head-with-tape-portrait.png",
       "sha256": "9b93db17c2cf7fb83be9a8f4c9db36843d3599c453240d0d3484331da8479dc0",
+      "dimensions": "942x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s60-nick-presents-crooked-napkin-route-to-alice-portrait": {
+      "desktopMediaId": "s60-nick-presents-crooked-napkin-route-to-alice",
+      "desktopPath": "assets/vis-s60-nick-presents-crooked-napkin-route-to-alice.png",
+      "portraitPath": "assets/vis-s60-nick-presents-crooked-napkin-route-to-alice-portrait.png",
+      "sha256": "9b644163c67608799a0681e298eedc4b57a55ec328ee948e1bf0e8097d95a289",
       "dimensions": "942x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

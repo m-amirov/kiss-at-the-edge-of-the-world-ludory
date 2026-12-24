@@ -3434,6 +3434,14 @@ export const presentationData = {
         "ru": "Алиса чинит деревянную птицу клейкой лентой, друзья смеются",
         "en": "Alice repairs the wooden bird's head with tape while her friends laugh"
       }
+    },
+    "s60-nick-presents-crooked-napkin-route-to-alice": {
+      "kind": "cg",
+      "src": "assets/vis-s60-nick-presents-crooked-napkin-route-to-alice.png",
+      "alt": {
+        "ru": "Ник торжественно вручает Алисе салфетку с кривой картой маршрута",
+        "en": "Nick ceremoniously presents the crooked napkin route map to Alice"
+      }
     }
   },
   "beats": {
@@ -28028,6 +28036,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s60-alice-repairs-wooden-bird-head-with-tape",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s60-c1-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s60-nick-presents-crooked-napkin-route-to-alice",
           "mode": "replace-stage"
         }
       }
