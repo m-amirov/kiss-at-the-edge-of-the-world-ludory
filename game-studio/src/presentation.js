@@ -3978,6 +3978,14 @@ export const presentationData = {
         "ru": "Эрик вспоминает детскую игру с сестрой, Алиса смеётся",
         "en": "Eric remembers his sister changing board game rules, and Alice laughs"
       }
+    },
+    "s50-eric-signs-postcard-for-sister-with-wooden-bird": {
+      "kind": "cg",
+      "src": "assets/vis-s50-eric-signs-postcard-for-sister-with-wooden-bird.png",
+      "alt": {
+        "ru": "Эрик сам подписывает открытку для сестры рядом с выбранной деревянной птицей",
+        "en": "Eric writes his sister a postcard beside their chosen wooden bird"
+      }
     }
   },
   "beats": {
@@ -29275,6 +29283,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s50-eric-recalls-sister-changing-game-rules",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s50-c2-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s50-eric-signs-postcard-for-sister-with-wooden-bird",
           "mode": "replace-stage"
         }
       }
