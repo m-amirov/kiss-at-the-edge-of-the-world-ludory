@@ -4090,6 +4090,14 @@ export const presentationData = {
         "ru": "Ник передаёт Алисе картридер у машины",
         "en": "Nick offers Alice the USB card reader beside the van"
       }
+    },
+    "s29-alice-picks-absurd-puffin-postcard-nick-matches-stamp": {
+      "kind": "cg",
+      "src": "assets/vis-s29-alice-picks-absurd-puffin-postcard-nick-matches-stamp.png",
+      "alt": {
+        "ru": "Алиса выбирает смешную открытку с тупиком, Ник подбирает марку",
+        "en": "Alice chooses a silly puffin postcard and Nick finds the matching stamp"
+      }
     }
   },
   "beats": {
@@ -29540,6 +29548,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s29-nick-offers-alice-usb-card-reader-at-van",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s29-c2-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s29-alice-picks-absurd-puffin-postcard-nick-matches-stamp",
           "mode": "replace-stage"
         }
       }

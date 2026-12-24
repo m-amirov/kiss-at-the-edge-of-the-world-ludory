@@ -1038,6 +1038,10 @@
       "path": "assets/vis-s28-hverfjall-hood.png",
       "sha256": "0627fea5615891262a1393b011eb4549b3130952ff55233f3e0d6c2f8825bb5c"
     },
+    "s29-alice-picks-absurd-puffin-postcard-nick-matches-stamp": {
+      "path": "assets/vis-s29-alice-picks-absurd-puffin-postcard-nick-matches-stamp.png",
+      "sha256": "9eabbb49280dc8bad21526d46fae58f362d6bbf848ac058e1bdd21592f1818e2"
+    },
     "s29-alice-speaks-to-nick-with-camera-on-bench": {
       "path": "assets/vis-s29-alice-speaks-to-nick-with-camera-on-bench.png",
       "sha256": "5c4936ac0838cb5063966fdb6070171bd6102113091e832d1c6c6e39a660c5ac"
@@ -6104,6 +6108,15 @@
       "portraitPath": "assets/vis-s29-nick-offers-alice-usb-card-reader-at-van-portrait.png",
       "sha256": "993c873950ab6322f87200b86be243d066fe15236a3dd6bb508422f101af00cb",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s29-alice-picks-absurd-puffin-postcard-nick-matches-stamp-portrait": {
+      "desktopMediaId": "s29-alice-picks-absurd-puffin-postcard-nick-matches-stamp",
+      "desktopPath": "assets/vis-s29-alice-picks-absurd-puffin-postcard-nick-matches-stamp.png",
+      "portraitPath": "assets/vis-s29-alice-picks-absurd-puffin-postcard-nick-matches-stamp-portrait.png",
+      "sha256": "aeff15d1a46a192b8364bbb14a328214fd4e19d05a3ed17f89cedb1e791d2e6c",
+      "dimensions": "942x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
