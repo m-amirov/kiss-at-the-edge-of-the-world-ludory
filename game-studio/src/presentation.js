@@ -31683,6 +31683,1762 @@ export const presentationData = {
           "mode": "replace-stage"
         }
       }
+    ],
+    "s07-seat-dispatch": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s07-nick-announces-pasta",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "any": [
+                {
+                  "flag": "weather-choice-erik"
+                },
+                {
+                  "flag": "weather-choice-damir"
+                }
+              ]
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "weather-choice-nick"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s07-nick-wet-sleeve-footage",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "weather-choice-nick"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "any": [
+                      {
+                        "flag": "weather-choice-erik"
+                      },
+                      {
+                        "flag": "weather-choice-damir"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s17-e-dispatch": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s17-hofn-guesthouse",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s18-followup-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s18-eric-asks-about-tomorrows-seat-without-pressure",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "eric-contact-kiss"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "eric-contact-stay-without-kiss"
+                  },
+                  {
+                    "flag": "eric-contact-leave"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s18-eric-returns-scarf-and-notes-song-on-map",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "eric-contact-stay-without-kiss"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "eric-contact-kiss"
+                  },
+                  {
+                    "flag": "eric-contact-leave"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-3-1",
+        "cg": {
+          "mediaId": "s18-eric-thanks-alice-for-detour-notebook",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "eric-contact-leave"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "eric-contact-kiss"
+                  },
+                  {
+                    "flag": "eric-contact-stay-without-kiss"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s19-followup-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s19-alice-nick-sincere-tea-across-table",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "nick-contact-kiss"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "nick-contact-hug"
+                  },
+                  {
+                    "flag": "nick-contact-distance"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s19-alice-keeps-impossible-film-title-note",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "nick-contact-hug"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "nick-contact-kiss"
+                  },
+                  {
+                    "flag": "nick-contact-distance"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-3-1",
+        "cg": {
+          "mediaId": "s19-nick-asks-to-enter-kitchen",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "nick-contact-distance"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "nick-contact-kiss"
+                  },
+                  {
+                    "flag": "nick-contact-hug"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s20-followup-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s20-damir-alice-bag-space",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "damir-dinner-new-kiss"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "damir-dinner-tea-without-touch"
+                  },
+                  {
+                    "flag": "damir-dinner-leave"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s20-damir-corrected-shopping-list",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "damir-dinner-tea-without-touch"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "damir-dinner-new-kiss"
+                  },
+                  {
+                    "flag": "damir-dinner-leave"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-3-1",
+        "cg": {
+          "mediaId": "s20-alice-independent-bag-lift",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "damir-dinner-leave"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "damir-dinner-new-kiss"
+                  },
+                  {
+                    "flag": "damir-dinner-tea-without-touch"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s21-followup-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s21-alice-reads-marinas-morning-reply",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "any": [
+                {
+                  "flag": "alice-letter-people"
+                },
+                {
+                  "flag": "alice-letter-place"
+                }
+              ]
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "alice-letter-own"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s21-alice-reviews-own-edits-with-private-notebook-closed",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "alice-letter-own"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "any": [
+                      {
+                        "flag": "alice-letter-people"
+                      },
+                      {
+                        "flag": "alice-letter-place"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s23-stop-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s23-alice-closes-laptop-after-marina-reply",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s22-repair-roles"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s22-repair-anger"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s23-alice-saves-draft-and-sets-tomorrow-reminder",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s22-repair-anger"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s22-repair-roles"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s24-contact-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s24-nick-pier-consent",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-followup-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s25-alice-returns-eric-course-page-with-two-questions",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "eric-open-read-page"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "eric-open-trial-readers"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s25-eric-shows-alice-two-course-testing-messages",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "eric-open-trial-readers"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "eric-open-read-page"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s26-eric-evening-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-eric-car-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "eric"
+        }
+      }
+    ],
+    "s26-nick-evening-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-nick-steps-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "nick"
+        }
+      }
+    ],
+    "s26-damir-evening-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-damir-entrance-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "damir"
+        }
+      }
+    ],
+    "s26-alice-evening-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s26-alice-group-decision",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "routeIntent": "alice"
+        }
+      }
+    ],
+    "s50-c1-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "akureyri-street-master"
+      }
+    ],
+    "s53-c1-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s53-nick-shows-confirmation-of-private-footage-deletion",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s33-status-paused"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s33-status-active"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s53-alice-reflects-without-new-promises",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s33-status-active"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s33-status-paused"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s56-c1-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s56-group-listens-to-music-on-paused-route",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s34-status-paused"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s34-status-active"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s56-alice-keeps-new-evening-without-promises",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s34-status-active"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s34-status-paused"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s37-s50-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s37-friends-laugh-over-missing-hat",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s32-status-active"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s32-status-paused"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s37-alice-reflects-after-honest-conversation",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s32-status-paused"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s32-status-active"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s37-status-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s37-alice-eric-invent-a-silly-game-rule",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s50-family-story"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s50-sister-gift"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s37-eric-shows-sister-gift-message",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s50-sister-gift"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s50-family-story"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s37-c2-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s37-alice-eric-invent-a-silly-game-rule",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s50-family-story"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s50-sister-gift"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s37-eric-shows-sister-gift-message",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s50-sister-gift"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s50-family-story"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s38-c1-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s38-alice-nick-respect-recording-boundary",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s33-status-paused"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s33-status-active"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s38-alice-reflects-on-ordinary-day",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s33-status-active"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s33-status-paused"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s38-s53-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s38-alice-nick-coffee-weather-joke",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s38-memory-date"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s38-memory-books"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s38-alice-nick-exchange-two-used-books",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s38-memory-books"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s38-memory-date"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s38-status-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s38-nick-posts-glove-alice-keeps-receipt",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s33-status-active"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s33-status-paused"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s38-alice-reflects-on-ordinary-day",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s33-status-paused"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s33-status-active"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s38-c2-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s38-nick-posts-glove-alice-keeps-receipt",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s33-status-active"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s33-status-paused"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s38-alice-reflects-on-ordinary-day",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s33-status-paused"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s33-status-active"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s39-status-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s39-damir-invites-alice-to-buy-bread",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s34-status-active"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s34-status-paused"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s39-alice-reflects-without-rewriting-the-past",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s34-status-paused"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s34-status-active"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s39-c2-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s39-damir-invites-alice-to-buy-bread",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s34-status-active"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s34-status-paused"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s39-alice-reflects-without-rewriting-the-past",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s34-status-paused"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s34-status-active"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s39-s56-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s39-alice-damir-share-everyday-stories",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s39-memory-ordinary-day"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s39-memory-morning-walk"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s39-alice-sets-alarm-for-morning-meeting",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s39-memory-morning-walk"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s39-memory-ordinary-day"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s40-s63-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s40-alice-notes-band-name-for-herself",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s40-evening-music"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s40-evening-friend"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s40-alice-smiles-at-friends-walk-coffee-reply",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s40-evening-friend"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s40-evening-music"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s42-s43-route-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s41-four-friends-camera-free-waterfront-walk",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s41-aftertext-group-walk"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s41-aftertext-alone"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s41-alice-solo-hot-chocolate-without-editor-messages",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s41-aftertext-alone"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s41-aftertext-group-walk"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s42-c1-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "background": "small-icelandic-cafe-rain",
+        "when": {
+          "all": [
+            {
+              "routeLock": "damir"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "not": {
+                      "routeLock": "damir"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s42-alice-reflects-before-future-decision",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "not": {
+                "routeLock": "damir"
+              }
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "routeLock": "damir"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s48-final-route": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s48-group-laughs-camera-free-walk-memory",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s41-aftertext-group-walk"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s41-aftertext-alone"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s48-eric-asks-about-alices-solo-cafe-hour",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s41-aftertext-alone"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s41-aftertext-group-walk"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s50-c2-choice": [
+      {
+        "id": "source-art-continuity",
+        "background": "akureyri-street-master"
+      }
+    ],
+    "s53-c2-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s53-alice-receives-photo-of-empty-memory-card-at-night",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s33-status-active"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s33-status-paused"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s53-alice-reflects-without-new-promises",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s33-status-paused"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s33-status-active"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s56-c2-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s56-alice-damir-pause-at-hotel-door-without-promises",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s34-status-active"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s34-status-paused"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s56-alice-keeps-new-evening-without-promises",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s34-status-paused"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s34-status-active"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s37-s32-c90-echo-resume-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s37-eric-asks-when-alice-is-ready",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "all": [
+                {
+                  "flag": "s32-extra-c90-a"
+                },
+                {
+                  "not": {
+                    "flag": "s32-extra-c90-b"
+                  }
+                }
+              ]
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "flag": "s32-extra-c90-b"
+                      },
+                      {
+                        "not": {
+                          "flag": "s32-extra-c90-a"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s37-alice-eric-discuss-shared-day-expectations",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "all": [
+                {
+                  "flag": "s32-extra-c90-b"
+                },
+                {
+                  "not": {
+                    "flag": "s32-extra-c90-a"
+                  }
+                }
+              ]
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "flag": "s32-extra-c90-a"
+                      },
+                      {
+                        "not": {
+                          "flag": "s32-extra-c90-b"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s38-s33-c90-echo-dispatch-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s38-nick-offers-two-museum-tickets",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s33-status-active"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s33-status-paused"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s38-alice-nick-camera-free-square-bench",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s33-status-paused"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s33-status-active"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s39-s34-c90-echo-resume-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s39-damir-gives-plans-in-advance",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "all": [
+                {
+                  "flag": "s34-extra-c90-a"
+                },
+                {
+                  "not": {
+                    "flag": "s34-extra-c90-b"
+                  }
+                }
+              ]
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "flag": "s34-extra-c90-b"
+                      },
+                      {
+                        "not": {
+                          "flag": "s34-extra-c90-a"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s39-damir-offers-separate-day-without-reproach",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "all": [
+                {
+                  "flag": "s34-extra-c90-b"
+                },
+                {
+                  "not": {
+                    "flag": "s34-extra-c90-a"
+                  }
+                }
+              ]
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "flag": "s34-extra-c90-a"
+                      },
+                      {
+                        "not": {
+                          "flag": "s34-extra-c90-b"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s39-s34-c90-echo-dispatch-choice": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s39-alice-damir-musical-postcard-shop",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s34-status-active"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s34-status-paused"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s39-alice-damir-cafe",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "flag": "s34-status-paused"
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s34-status-active"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s08-weather-dispatch": [
+      {
+        "id": "choice-continuity-1-1",
+        "cg": {
+          "mediaId": "s08-alice-returns-to-private-notebook-two-observations",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "not": {
+                "any": [
+                  {
+                    "flag": "s07-extra-c90-a"
+                  },
+                  {
+                    "flag": "s07-extra-c90-b"
+                  }
+                ]
+              }
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "any": [
+                      {
+                        "flag": "s07-extra-c90-a"
+                      },
+                      {
+                        "flag": "s07-extra-c90-b"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "choice-continuity-2-1",
+        "cg": {
+          "mediaId": "s08-guesthouse-strap",
+          "mode": "replace-stage"
+        },
+        "when": {
+          "all": [
+            {
+              "any": [
+                {
+                  "flag": "s07-extra-c90-a"
+                },
+                {
+                  "flag": "s07-extra-c90-b"
+                }
+              ]
+            },
+            {
+              "not": {
+                "any": [
+                  {
+                    "not": {
+                      "any": [
+                        {
+                          "flag": "s07-extra-c90-a"
+                        },
+                        {
+                          "flag": "s07-extra-c90-b"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "s12-past-choice": [
+      {
+        "id": "s12-authored-visual-continuity",
+        "cg": {
+          "mediaId": "s12-vik-cafe-damir",
+          "mode": "replace-stage"
+        }
+      }
     ]
   }
 };
