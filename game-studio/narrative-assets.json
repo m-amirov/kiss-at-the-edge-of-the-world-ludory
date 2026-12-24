@@ -1106,6 +1106,10 @@
       "path": "assets/vis-s54-nick-recalls-camera-free-coffee.png",
       "sha256": "c43812d6f88cce168acf8e23b29b981c5110761baa410ed58884a9fafe9d20b6"
     },
+    "s54-nick-shows-bookmark-in-bird-book": {
+      "path": "assets/vis-s54-nick-shows-bookmark-in-bird-book.png",
+      "sha256": "4a565ceacea7090bb95cbf33472e232527f5855f2b86480e68b504651d96f7b2"
+    },
     "s55-alice-damir-water-pause-after-riding": {
       "path": "assets/vis-s55-alice-damir-water-pause-after-riding.png",
       "sha256": "4b79d1d366b445292449ac7166f24a0b7c773c24f856418c2bb09c7974482ba4"
@@ -3984,6 +3988,15 @@
       "desktopPath": "assets/vis-s54-nick-recalls-camera-free-coffee.png",
       "portraitPath": "assets/vis-s54-nick-recalls-camera-free-coffee-portrait.png",
       "sha256": "079a06ec2b416cb7d18d597c53135cb029c406c39e651d43b28992f7657bbda2",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s54-nick-shows-bookmark-in-bird-book-portrait": {
+      "desktopMediaId": "s54-nick-shows-bookmark-in-bird-book",
+      "desktopPath": "assets/vis-s54-nick-shows-bookmark-in-bird-book.png",
+      "portraitPath": "assets/vis-s54-nick-shows-bookmark-in-bird-book-portrait.png",
+      "sha256": "8a1b262a30af483c47e6638d9f500108c29cabcab6747858fb1305ce8eaeb964",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -2784,6 +2784,14 @@
         "ru": "Ник вспоминает приглашение на кофе без камеры",
         "en": "Nick recalls the camera-free coffee invitation"
       }
+    },
+    "s54-nick-shows-bookmark-in-bird-book": {
+      "kind": "cg",
+      "src": "assets/vis-s54-nick-shows-bookmark-in-bird-book.png",
+      "alt": {
+        "ru": "Ник показывает Алисе закладку в книге о птицах",
+        "en": "Nick shows Alice his bookmark in the bird book"
+      }
     }
   },
   "beats": {
@@ -26481,6 +26489,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s54-nick-recalls-camera-free-coffee",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s54-s38-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s54-nick-shows-bookmark-in-bird-book",
           "mode": "replace-stage"
         }
       }
