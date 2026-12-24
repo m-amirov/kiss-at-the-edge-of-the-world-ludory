@@ -1882,6 +1882,10 @@
       "path": "assets/vis-s63-alice-keeps-concert-ticket-in-book-private-note.png",
       "sha256": "4012b38f33d35c8b64c00fcc5ddcd5000ab65cb9898d4cbfa29e898e5079a35f"
     },
+    "s63-alice-notes-next-music-venue-from-local-woman": {
+      "path": "assets/vis-s63-alice-notes-next-music-venue-from-local-woman.png",
+      "sha256": "53b74b2bebe983f0ad703263c9ad4178387a4ad9153c7340e71011b48b721741"
+    },
     "s63-alice-sets-alarm-after-group-departure-message": {
       "path": "assets/vis-s63-alice-sets-alarm-after-group-departure-message.png",
       "sha256": "273fb4e8ee2f117f4494a0e51cb276c142b420ade0ab9617141b84d94b500f5a"
@@ -5986,6 +5990,15 @@
       "desktopPath": "assets/vis-s63-alice-keeps-concert-ticket-in-book-private-note.png",
       "portraitPath": "assets/vis-s63-alice-keeps-concert-ticket-in-book-private-note-portrait.png",
       "sha256": "76e1bb82d2bbecb6241993ce2a56444d43e3a987775a3bd553ed159a70a50da8",
+      "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s63-alice-notes-next-music-venue-from-local-woman-portrait": {
+      "desktopMediaId": "s63-alice-notes-next-music-venue-from-local-woman",
+      "desktopPath": "assets/vis-s63-alice-notes-next-music-venue-from-local-woman.png",
+      "portraitPath": "assets/vis-s63-alice-notes-next-music-venue-from-local-woman-portrait.png",
+      "sha256": "87f69ca249f8741c7ac820a62fa109be20e80abbaf2e6eda46bf53152b1de0f0",
       "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

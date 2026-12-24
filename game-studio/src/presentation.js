@@ -4018,6 +4018,14 @@ export const presentationData = {
         "ru": "Алиса оставляет билет с личной записью в книге",
         "en": "Alice keeps the concert ticket with her private note in a book"
       }
+    },
+    "s63-alice-notes-next-music-venue-from-local-woman": {
+      "kind": "cg",
+      "src": "assets/vis-s63-alice-notes-next-music-venue-from-local-woman.png",
+      "alt": {
+        "ru": "Алиса записывает название будущей концертной площадки со слов женщины",
+        "en": "Alice notes the next music venue from a local woman"
+      }
     }
   },
   "beats": {
@@ -29360,6 +29368,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s63-alice-keeps-concert-ticket-in-book-private-note",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s63-c2-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s63-alice-notes-next-music-venue-from-local-woman",
           "mode": "replace-stage"
         }
       }
