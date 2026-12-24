@@ -23021,6 +23021,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s32-alice-notes-time-place-and-cooled-bun-only",
+      "role": "cg",
+      "path": "assets/vis-s32-alice-notes-time-place-and-cooled-bun-only.png",
+      "targetPath": "assets/vis-s32-alice-notes-time-place-and-cooled-bun-only.png",
+      "sourceBlobSha": null,
+      "sha256": "38effb318aa6e4e92ba39e98485e89add36d7c17a0a686d85f87f242f40f13d3",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s32-alice-notes-time-place-and-cooled-bun-only.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "38effb318aa6e4e92ba39e98485e89add36d7c17a0a686d85f87f242f40f13d3"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s32-alice-notes-time-place-and-cooled-bun-only.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s34-alice-reads-marina-morning-letter-uneasy.png",
+          "sourceBlobSha": null,
+          "sha256": "ba41507bf7e411fb465b9a7eee57484e9b6d20a4894febbcf229fc9e3b5b8b54"
+        },
+        {
+          "path": "assets/vis-s32-eric-gives-alice-bun-bag-without-pressure.png",
+          "sourceBlobSha": null,
+          "sha256": "e92126894795771f6e6b691c0824260104ac7a217d7052a35bd2fdb37f108230"
+        },
+        {
+          "path": "assets/vis-s12-alice-writes-promised-action-in-notebook-alone.png",
+          "sourceBlobSha": null,
+          "sha256": "2bb5f673e5ffd3a90e1152363c901ff0235c4471d42776fabc59791f08b4cc55"
+        },
+        {
+          "path": "assets/vis-s34-alice-reads-marina-morning-letter-uneasy-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "c41ad4fc26ffcb188ee7d573e3886463a3d3efaa17d30168349c74d7bc13c981"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

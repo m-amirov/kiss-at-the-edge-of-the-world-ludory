@@ -1058,6 +1058,10 @@
       "path": "assets/vis-s32-alice-honest-ending-no-shared-winter-promise.png",
       "sha256": "09b7bb9fc55e68f09b1638cb3bac653fde42949655b575eaf81ea510776820e6"
     },
+    "s32-alice-notes-time-place-and-cooled-bun-only": {
+      "path": "assets/vis-s32-alice-notes-time-place-and-cooled-bun-only.png",
+      "sha256": "38effb318aa6e4e92ba39e98485e89add36d7c17a0a686d85f87f242f40f13d3"
+    },
     "s32-eric-calendar-crossroads": {
       "path": "assets/vis-s32-eric-calendar-crossroads.png",
       "sha256": "2c24734a24b7fbf58ea281e52f230813a9b07c5747dd7c590bc40a8800f1da92"
@@ -5687,6 +5691,15 @@
       "desktopPath": "assets/vis-s32-eric-leaves-forgotten-scarf-by-closed-door.png",
       "portraitPath": "assets/vis-s32-eric-leaves-forgotten-scarf-by-closed-door-portrait.png",
       "sha256": "5649990ca76028ddea9d88e343c24600434825d8fe98fd95eb7615bfa3729826",
+      "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s32-alice-notes-time-place-and-cooled-bun-only-portrait": {
+      "desktopMediaId": "s32-alice-notes-time-place-and-cooled-bun-only",
+      "desktopPath": "assets/vis-s32-alice-notes-time-place-and-cooled-bun-only.png",
+      "portraitPath": "assets/vis-s32-alice-notes-time-place-and-cooled-bun-only-portrait.png",
+      "sha256": "04d421f7a860883d30bff649576dc301144fc59ec09a9af421fe863260a8dbcf",
       "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

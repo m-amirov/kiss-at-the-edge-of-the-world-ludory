@@ -3832,6 +3832,14 @@
         "ru": "Эрик оставляет забытый шарф у закрытой двери Алисы",
         "en": "Eric leaves Alice's forgotten scarf by her closed hotel room door"
       }
+    },
+    "s32-alice-notes-time-place-and-cooled-bun-only": {
+      "kind": "cg",
+      "src": "assets/vis-s32-alice-notes-time-place-and-cooled-bun-only.png",
+      "alt": {
+        "ru": "Алиса записывает только время, место и остывшую булочку, не слова Эрика",
+        "en": "Alice notes only time, place and the cooled bun, not Eric's private words"
+      }
     }
   },
   "beats": {
@@ -28922,6 +28930,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s32-eric-leaves-forgotten-scarf-by-closed-door",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-alice-notes-time-place-and-cooled-bun-only",
           "mode": "replace-stage"
         }
       }
