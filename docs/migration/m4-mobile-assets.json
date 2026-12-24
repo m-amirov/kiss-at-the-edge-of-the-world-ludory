@@ -13510,6 +13510,44 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s39-alice-sets-alarm-for-morning-meeting-portrait",
+      "desktopMediaId": "s39-alice-sets-alarm-for-morning-meeting",
+      "desktopPath": "assets/vis-s39-alice-sets-alarm-for-morning-meeting.png",
+      "portraitPath": "assets/vis-s39-alice-sets-alarm-for-morning-meeting-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "7dc0d8831990ba6e462f4f88510aa5efaa4771636f304a5a903c5a7339c4f021",
+      "dimensions": "941x1670",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "7dc0d8831990ba6e462f4f88510aa5efaa4771636f304a5a903c5a7339c4f021"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s39-alice-sets-alarm-for-morning-meeting.png",
+          "sourceBlobSha": null,
+          "sha256": "1baa95b2dcd8133c6f0f06c0f5945f0485cc95f8d2a9f25af9b85073f305abda"
+        },
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

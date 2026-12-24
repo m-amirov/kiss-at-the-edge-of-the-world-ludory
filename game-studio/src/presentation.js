@@ -3090,6 +3090,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир рассказывают друг другу о повседневной жизни",
         "en": "Alice and Damir share stories about everyday life"
       }
+    },
+    "s39-alice-sets-alarm-for-morning-meeting": {
+      "kind": "cg",
+      "src": "assets/vis-s39-alice-sets-alarm-for-morning-meeting.png",
+      "alt": {
+        "ru": "Алиса ставит будильник для утренней встречи",
+        "en": "Alice sets the alarm for the morning meeting"
+      }
     }
   },
   "beats": {
@@ -27237,6 +27245,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s39-alice-damir-share-everyday-stories",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-c2-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-alice-sets-alarm-for-morning-meeting",
           "mode": "replace-stage"
         }
       }
