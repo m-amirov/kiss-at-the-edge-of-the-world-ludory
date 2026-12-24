@@ -1878,6 +1878,10 @@
       "path": "assets/vis-s62-alice-sits-alone-at-quiet-pool.png",
       "sha256": "0d79a11da63802192f993faaf61fe33a74347b29b308cb1ba565e87dedeb087d"
     },
+    "s63-alice-keeps-concert-ticket-in-book-private-note": {
+      "path": "assets/vis-s63-alice-keeps-concert-ticket-in-book-private-note.png",
+      "sha256": "4012b38f33d35c8b64c00fcc5ddcd5000ab65cb9898d4cbfa29e898e5079a35f"
+    },
     "s63-alice-sets-alarm-after-group-departure-message": {
       "path": "assets/vis-s63-alice-sets-alarm-after-group-departure-message.png",
       "sha256": "273fb4e8ee2f117f4494a0e51cb276c142b420ade0ab9617141b84d94b500f5a"
@@ -5974,6 +5978,15 @@
       "portraitPath": "assets/vis-s63-alice-sets-alarm-after-group-departure-message-portrait.png",
       "sha256": "833ab0ff89b03176753a15100b7c13500326aeae6db853ca13ad43eef8dfee61",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s63-alice-keeps-concert-ticket-in-book-private-note-portrait": {
+      "desktopMediaId": "s63-alice-keeps-concert-ticket-in-book-private-note",
+      "desktopPath": "assets/vis-s63-alice-keeps-concert-ticket-in-book-private-note.png",
+      "portraitPath": "assets/vis-s63-alice-keeps-concert-ticket-in-book-private-note-portrait.png",
+      "sha256": "76e1bb82d2bbecb6241993ce2a56444d43e3a987775a3bd553ed159a70a50da8",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

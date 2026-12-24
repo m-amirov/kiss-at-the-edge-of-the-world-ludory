@@ -4008,6 +4008,14 @@
         "ru": "Алиса ставит будильник, прочитав сообщение о выезде группы",
         "en": "Alice sets an alarm after the group departure message"
       }
+    },
+    "s63-alice-keeps-concert-ticket-in-book-private-note": {
+      "kind": "cg",
+      "src": "assets/vis-s63-alice-keeps-concert-ticket-in-book-private-note.png",
+      "alt": {
+        "ru": "Алиса оставляет билет с личной записью в книге",
+        "en": "Alice keeps the concert ticket with her private note in a book"
+      }
     }
   },
   "beats": {
@@ -29341,6 +29349,15 @@
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s63-alice-sets-alarm-after-group-departure-message",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s63-c2-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s63-alice-keeps-concert-ticket-in-book-private-note",
           "mode": "replace-stage"
         }
       }
