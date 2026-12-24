@@ -774,6 +774,10 @@
       "path": "assets/vis-s21-alice-reviews-own-edits-with-private-notebook-closed.png",
       "sha256": "ffeafd6ec09cf40941724be65214937dc6d759f6a3016ac089afdcc5092fef20"
     },
+    "s21-alice-texts-friend-without-photo": {
+      "path": "assets/vis-s21-alice-texts-friend-without-photo.png",
+      "sha256": "cc102a869747fa0e7e8ad32d313f3dbe39ab89d7f9fdb878f947791b4ad5f38c"
+    },
     "s21-four-friends-own-activities-after-alices-walk": {
       "path": "assets/vis-s21-four-friends-own-activities-after-alices-walk.png",
       "sha256": "cc1c6a79f06f3a0c4cac688aa70ecd1ed86f9d7e77f2400ec03a6e67a4825d42"
@@ -4414,6 +4418,15 @@
       "portraitPath": "assets/vis-s21-alice-reviews-own-edits-with-private-notebook-closed-portrait.png",
       "sha256": "1e696c8d13d06333c4b65c1030da8b3968248c5e5b13efefd2da8d94ded962dd",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s21-alice-texts-friend-without-photo-portrait": {
+      "desktopMediaId": "s21-alice-texts-friend-without-photo",
+      "desktopPath": "assets/vis-s21-alice-texts-friend-without-photo.png",
+      "portraitPath": "assets/vis-s21-alice-texts-friend-without-photo-portrait.png",
+      "sha256": "1ea94c056ee3cad301367eb2d53105bac54e89808afc8aa8e9e58b1d724a8865",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

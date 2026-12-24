@@ -3050,6 +3050,14 @@ export const presentationData = {
         "ru": "Алиса проверяет свои правки, оставляя личный блокнот закрытым",
         "en": "Alice reviews her own edits with her private notebook closed"
       }
+    },
+    "s21-alice-texts-friend-without-photo": {
+      "kind": "cg",
+      "src": "assets/vis-s21-alice-texts-friend-without-photo.png",
+      "alt": {
+        "ru": "Алиса пишет подруге без фотографии",
+        "en": "Alice texts her friend without a photo"
+      }
     }
   },
   "beats": {
@@ -27134,6 +27142,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s21-alice-reviews-own-edits-with-private-notebook-closed",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s21-friend-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s21-alice-texts-friend-without-photo",
           "mode": "replace-stage"
         }
       }
