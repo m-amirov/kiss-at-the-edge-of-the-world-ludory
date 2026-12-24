@@ -116,6 +116,8 @@ body.original-game #game .ludory-narrative__stage {
   position: absolute; z-index: 0; inset: 0; overflow: hidden;
   background: radial-gradient(ellipse at 67% 20%,#466276 0%,#273e50 39%,#152331 78%,#0d1723 100%);
 }
+body.original-game #game .original-stage-hold { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: none; }
+body.original-game #game .ludory-narrative__stage[data-original-stage-holding]::after { z-index: 3; }
 body.original-game #game .ludory-narrative__stage::after {
   content: ''; position: absolute; z-index: 1; inset: 0; pointer-events: none;
   background: linear-gradient(180deg,rgba(4,12,18,.2),rgba(6,15,22,.1) 42%,rgba(6,15,22,.8) 92%);

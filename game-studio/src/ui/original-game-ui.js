@@ -1,5 +1,6 @@
 /* Author-owned reader controls. All story transitions and saves remain Ludory-owned. */
 import { installReaderPagination } from './reader-pagination.js';
+import { createStageContinuity } from './stage-continuity.js';
 import { createMusicDirector, musicCueForBeat, bindNarrativeAudioDirector } from './music-director.js';
 
 export function mayAdvanceFromTarget(target) {
@@ -692,6 +693,8 @@ export async function installOriginalGameUi({ document: doc, start = null }) {
     root.querySelector('.ludory-narrative__panel')?.focus();
   }
 
+  const stageContinuity = createStageContinuity({ document: doc, root });
+
   function syncCgBackdrop() {
     const stage = root.querySelector('.ludory-narrative__stage');
     const image = stage?.querySelector('.ludory-narrative__cg') ||
@@ -731,7 +734,9 @@ export async function installOriginalGameUi({ document: doc, start = null }) {
   function resyncCgBackdrop() {
     let attempts = 0;
     const retry = () => {
-      if (syncCgBackdrop() || attempts++ >= 12) return;
+      const synced = syncCgBackdrop();
+      stageContinuity.sync();
+      if (synced || attempts++ >= 12) return;
       doc.defaultView.requestAnimationFrame(retry);
     };
     retry();
@@ -742,7 +747,7 @@ export async function installOriginalGameUi({ document: doc, start = null }) {
     resyncCgBackdrop();
   }
   root.addEventListener('load', event => {
-    if (event.target?.matches?.('.ludory-narrative__cg, .ludory-narrative__background')) resyncCgBackdrop();
+    if (event.target?.matches?.('.ludory-narrative__cg, .ludory-narrative__background, .ludory-narrative__portrait')) resyncCgBackdrop();
   }, true);
   let resizeFrame = 0;
   doc.defaultView.addEventListener('resize', () => {
