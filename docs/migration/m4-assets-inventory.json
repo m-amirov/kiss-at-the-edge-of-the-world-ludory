@@ -22346,6 +22346,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s43-alice-reviews-and-finishes-editorial-letter",
+      "role": "cg",
+      "path": "assets/vis-s43-alice-reviews-and-finishes-editorial-letter.png",
+      "targetPath": "assets/vis-s43-alice-reviews-and-finishes-editorial-letter.png",
+      "sourceBlobSha": null,
+      "sha256": "5b2ce110bb9e9dc7cea118f311eec76e936a220102625c4c05a39f580bda807d",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s43-alice-reviews-and-finishes-editorial-letter.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "5b2ce110bb9e9dc7cea118f311eec76e936a220102625c4c05a39f580bda807d"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s43-alice-reviews-and-finishes-editorial-letter.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/backgrounds/s40-alice-room-laptop-window.png",
+          "sourceBlobSha": "4da1b19a3afcc96cd273a929ed85516b4a54aaf2",
+          "sha256": "7687839e21f6c71266779e7b2da273beec93b45985be7357fb3cc14399529a48"
+        },
+        {
+          "path": "assets/vis-s43-alice-chooses-modern-city-book-in-bookstore.png",
+          "sourceBlobSha": null,
+          "sha256": "e9ac49a8112ea34d1c3ccf60188d28b4b3b828fbf971aefb39bd499886a0c80f"
+        },
+        {
+          "path": "assets/vis-s34-alice-rewrites-article-on-floor-beside-suitcase-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "52e94a5c970d1fea994fb131a176038efc93289bafc98207b6e3f6e1bbd33337"
+        },
+        {
+          "path": "assets/vis-s34-closed-route-group-discusses-tomorrow-opposite-sides-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "b5ff885835efc3b0e977e9ee37196686d04eab2cd1425481a1e2b0ddd1a4ef41"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

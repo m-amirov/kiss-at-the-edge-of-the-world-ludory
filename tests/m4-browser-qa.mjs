@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s43-alice-reviews-and-finishes-editorial-letter', 'vis-s43-alice-reviews-and-finishes-editorial-letter-portrait.png'],
   ['s43-alice-chooses-modern-city-book-in-bookstore', 'vis-s43-alice-chooses-modern-city-book-in-bookstore-portrait.png'],
   ['s34-alice-rewrites-article-on-floor-beside-suitcase', 'vis-s34-alice-rewrites-article-on-floor-beside-suitcase-portrait.png'],
   ['s34-closed-route-group-discusses-tomorrow-opposite-sides', 'vis-s34-closed-route-group-discusses-tomorrow-opposite-sides-portrait.png'],
@@ -596,6 +597,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's43-alice-reviews-and-finishes-editorial-letter': 'vis-s43-alice-reviews-and-finishes-editorial-letter.png',
       's43-alice-chooses-modern-city-book-in-bookstore': 'vis-s43-alice-chooses-modern-city-book-in-bookstore.png',
       's34-alice-rewrites-article-on-floor-beside-suitcase': 'vis-s34-alice-rewrites-article-on-floor-beside-suitcase.png',
       's34-closed-route-group-discusses-tomorrow-opposite-sides': 'vis-s34-closed-route-group-discusses-tomorrow-opposite-sides.png',

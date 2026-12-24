@@ -3730,6 +3730,14 @@ export const presentationData = {
         "ru": "Алиса перелистывает знакомую книгу и выбирает другую о современной городской жизни",
         "en": "Alice browses an old story collection and chooses a different book about modern city life"
       }
+    },
+    "s43-alice-reviews-and-finishes-editorial-letter": {
+      "kind": "cg",
+      "src": "assets/vis-s43-alice-reviews-and-finishes-editorial-letter.png",
+      "alt": {
+        "ru": "Алиса перечитывает и завершает письмо редактору о новой серии",
+        "en": "Alice reviews and completes her editorial letter about a new series"
+      }
     }
   },
   "beats": {
@@ -28685,6 +28693,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s43-alice-chooses-modern-city-book-in-bookstore",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s43-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s43-alice-reviews-and-finishes-editorial-letter",
           "mode": "replace-stage"
         }
       }
