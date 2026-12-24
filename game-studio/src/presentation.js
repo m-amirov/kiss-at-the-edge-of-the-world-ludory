@@ -3282,6 +3282,14 @@ export const presentationData = {
         "ru": "Алиса показывает друзьям страницу с рецептом за ужином",
         "en": "Alice shows the group the cookbook recipe at dinner"
       }
+    },
+    "s28-alice-leads-marked-trail-at-fork": {
+      "kind": "cg",
+      "src": "assets/vis-s28-alice-leads-marked-trail-at-fork.png",
+      "alt": {
+        "ru": "Алиса сама ведёт Эрика по открытой размеченной тропе",
+        "en": "Alice leads Eric on the open marked trail at the fork"
+      }
     }
   },
   "beats": {
@@ -27660,6 +27668,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s62-alice-shows-group-cookbook-recipe-at-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-alice-leads-marked-trail-at-fork",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-intro-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-alice-leads-marked-trail-at-fork",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-alice-leads-marked-trail-at-fork",
           "mode": "replace-stage"
         }
       }
