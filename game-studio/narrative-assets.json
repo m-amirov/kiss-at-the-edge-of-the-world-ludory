@@ -1298,6 +1298,10 @@
       "path": "assets/vis-s43-alice-chooses-modern-city-book-in-bookstore.png",
       "sha256": "e9ac49a8112ea34d1c3ccf60188d28b4b3b828fbf971aefb39bd499886a0c80f"
     },
+    "s43-alice-independent-evening-before-choice": {
+      "path": "assets/vis-s43-alice-independent-evening-before-choice.png",
+      "sha256": "98956ab339e155896d7b8e90432ff0628776af2d1cdd3c749c31045d3c8c4775"
+    },
     "s43-alice-reviews-and-finishes-editorial-letter": {
       "path": "assets/vis-s43-alice-reviews-and-finishes-editorial-letter.png",
       "sha256": "5b2ce110bb9e9dc7cea118f311eec76e936a220102625c4c05a39f580bda807d"
@@ -5545,6 +5549,15 @@
       "portraitPath": "assets/vis-s43-group-dinner-empty-harbor-frame-and-tea-portrait.png",
       "sha256": "ba3344ce434f1046dbbb49691735bd02ce9351527664c1009f7b77e83261c180",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s43-alice-independent-evening-before-choice-portrait": {
+      "desktopMediaId": "s43-alice-independent-evening-before-choice",
+      "desktopPath": "assets/vis-s43-alice-independent-evening-before-choice.png",
+      "portraitPath": "assets/vis-s43-alice-independent-evening-before-choice-portrait.png",
+      "sha256": "2a07a17c9b294637690812db9d9117d42bdc79c6f3f64b50201f8631cbca3b74",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

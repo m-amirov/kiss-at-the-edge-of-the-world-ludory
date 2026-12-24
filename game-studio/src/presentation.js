@@ -3746,6 +3746,14 @@ export const presentationData = {
         "ru": "За общим ужином Ник показывает пустую гавань, Эрик обсуждает выезд, Дамир предлагает чай",
         "en": "At group dinner Nick shows an empty harbor frame, Eric discusses departure and Damir offers tea"
       }
+    },
+    "s43-alice-independent-evening-before-choice": {
+      "kind": "cg",
+      "src": "assets/vis-s43-alice-independent-evening-before-choice.png",
+      "alt": {
+        "ru": "Алиса спокойно проводит вечер и ещё не выбрала, как провести оставшееся время",
+        "en": "Alice spends a quiet independent evening before deciding what to do next"
+      }
     }
   },
   "beats": {
@@ -28719,6 +28727,24 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s43-group-dinner-empty-harbor-frame-and-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s43-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s43-alice-independent-evening-before-choice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s43-c90-choice": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s43-alice-independent-evening-before-choice",
           "mode": "replace-stage"
         }
       }
