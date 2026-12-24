@@ -3578,6 +3578,14 @@ export const presentationData = {
         "ru": "Трое друзей предлагают Алисе самостоятельно поехать в коптильню",
         "en": "All three friends offer Alice practical help for her independent trip to the smokehouse"
       }
+    },
+    "s25-damir-holds-door-as-alice-reaches-for-jacket": {
+      "kind": "cg",
+      "src": "assets/vis-s25-damir-holds-door-as-alice-reaches-for-jacket.png",
+      "alt": {
+        "ru": "Дамир придерживает дверь, пока Алиса достаёт куртку",
+        "en": "Damir holds the door as Alice reaches for her jacket, with Nick and Eric nearby"
+      }
     }
   },
   "beats": {
@@ -28362,6 +28370,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s25-three-friends-offer-alice-independent-trip",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s25-common-b-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s25-damir-holds-door-as-alice-reaches-for-jacket",
           "mode": "replace-stage"
         }
       }

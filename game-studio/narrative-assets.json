@@ -834,6 +834,10 @@
       "path": "assets/vis-s25-damir-clarity-talk.png",
       "sha256": "445889b4e4ec41e45eab64c36d64c48283530e7d892336108a5c8ab37dc5518b"
     },
+    "s25-damir-holds-door-as-alice-reaches-for-jacket": {
+      "path": "assets/vis-s25-damir-holds-door-as-alice-reaches-for-jacket.png",
+      "sha256": "0f255296a4584cacaee6ba6e276e6d3d116eea7ae05f9acb60d7056fe77e7fa7"
+    },
     "s25-three-friends-offer-alice-independent-trip": {
       "path": "assets/vis-s25-three-friends-offer-alice-independent-trip.png",
       "sha256": "109a468ba38aaec44f857655034d1d0ca825bf5859daa352f5e9623296ee3acc"
@@ -5272,6 +5276,15 @@
       "portraitPath": "assets/vis-s25-three-friends-offer-alice-independent-trip-portrait.png",
       "sha256": "f919642f57c25af768dac9248ea9a8c86aaaf81d4be59bab1fa86cf1ff9bc163",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s25-damir-holds-door-as-alice-reaches-for-jacket-portrait": {
+      "desktopMediaId": "s25-damir-holds-door-as-alice-reaches-for-jacket",
+      "desktopPath": "assets/vis-s25-damir-holds-door-as-alice-reaches-for-jacket.png",
+      "portraitPath": "assets/vis-s25-damir-holds-door-as-alice-reaches-for-jacket-portrait.png",
+      "sha256": "168651d4a3a1c5443635977d6ba661801efacce47525cde5c85367fbd46181db",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

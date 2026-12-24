@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s25-damir-holds-door-as-alice-reaches-for-jacket', 'vis-s25-damir-holds-door-as-alice-reaches-for-jacket-portrait.png'],
   ['s25-three-friends-offer-alice-independent-trip', 'vis-s25-three-friends-offer-alice-independent-trip-portrait.png'],
   ['s56-group-listens-to-music-on-paused-route', 'vis-s56-group-listens-to-music-on-paused-route-portrait.png'],
   ['s56-alice-damir-laugh-about-new-chorus', 'vis-s56-alice-damir-laugh-about-new-chorus-portrait.png'],
@@ -577,6 +578,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's25-damir-holds-door-as-alice-reaches-for-jacket': 'vis-s25-damir-holds-door-as-alice-reaches-for-jacket.png',
       's25-three-friends-offer-alice-independent-trip': 'vis-s25-three-friends-offer-alice-independent-trip.png',
       's56-group-listens-to-music-on-paused-route': 'vis-s56-group-listens-to-music-on-paused-route.png',
       's56-alice-damir-laugh-about-new-chorus': 'vis-s56-alice-damir-laugh-about-new-chorus.png',

@@ -21326,6 +21326,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s25-damir-holds-door-as-alice-reaches-for-jacket",
+      "role": "cg",
+      "path": "assets/vis-s25-damir-holds-door-as-alice-reaches-for-jacket.png",
+      "targetPath": "assets/vis-s25-damir-holds-door-as-alice-reaches-for-jacket.png",
+      "sourceBlobSha": null,
+      "sha256": "0f255296a4584cacaee6ba6e276e6d3d116eea7ae05f9acb60d7056fe77e7fa7",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s25-damir-holds-door-as-alice-reaches-for-jacket.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "0f255296a4584cacaee6ba6e276e6d3d116eea7ae05f9acb60d7056fe77e7fa7"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s25-damir-holds-door-as-alice-reaches-for-jacket.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s25-three-friends-offer-alice-independent-trip.png",
+          "sourceBlobSha": null,
+          "sha256": "109a468ba38aaec44f857655034d1d0ca825bf5859daa352f5e9623296ee3acc"
+        },
+        {
+          "path": "assets/vis-s25-three-friends-offer-alice-independent-trip-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "f919642f57c25af768dac9248ea9a8c86aaaf81d4be59bab1fa86cf1ff9bc163"
+        },
+        {
+          "path": "assets/vis-s56-group-listens-to-music-on-paused-route-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "edc3aed209bfc6bc5b7bb05948708556b7c59b68663b38e8885e9fc5603eedb2"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1673x940, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
