@@ -2906,6 +2906,14 @@ export const presentationData = {
         "ru": "Алиса показывает Нику и Дамиру снимок Шума",
         "en": "Alice shows the Shum photograph to Nick and Damir"
       }
+    },
+    "s48-eric-returns-alices-paper-bookmark": {
+      "kind": "cg",
+      "src": "assets/vis-s48-eric-returns-alices-paper-bookmark.png",
+      "alt": {
+        "ru": "Эрик возвращает Алисе бумажную закладку",
+        "en": "Eric returns Alice's paper bookmark"
+      }
     }
   },
   "beats": {
@@ -26783,6 +26791,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s48-alice-shows-shum-photo-to-nick-and-damir",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s48-route-eric-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s48-eric-returns-alices-paper-bookmark",
           "mode": "replace-stage"
         }
       }
