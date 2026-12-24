@@ -2866,6 +2866,14 @@ export const presentationData = {
         "ru": "Алиса и Эрик придумывают нелепое правило игры",
         "en": "Alice and Eric invent a silly game rule"
       }
+    },
+    "s37-eric-shows-sister-gift-message": {
+      "kind": "cg",
+      "src": "assets/vis-s37-eric-shows-sister-gift-message.png",
+      "alt": {
+        "ru": "Эрик показывает Алисе сообщение сестры о подарке",
+        "en": "Eric shows Alice his sister's message about the gift"
+      }
     }
   },
   "beats": {
@@ -26671,6 +26679,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s37-alice-eric-invent-a-silly-game-rule",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s37-s50-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s37-eric-shows-sister-gift-message",
           "mode": "replace-stage"
         }
       }

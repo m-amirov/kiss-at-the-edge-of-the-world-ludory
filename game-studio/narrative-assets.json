@@ -946,6 +946,10 @@
       "path": "assets/vis-s37-eric-explains-weather-log-in-fishing-museum.png",
       "sha256": "d5fd85433c36d4130c2373842e14cd3ea841818a2089b30a50e3420830a21f0b"
     },
+    "s37-eric-shows-sister-gift-message": {
+      "path": "assets/vis-s37-eric-shows-sister-gift-message.png",
+      "sha256": "e5904a400d21e1cd9f4e31b879d0fa905976a5f3b04fbd9b6e5b8d9f6d41d7ca"
+    },
     "s37-friends-laugh-over-missing-hat": {
       "path": "assets/vis-s37-friends-laugh-over-missing-hat.png",
       "sha256": "33374ba34b3e670e91f01ca436a1f87d74baf81696b4ca1d8c07c6d08c7e3adf"
@@ -4115,6 +4119,15 @@
       "portraitPath": "assets/vis-s37-alice-eric-invent-a-silly-game-rule-portrait.png",
       "sha256": "e033da64e7f1034e39d8b24d3929a34557effcb379fa620e4c58a18524669e94",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s37-eric-shows-sister-gift-message-portrait": {
+      "desktopMediaId": "s37-eric-shows-sister-gift-message",
+      "desktopPath": "assets/vis-s37-eric-shows-sister-gift-message.png",
+      "portraitPath": "assets/vis-s37-eric-shows-sister-gift-message-portrait.png",
+      "sha256": "c76421788a810d836eb60a7909346515b45ece7d24772e4000922df0eab0a280",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
