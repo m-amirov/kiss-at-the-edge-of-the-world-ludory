@@ -3066,6 +3066,14 @@ export const presentationData = {
         "ru": "Алиса отмечает книжный магазин для себя",
         "en": "Alice bookmarks the bookstore for herself"
       }
+    },
+    "s39-alice-reflects-without-rewriting-the-past": {
+      "kind": "cg",
+      "src": "assets/vis-s39-alice-reflects-without-rewriting-the-past.png",
+      "alt": {
+        "ru": "Алиса осмысляет разговор, не переписывая прошлое",
+        "en": "Alice reflects without rewriting the past"
+      }
     }
   },
   "beats": {
@@ -27168,6 +27176,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s21-alice-marks-bookstore-on-personal-map",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-alice-reflects-without-rewriting-the-past",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-alice-reflects-without-rewriting-the-past",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s39-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s39-alice-reflects-without-rewriting-the-past",
           "mode": "replace-stage"
         }
       }

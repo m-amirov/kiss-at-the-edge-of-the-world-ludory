@@ -17926,6 +17926,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s39-alice-reflects-without-rewriting-the-past",
+      "role": "cg",
+      "path": "assets/vis-s39-alice-reflects-without-rewriting-the-past.png",
+      "targetPath": "assets/vis-s39-alice-reflects-without-rewriting-the-past.png",
+      "sourceBlobSha": null,
+      "sha256": "4bcc4f858b0a962b678ceab2e6490bbc5bb30509869eed3b8573c6b7757e0189",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s39-alice-reflects-without-rewriting-the-past.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "4bcc4f858b0a962b678ceab2e6490bbc5bb30509869eed3b8573c6b7757e0189"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s39-alice-reflects-without-rewriting-the-past.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/cg/s39-alice-damir-cafe.png",
+          "sourceBlobSha": "9ec1088b99df9a5659b1e7df73f9ca514d2b884c",
+          "sha256": "ac78f268a1d82832a34df2f930e98416c29a26e3454b750d6b15742e05899397"
+        },
+        {
+          "path": "assets/vis-s37-alice-reflects-after-honest-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "c2f81bc67bbfb9604f044e45369bb4003d4f09cdb4b32d20b66e89cd2123dbfe"
+        },
+        {
+          "path": "assets/vis-s37-alice-reflects-after-honest-conversation-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "a7f10c0b9aa42c68bb7542b0a81a173b0a69427048fc9b0c712403745fbce931"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

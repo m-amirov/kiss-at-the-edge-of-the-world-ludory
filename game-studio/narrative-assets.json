@@ -1046,6 +1046,10 @@
       "path": "assets/vis-s39-alice-damir-cafe-walk.png",
       "sha256": "229f4d2898d66f135e027d6d871517363174c4e40c9fc580dbcf1fe0163f282e"
     },
+    "s39-alice-reflects-without-rewriting-the-past": {
+      "path": "assets/vis-s39-alice-reflects-without-rewriting-the-past.png",
+      "sha256": "4bcc4f858b0a962b678ceab2e6490bbc5bb30509869eed3b8573c6b7757e0189"
+    },
     "s40-alice-laptop-window": {
       "path": "assets/vis-s40-alice-laptop-window.png",
       "sha256": "8192692fe1b4baf4d0ec1228349a9732aa462b0079f0e11b01271983d656969c"
@@ -4440,6 +4444,15 @@
       "portraitPath": "assets/vis-s21-alice-marks-bookstore-on-personal-map-portrait.png",
       "sha256": "4bc7981fe48abb93cb9753539c693d20f5bee86325b8885679c6afdb65e57f52",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s39-alice-reflects-without-rewriting-the-past-portrait": {
+      "desktopMediaId": "s39-alice-reflects-without-rewriting-the-past",
+      "desktopPath": "assets/vis-s39-alice-reflects-without-rewriting-the-past.png",
+      "portraitPath": "assets/vis-s39-alice-reflects-without-rewriting-the-past-portrait.png",
+      "sha256": "1e6fab1004b27c48cf4247e847f607c6925beebb649d5e524c99084760f271c0",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
