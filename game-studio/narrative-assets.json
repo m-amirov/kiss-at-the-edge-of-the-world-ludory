@@ -1418,6 +1418,10 @@
       "path": "assets/vis-s56-alice-chooses-slow-dance-with-damir.png",
       "sha256": "89fbfe6dd9e310a11979ca8199bf3dfd898940d2a84066f7a0aabb6eecefe71b"
     },
+    "s56-alice-damir-pause-at-hotel-door-without-promises": {
+      "path": "assets/vis-s56-alice-damir-pause-at-hotel-door-without-promises.png",
+      "sha256": "139b200d4f01dad0385f054ed0e0faf3db7e371ae0eab6dfcf9d9c5ee22bfd6c"
+    },
     "s56-alice-keeps-new-evening-without-promises": {
       "path": "assets/vis-s56-alice-keeps-new-evening-without-promises.png",
       "sha256": "ada9af4f2b307b8d13024325117bdaece7ebe2f5df249ae0e9b5647fd6ad7509"
@@ -5207,6 +5211,15 @@
       "portraitPath": "assets/vis-s56-damir-wet-sleeve-drips-near-alices-boot-portrait.png",
       "sha256": "0413b2ac53d8c4e858900b58464e4cb7148d7e5d8c9969c90b7fe216fb1f2b52",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s56-alice-damir-pause-at-hotel-door-without-promises-portrait": {
+      "desktopMediaId": "s56-alice-damir-pause-at-hotel-door-without-promises",
+      "desktopPath": "assets/vis-s56-alice-damir-pause-at-hotel-door-without-promises.png",
+      "portraitPath": "assets/vis-s56-alice-damir-pause-at-hotel-door-without-promises-portrait.png",
+      "sha256": "53aea922a9dc75a3a0fb77cdff038057fe7eb8bec0338d52587e98f01217c8d9",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

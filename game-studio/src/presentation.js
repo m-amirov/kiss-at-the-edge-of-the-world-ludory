@@ -3538,6 +3538,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир смеются, когда вода с его рукава стекает возле её ботинка",
         "en": "Alice and Damir laugh as water drips from his wet sleeve near her boot"
       }
+    },
+    "s56-alice-damir-pause-at-hotel-door-without-promises": {
+      "kind": "cg",
+      "src": "assets/vis-s56-alice-damir-pause-at-hotel-door-without-promises.png",
+      "alt": {
+        "ru": "Алиса и Дамир на минуту задерживаются у дверей гостиницы перед прощанием",
+        "en": "Alice and Damir pause briefly at the hotel entrance before parting"
+      }
     }
   },
   "beats": {
@@ -28267,6 +28275,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s56-damir-wet-sleeve-drips-near-alices-boot",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s56-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s56-alice-damir-pause-at-hotel-door-without-promises",
           "mode": "replace-stage"
         }
       }

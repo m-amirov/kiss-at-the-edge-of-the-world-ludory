@@ -21061,6 +21061,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s56-alice-damir-pause-at-hotel-door-without-promises",
+      "role": "cg",
+      "path": "assets/vis-s56-alice-damir-pause-at-hotel-door-without-promises.png",
+      "targetPath": "assets/vis-s56-alice-damir-pause-at-hotel-door-without-promises.png",
+      "sourceBlobSha": null,
+      "sha256": "139b200d4f01dad0385f054ed0e0faf3db7e371ae0eab6dfcf9d9c5ee22bfd6c",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s56-alice-damir-pause-at-hotel-door-without-promises.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "139b200d4f01dad0385f054ed0e0faf3db7e371ae0eab6dfcf9d9c5ee22bfd6c"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s56-alice-damir-pause-at-hotel-door-without-promises.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s56-damir-wet-sleeve-drips-near-alices-boot.png",
+          "sourceBlobSha": null,
+          "sha256": "47918bb1d0ea44c134e7afb8ea19045e7359d8524e125baeed6f45a827300e68"
+        },
+        {
+          "path": "assets/vis-s18-alice-eric-polite-goodbye-at-guesthouse-door.png",
+          "sourceBlobSha": null,
+          "sha256": "e01f004fc4db27d59933efab56f15bc238ad4d04fd86b7422b411d84763b045f"
+        },
+        {
+          "path": "assets/vis-s56-damir-wet-sleeve-drips-near-alices-boot-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "0413b2ac53d8c4e858900b58464e4cb7148d7e5d8c9969c90b7fe216fb1f2b52"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
