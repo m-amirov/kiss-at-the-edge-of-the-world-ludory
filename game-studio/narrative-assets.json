@@ -1310,6 +1310,10 @@
       "path": "assets/vis-s43-alice-tells-acquaintance-about-road-and-pauses.png",
       "sha256": "a4e5de8a3b7735bbb605711fcf000bfbc3a60795f39c4ab847447190a74e833e"
     },
+    "s43-alice-walks-city-alone-with-phone-off": {
+      "path": "assets/vis-s43-alice-walks-city-alone-with-phone-off.png",
+      "sha256": "cb571e3564114628a8a2d0f9c6c322979a3d83cbaaf28306a13666fe9d7b242a"
+    },
     "s43-group-dinner-empty-harbor-frame-and-tea": {
       "path": "assets/vis-s43-group-dinner-empty-harbor-frame-and-tea.png",
       "sha256": "cd564bc96413eabde6daa28ff690ee01c7ae8c054c2c0ec28e9c27358f6ebdaf"
@@ -5571,6 +5575,15 @@
       "portraitPath": "assets/vis-s43-alice-tells-acquaintance-about-road-and-pauses-portrait.png",
       "sha256": "1210dab2dfe29df5efafbc8282d38e5f94fc03cc6f53e31e105ff0e0825e9e49",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s43-alice-walks-city-alone-with-phone-off-portrait": {
+      "desktopMediaId": "s43-alice-walks-city-alone-with-phone-off",
+      "desktopPath": "assets/vis-s43-alice-walks-city-alone-with-phone-off.png",
+      "portraitPath": "assets/vis-s43-alice-walks-city-alone-with-phone-off-portrait.png",
+      "sha256": "192b3b75f0bd8f423bf32e3e79fa78ad4196dce54a2a96e406e4241a3ef16574",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

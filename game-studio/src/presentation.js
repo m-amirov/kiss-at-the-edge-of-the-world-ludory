@@ -3762,6 +3762,14 @@ export const presentationData = {
         "ru": "Алиса рассказывает знакомой о дороге и останавливается перед личным",
         "en": "Alice tells an acquaintance about the road and pauses before personal matters"
       }
+    },
+    "s43-alice-walks-city-alone-with-phone-off": {
+      "kind": "cg",
+      "src": "assets/vis-s43-alice-walks-city-alone-with-phone-off.png",
+      "alt": {
+        "ru": "Алиса спокойно гуляет одна по городу с выключенным телефоном",
+        "en": "Alice walks calmly through the city alone with her phone switched off"
+      }
     }
   },
   "beats": {
@@ -28762,6 +28770,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s43-alice-tells-acquaintance-about-road-and-pauses",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s43-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s43-alice-walks-city-alone-with-phone-off",
           "mode": "replace-stage"
         }
       }

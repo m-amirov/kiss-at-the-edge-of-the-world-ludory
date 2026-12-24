@@ -22546,6 +22546,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s43-alice-walks-city-alone-with-phone-off",
+      "role": "cg",
+      "path": "assets/vis-s43-alice-walks-city-alone-with-phone-off.png",
+      "targetPath": "assets/vis-s43-alice-walks-city-alone-with-phone-off.png",
+      "sourceBlobSha": null,
+      "sha256": "cb571e3564114628a8a2d0f9c6c322979a3d83cbaaf28306a13666fe9d7b242a",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s43-alice-walks-city-alone-with-phone-off.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "cb571e3564114628a8a2d0f9c6c322979a3d83cbaaf28306a13666fe9d7b242a"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s43-alice-walks-city-alone-with-phone-off.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s43-alice-independent-evening-before-choice.png",
+          "sourceBlobSha": null,
+          "sha256": "98956ab339e155896d7b8e90432ff0628776af2d1cdd3c749c31045d3c8c4775"
+        },
+        {
+          "path": "assets/vis-s43-alice-chooses-modern-city-book-in-bookstore.png",
+          "sourceBlobSha": null,
+          "sha256": "e9ac49a8112ea34d1c3ccf60188d28b4b3b828fbf971aefb39bd499886a0c80f"
+        },
+        {
+          "path": "assets/backgrounds/reykjavik-harbour-master.webp",
+          "sourceBlobSha": "d45b97da6e4629e4c4b4daccccf6f84e42710f8b",
+          "sha256": "7737a290f8acf0240fb44520f75a6946769c937915683ac13bded53b7793b79b"
+        },
+        {
+          "path": "assets/vis-s34-alice-walks-alone-with-coffee-phone-pocket-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "59e83e09e8c82c135b538b945ac27c9a757d95a846d812f5f1a8090325f3f5f6"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
