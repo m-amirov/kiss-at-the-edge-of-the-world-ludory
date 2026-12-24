@@ -24151,6 +24151,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s63-alice-sets-alarm-after-group-departure-message",
+      "role": "cg",
+      "path": "assets/vis-s63-alice-sets-alarm-after-group-departure-message.png",
+      "targetPath": "assets/vis-s63-alice-sets-alarm-after-group-departure-message.png",
+      "sourceBlobSha": null,
+      "sha256": "273fb4e8ee2f117f4494a0e51cb276c142b420ade0ab9617141b84d94b500f5a",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s63-alice-sets-alarm-after-group-departure-message.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "273fb4e8ee2f117f4494a0e51cb276c142b420ade0ab9617141b84d94b500f5a"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s63-alice-sets-alarm-after-group-departure-message.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s39-alice-sets-alarm-for-morning-meeting.png",
+          "sourceBlobSha": null,
+          "sha256": "1baa95b2dcd8133c6f0f06c0f5945f0485cc95f8d2a9f25af9b85073f305abda"
+        },
+        {
+          "path": "assets/vis-s62-alice-adds-line-to-unsent-letter.png",
+          "sourceBlobSha": null,
+          "sha256": "20f87e22d83f9f497fdd6ae70f67b8d519ca29b6d2e35eb1b19e05b3ff2c6ff0"
+        },
+        {
+          "path": "assets/vis-s63-nick-smiles-alice-returns-concert-with-tea.png",
+          "sourceBlobSha": null,
+          "sha256": "c1772cf951f7f4225a6140a2b552d01e1d75e6d8d01e8bc2f46843482541428e"
+        },
+        {
+          "path": "assets/vis-s63-violinist-writes-melody-on-alice-ticket-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "4c5eb022123943c6f831503efa7eed32ef1548b34127cef2059f0efbe6676d70"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1671x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

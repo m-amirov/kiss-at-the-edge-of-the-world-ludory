@@ -4002,6 +4002,14 @@ export const presentationData = {
         "ru": "Алиса возвращается с концерта с чаем, Ник улыбается на ресепшене",
         "en": "Alice returns from her concert with tea and Nick smiles at the reception"
       }
+    },
+    "s63-alice-sets-alarm-after-group-departure-message": {
+      "kind": "cg",
+      "src": "assets/vis-s63-alice-sets-alarm-after-group-departure-message.png",
+      "alt": {
+        "ru": "Алиса ставит будильник, прочитав сообщение о выезде группы",
+        "en": "Alice sets an alarm after the group departure message"
+      }
     }
   },
   "beats": {
@@ -29326,6 +29334,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s63-nick-smiles-alice-returns-concert-with-tea",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s63-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s63-alice-sets-alarm-after-group-departure-message",
           "mode": "replace-stage"
         }
       }
