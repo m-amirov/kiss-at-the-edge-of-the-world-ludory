@@ -3402,6 +3402,14 @@ export const presentationData = {
         "ru": "Эрик выбирает знакомую песню на предстоящую дорогу, Алиса предлагает подождать",
         "en": "Eric selects a familiar song for the upcoming drive, Alice suggests waiting"
       }
+    },
+    "s60-blackout-dinner-damir-discovers-lemon-on-bread": {
+      "kind": "cg",
+      "src": "assets/vis-s60-blackout-dinner-damir-discovers-lemon-on-bread.png",
+      "alt": {
+        "ru": "Во время отключения света Дамир обнаруживает лимон на хлебе",
+        "en": "During the blackout dinner Damir discovers lemon on his bread"
+      }
     }
   },
   "beats": {
@@ -27942,6 +27950,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s18-eric-selects-saved-song-for-future-drive",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s60-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s60-blackout-dinner-damir-discovers-lemon-on-bread",
           "mode": "replace-stage"
         }
       }

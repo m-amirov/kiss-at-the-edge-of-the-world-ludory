@@ -15142,6 +15142,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s60-blackout-dinner-damir-discovers-lemon-on-bread-portrait",
+      "desktopMediaId": "s60-blackout-dinner-damir-discovers-lemon-on-bread",
+      "desktopPath": "assets/vis-s60-blackout-dinner-damir-discovers-lemon-on-bread.png",
+      "portraitPath": "assets/vis-s60-blackout-dinner-damir-discovers-lemon-on-bread-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "051e18b010f3c45a70b9b8c8b3786c4e07041d1ef7ebb8b8676d54ffe91d478e",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "051e18b010f3c45a70b9b8c8b3786c4e07041d1ef7ebb8b8676d54ffe91d478e"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s60-blackout-dinner-damir-discovers-lemon-on-bread.png",
+          "sourceBlobSha": null,
+          "sha256": "419dc03ca7337ddd691dfd0e09a0a9f9b07c0bab052b4542dc2ca315766f0d8d"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [
