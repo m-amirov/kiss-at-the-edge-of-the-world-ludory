@@ -1234,6 +1234,10 @@
       "path": "assets/vis-s57-alice-damir-watch-sunrise-on-stone-step.png",
       "sha256": "0d04fb418645d5dd14682ce2ee095e163f182e44aa015a0dae5b9566addbbe5f"
     },
+    "s57-alice-initiates-harbor-kiss": {
+      "path": "assets/vis-s57-alice-initiates-harbor-kiss.png",
+      "sha256": "c39f1b77bd6a5044863612b91bd58b951f2cc8f7379c7e28502acd5cea30511e"
+    },
     "s57-alice-suggests-breakfast-together": {
       "path": "assets/vis-s57-alice-suggests-breakfast-together.png",
       "sha256": "292fe815733a8e5ed48176b13bf2f686575af2169c0087cd510ea5c0d6e166ba"
@@ -4284,6 +4288,15 @@
       "portraitPath": "assets/vis-s57-alice-suggests-breakfast-together-portrait.png",
       "sha256": "a35e00c29e93f9ed5a6acb8cb8fe63338aeca996dd2759cee7fafb28b90093c5",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s57-alice-initiates-harbor-kiss-portrait": {
+      "desktopMediaId": "s57-alice-initiates-harbor-kiss",
+      "desktopPath": "assets/vis-s57-alice-initiates-harbor-kiss.png",
+      "portraitPath": "assets/vis-s57-alice-initiates-harbor-kiss-portrait.png",
+      "sha256": "9cad5b408955eee95d50d702cff88b3b1e8db92bfee5f3deb299fed452d2340e",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

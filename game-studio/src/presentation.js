@@ -2970,6 +2970,14 @@ export const presentationData = {
         "ru": "Алиса предлагает Дамиру просто позавтракать вместе",
         "en": "Alice suggests simply having breakfast together"
       }
+    },
+    "s57-alice-initiates-harbor-kiss": {
+      "kind": "cg",
+      "src": "assets/vis-s57-alice-initiates-harbor-kiss.png",
+      "alt": {
+        "ru": "Алиса сама целует Дамира у скамьи на рассвете",
+        "en": "Alice initiates the kiss with Damir by the harbor bench"
+      }
     }
   },
   "beats": {
@@ -26937,6 +26945,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s57-alice-suggests-breakfast-together",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s57-intro-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s57-alice-initiates-harbor-kiss",
           "mode": "replace-stage"
         }
       }
