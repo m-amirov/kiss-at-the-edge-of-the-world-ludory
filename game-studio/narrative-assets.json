@@ -1090,6 +1090,10 @@
       "path": "assets/vis-s47-alice-morning-harbour.webp",
       "sha256": "2af4cb5965b5c804f5e442141b29d9e9941ecfce17dc68c3838949d065592bc4"
     },
+    "s48-alice-invites-friends-to-meet-again": {
+      "path": "assets/vis-s48-alice-invites-friends-to-meet-again.png",
+      "sha256": "53123945b80e440d1f64ec604cb0f5a4d18b1cac4d237d085b3bab2bbe949651"
+    },
     "s48-final-breakfast-with-icelandic-cookbook": {
       "path": "assets/vis-s48-final-breakfast-with-icelandic-cookbook.png",
       "sha256": "79d57b5f4f1be2636b47080755c5a416d71ac04d9348f2ea2d3bd6467fdd8f83"
@@ -4154,6 +4158,15 @@
       "portraitPath": "assets/vis-s48-third-candid-group-self-timer-photo-portrait.png",
       "sha256": "ea761c74c2a2bc07640b95cc869a95aa486b8dc74706d22ed8534814ffa29433",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s48-alice-invites-friends-to-meet-again-portrait": {
+      "desktopMediaId": "s48-alice-invites-friends-to-meet-again",
+      "desktopPath": "assets/vis-s48-alice-invites-friends-to-meet-again.png",
+      "portraitPath": "assets/vis-s48-alice-invites-friends-to-meet-again-portrait.png",
+      "sha256": "db8ae9bb8bcff0a6e874506e31497b9d30ce4d9955acfb8a5082b8e464592deb",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

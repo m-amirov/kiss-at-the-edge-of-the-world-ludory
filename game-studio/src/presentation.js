@@ -2890,6 +2890,14 @@ export const presentationData = {
         "ru": "Третий общий снимок на таймере",
         "en": "The third candid group self-timer photo"
       }
+    },
+    "s48-alice-invites-friends-to-meet-again": {
+      "kind": "cg",
+      "src": "assets/vis-s48-alice-invites-friends-to-meet-again.png",
+      "alt": {
+        "ru": "Алиса предлагает друзьям встретиться снова",
+        "en": "Alice invites all friends to meet again"
+      }
     }
   },
   "beats": {
@@ -26749,6 +26757,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s48-third-candid-group-self-timer-photo",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s48-route-alice-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s48-alice-invites-friends-to-meet-again",
           "mode": "replace-stage"
         }
       }

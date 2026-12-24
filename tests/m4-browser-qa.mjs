@@ -27,6 +27,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s48-alice-invites-friends-to-meet-again', 'vis-s48-alice-invites-friends-to-meet-again-portrait.png'],
   ['s48-third-candid-group-self-timer-photo', 'vis-s48-third-candid-group-self-timer-photo-portrait.png'],
   ['s48-final-breakfast-with-icelandic-cookbook', 'vis-s48-final-breakfast-with-icelandic-cookbook-portrait.png'],
   ['s37-eric-shows-sister-gift-message', 'vis-s37-eric-shows-sister-gift-message-portrait.png'],
@@ -488,6 +489,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's48-alice-invites-friends-to-meet-again': 'vis-s48-alice-invites-friends-to-meet-again.png',
       's48-third-candid-group-self-timer-photo': 'vis-s48-third-candid-group-self-timer-photo.png',
       's48-final-breakfast-with-icelandic-cookbook': 'vis-s48-final-breakfast-with-icelandic-cookbook.png',
       's37-eric-shows-sister-gift-message': 'vis-s37-eric-shows-sister-gift-message.png',
