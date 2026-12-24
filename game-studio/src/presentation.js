@@ -3002,6 +3002,14 @@ export const presentationData = {
         "ru": "Ник находит зарядку в холле гостевого дома",
         "en": "Nick finds his charger in the guesthouse hall"
       }
+    },
+    "s57-alice-damir-laugh-about-neighbors-dog": {
+      "kind": "cg",
+      "src": "assets/vis-s57-alice-damir-laugh-about-neighbors-dog.png",
+      "alt": {
+        "ru": "Алиса и Дамир смеются над историей соседской собаки",
+        "en": "Alice and Damir laugh about the neighbor's dog"
+      }
     }
   },
   "beats": {
@@ -27005,6 +27013,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s57-nick-finds-charger-in-guesthouse-hall",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s57-s39-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s57-alice-damir-laugh-about-neighbors-dog",
           "mode": "replace-stage"
         }
       }
