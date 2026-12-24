@@ -4218,6 +4218,14 @@ export const presentationData = {
         "ru": "Вечером Алиса получает сообщение редактора о новом ракурсе",
         "en": "In the evening Alice receives the editor's message about the new angle"
       }
+    },
+    "s51-alice-finds-handdrawn-honest-card-agreement": {
+      "kind": "cg",
+      "src": "assets/vis-s51-alice-finds-handdrawn-honest-card-agreement.png",
+      "alt": {
+        "ru": "Алиса у себя в комнате находит салфетку с нарисованным договором о честной игре",
+        "en": "In her room Alice finds the napkin with the playful honest-card-game agreement"
+      }
     }
   },
   "beats": {
@@ -29812,6 +29820,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s35-alice-receives-editor-new-angle-message",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s51-c1-b-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s51-alice-finds-handdrawn-honest-card-agreement",
           "mode": "replace-stage"
         }
       }

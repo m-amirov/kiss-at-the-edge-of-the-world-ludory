@@ -25611,6 +25611,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s51-alice-finds-handdrawn-honest-card-agreement",
+      "role": "cg",
+      "path": "assets/vis-s51-alice-finds-handdrawn-honest-card-agreement.png",
+      "targetPath": "assets/vis-s51-alice-finds-handdrawn-honest-card-agreement.png",
+      "sourceBlobSha": null,
+      "sha256": "2b4c8114029d830123f21bda90032e0722392719bc044bdbc7cb41b033cb4ad8",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s51-alice-finds-handdrawn-honest-card-agreement.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "2b4c8114029d830123f21bda90032e0722392719bc044bdbc7cb41b033cb4ad8"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s51-alice-finds-handdrawn-honest-card-agreement.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/vis-s49-eric-returns-alices-scarf-at-stairs-goodnight.png",
+          "sourceBlobSha": null,
+          "sha256": "651973fb68d29c0b609ef81289de1250464ba4c523ec5753e48b04a82e34f92e"
+        },
+        {
+          "path": "assets/vis-s63-alice-keeps-concert-ticket-in-book-private-note.png",
+          "sourceBlobSha": null,
+          "sha256": "4012b38f33d35c8b64c00fcc5ddcd5000ab65cb9898d4cbfa29e898e5079a35f"
+        },
+        {
+          "path": "assets/cg/s07-kitchen-cards.png",
+          "sourceBlobSha": "c018974b15f1caf9c21cf3c4fb1bbb95227ccf11",
+          "sha256": "ed50cfb8cad1615427df2b0e1802f32cc4c17f32b313cc6367403ebfeba73b8b"
+        },
+        {
+          "path": "assets/vis-s35-alice-receives-editor-new-angle-message-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "8c87e5d49beac1c86fde15a2cb8fbbed4746ccce9b6853d5f1da5870208a8a23"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {
