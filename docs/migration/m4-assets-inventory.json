@@ -25816,6 +25816,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s31-alice-asks-host-and-saves-bakery-address",
+      "role": "cg",
+      "path": "assets/vis-s31-alice-asks-host-and-saves-bakery-address.png",
+      "targetPath": "assets/vis-s31-alice-asks-host-and-saves-bakery-address.png",
+      "sourceBlobSha": null,
+      "sha256": "0db87c9d188a87fc2380daed95779bdabcca8ec28fa08516c847b7a7d7ef21a5",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s31-alice-asks-host-and-saves-bakery-address.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "0db87c9d188a87fc2380daed95779bdabcca8ec28fa08516c847b7a7d7ef21a5"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s31-alice-asks-host-and-saves-bakery-address.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/cg/s31-alice-independent-evening.webp",
+          "sourceBlobSha": "1437be5ceb99500290432d7fd61d6fad1bc83820",
+          "sha256": "b6e79093d164c19aa7333aff81589d9ef50da26a1fa64887f379938586d0c7c2"
+        },
+        {
+          "path": "assets/vis-s62-alice-has-unhurried-breakfast-before-bookstore.png",
+          "sourceBlobSha": null,
+          "sha256": "52db9f9e7c2bd8ad9550dde38fa1c6f75e5c856753e4ba102bd6157464b614d0"
+        },
+        {
+          "path": "assets/vis-s17-alice-considers-four-coats-in-hofn-hall-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "8ce589733414e145716d6b4860226cd343c12f5a4030d0fb5f036070794b3b52"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

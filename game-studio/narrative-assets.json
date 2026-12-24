@@ -1106,6 +1106,10 @@
       "path": "assets/vis-s30-damir-sleeve-promise-original.webp",
       "sha256": "93ba01e53165a74f7b1f67c50de7d2a7435c29058f8936700302486c1d3011b5"
     },
+    "s31-alice-asks-host-and-saves-bakery-address": {
+      "path": "assets/vis-s31-alice-asks-host-and-saves-bakery-address.png",
+      "sha256": "0db87c9d188a87fc2380daed95779bdabcca8ec28fa08516c847b7a7d7ef21a5"
+    },
     "s31-alice-independent-evening": {
       "path": "assets/vis-s31-alice-independent-evening.webp",
       "sha256": "b6e79093d164c19aa7333aff81589d9ef50da26a1fa64887f379938586d0c7c2"
@@ -6363,6 +6367,15 @@
       "desktopPath": "assets/vis-s17-alice-considers-four-coats-in-hofn-hall.png",
       "portraitPath": "assets/vis-s17-alice-considers-four-coats-in-hofn-hall-portrait.png",
       "sha256": "8ce589733414e145716d6b4860226cd343c12f5a4030d0fb5f036070794b3b52",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s31-alice-asks-host-and-saves-bakery-address-portrait": {
+      "desktopMediaId": "s31-alice-asks-host-and-saves-bakery-address",
+      "desktopPath": "assets/vis-s31-alice-asks-host-and-saves-bakery-address.png",
+      "portraitPath": "assets/vis-s31-alice-asks-host-and-saves-bakery-address-portrait.png",
+      "sha256": "c4d443b2720ad45bfcc95c5c9810150e1638badf680b3ead8f78ab99ad62139a",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

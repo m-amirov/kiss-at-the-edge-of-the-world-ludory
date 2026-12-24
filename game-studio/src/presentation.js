@@ -4250,6 +4250,14 @@ export const presentationData = {
         "ru": "Алиса у четырёх курток решает, как провести свободное время в Хёбне",
         "en": "Alice considers four coats in the Höfn hallway before choosing her own evening"
       }
+    },
+    "s31-alice-asks-host-and-saves-bakery-address": {
+      "kind": "cg",
+      "src": "assets/vis-s31-alice-asks-host-and-saves-bakery-address.png",
+      "alt": {
+        "ru": "Алиса спрашивает хозяина гостевого дома о пекарне и сохраняет адрес",
+        "en": "Alice asks the guesthouse host about the bakery and saves the address"
+      }
     }
   },
   "beats": {
@@ -29889,6 +29897,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s17-alice-considers-four-coats-in-hofn-hall",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s31-c2-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s31-alice-asks-host-and-saves-bakery-address",
           "mode": "replace-stage"
         }
       }
