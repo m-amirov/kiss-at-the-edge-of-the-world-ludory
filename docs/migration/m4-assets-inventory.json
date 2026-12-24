@@ -18826,6 +18826,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s53-alice-nick-discuss-future-coffee-without-filming-plans",
+      "role": "cg",
+      "path": "assets/vis-s53-alice-nick-discuss-future-coffee-without-filming-plans.png",
+      "targetPath": "assets/vis-s53-alice-nick-discuss-future-coffee-without-filming-plans.png",
+      "sourceBlobSha": null,
+      "sha256": "46c075f18dfede83d9832bd922efc14e8a889e9726302cdb488781bbeb215c1f",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s53-alice-nick-discuss-future-coffee-without-filming-plans.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "46c075f18dfede83d9832bd922efc14e8a889e9726302cdb488781bbeb215c1f"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s53-alice-nick-discuss-future-coffee-without-filming-plans.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/vis-s53-alice-receives-photo-of-empty-memory-card-at-night.png",
+          "sourceBlobSha": null,
+          "sha256": "4cf527f37453ad7f7025de4c91e73c8f41206f1748a96e0a9681238b9e5f2b7c"
+        },
+        {
+          "path": "assets/vis-s54-nick-recalls-camera-free-coffee.png",
+          "sourceBlobSha": null,
+          "sha256": "c43812d6f88cce168acf8e23b29b981c5110761baa410ed58884a9fafe9d20b6"
+        },
+        {
+          "path": "assets/vis-s53-nick-shows-confirmation-of-private-footage-deletion-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "13f44f06e4616fb6ebd3cc4bce7ca5a3c64f65da3f97e0ae2471a8f309d29fb7"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

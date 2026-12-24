@@ -3202,6 +3202,14 @@ export const presentationData = {
         "ru": "Ночью Алиса получает фото пустой карты памяти от Ника",
         "en": "Alice receives Nick's empty memory card photograph at night"
       }
+    },
+    "s53-alice-nick-discuss-future-coffee-without-filming-plans": {
+      "kind": "cg",
+      "src": "assets/vis-s53-alice-nick-discuss-future-coffee-without-filming-plans.png",
+      "alt": {
+        "ru": "Алиса и Ник обсуждают будущую кофейню без расписания съёмок",
+        "en": "Alice and Nick discuss future coffee without a filming schedule"
+      }
     }
   },
   "beats": {
@@ -27472,6 +27480,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s53-alice-receives-photo-of-empty-memory-card-at-night",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s53-c2-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s53-alice-nick-discuss-future-coffee-without-filming-plans",
           "mode": "replace-stage"
         }
       }

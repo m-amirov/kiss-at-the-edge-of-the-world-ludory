@@ -1226,6 +1226,10 @@
       "path": "assets/vis-s53-alice-nick-choose-strange-city-postcard.png",
       "sha256": "d1495529363f2bb25b985655519bcf3d24076a65100809cbcfa995003c8543fa"
     },
+    "s53-alice-nick-discuss-future-coffee-without-filming-plans": {
+      "path": "assets/vis-s53-alice-nick-discuss-future-coffee-without-filming-plans.png",
+      "sha256": "46c075f18dfede83d9832bd922efc14e8a889e9726302cdb488781bbeb215c1f"
+    },
     "s53-alice-receives-photo-of-empty-memory-card-at-night": {
       "path": "assets/vis-s53-alice-receives-photo-of-empty-memory-card-at-night.png",
       "sha256": "4cf527f37453ad7f7025de4c91e73c8f41206f1748a96e0a9681238b9e5f2b7c"
@@ -4661,6 +4665,15 @@
       "portraitPath": "assets/vis-s53-alice-receives-photo-of-empty-memory-card-at-night-portrait.png",
       "sha256": "9aa11761dcb202c69366e8ea66a62f101254dfe8a51883f229d51c15bac42bd4",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s53-alice-nick-discuss-future-coffee-without-filming-plans-portrait": {
+      "desktopMediaId": "s53-alice-nick-discuss-future-coffee-without-filming-plans",
+      "desktopPath": "assets/vis-s53-alice-nick-discuss-future-coffee-without-filming-plans.png",
+      "portraitPath": "assets/vis-s53-alice-nick-discuss-future-coffee-without-filming-plans-portrait.png",
+      "sha256": "a489985a9f61ac2cb98edd44470efc2fe93dfb62a4bbbc0c5486bbcd1de53690",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
