@@ -15588,6 +15588,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s36-group-visits-small-cafe-after-repair-walk-portrait",
+      "desktopMediaId": "s36-group-visits-small-cafe-after-repair-walk",
+      "desktopPath": "assets/vis-s36-group-visits-small-cafe-after-repair-walk.png",
+      "portraitPath": "assets/vis-s36-group-visits-small-cafe-after-repair-walk-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "157eb5c03982e9c75909b52d6514d86c34b29f254857bb58d6a3647e12dc3435",
+      "dimensions": "941x1671",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "157eb5c03982e9c75909b52d6514d86c34b29f254857bb58d6a3647e12dc3435"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s36-group-visits-small-cafe-after-repair-walk.png",
+          "sourceBlobSha": null,
+          "sha256": "349f2a096b237713f5a64e2e45261a66cd6539364d231f8b5490f86b41102014"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

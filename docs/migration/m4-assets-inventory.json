@@ -20806,6 +20806,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s36-group-visits-small-cafe-after-repair-walk",
+      "role": "cg",
+      "path": "assets/vis-s36-group-visits-small-cafe-after-repair-walk.png",
+      "targetPath": "assets/vis-s36-group-visits-small-cafe-after-repair-walk.png",
+      "sourceBlobSha": null,
+      "sha256": "349f2a096b237713f5a64e2e45261a66cd6539364d231f8b5490f86b41102014",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s36-group-visits-small-cafe-after-repair-walk.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "349f2a096b237713f5a64e2e45261a66cd6539364d231f8b5490f86b41102014"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s36-group-visits-small-cafe-after-repair-walk.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/vis-s36-damir-brings-coffee-while-eric-rests-at-garage.png",
+          "sourceBlobSha": null,
+          "sha256": "7a6f5058b47fe283ff9e673514d8be68963c8a808218bb0f9e460eae7b336745"
+        },
+        {
+          "path": "assets/vis-s05-bakery-exit-to-van.png",
+          "sourceBlobSha": null,
+          "sha256": "62e201e700310fa911f06372ff5e2da69c75b7b5667b50a33df4e1da14b7def0"
+        },
+        {
+          "path": "assets/vis-s62-alice-announces-a-day-of-her-own-to-group.png",
+          "sourceBlobSha": null,
+          "sha256": "5df2b84357fbbc35ea276f42c4a2e62d1fa7e946b3b177633e92155713ae9064"
+        },
+        {
+          "path": "assets/vis-s36-damir-brings-coffee-while-eric-rests-at-garage-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "d2146703f17f789b12d13e807d9d8cbda94fcab58b3b75f01df5118303384cd6"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

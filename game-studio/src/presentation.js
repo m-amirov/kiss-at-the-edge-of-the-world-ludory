@@ -3498,6 +3498,14 @@ export const presentationData = {
         "ru": "Алиса записывает несколько личных наблюдений в ожидании ремонта",
         "en": "Alice writes a few private observations during the repair wait"
       }
+    },
+    "s36-group-visits-small-cafe-after-repair-walk": {
+      "kind": "cg",
+      "src": "assets/vis-s36-group-visits-small-cafe-after-repair-walk.png",
+      "alt": {
+        "ru": "После ремонта друзья гуляют до маленького кафе, Ник фотографирует вывеску, Дамир покупает печенье",
+        "en": "After the repair the group walks to a small cafe, Nick photographs the sign and Damir buys cookies"
+      }
     }
   },
   "beats": {
@@ -28164,6 +28172,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s36-alice-writes-private-observations-during-repair-wait",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s36-c1-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s36-group-visits-small-cafe-after-repair-walk",
           "mode": "replace-stage"
         }
       }

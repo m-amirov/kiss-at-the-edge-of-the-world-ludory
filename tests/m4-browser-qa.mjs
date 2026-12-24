@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s36-group-visits-small-cafe-after-repair-walk', 'vis-s36-group-visits-small-cafe-after-repair-walk-portrait.png'],
   ['s36-alice-writes-private-observations-during-repair-wait', 'vis-s36-alice-writes-private-observations-during-repair-wait-portrait.png'],
   ['s36-group-organizes-coffee-while-eric-talks-to-mechanic', 'vis-s36-group-organizes-coffee-while-eric-talks-to-mechanic-portrait.png'],
   ['s36-alice-reflects-how-to-spend-repair-wait', 'vis-s36-alice-reflects-how-to-spend-repair-wait-portrait.png'],
@@ -567,6 +568,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's36-group-visits-small-cafe-after-repair-walk': 'vis-s36-group-visits-small-cafe-after-repair-walk.png',
       's36-alice-writes-private-observations-during-repair-wait': 'vis-s36-alice-writes-private-observations-during-repair-wait.png',
       's36-group-organizes-coffee-while-eric-talks-to-mechanic': 'vis-s36-group-organizes-coffee-while-eric-talks-to-mechanic.png',
       's36-alice-reflects-how-to-spend-repair-wait': 'vis-s36-alice-reflects-how-to-spend-repair-wait.png',
