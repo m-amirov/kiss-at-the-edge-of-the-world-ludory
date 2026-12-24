@@ -1046,6 +1046,10 @@
       "path": "assets/vis-s33-nick-teaser-reveal.png",
       "sha256": "c0ce7b64c632f148b8f984f2ae21eec01c09c0c958aa65f42629a8180b4556cb"
     },
+    "s34-alice-reads-marina-morning-letter-uneasy": {
+      "path": "assets/vis-s34-alice-reads-marina-morning-letter-uneasy.png",
+      "sha256": "ba41507bf7e411fb465b9a7eee57484e9b6d20a4894febbcf229fc9e3b5b8b54"
+    },
     "s34-cancelled-evening": {
       "path": "assets/vis-s34-cancelled-evening.webp",
       "sha256": "7a3a2182aed85797e45d3268e590a88e7485017714cfdc38e5ef8f2fe1ee184b"
@@ -5428,6 +5432,15 @@
       "portraitPath": "assets/vis-s12-alice-damir-chosen-ten-minute-hot-chocolate-portrait.png",
       "sha256": "dbb947095a8dbf120354477573ff70e02d402908e7d4ab0f6bfe0a456714eacd",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s34-alice-reads-marina-morning-letter-uneasy-portrait": {
+      "desktopMediaId": "s34-alice-reads-marina-morning-letter-uneasy",
+      "desktopPath": "assets/vis-s34-alice-reads-marina-morning-letter-uneasy.png",
+      "portraitPath": "assets/vis-s34-alice-reads-marina-morning-letter-uneasy-portrait.png",
+      "sha256": "c41ad4fc26ffcb188ee7d573e3886463a3d3efaa17d30168349c74d7bc13c981",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

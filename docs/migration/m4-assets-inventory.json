@@ -21976,6 +21976,56 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s34-alice-reads-marina-morning-letter-uneasy",
+      "role": "cg",
+      "path": "assets/vis-s34-alice-reads-marina-morning-letter-uneasy.png",
+      "targetPath": "assets/vis-s34-alice-reads-marina-morning-letter-uneasy.png",
+      "sourceBlobSha": null,
+      "sha256": "ba41507bf7e411fb465b9a7eee57484e9b6d20a4894febbcf229fc9e3b5b8b54",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s34-alice-reads-marina-morning-letter-uneasy.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "ba41507bf7e411fb465b9a7eee57484e9b6d20a4894febbcf229fc9e3b5b8b54"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s34-alice-reads-marina-morning-letter-uneasy.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/cg/s33-nick-teaser-reveal.png",
+          "sourceBlobSha": "033e8189a758d8a5968489bcf1025e4334f9193d",
+          "sha256": "c0ce7b64c632f148b8f984f2ae21eec01c09c0c958aa65f42629a8180b4556cb"
+        },
+        {
+          "path": "assets/cg/s34-cancelled-evening.webp",
+          "sourceBlobSha": "cea69e840f3d8c454a8504a1733313727c43b7c6",
+          "sha256": "7a3a2182aed85797e45d3268e590a88e7485017714cfdc38e5ef8f2fe1ee184b"
+        },
+        {
+          "path": "assets/cg/s31-alice-independent-evening-portrait.png",
+          "sourceBlobSha": "54ce55de03c5b0c37bf2553ee052446a72ff7a07",
+          "sha256": "a77305a0969f573327791ef2e18feaaf69129d9407fa896ca2f7a4fd9dcb6180"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

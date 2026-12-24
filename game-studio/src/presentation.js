@@ -3674,6 +3674,14 @@ export const presentationData = {
         "ru": "Алиса и Дамир на десять минут заходят за горячим шоколадом",
         "en": "Alice and Damir choose a ten-minute hot chocolate conversation"
       }
+    },
+    "s34-alice-reads-marina-morning-letter-uneasy": {
+      "kind": "cg",
+      "src": "assets/vis-s34-alice-reads-marina-morning-letter-uneasy.png",
+      "alt": {
+        "ru": "Алиса читает утреннее письмо Марины и тревожится о будущем",
+        "en": "Alice reads Marina's morning email and feels unsettled by memories"
+      }
     }
   },
   "beats": {
@@ -28566,6 +28574,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s12-alice-damir-chosen-ten-minute-hot-chocolate",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s34-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s34-alice-reads-marina-morning-letter-uneasy",
           "mode": "replace-stage"
         }
       }
