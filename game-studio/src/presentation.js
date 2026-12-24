@@ -3234,6 +3234,14 @@ export const presentationData = {
         "ru": "Алиса спокойно сидит у бортика бассейна одна, без камеры и блокнота",
         "en": "Alice sits alone beside the quiet pool without a camera or notebook"
       }
+    },
+    "s62-alice-reflects-on-choosing-her-own-pace": {
+      "kind": "cg",
+      "src": "assets/vis-s62-alice-reflects-on-choosing-her-own-pace.png",
+      "alt": {
+        "ru": "После бассейна Алиса размышляет о собственном темпе, книга лежит в сумке",
+        "en": "After the pool Alice reflects on choosing her own pace, the book stays in her bag"
+      }
     }
   },
   "beats": {
@@ -27540,6 +27548,33 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s62-alice-sits-alone-at-quiet-pool",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s62-c90-prompt": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s62-alice-reflects-on-choosing-her-own-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s62-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s62-alice-reflects-on-choosing-her-own-pace",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s62-c90-answer-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s62-alice-reflects-on-choosing-her-own-pace",
           "mode": "replace-stage"
         }
       }

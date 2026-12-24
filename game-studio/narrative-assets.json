@@ -1498,6 +1498,10 @@
       "path": "assets/vis-s62-alice-bookstore-choice-corrected.png",
       "sha256": "aa72660ff10a43bf2a3c1a16c5f1cb51bc696cb12d8b8eafbab84ee442373dd1"
     },
+    "s62-alice-reflects-on-choosing-her-own-pace": {
+      "path": "assets/vis-s62-alice-reflects-on-choosing-her-own-pace.png",
+      "sha256": "a397370c0eb5a25e83cc6c2d813bff13d92edbb6f4cbfc041aa8bc8e33f8d3cd"
+    },
     "s62-alice-sits-alone-at-quiet-pool": {
       "path": "assets/vis-s62-alice-sits-alone-at-quiet-pool.png",
       "sha256": "0d79a11da63802192f993faaf61fe33a74347b29b308cb1ba565e87dedeb087d"
@@ -4712,6 +4716,15 @@
       "desktopPath": "assets/vis-s62-alice-sits-alone-at-quiet-pool.png",
       "portraitPath": "assets/vis-s62-alice-sits-alone-at-quiet-pool-portrait.png",
       "sha256": "2a910fe096c7b31e57d81dbff28bec5d9796254f62d37aa8837207fb4dd39a0b",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s62-alice-reflects-on-choosing-her-own-pace-portrait": {
+      "desktopMediaId": "s62-alice-reflects-on-choosing-her-own-pace",
+      "desktopPath": "assets/vis-s62-alice-reflects-on-choosing-her-own-pace.png",
+      "portraitPath": "assets/vis-s62-alice-reflects-on-choosing-her-own-pace-portrait.png",
+      "sha256": "fbfb460373cc270860d0705c44c39aab746ffde9eb62807b1da11b94e747ad24",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
