@@ -1,5 +1,6 @@
 /* Author-owned reader controls. All story transitions and saves remain Ludory-owned. */
 import { installReaderPagination } from './reader-pagination.js';
+import { createMusicDirector, musicCueForBeat, bindNarrativeAudioDirector } from './music-director.js';
 
 export function mayAdvanceFromTarget(target) {
   return typeof target?.closest === 'function' &&
@@ -597,6 +598,49 @@ export async function installOriginalGameUi({ document: doc, start = null }) {
   doc.body.append(home);
 
   const settingsPanel = home.querySelector('[data-ui="settings-panel"]');
+
+  // Music is an authored UI setting independent of narrative saves.
+  let audioStorage;
+  try { audioStorage = doc.defaultView.localStorage; } catch {}
+  const music = createMusicDirector({ storage: audioStorage, audioFactory: () => new doc.defaultView.Audio() });
+  bindNarrativeAudioDirector(music);
+  function syncMusicCue() {
+    music.setCue(musicCueForBeat(root.querySelector('.ludory-narrative__panel')?.dataset.beatId));
+  }
+  const musicObserver = doc.defaultView.MutationObserver
+    ? new doc.defaultView.MutationObserver(syncMusicCue) : null;
+  musicObserver?.observe(root, { subtree: true, childList: true, attributes: true, attributeFilter: ['data-beat-id'] });
+  const visibility = () => music.setBlocked('visibility', doc.hidden);
+  visibility();
+  doc.addEventListener('visibilitychange', visibility);
+  doc.defaultView.addEventListener('blur', () => music.setBlocked('focus', true));
+  doc.defaultView.addEventListener('focus', () => music.setBlocked('focus', false));
+  doc.defaultView.addEventListener('pagehide', event => {
+    if (event.persisted) music.setBlocked('pagehide', true);
+    else { musicObserver?.disconnect(); music.dispose(); }
+  });
+  doc.defaultView.addEventListener('pageshow', () => music.setBlocked('pagehide', false));
+  doc.addEventListener('pointerdown', () => music.unlock(), { passive: true });
+  doc.addEventListener('keydown', () => music.unlock());
+  const musicMute = doc.createElement('button');
+  musicMute.type = 'button'; musicMute.dataset.ui = 'music-mute';
+  const volumeLabel = doc.createElement('label');
+  volumeLabel.textContent = 'Громкость музыки ';
+  const musicVolume = doc.createElement('input');
+  musicVolume.type = 'range'; musicVolume.min = '0'; musicVolume.max = '1';
+  musicVolume.step = '0.05'; musicVolume.dataset.ui = 'music-volume';
+  volumeLabel.append(musicVolume);
+  function drawMusic() {
+    const state = music.getState();
+    musicMute.textContent = state.muted ? 'Музыка: выкл.' : 'Музыка: вкл.';
+    musicMute.setAttribute('aria-pressed', String(!state.muted));
+    musicVolume.value = String(state.volume);
+  }
+  musicMute.addEventListener('click', () => { music.setMuted(!music.getState().muted); drawMusic(); });
+  musicVolume.addEventListener('input', () => { music.setVolume(musicVolume.value); drawMusic(); });
+  settingsPanel.append(musicMute, volumeLabel);
+  drawMusic();
+
   // These remain the actual native Studio buttons, with their native handlers.
   // Keep the reading HUD minimal like the original game; expose utilities in menu.
   for (const id of ['language', 'save', 'restart']) {
@@ -630,6 +674,7 @@ export async function installOriginalGameUi({ document: doc, start = null }) {
   let menuOpen = true;
   function showMenu() {
     menuOpen = true;
+    music.setBlocked('menu', true);
     home.hidden = false;
     updateMenuAction();
     root.inert = true;
@@ -638,6 +683,9 @@ export async function installOriginalGameUi({ document: doc, start = null }) {
   }
   function hideMenu() {
     menuOpen = false;
+    syncMusicCue();
+    music.setBlocked('menu', false);
+    music.unlock();
     home.hidden = true;
     root.inert = false;
     visualChrome.inert = false;

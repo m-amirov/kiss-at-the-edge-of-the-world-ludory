@@ -12,7 +12,7 @@ import { s39Active, s39Common } from '../game-studio/src/scenes/s39.js';
 const gameRoot = fileURLToPath(new URL('../game-studio/', import.meta.url));
 const evidenceDir = resolve(process.env.M4_BROWSER_EVIDENCE_DIR || 'artifacts/m4-browser-qa');
 const types = new Map([['.html', 'text/html'], ['.js', 'text/javascript'], ['.json', 'application/json'],
-  ['.css', 'text/css'], ['.svg', 'image/svg+xml'], ['.webp', 'image/webp'], ['.png', 'image/png']]);
+  ['.css', 'text/css'], ['.svg', 'image/svg+xml'], ['.webp', 'image/webp'], ['.png', 'image/png'], ['.ogg', 'audio/ogg'], ['.mp3', 'audio/mpeg']]);
 const mobileCgCompositions = new Map([
   ['s38-alice-nick-camera-free-square-bench', 'a1-portrait-original'],
   ['s39-damir-invites-alice-to-buy-bread', 'a1-portrait-original'],

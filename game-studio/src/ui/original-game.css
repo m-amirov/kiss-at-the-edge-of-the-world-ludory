@@ -93,6 +93,8 @@ html[data-mobile-preference="portrait"] header.reader-chrome .reader-chrome__act
 .original-home__secondary button { flex: 1 1 auto; }
 .original-home__settings { padding: 15px 0; color: #f4dabb; }
 .original-home__settings button { min-height: 44px; margin: 0 8px 8px 0; }
+.original-home__settings label { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 12px; }
+.original-home__settings input[type=range] { width: min(220px,100%); min-height: 44px; accent-color: #e8be9c; }
 body.original-game[data-reading-size="large"] #game .ludory-narrative__panel > p { font-size: clamp(20px,2.6vw,25px); }
 
 /* Higher specificity overrides renderer-scoped defaults without editing them. */

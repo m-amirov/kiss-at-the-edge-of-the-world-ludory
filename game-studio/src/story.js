@@ -2748,3 +2748,6 @@ export const labels = { intent: {}, tone: {}, recipient: {}, journal: {} };
 export const relationFacts = [];
 // Optional native M4 visual layer; graphData and narrative state remain unchanged.
 export { presentationData } from './presentation.js';
+
+// Optional authored audio lifecycle; the derived SDK host may pause it with gameplay.
+export { narrativeAudioPort } from './ui/music-director.js';
