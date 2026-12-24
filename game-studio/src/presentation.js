@@ -3314,6 +3314,14 @@ export const presentationData = {
         "ru": "Алиса и Эрик идут рядом и вместе читают указатель к парковке",
         "en": "Alice and Eric walk side by side and read the parking sign together"
       }
+    },
+    "s28-eric-offers-alice-dry-socks-at-van": {
+      "kind": "cg",
+      "src": "assets/vis-s28-eric-offers-alice-dry-socks-at-van.png",
+      "alt": {
+        "ru": "Эрик предлагает Алисе пару сухих носков у машины",
+        "en": "Eric offers Alice a pair of dry socks at the van"
+      }
     }
   },
   "beats": {
@@ -27746,6 +27754,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s28-alice-eric-read-parking-sign-together",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s28-common-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s28-eric-offers-alice-dry-socks-at-van",
           "mode": "replace-stage"
         }
       }

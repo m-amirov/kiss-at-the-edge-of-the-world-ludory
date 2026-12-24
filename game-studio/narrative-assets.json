@@ -894,6 +894,10 @@
       "path": "assets/vis-s28-alice-leads-marked-trail-at-fork.png",
       "sha256": "86cdaad4bfacf52a84893d66bff44daabfe62990c5daf067701f0d035b6c49f6"
     },
+    "s28-eric-offers-alice-dry-socks-at-van": {
+      "path": "assets/vis-s28-eric-offers-alice-dry-socks-at-van.png",
+      "sha256": "fd4f3d8056b6a8d97c480e7aa9ccfc7d310319817c78908cbc1891153143ebc7"
+    },
     "s28-eric-reveals-folded-backup-map": {
       "path": "assets/vis-s28-eric-reveals-folded-backup-map.png",
       "sha256": "17aebf01e4b0380e03d804f5d78919bc84b3c8adec4194ac066bc8bffbb473d9"
@@ -4843,6 +4847,15 @@
       "portraitPath": "assets/vis-s28-alice-eric-read-parking-sign-together-portrait.png",
       "sha256": "3a4eca481295e992c2c9bad28308e6d2525b5d09da3dd1fce56a0ede51325953",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s28-eric-offers-alice-dry-socks-at-van-portrait": {
+      "desktopMediaId": "s28-eric-offers-alice-dry-socks-at-van",
+      "desktopPath": "assets/vis-s28-eric-offers-alice-dry-socks-at-van.png",
+      "portraitPath": "assets/vis-s28-eric-offers-alice-dry-socks-at-van-portrait.png",
+      "sha256": "db85d7238610efbedf302c33ba5d87294081c1fc89ed6e11ac4ff582164d1e46",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
