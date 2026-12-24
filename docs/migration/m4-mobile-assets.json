@@ -17492,6 +17492,39 @@
         "verifiedOn": "2026-12-22",
         "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
       }
+    },
+    {
+      "id": "s41-four-friends-arrive-reykjavik-luggage-thermos-portrait",
+      "desktopMediaId": "s41-four-friends-arrive-reykjavik-luggage-thermos",
+      "desktopPath": "assets/vis-s41-four-friends-arrive-reykjavik-luggage-thermos.png",
+      "portraitPath": "assets/vis-s41-four-friends-arrive-reykjavik-luggage-thermos-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "976829446edb42ef88f920c3d8609b218dedb352a66e65d09e6f320c12d4c7b8",
+      "dimensions": "941x1670",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from exact newly generated landscape and pinned character masters; independent tall composition, not crop; owner explicitly authorized missing art",
+        "source": "Built-in image_gen, 2026-12-22",
+        "sha256": "976829446edb42ef88f920c3d8609b218dedb352a66e65d09e6f320c12d4c7b8"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/vis-s41-four-friends-arrive-reykjavik-luggage-thermos.png",
+          "sourceBlobSha": null,
+          "sha256": "398d13f4af9176012754d5fa4e2aa89da2d6e1a15c32c6cc9d80ca73e8bc13d6"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Landscape output fingerprint and exact character reference source blobs recorded; visual cast and placement reviewed; independent art review pending."
+      }
     }
   ],
   "rejectedCandidates": [

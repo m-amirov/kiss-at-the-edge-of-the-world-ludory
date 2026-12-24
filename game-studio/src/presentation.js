@@ -3882,6 +3882,14 @@ export const presentationData = {
         "ru": "Алиса берёт время для себя перед общим ужином",
         "en": "Alice takes some time for herself before the group dinner"
       }
+    },
+    "s41-four-friends-arrive-reykjavik-luggage-thermos": {
+      "kind": "cg",
+      "src": "assets/vis-s41-four-friends-arrive-reykjavik-luggage-thermos.png",
+      "alt": {
+        "ru": "Четверо друзей возвращаются в Рейкьявик и разгружают вещи у гостевого дома",
+        "en": "The four friends return to Reykjavík and unload luggage at the guesthouse"
+      }
     }
   },
   "beats": {
@@ -29026,6 +29034,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s33-alice-takes-time-before-group-dinner",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s41-intro-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s41-four-friends-arrive-reykjavik-luggage-thermos",
           "mode": "replace-stage"
         }
       }
