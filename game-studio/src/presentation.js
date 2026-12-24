@@ -3754,6 +3754,14 @@ export const presentationData = {
         "ru": "Алиса спокойно проводит вечер и ещё не выбрала, как провести оставшееся время",
         "en": "Alice spends a quiet independent evening before deciding what to do next"
       }
+    },
+    "s43-alice-tells-acquaintance-about-road-and-pauses": {
+      "kind": "cg",
+      "src": "assets/vis-s43-alice-tells-acquaintance-about-road-and-pauses.png",
+      "alt": {
+        "ru": "Алиса рассказывает знакомой о дороге и останавливается перед личным",
+        "en": "Alice tells an acquaintance about the road and pauses before personal matters"
+      }
     }
   },
   "beats": {
@@ -28745,6 +28753,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s43-alice-independent-evening-before-choice",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s43-c90-answer-a-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s43-alice-tells-acquaintance-about-road-and-pauses",
           "mode": "replace-stage"
         }
       }

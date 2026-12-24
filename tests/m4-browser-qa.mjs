@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s43-alice-tells-acquaintance-about-road-and-pauses', 'vis-s43-alice-tells-acquaintance-about-road-and-pauses-portrait.png'],
   ['s43-alice-independent-evening-before-choice', 'vis-s43-alice-independent-evening-before-choice-portrait.png'],
   ['s43-group-dinner-empty-harbor-frame-and-tea', 'vis-s43-group-dinner-empty-harbor-frame-and-tea-portrait.png'],
   ['s43-alice-reviews-and-finishes-editorial-letter', 'vis-s43-alice-reviews-and-finishes-editorial-letter-portrait.png'],
@@ -599,6 +600,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's43-alice-tells-acquaintance-about-road-and-pauses': 'vis-s43-alice-tells-acquaintance-about-road-and-pauses.png',
       's43-alice-independent-evening-before-choice': 'vis-s43-alice-independent-evening-before-choice.png',
       's43-group-dinner-empty-harbor-frame-and-tea': 'vis-s43-group-dinner-empty-harbor-frame-and-tea.png',
       's43-alice-reviews-and-finishes-editorial-letter': 'vis-s43-alice-reviews-and-finishes-editorial-letter.png',
