@@ -24521,6 +24521,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk",
+      "role": "cg",
+      "path": "assets/vis-s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk.png",
+      "targetPath": "assets/vis-s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk.png",
+      "sourceBlobSha": null,
+      "sha256": "ed737fb6fef62aa780a44ce486df5021cb19f6aa238f92e3b13b34c323e5304a",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "ed737fb6fef62aa780a44ce486df5021cb19f6aa238f92e3b13b34c323e5304a"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s22-nick-records-consented-luggage-unload-at-seydisfjordur.png",
+          "sourceBlobSha": null,
+          "sha256": "e050f06cb15eac0d8cacb35c5e8034fea3644118eae4009f4df97dc303e6de70"
+        },
+        {
+          "path": "assets/cg/s24-nick-pier-consent.png",
+          "sourceBlobSha": "834c37caed4dce7dff19b11ad800f818f08038ba",
+          "sha256": "acd6f882a04dc2c35c509ee40eda183d531f6b8522afeb1b6a30f9a808b2e15a"
+        },
+        {
+          "path": "assets/vis-s22-nick-records-consented-luggage-unload-at-seydisfjordur-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "022d7d6d711c5e8253cca80d72febd32d3d99135b7c5ca36d93404303f9a3eb6"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

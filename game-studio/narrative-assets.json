@@ -850,6 +850,10 @@
       "path": "assets/vis-s21-ragna-labels-towels-as-alice-posts-note.png",
       "sha256": "6ae954d92ce89a200ebd9779dbd80ba1dcd208a4c0c2dd2936a2a04a24c98767"
     },
+    "s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk": {
+      "path": "assets/vis-s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk.png",
+      "sha256": "ed737fb6fef62aa780a44ce486df5021cb19f6aa238f92e3b13b34c323e5304a"
+    },
     "s22-nick-records-consented-luggage-unload-at-seydisfjordur": {
       "path": "assets/vis-s22-nick-records-consented-luggage-unload-at-seydisfjordur.png",
       "sha256": "e050f06cb15eac0d8cacb35c5e8034fea3644118eae4009f4df97dc303e6de70"
@@ -6052,6 +6056,15 @@
       "portraitPath": "assets/vis-s22-nick-records-consented-luggage-unload-at-seydisfjordur-portrait.png",
       "sha256": "022d7d6d711c5e8253cca80d72febd32d3d99135b7c5ca36d93404303f9a3eb6",
       "dimensions": "941x1670",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk-portrait": {
+      "desktopMediaId": "s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk",
+      "desktopPath": "assets/vis-s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk.png",
+      "portraitPath": "assets/vis-s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk-portrait.png",
+      "sha256": "d8a070e5d0727cb5a272bc83ff370c27fa52f20e18ff460059ee775dcd385575",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

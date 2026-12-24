@@ -4058,6 +4058,14 @@ export const presentationData = {
         "ru": "Ник с согласия группы снимает выгрузку вещей у гостевого дома в Сейдисфьордюре",
         "en": "Nick briefly records the consented luggage unloading at Seydisfjordur"
       }
+    },
+    "s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk": {
+      "kind": "cg",
+      "src": "assets/vis-s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk.png",
+      "alt": {
+        "ru": "Алиса и Эрик гуляют у рыбной гавани до заселения",
+        "en": "Alice and Eric walk along the fishing harbor before check-in"
+      }
     }
   },
   "beats": {
@@ -29454,6 +29462,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s22-nick-records-consented-luggage-unload-at-seydisfjordur",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s22-common-b-04": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk",
           "mode": "replace-stage"
         }
       }

@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk', 'vis-s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk-portrait.png'],
   ['s22-nick-records-consented-luggage-unload-at-seydisfjordur', 'vis-s22-nick-records-consented-luggage-unload-at-seydisfjordur-portrait.png'],
   ['s24-alice-confirms-smokehouse-question-on-walk-home', 'vis-s24-alice-confirms-smokehouse-question-on-walk-home-portrait.png'],
   ['s24-nick-invites-camera-free-evening-without-answer-now', 'vis-s24-nick-invites-camera-free-evening-without-answer-now-portrait.png'],
@@ -637,6 +638,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's22-alice-eric-evening-seydisfjordur-fishing-harbor-walk': 'vis-s22-alice-eric-evening-seydisfjordur-fishing-harbor-walk.png',
       's22-nick-records-consented-luggage-unload-at-seydisfjordur': 'vis-s22-nick-records-consented-luggage-unload-at-seydisfjordur.png',
       's24-alice-confirms-smokehouse-question-on-walk-home': 'vis-s24-alice-confirms-smokehouse-question-on-walk-home.png',
       's24-nick-invites-camera-free-evening-without-answer-now': 'vis-s24-nick-invites-camera-free-evening-without-answer-now.png',
