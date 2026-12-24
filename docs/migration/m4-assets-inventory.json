@@ -22966,6 +22966,61 @@
         "verifiedOn": "2026-12-22",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s32-eric-leaves-forgotten-scarf-by-closed-door",
+      "role": "cg",
+      "path": "assets/vis-s32-eric-leaves-forgotten-scarf-by-closed-door.png",
+      "targetPath": "assets/vis-s32-eric-leaves-forgotten-scarf-by-closed-door.png",
+      "sourceBlobSha": null,
+      "sha256": "98d3c98570b45db5fe203f1eeb48a1bee5335ed8ef727b3e9cf5affb6dee33a1",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s32-eric-leaves-forgotten-scarf-by-closed-door.png",
+        "method": "Built-in image generation from exact canonical character masters and original source style/location images; owner explicitly authorized missing CG generation 2026-12-22 09:44 MSK. New output not a pinned original; rights/publication gate separate.",
+        "source": "Built-in image_gen, 2026-12-22; owner approval in private project conversation",
+        "license": "generated for this project",
+        "sha256": "98d3c98570b45db5fe203f1eeb48a1bee5335ed8ef727b3e9cf5affb6dee33a1"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s32-eric-leaves-forgotten-scarf-by-closed-door.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/cg/s34-cancelled-evening.webp",
+          "sourceBlobSha": "cea69e840f3d8c454a8504a1733313727c43b7c6",
+          "sha256": "7a3a2182aed85797e45d3268e590a88e7485017714cfdc38e5ef8f2fe1ee184b"
+        },
+        {
+          "path": "assets/vis-s32-alice-honest-ending-no-shared-winter-promise.png",
+          "sourceBlobSha": null,
+          "sha256": "09b7bb9fc55e68f09b1638cb3bac653fde42949655b575eaf81ea510776820e6"
+        },
+        {
+          "path": "assets/vis-s34-alice-rewrites-article-on-floor-beside-suitcase.png",
+          "sourceBlobSha": null,
+          "sha256": "655a5d6a41ae2d0e44fa445970104059df4d00209e03e2c81d3bf6dc80bb3bb6"
+        },
+        {
+          "path": "assets/vis-s34-damir-leaves-toward-stairs-alice-chosen-pause-portrait.png",
+          "sourceBlobSha": null,
+          "sha256": "ad4e1e5a38cafc8b326a02cb4c728aed4627c4182a8ca781d5c9fe4c488a28d8"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-22",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

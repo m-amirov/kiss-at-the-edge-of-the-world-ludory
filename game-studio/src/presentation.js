@@ -3826,6 +3826,14 @@ export const presentationData = {
         "ru": "Алиса честно завершает романтическую историю, не обещая менять свою жизнь",
         "en": "Alice honestly closes the romantic relationship without promising to change her life"
       }
+    },
+    "s32-eric-leaves-forgotten-scarf-by-closed-door": {
+      "kind": "cg",
+      "src": "assets/vis-s32-eric-leaves-forgotten-scarf-by-closed-door.png",
+      "alt": {
+        "ru": "Эрик оставляет забытый шарф у закрытой двери Алисы",
+        "en": "Eric leaves Alice's forgotten scarf by her closed hotel room door"
+      }
     }
   },
   "beats": {
@@ -28907,6 +28915,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s32-alice-honest-ending-no-shared-winter-promise",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s32-c1-c-02": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s32-eric-leaves-forgotten-scarf-by-closed-door",
           "mode": "replace-stage"
         }
       }

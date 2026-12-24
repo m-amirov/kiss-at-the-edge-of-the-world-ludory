@@ -30,6 +30,7 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s32-eric-leaves-forgotten-scarf-by-closed-door', 'vis-s32-eric-leaves-forgotten-scarf-by-closed-door-portrait.png'],
   ['s32-alice-honest-ending-no-shared-winter-promise', 'vis-s32-alice-honest-ending-no-shared-winter-promise-portrait.png'],
   ['s32-eric-gives-alice-bun-bag-without-pressure', 'vis-s32-eric-gives-alice-bun-bag-without-pressure-portrait.png'],
   ['s32-alice-asks-time-apart-eric-listens', 'vis-s32-alice-asks-time-apart-eric-listens-portrait.png'],
@@ -608,6 +609,7 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
+      's32-eric-leaves-forgotten-scarf-by-closed-door': 'vis-s32-eric-leaves-forgotten-scarf-by-closed-door.png',
       's32-alice-honest-ending-no-shared-winter-promise': 'vis-s32-alice-honest-ending-no-shared-winter-promise.png',
       's32-eric-gives-alice-bun-bag-without-pressure': 'vis-s32-eric-gives-alice-bun-bag-without-pressure.png',
       's32-alice-asks-time-apart-eric-listens': 'vis-s32-alice-asks-time-apart-eric-listens.png',

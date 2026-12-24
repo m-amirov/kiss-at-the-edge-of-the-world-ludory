@@ -1066,6 +1066,10 @@
       "path": "assets/vis-s32-eric-gives-alice-bun-bag-without-pressure.png",
       "sha256": "e92126894795771f6e6b691c0824260104ac7a217d7052a35bd2fdb37f108230"
     },
+    "s32-eric-leaves-forgotten-scarf-by-closed-door": {
+      "path": "assets/vis-s32-eric-leaves-forgotten-scarf-by-closed-door.png",
+      "sha256": "98d3c98570b45db5fe203f1eeb48a1bee5335ed8ef727b3e9cf5affb6dee33a1"
+    },
     "s33-nick-hotel-confrontation": {
       "path": "assets/vis-s33-nick-hotel-confrontation.png",
       "sha256": "eca9bafe62a20de3a1b6b4c7c666aa370bc5cd432c7d3605968eed63b2c1103a"
@@ -5675,6 +5679,15 @@
       "portraitPath": "assets/vis-s32-alice-honest-ending-no-shared-winter-promise-portrait.png",
       "sha256": "d77b62585f68b616f7ac0cee8974cc3c68597dface0b9ed7a67b7d423c4e4a3f",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s32-eric-leaves-forgotten-scarf-by-closed-door-portrait": {
+      "desktopMediaId": "s32-eric-leaves-forgotten-scarf-by-closed-door",
+      "desktopPath": "assets/vis-s32-eric-leaves-forgotten-scarf-by-closed-door.png",
+      "portraitPath": "assets/vis-s32-eric-leaves-forgotten-scarf-by-closed-door-portrait.png",
+      "sha256": "5649990ca76028ddea9d88e343c24600434825d8fe98fd95eb7615bfa3729826",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
