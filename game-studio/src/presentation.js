@@ -3458,6 +3458,14 @@ export const presentationData = {
         "ru": "Алиса кладёт найденную перчатку в карман двери машины",
         "en": "Alice puts the found glove in the van's door pocket"
       }
+    },
+    "s36-damir-brings-coffee-while-eric-rests-at-garage": {
+      "kind": "cg",
+      "src": "assets/vis-s36-damir-brings-coffee-while-eric-rests-at-garage.png",
+      "alt": {
+        "ru": "Эрик отдыхает у сервиса, Дамир приносит кофе всем, Ник спрашивает о самочувствии",
+        "en": "Eric rests outside the garage as Damir brings coffee and Nick asks how he feels"
+      }
     }
   },
   "beats": {
@@ -28079,6 +28087,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s36-alice-puts-found-glove-in-van-door-pocket",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s36-intro-03": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s36-damir-brings-coffee-while-eric-rests-at-garage",
           "mode": "replace-stage"
         }
       }

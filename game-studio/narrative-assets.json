@@ -1002,6 +1002,10 @@
       "path": "assets/vis-s36-alice-puts-found-glove-in-van-door-pocket.png",
       "sha256": "8e7b45d9fe6ffa1e3e55a733426d464fb8870820d87ff04231b849d1d516e5a8"
     },
+    "s36-damir-brings-coffee-while-eric-rests-at-garage": {
+      "path": "assets/vis-s36-damir-brings-coffee-while-eric-rests-at-garage.png",
+      "sha256": "7a6f5058b47fe283ff9e673514d8be68963c8a808218bb0f9e460eae7b336745"
+    },
     "s36-snaefellsnes-drive": {
       "path": "assets/vis-s36-snaefellsnes-drive.webp",
       "sha256": "6949555cabd32c01bb5c8e9ea9f87ee5e0bc5fc94b2b05589ca817bd50e102ce"
@@ -5077,6 +5081,15 @@
       "portraitPath": "assets/vis-s36-alice-puts-found-glove-in-van-door-pocket-portrait.png",
       "sha256": "380845df0f8d7610aa08599785bd0a1e4916d9890b02dfcb7893d6f6f30d5589",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s36-damir-brings-coffee-while-eric-rests-at-garage-portrait": {
+      "desktopMediaId": "s36-damir-brings-coffee-while-eric-rests-at-garage",
+      "desktopPath": "assets/vis-s36-damir-brings-coffee-while-eric-rests-at-garage.png",
+      "portraitPath": "assets/vis-s36-damir-brings-coffee-while-eric-rests-at-garage-portrait.png",
+      "sha256": "d2146703f17f789b12d13e807d9d8cbda94fcab58b3b75f01df5118303384cd6",
+      "dimensions": "941x1671",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
