@@ -3250,6 +3250,14 @@ export const presentationData = {
         "ru": "Алиса добавляет строку в неотправленное письмо себе утром",
         "en": "Alice adds one line to her unsent letter to herself in the morning"
       }
+    },
+    "s62-alice-has-unhurried-breakfast-before-bookstore": {
+      "kind": "cg",
+      "src": "assets/vis-s62-alice-has-unhurried-breakfast-before-bookstore.png",
+      "alt": {
+        "ru": "Алиса спокойно завтракает у окна перед открытием книжного",
+        "en": "Alice has an unhurried breakfast by the window before the bookstore opens"
+      }
     }
   },
   "beats": {
@@ -27592,6 +27600,15 @@ export const presentationData = {
         "id": "source-art-continuity",
         "cg": {
           "mediaId": "s62-alice-adds-line-to-unsent-letter",
+          "mode": "replace-stage"
+        }
+      }
+    ],
+    "s62-callback-b-01": [
+      {
+        "id": "source-art-continuity",
+        "cg": {
+          "mediaId": "s62-alice-has-unhurried-breakfast-before-bookstore",
           "mode": "replace-stage"
         }
       }

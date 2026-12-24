@@ -1502,6 +1502,10 @@
       "path": "assets/vis-s62-alice-bookstore-choice-corrected.png",
       "sha256": "aa72660ff10a43bf2a3c1a16c5f1cb51bc696cb12d8b8eafbab84ee442373dd1"
     },
+    "s62-alice-has-unhurried-breakfast-before-bookstore": {
+      "path": "assets/vis-s62-alice-has-unhurried-breakfast-before-bookstore.png",
+      "sha256": "52db9f9e7c2bd8ad9550dde38fa1c6f75e5c856753e4ba102bd6157464b614d0"
+    },
     "s62-alice-reflects-on-choosing-her-own-pace": {
       "path": "assets/vis-s62-alice-reflects-on-choosing-her-own-pace.png",
       "sha256": "a397370c0eb5a25e83cc6c2d813bff13d92edbb6f4cbfc041aa8bc8e33f8d3cd"
@@ -4739,6 +4743,15 @@
       "portraitPath": "assets/vis-s62-alice-adds-line-to-unsent-letter-portrait.png",
       "sha256": "03d55d948e2654367bb32b9af3cb4a6ad1892ecde5ce26c1b9754be4ce17bbfe",
       "dimensions": "941x1671",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s62-alice-has-unhurried-breakfast-before-bookstore-portrait": {
+      "desktopMediaId": "s62-alice-has-unhurried-breakfast-before-bookstore",
+      "desktopPath": "assets/vis-s62-alice-has-unhurried-breakfast-before-bookstore.png",
+      "portraitPath": "assets/vis-s62-alice-has-unhurried-breakfast-before-bookstore-portrait.png",
+      "sha256": "d1fc3e7671a656a3879b2a3eecfdfe2ef3a758b5bbe1470de6c1e811e61f6c9e",
+      "dimensions": "941x1670",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }
