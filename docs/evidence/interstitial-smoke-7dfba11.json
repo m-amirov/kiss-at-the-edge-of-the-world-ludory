@@ -1,0 +1,117 @@
+{
+  "archiveSha256": "6319521a3c4fd8f470dd52e7b593b78a7e3aeeeb299e31a83663ebdf1b1d60de",
+  "scope": "Exact archive, test clock and mocked SDK callbacks; real Chromium controls, media and host lifecycle, no real ads",
+  "cases": [
+    {
+      "label": "episode2-paused-before-open",
+      "beat": "s05-intro-01",
+      "requests": 1,
+      "playing": false,
+      "trace": [
+        "ready",
+        "start",
+        "stop",
+        "request:s05-intro-01"
+      ],
+      "audioPaused": true
+    },
+    {
+      "label": "close-does-not-resume-overlap",
+      "beat": "s05-intro-01",
+      "requests": 1,
+      "playing": false,
+      "trace": [
+        "ready",
+        "start",
+        "stop",
+        "request:s05-intro-01"
+      ],
+      "audioPaused": true
+    },
+    {
+      "label": "supplemental-break",
+      "beat": "s07-intro-01",
+      "requests": 2,
+      "playing": false,
+      "trace": [
+        "ready",
+        "start",
+        "stop",
+        "request:s05-intro-01",
+        "start",
+        "stop",
+        "request:s07-intro-01"
+      ],
+      "audioPaused": true
+    },
+    {
+      "label": "cooldown-skips-episode",
+      "beat": "s09-intro-01",
+      "requests": 2,
+      "playing": true,
+      "trace": [
+        "ready",
+        "start",
+        "stop",
+        "request:s05-intro-01",
+        "start",
+        "stop",
+        "request:s07-intro-01",
+        "start"
+      ],
+      "audioPaused": false
+    },
+    {
+      "label": "rolling-cap-skips-break",
+      "beat": "s10-intro-01",
+      "requests": 2,
+      "playing": true,
+      "trace": [
+        "ready",
+        "start",
+        "stop",
+        "request:s05-intro-01",
+        "start",
+        "stop",
+        "request:s07-intro-01",
+        "start"
+      ],
+      "audioPaused": false
+    },
+    {
+      "label": "next-eligible-episode",
+      "beat": "s13-intro-01",
+      "requests": 3,
+      "playing": false,
+      "trace": [
+        "ready",
+        "start",
+        "stop",
+        "request:s05-intro-01",
+        "start",
+        "stop",
+        "request:s07-intro-01",
+        "start",
+        "stop",
+        "request:s13-intro-01"
+      ],
+      "audioPaused": true
+    },
+    {
+      "label": "restore-no-ad",
+      "beat": "s13-intro-01",
+      "requests": 0,
+      "playing": true,
+      "trace": [
+        "ready",
+        "start"
+      ],
+      "audioPaused": true
+    },
+    {
+      "label": "no-sdk-adv-capability",
+      "pass": true
+    }
+  ],
+  "pass": true
+}

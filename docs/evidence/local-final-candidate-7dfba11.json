@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "kind": "local-final-candidate-technical-evidence",
+  "sourceCommit": "7dfba111856bc8af84e987ea79ff12b769ac45bd",
+  "gameStudioTree": "590dd8bc9181655a891e18d549c1aa503a813ce8",
+  "engineCommit": "b3d52ab828a8612363eb8e482cfe6ef4756586c5",
+  "technicalArchiveEvidence": {
+    "sourceDigest": "98e75d364dadc1e324856fa9561c8dfd7be30256c6e8856c34415f036500a8f7",
+    "sourceFilesVerified": 1134,
+    "adaptive": {
+      "budget": 96468992,
+      "priority": 72
+    },
+    "archives": {
+      "yandex": {
+        "zipBytes": 96579533,
+        "expandedBytes": 96386379,
+        "sha256": "6319521a3c4fd8f470dd52e7b593b78a7e3aeeeb299e31a83663ebdf1b1d60de",
+        "members": 1034,
+        "decodedWebpDerivations": 985,
+        "preservedExistingWebp": 24,
+        "exactAudioFiles": 16,
+        "headroomBytes": 3613621,
+        "priorQ85ExpandedBytes": 97692723,
+        "reductionPercent": 1.34,
+        "tiers": {
+          "preserved": 10,
+          "compact": 881,
+          "key": 88,
+          "detail": 2,
+          "standard": 2,
+          "baseline": 2
+        },
+        "priorityTiers": {
+          "key": 46,
+          "detail": 1,
+          "standard": 1,
+          "compact": 23,
+          "baseline": 1
+        },
+        "sameTierResponsivePairs": 462,
+        "changedMembers": [
+          "assets/vis-s12-alice-writes-promised-action-in-notebook-alone-portrait.webp",
+          "assets/vis-s12-alice-writes-promised-action-in-notebook-alone.webp",
+          "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook-portrait.webp",
+          "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook.webp",
+          "src/main.js"
+        ],
+        "mediaUnchangedCount": 1005,
+        "changedAdaptivePairs": 2
+      },
+      "vk": {
+        "zipBytes": 96590757,
+        "expandedBytes": 96397253,
+        "sha256": "fe9178304a2419433a88bee45c8a3d1a118c971b1f8a2fa647424341df6269dc",
+        "members": 1037,
+        "decodedWebpDerivations": 985,
+        "preservedExistingWebp": 24,
+        "exactAudioFiles": 16,
+        "headroomBytes": 3602747,
+        "priorQ85ExpandedBytes": 97705173,
+        "reductionPercent": 1.34,
+        "tiers": {
+          "preserved": 10,
+          "compact": 881,
+          "key": 88,
+          "detail": 2,
+          "standard": 2,
+          "baseline": 2
+        },
+        "priorityTiers": {
+          "key": 46,
+          "detail": 1,
+          "standard": 1,
+          "compact": 23,
+          "baseline": 1
+        },
+        "sameTierResponsivePairs": 462,
+        "changedMembers": [
+          "assets/vis-s12-alice-writes-promised-action-in-notebook-alone-portrait.webp",
+          "assets/vis-s12-alice-writes-promised-action-in-notebook-alone.webp",
+          "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook-portrait.webp",
+          "assets/vis-s14-van-damir-front-nick-headphones-alice-notebook.webp",
+          "src/main.js"
+        ],
+        "mediaUnchangedCount": 1005,
+        "changedAdaptivePairs": 2
+      }
+    },
+    "sameWebpBytesBothTargets": true,
+    "previousArchiveSource": "13b529b",
+    "sourceChanged": [
+      "src/story.js",
+      "src/ui/interstitials.js",
+      "narrative-assets.json"
+    ],
+    "changedPairsVisualReview": "PASS: new S12 Q68 840px, S14 Q72 960px; both orientations preserve composition. Source pixels and audio unchanged."
+  },
+  "artEvidence": {
+    "activeImageFiles": 1009,
+    "sourceHashMatches": 1009,
+    "referenceTechnicalMatched": 721,
+    "incompleteOriginalSourceDeclarations": 8,
+    "licenseEvidenceMissing": 23
+  },
+  "checks": {
+    "sourceFilesVerified": 1134,
+    "exporterDeterministicRederive": "CANDIDATES_BUILT_LOCAL",
+    "independentArchiveMemberHashAndDecode": "PASS",
+    "unchangedMediaFromPreviousVerifiedCandidate": 1005,
+    "changedAdaptivePairsVisualReview": "PASS",
+    "mockSdkBrowserInterstitialLifecycle": "PASS",
+    "mockSdkBrowserInterstitialCases": 8,
+    "galleryExactArchivePairs": 473,
+    "engineTestsPassed": 1258,
+    "engineTestsConditionalSkip": 56,
+    "engineTestsFailed": 0,
+    "engineCheck": "PASS",
+    "focusedGameTestsPassed": 16
+  },
+  "gateRecommendation": {
+    "RIGHTS_PASS": "OWNER_CONFIRMED_INDEPENDENT_LEGAL_UNVERIFIED",
+    "SECURITY_ADVISORIES_PASS": "BLOCKED_UNCONFIRMED_DEPENDENCY_ACCEPTANCE",
+    "PLATFORM_PASS": "NOT_RUN_REAL_SDK",
+    "RELEASE_READY": "BLOCKED"
+  },
+  "independentLegalReview": false,
+  "ownerDistributionConfirmation": true,
+  "releaseReady": false,
+  "publicationAllowed": false,
+  "scope": "Ad-enabled exact local Yandex/VK artifact technical evidence. Previous candidate remains historical and original art/audio source bytes are unchanged. Owner declared rights, no independent legal/security review or real platform approval. Later test/docs-only HEAD may share exact game-studio tree without another export.",
+  "ownerConfirmationDate": "2026-12-25",
+  "ownerConfirmationScope": "Owner declares commercial distribution rights for the original generated illustrations, character references and eight original generated soundtrack tracks.",
+  "priorCandidateProof": "docs/evidence/local-final-candidate-13b529b.json",
+  "interstitialEvidence": {
+    "reportFile": "docs/evidence/interstitial-smoke-7dfba11.json",
+    "reportSha256": "6f1771d4609316b924b1542b604ddb3f0fb6c97d597a79456a874f1e0fcc19ac",
+    "scope": "Mock SDK callbacks; exact archive actual Chromium UI and real media pause/resume, simulated clock. Real Yandex SDK not run.",
+    "configuration": {
+      "episodeBoundaries": 9,
+      "supplementalBoundaries": 6,
+      "initialGraceMinutes": 5,
+      "minimumAttemptSpacingMinutes": 5,
+      "rollingWindowMinutes": 15,
+      "maxAttemptsPerWindow": 2,
+      "repeatBoundary": false,
+      "rewardedAds": false,
+      "iap": false
+    }
+  }
+}

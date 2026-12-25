@@ -74,7 +74,7 @@ test('F6E rights packet is source-bound, complete for both ZIP receipts, and kee
 // Release-candidate evidence stays bound to the exact checked source tree; no
 // current package or legal PASS is inherited from the historical F6E packet.
 test('current local export evidence is source-tree bound and does not attest rights or publication', () => {
-  const candidate = JSON.parse(fs.readFileSync(path.join(repo, 'docs/evidence/local-final-candidate-13b529b.json'), 'utf8'));
+  const candidate = JSON.parse(fs.readFileSync(path.join(repo, 'docs/evidence/local-final-candidate-7dfba11.json'), 'utf8'));
   assert.equal(candidate.schemaVersion, 1);
   const tree = ref => execFileSync('git', ['rev-parse', `${ref}:game-studio`], { cwd: repo, encoding: 'utf8' }).trim();
   assert.equal(tree('HEAD'), candidate.gameStudioTree, 'candidate export must be refreshed when author source changes');
@@ -85,12 +85,33 @@ test('current local export evidence is source-tree bound and does not attest rig
   assert.equal(candidate.releaseReady, false);
   assert.equal(candidate.publicationAllowed, false);
   assert.equal(candidate.independentLegalReview, false);
-  assert.equal(candidate.ownerDistributionConfirmation, false);
-  assert.equal(candidate.gateRecommendation.RIGHTS_PASS, 'BLOCKED_UNVERIFIED_OWNER_AND_DISTRIBUTION_RIGHTS');
+  assert.equal(candidate.ownerDistributionConfirmation, true);
+  assert.equal(candidate.ownerConfirmationDate, '2026-12-25');
+  assert.equal(candidate.gateRecommendation.RIGHTS_PASS, 'OWNER_CONFIRMED_INDEPENDENT_LEGAL_UNVERIFIED');
   assert.equal(candidate.gateRecommendation.RELEASE_READY, 'BLOCKED');
+  assert.equal(candidate.gateRecommendation.PLATFORM_PASS, 'NOT_RUN_REAL_SDK');
+  const prior = JSON.parse(fs.readFileSync(path.join(repo, candidate.priorCandidateProof), 'utf8'));
+  assert.equal(prior.sourceCommit, '13b529ba52f8faacc9deb178c2ec496819322f6d');
+  assert.equal(prior.ownerDistributionConfirmation, false);
+  assert.equal(prior.releaseReady, false);
+  const reportBytes = fs.readFileSync(path.join(repo, candidate.interstitialEvidence.reportFile));
+  assert.equal(sha256(reportBytes), candidate.interstitialEvidence.reportSha256);
+  const interstitial = JSON.parse(reportBytes);
+  assert.equal(interstitial.archiveSha256, candidate.technicalArchiveEvidence.archives.yandex.sha256);
+  assert.equal(interstitial.pass, true);
+  assert.deepEqual(interstitial.cases.map(item => item.label), [
+    'episode2-paused-before-open', 'close-does-not-resume-overlap', 'supplemental-break',
+    'cooldown-skips-episode', 'rolling-cap-skips-break', 'next-eligible-episode',
+    'restore-no-ad', 'no-sdk-adv-capability',
+  ]);
+  assert.equal(interstitial.cases[0].audioPaused, true);
+  assert.equal(interstitial.cases[1].playing, false);
+  assert.equal(interstitial.cases[3].requests, 2);
+  assert.equal(interstitial.cases[4].requests, 2);
+  assert.equal(interstitial.cases[6].requests, 0);
   const evidence = candidate.technicalArchiveEvidence;
   assert.match(evidence.sourceDigest, /^[a-f0-9]{64}$/);
-  assert.equal(evidence.sourceFilesVerified, 1133);
+  assert.equal(evidence.sourceFilesVerified, 1134);
   assert.equal(evidence.sameWebpBytesBothTargets, true);
   assert.equal(candidate.artEvidence.activeImageFiles, candidate.artEvidence.sourceHashMatches);
   for (const archive of Object.values(evidence.archives)) {
