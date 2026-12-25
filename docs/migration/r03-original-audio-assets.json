@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "originalProvenanceCommit": "74a9f3e82f3e15f746ba803cc528b6804d7c5b57",
+  "sourceManifestSha256": "992043e88a0d685c152d6be26cddba571ace1f7bb12d5279f8b8bc0b9c2ac9a2",
+  "sourceRightsRecordsVerified": 8,
+  "tracks": [
+    {
+      "cueId": "main-theme",
+      "loopable": true,
+      "original": {
+        "path": "assets/audio/music/main-theme.ogg",
+        "sha256": "8b8d82236a89ebe5506ba7d6458ef72e09a66ac88671f3b968fa8cf81f266b4f",
+        "method": "ACE-Step 1.5 local generation from machine-readable music cue spec; normalized and encoded to OGG Vorbis q4",
+        "source": "ACE-Step/Ace-Step1.5, ACE-Step 1.5 v0.1.8, local CPU generation",
+        "license": "ACE-Step code and model MIT; generated output permitted for commercial use per official model card",
+        "cueId": "main-theme",
+        "loopable": true,
+        "size": 587316,
+        "probe": {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "42.000000"
+        }
+      },
+      "fallback": {
+        "path": "assets/audio/music/main-theme.mp3",
+        "sha256": "623f5733a74e5e3be6cd2b3ed65cba1aba9417dc2a33025d976d4bf9d7f17122",
+        "size": 670700,
+        "sourceSha256": "8b8d82236a89ebe5506ba7d6458ef72e09a66ac88671f3b968fa8cf81f266b4f",
+        "method": "FFmpeg libmp3lame -q:a 4 -write_xing 1; derivative of exact local original, no new music",
+        "probe": {
+          "codec_name": "mp3",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "42.000000"
+        }
+      }
+    },
+    {
+      "cueId": "road",
+      "loopable": true,
+      "original": {
+        "path": "assets/audio/music/road.ogg",
+        "sha256": "a1b9859be4192f47f0c78b30bd4aa6650bc9348787bf1aa87b798d8493e8e160",
+        "method": "ACE-Step 1.5 local generation from machine-readable music cue spec; normalized and encoded to OGG Vorbis q4",
+        "source": "ACE-Step/Ace-Step1.5, ACE-Step 1.5 v0.1.8, local CPU generation",
+        "license": "ACE-Step code and model MIT; generated output permitted for commercial use per official model card",
+        "cueId": "road",
+        "loopable": true,
+        "size": 578588,
+        "probe": {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "38.000000"
+        }
+      },
+      "fallback": {
+        "path": "assets/audio/music/road.mp3",
+        "sha256": "cd6f7cf87b6f827001823d2984e8ef7e8075e4756644e788f985554bc2222608",
+        "size": 680156,
+        "sourceSha256": "a1b9859be4192f47f0c78b30bd4aa6650bc9348787bf1aa87b798d8493e8e160",
+        "method": "FFmpeg libmp3lame -q:a 4 -write_xing 1; derivative of exact local original, no new music",
+        "probe": {
+          "codec_name": "mp3",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "38.000000"
+        }
+      }
+    },
+    {
+      "cueId": "cafe",
+      "loopable": true,
+      "original": {
+        "path": "assets/audio/music/cafe.ogg",
+        "sha256": "520bb76925ddaaccbc8bc3e9924924ceff3f7bf3b097768d77372f8e85c6e58b",
+        "method": "ACE-Step 1.5 local generation from machine-readable music cue spec; normalized and encoded to OGG Vorbis q4",
+        "source": "ACE-Step/Ace-Step1.5, ACE-Step 1.5 v0.1.8, local CPU generation",
+        "license": "ACE-Step code and model MIT; generated output permitted for commercial use per official model card",
+        "cueId": "cafe",
+        "loopable": true,
+        "size": 547033,
+        "probe": {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "36.000000"
+        }
+      },
+      "fallback": {
+        "path": "assets/audio/music/cafe.mp3",
+        "sha256": "0f6e21a6b12cd5734a0c05e1256aae7ea7841f2f8d4c2f9a674098397e008917",
+        "size": 654884,
+        "sourceSha256": "520bb76925ddaaccbc8bc3e9924924ceff3f7bf3b097768d77372f8e85c6e58b",
+        "method": "FFmpeg libmp3lame -q:a 4 -write_xing 1; derivative of exact local original, no new music",
+        "probe": {
+          "codec_name": "mp3",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "36.000000"
+        }
+      }
+    },
+    {
+      "cueId": "iceland-calm",
+      "loopable": true,
+      "original": {
+        "path": "assets/audio/music/iceland-calm.ogg",
+        "sha256": "b71467ac89012eaa13077aff09276c328bec804d5def1af1d263b0b4020406a2",
+        "method": "ACE-Step 1.5 local generation from machine-readable music cue spec; normalized and encoded to OGG Vorbis q4",
+        "source": "ACE-Step/Ace-Step1.5, ACE-Step 1.5 v0.1.8, local CPU generation",
+        "license": "ACE-Step code and model MIT; generated output permitted for commercial use per official model card",
+        "cueId": "iceland-calm",
+        "loopable": true,
+        "size": 636273,
+        "probe": {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "44.000000"
+        }
+      },
+      "fallback": {
+        "path": "assets/audio/music/iceland-calm.mp3",
+        "sha256": "a1ac3650e025b9d60cd9a74ee456b1e7917cd6498757545395afc2a5871a0bc6",
+        "size": 736028,
+        "sourceSha256": "b71467ac89012eaa13077aff09276c328bec804d5def1af1d263b0b4020406a2",
+        "method": "FFmpeg libmp3lame -q:a 4 -write_xing 1; derivative of exact local original, no new music",
+        "probe": {
+          "codec_name": "mp3",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "44.000000"
+        }
+      }
+    },
+    {
+      "cueId": "romantic",
+      "loopable": true,
+      "original": {
+        "path": "assets/audio/music/romantic.ogg",
+        "sha256": "806561a239df784c38ec7d6462af6a12eaf2b7d11e49933aeb0a1cb204da1d58",
+        "method": "ACE-Step 1.5 local generation from machine-readable music cue spec; normalized and encoded to OGG Vorbis q4",
+        "source": "ACE-Step/Ace-Step1.5, ACE-Step 1.5 v0.1.8, local CPU generation",
+        "license": "ACE-Step code and model MIT; generated output permitted for commercial use per official model card",
+        "cueId": "romantic",
+        "loopable": true,
+        "size": 573677,
+        "probe": {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "40.000000"
+        }
+      },
+      "fallback": {
+        "path": "assets/audio/music/romantic.mp3",
+        "sha256": "67403a0018a27ca5eb77172f28d096cbb8e0e825f213fec1992f6a9519f35c93",
+        "size": 636956,
+        "sourceSha256": "806561a239df784c38ec7d6462af6a12eaf2b7d11e49933aeb0a1cb204da1d58",
+        "method": "FFmpeg libmp3lame -q:a 4 -write_xing 1; derivative of exact local original, no new music",
+        "probe": {
+          "codec_name": "mp3",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "40.000000"
+        }
+      }
+    },
+    {
+      "cueId": "tension",
+      "loopable": true,
+      "original": {
+        "path": "assets/audio/music/tension.ogg",
+        "sha256": "79116d5f5b1158e0c5c9b61985068768fddb6b983384e2ea2ace092503e2a0a3",
+        "method": "ACE-Step 1.5 local generation from machine-readable music cue spec; normalized and encoded to OGG Vorbis q4",
+        "source": "ACE-Step/Ace-Step1.5, ACE-Step 1.5 v0.1.8, local CPU generation",
+        "license": "ACE-Step code and model MIT; generated output permitted for commercial use per official model card",
+        "cueId": "tension",
+        "loopable": true,
+        "size": 497170,
+        "probe": {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "34.000000"
+        }
+      },
+      "fallback": {
+        "path": "assets/audio/music/tension.mp3",
+        "sha256": "779d59e0ab8d4f88cc4a82aefd01fa39bf85bb2a0a35ef3f93ff067c7ef602b7",
+        "size": 575948,
+        "sourceSha256": "79116d5f5b1158e0c5c9b61985068768fddb6b983384e2ea2ace092503e2a0a3",
+        "method": "FFmpeg libmp3lame -q:a 4 -write_xing 1; derivative of exact local original, no new music",
+        "probe": {
+          "codec_name": "mp3",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "34.000000"
+        }
+      }
+    },
+    {
+      "cueId": "sad",
+      "loopable": true,
+      "original": {
+        "path": "assets/audio/music/sad.ogg",
+        "sha256": "1b89bea3e219e43df8f81ea22afe647273caa1b203c6a9fda6cd3930ae14b191",
+        "method": "ACE-Step 1.5 local generation from machine-readable music cue spec; normalized and encoded to OGG Vorbis q4",
+        "source": "ACE-Step/Ace-Step1.5, ACE-Step 1.5 v0.1.8, local CPU generation",
+        "license": "ACE-Step code and model MIT; generated output permitted for commercial use per official model card",
+        "cueId": "sad",
+        "loopable": true,
+        "size": 585775,
+        "probe": {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "40.000000"
+        }
+      },
+      "fallback": {
+        "path": "assets/audio/music/sad.mp3",
+        "sha256": "ddd2d680322b371bb89d2e948945dfa90b6c4a6c6bf193836a141a204e45532b",
+        "size": 678452,
+        "sourceSha256": "1b89bea3e219e43df8f81ea22afe647273caa1b203c6a9fda6cd3930ae14b191",
+        "method": "FFmpeg libmp3lame -q:a 4 -write_xing 1; derivative of exact local original, no new music",
+        "probe": {
+          "codec_name": "mp3",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "40.000000"
+        }
+      }
+    },
+    {
+      "cueId": "ending",
+      "loopable": false,
+      "original": {
+        "path": "assets/audio/music/ending.ogg",
+        "sha256": "9562ebec3527d252f85e599bfa465a8791e7652dd5d699cf1a601bf3d659aae3",
+        "method": "ACE-Step 1.5 local generation from machine-readable music cue spec; normalized and encoded to OGG Vorbis q4",
+        "source": "ACE-Step/Ace-Step1.5, ACE-Step 1.5 v0.1.8, local CPU generation",
+        "license": "ACE-Step code and model MIT; generated output permitted for commercial use per official model card",
+        "cueId": "ending",
+        "loopable": false,
+        "size": 666784,
+        "probe": {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "46.000000"
+        }
+      },
+      "fallback": {
+        "path": "assets/audio/music/ending.mp3",
+        "sha256": "f5f30b5124b72968f9a2a6812c09a8458f6e09ed655eabfd4ae2cbe23e1faf09",
+        "size": 774476,
+        "sourceSha256": "9562ebec3527d252f85e599bfa465a8791e7652dd5d699cf1a601bf3d659aae3",
+        "method": "FFmpeg libmp3lame -q:a 4 -write_xing 1; derivative of exact local original, no new music",
+        "probe": {
+          "codec_name": "mp3",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "46.000000"
+        }
+      }
+    }
+  ],
+  "note": "Original author-local soundtrack recovered unchanged. MP3 only as codec fallback; exact original OGG preferred. No claim of independent rights review or release approval.",
+  "originalListeningEvidence": {
+    "reviewType": "HUMAN",
+    "overallVerdict": "PASS",
+    "status": "ACCEPTED",
+    "reviewedAt": "2026-10-06",
+    "reviewedAudioSourceHead": "ff9394433445856c951f19484a5139dc47d951aa",
+    "evidenceSha256": "362d0cce7114c02f0241d15dee02b5458a03bcad85681ff9fe129978ee4525d4",
+    "matchedOriginalTracks": 8,
+    "repairRequests": []
+  },
+  "originalSceneCueMap": {
+    "s01": "main-theme",
+    "s02": "road",
+    "s03": "main-theme",
+    "s04": "iceland-calm",
+    "s05": "road",
+    "s06": "iceland-calm",
+    "s07": "cafe",
+    "s08": "main-theme",
+    "s09": "iceland-calm",
+    "s10": "road",
+    "s11": "tension",
+    "s12": "cafe",
+    "s13": "iceland-calm",
+    "s14": "iceland-calm",
+    "s15": "iceland-calm",
+    "s16": "sad",
+    "s17": "cafe",
+    "s18": "romantic",
+    "s19": "romantic",
+    "s20": "cafe",
+    "s21": "tension",
+    "s22": "road",
+    "s23": "iceland-calm",
+    "s24": "iceland-calm",
+    "s25": "tension",
+    "s26": "tension",
+    "s27": "iceland-calm",
+    "s28": "iceland-calm",
+    "s29": "romantic",
+    "s30": "romantic",
+    "s31": "sad",
+    "s32": "tension",
+    "s33": "tension",
+    "s34": "tension",
+    "s35": "tension",
+    "s36": "road",
+    "s37": "tension",
+    "s38": "romantic",
+    "s39": "romantic",
+    "s40": "tension",
+    "s41": "main-theme",
+    "s42": "romantic",
+    "s43": "tension",
+    "s44": "ending",
+    "s45": "ending",
+    "s46": "ending",
+    "s47": "ending",
+    "s48": "ending",
+    "s49": "main-theme",
+    "s50": "iceland-calm",
+    "s51": "cafe",
+    "s52": "sad",
+    "s53": "iceland-calm",
+    "s54": "sad",
+    "s55": "sad",
+    "s56": "main-theme",
+    "s57": "iceland-calm",
+    "s58": "cafe",
+    "s59": "sad",
+    "s60": "sad",
+    "s61": "sad",
+    "s62": "iceland-calm",
+    "s63": "iceland-calm",
+    "s64": "iceland-calm",
+    "s65": "cafe",
+    "s66": "iceland-calm"
+  },
+  "originalCueMapSourceSha256": "8b13511a15cee601fbb72940531b421656f80f054515d2b9590a7352f42d232d"
+}

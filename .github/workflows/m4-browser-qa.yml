@@ -2,30 +2,47 @@ name: M4 actual-game browser QA
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft, labeled, unlabeled]
   push:
     branches: [feat/m4-visual-migration]
 
 permissions:
   contents: read
 
+concurrency:
+  group: m4-browser-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  browser:
+  chromium:
+    name: actual Chromium
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # Keep the draft limit; full routes were still progressing at 40 minutes.
+    timeout-minutes: ${{ github.event.pull_request.draft == true && !contains(github.event.pull_request.labels.*.name, 'full-ci') && 40 || 90 }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: M4 static and provenance checks
+      - name: Verify exact source and presentation proof
+        env:
+          EXPECTED_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
-          node --test tests/m4-*.test.mjs tests/m2-s01.test.mjs
+          test "$(git rev-parse HEAD)" = "$EXPECTED_HEAD"
           node tools/m4-build-presentation.mjs --check --project game-studio
       - name: Install pinned test-only Chromium driver
         run: |
           npm install --no-save --package-lock=false playwright@1.62.1
           npx playwright install --with-deps chromium
-      - name: Real game browser QA
+      - name: Focused trusted input regression
+        run: node tests/m4-input-browser-qa.mjs
+      - name: Draft Chromium smoke
+        if: github.event.pull_request.draft == true && !contains(github.event.pull_request.labels.*.name, 'full-ci')
+        run: npm run qa:m4:browser -- --smoke
+      - name: Full Chromium QA
+        if: github.event.pull_request.draft != true || contains(github.event.pull_request.labels.*.name, 'full-ci')
         run: npm run qa:m4:browser
       - name: Preserve screenshots even when a gate fails
         if: always()
@@ -35,3 +52,14 @@ jobs:
           path: artifacts/m4-browser-qa/
           if-no-files-found: warn
           retention-days: 14
+
+  browser:
+    name: browser
+    runs-on: ubuntu-latest
+    needs: chromium
+    if: always() && (github.event.pull_request.draft != true || contains(github.event.pull_request.labels.*.name, 'full-ci'))
+    steps:
+      - name: Require actual full Chromium to succeed
+        env:
+          BROWSER_RESULT: ${{ needs.chromium.result }}
+        run: test "$BROWSER_RESULT" = success

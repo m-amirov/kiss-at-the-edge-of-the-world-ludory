@@ -1,0 +1,89 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s02-eric-damir-van-conversation",
+      "ru": "Эрик продолжает вести фургон, Дамир улыбается на разговор друзей",
+      "en": "Eric keeps driving as Damir begins to smile during the group conversation",
+      "refs": [
+        "eric-master",
+        "damir-master",
+        "s02-eric-nick-radio-dialogue",
+        "s02-damir-appointment-in-van"
+      ],
+      "beats": [
+        "s02-road-26",
+        "s02-road-27",
+        "s02-road-28",
+        "s02-road-29",
+        "s02-road-30",
+        "s02-road-31"
+      ],
+      "landscapeSha": "ded3a57cfa68b0b7ddef48064ab577c58ffcc8ea7af6052f110af259c5e34474",
+      "portraitSha": "e432c88543a1900502e4517d98cbc675d8da67d92c46debacf0de195ee817c5e"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s02-road-26",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-damir-van-conversation"
+    },
+    {
+      "beat": "s02-road-27",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-damir-van-conversation"
+    },
+    {
+      "beat": "s02-road-28",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-damir-van-conversation"
+    },
+    {
+      "beat": "s02-road-29",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-damir-van-conversation"
+    },
+    {
+      "beat": "s02-road-30",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-damir-van-conversation"
+    },
+    {
+      "beat": "s02-road-31",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-damir-van-conversation"
+    }
+  ]
+}

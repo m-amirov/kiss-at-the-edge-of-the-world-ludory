@@ -3,6 +3,10 @@ name: M3 canonical narrative QA
 on:
   pull_request:
     branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft, labeled, unlabeled]
+
+  push:
+    branches: [feat/m4-visual-migration]
 
 permissions:
   contents: read
@@ -12,15 +16,72 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  narrative:
+  draft:
+    name: narrative draft
+    if: github.event.pull_request.draft == true && !contains(github.event.pull_request.labels.*.name, 'full-ci')
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 2
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Check authored story syntax
-        run: node --check game/src/story.js
-      - name: Full canonical narrative suite
-        run: npm test
+      - name: Verify exact draft head and run targeted tests
+        env:
+          EXPECTED_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+          CI_BEFORE: ${{ github.event.before }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$EXPECTED_HEAD"
+          node --check game/src/story.js
+          node --check game-studio/src/story.js
+          if [[ "$CI_BEFORE" =~ ^[0-9a-f]{40}$ && ! "$CI_BEFORE" =~ ^0+$ ]] && ! git cat-file -e "$CI_BEFORE^{commit}"; then
+            git fetch --no-tags --depth=1 origin "$CI_BEFORE"
+          fi
+          node tools/ci-draft-tests.mjs
+
+  narrative-shard:
+    name: narrative shard ${{ matrix.shard }}
+    if: github.event.pull_request.draft != true || contains(github.event.pull_request.labels.*.name, 'full-ci')
+    runs-on: ubuntu-latest
+    # Run 51626704487 exhausted 90 minutes on shard 4 before the long
+    # cross-chapter matrices reported results. Isolate those files with
+    # bounded extra time; no route, assertion or test file is skipped.
+    timeout-minutes: ${{ matrix.shard == 'interactions-early' && 240 || matrix.shard == 'interactions-late' && 180 || 90 }}
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, finale, interactions-early, interactions-late]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify tested source and story syntax
+        env:
+          EXPECTED_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$EXPECTED_HEAD"
+          node --check game/src/story.js
+          node --check game-studio/src/story.js
+      - name: Canonical narrative suite shard
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: node tools/ci-full-shard.mjs "$SHARD"
+
+  narrative:
+    name: narrative
+    runs-on: ubuntu-latest
+    needs: narrative-shard
+    if: always() && (github.event.pull_request.draft != true || contains(github.event.pull_request.labels.*.name, 'full-ci'))
+    steps:
+      - name: Require all full shards to succeed
+        env:
+          SHARD_RESULT: ${{ needs.narrative-shard.result }}
+        run: |
+          echo "Full narrative matrix result: $SHARD_RESULT"
+          test "$SHARD_RESULT" = success

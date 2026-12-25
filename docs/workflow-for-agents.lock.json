@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "https://github.com/m-amirov/workflow-for-agents",
+  "sourceCommit": "74eb02f6e58fcd793e2353593d0569cc45a6d336",
+  "installationMode": "committed-project-snapshot",
+  "installerManaged": false,
+  "skills": [
+    {
+      "sourcePath": "skills/development/git-workflow/SKILL.md",
+      "projectPath": ".agents/skills/git-workflow/SKILL.md",
+      "sourceGitBlobSha": "bd1126a9482a6ebb5b351ca1d85ff51ac71ce606"
+    },
+    {
+      "sourcePath": "skills/development/root-cause-debugging/SKILL.md",
+      "projectPath": ".agents/skills/root-cause-debugging/SKILL.md",
+      "sourceGitBlobSha": "ead7a38b82ce4e333557c1ec336b807417a3acb1"
+    },
+    {
+      "sourcePath": "skills/testing/regression-testing/SKILL.md",
+      "projectPath": ".agents/skills/regression-testing/SKILL.md",
+      "sourceGitBlobSha": "eb1cd455aa152bc65d1319ce0100e0e9ebccc7b6"
+    },
+    {
+      "sourcePath": "skills/testing/browser-qa/SKILL.md",
+      "projectPath": ".agents/skills/browser-qa/SKILL.md",
+      "sourceGitBlobSha": "1f22a1d5a9a4cd3ce0eab6de2f2dcb0578a02287"
+    },
+    {
+      "sourcePath": "skills/testing/release-verification/SKILL.md",
+      "projectPath": ".agents/skills/release-verification/SKILL.md",
+      "sourceGitBlobSha": "3352e8e3952755c6786cf6997277b50cd2719b47"
+    },
+    {
+      "sourcePath": "skills/testing/verification/SKILL.md",
+      "projectPath": ".agents/skills/verification/SKILL.md",
+      "sourceGitBlobSha": "91ba8ff70ffb6aee02fb6538e1eb436f30ed2260"
+    }
+  ]
+}

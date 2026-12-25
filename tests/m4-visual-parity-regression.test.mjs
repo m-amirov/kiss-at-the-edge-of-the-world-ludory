@@ -21,6 +21,22 @@ test('primary menu action names the actual fresh or restored runtime state', asy
   assert.equal(originalMenuActionLabel(true), 'Продолжить чтение');
 });
 
+test('menu follows only the validated native save or restore status, in either language', async () => {
+  const { originalSaveAvailableFromRuntimeStatus } = await import(ui.href);
+  for (const status of ['Сохранено', 'Сохранение восстановлено', 'Saved', 'Save restored']) {
+    assert.equal(originalSaveAvailableFromRuntimeStatus(status), true, status);
+  }
+  for (const status of ['История запущена', 'Story started', 'Сохранения недоступны',
+    'Saving is unavailable', 'Не удалось восстановить сохранение. Исходная запись не изменена.',
+    'Could not restore your save. The original record was kept.', '', 'unrecognized status']) {
+    assert.equal(originalSaveAvailableFromRuntimeStatus(status, true), false, status);
+  }
+  for (const status of ['Не удалось сохранить', 'Could not save']) {
+    assert.equal(originalSaveAvailableFromRuntimeStatus(status, false), false, status);
+    assert.equal(originalSaveAvailableFromRuntimeStatus(status, true), true, status);
+  }
+});
+
 test('reader parity keeps the menu first, keeps runtime utilities real, and protects mobile artwork', async () => {
   const source = await readFile(css, 'utf8');
   assert.match(source, /\.reader-chrome\s*\{[^}]*left:\s*0/s);
@@ -63,7 +79,9 @@ test('approved mobile CG compositions are explicit and keep the runtime controls
   assert.match(source, /data-original-cg-composition\][\s\S]*?object-fit:\s*contain/);
   assert.match(source, /data-original-cg-mobile-fallback="true"[\s\S]*?\.ludory-narrative__background[\s\S]*?object-fit:\s*cover/);
   assert.match(source, /data-original-cg-mobile-fallback="true"[\s\S]*?object-position:\s*center center/);
-  assert.match(source, /--original-cg-safe-top:\s*max\(58px,[\s\S]*?env\(safe-area-inset-top/);
+  assert.match(source, /--original-cg-safe-top:\s*0px/);
+  assert.match(source, /\.reader-chrome\s*\{[^}]*background:\s*transparent/);
+  assert.match(source, /\.reader-chrome\s*\{[^}]*env\(safe-area-inset-top/);
   assert.match(source, /data-original-cg-media="vis-s39-alice-damir-cafe-walk\.png"\]\[data-original-cg-source-mode="portrait"\][\s\S]*?\.ludory-narrative__background[\s\S]*?top:\s*var\(--original-cg-safe-top\)/);
   assert.match(source, /data-original-cg-composition\][\s\S]*?top:\s*var\(--original-cg-safe-top\)/);
   assert.match(source, /data-original-cg-mobile-fallback="true"[\s\S]*?\.ludory-narrative__background[\s\S]*?top:\s*0/);
@@ -82,7 +100,11 @@ test('approved mobile CG compositions are explicit and keep the runtime controls
   assert.match(browserQa, /data-original-cg-media/);
   assert.match(browserQa, /scrollIntoViewIfNeeded\(\)/);
   assert.match(browserQa, /action\.y\s*>=\s*-2[\s\S]*?action\.y\s*\+\s*action\.height/);
-  assert.match(browserQa, /navigationBottom[\s\S]*?geometry\.y\s*>=\s*navigationBottom\s*-\s*1/);
+  // The approved floating text HUD overlays full-height artwork; the old
+  // solid navigation bar required a gap above the CG. Assert the new exact
+  // image top and the accessible, transparent, 44px medium-weight controls.
+  assert.match(browserQa, /Math\.abs\(geometry\.y\)\s*<=\s*1/);
+  assert.match(browserQa, /nav\.length\s*>=\s*2\s*&&\s*nav\.every\(e=>e\.width>=44&&e\.height>=44&&e\.border==='0px'&&e\.bg==='rgba\(0, 0, 0, 0\)'&&e\.weight==='500'\)/);
 });
 
 test('S39 active artwork follows canonical paragraph beats without UI page-count coupling', async () => {
@@ -93,13 +115,18 @@ test('S39 active artwork follows canonical paragraph beats without UI page-count
   assert.match(authored[0], /^Они вышли из гостевого дома/u);
   assert.match(authored[1], /^В кафе они заказали/u);
   assert.match(authored[2], /^У Дамира зазвонил телефон/u);
-  assert.equal(presentation.beats['s39-active-01'][0].background, 's39-alice-damir-cafe-walk');
-  assert.equal(presentation.beats['s39-active-01'][0].cg, undefined);
+  assert.equal(presentation.beats['s39-active-01'][0].id, 'visual-s39-alice-damir-walk-prelude-1');
+  assert.equal(presentation.beats['s39-active-01'][0].cg.mediaId, 's39-alice-damir-musical-postcard-shop');
+  assert.equal(presentation.beats['s39-active-01'][0].cg.mode, 'replace-stage');
+  assert.equal(presentation.beats['s39-active-01'][0].background, undefined);
   for (const id of ['s39-active-02', 's39-active-03']) {
     assert.equal(presentation.beats[id][0].cg.mediaId, 's39-alice-damir-cafe');
     assert.equal(presentation.beats[id][0].cg.mode, 'replace-stage');
   }
   // The paused-route opening is already in the café; do not move its cue.
   assert.equal(presentation.beats['s39-paused-01'][0].cg.mediaId, 's39-alice-damir-cafe');
-  assert.equal(presentation.beats['s39-common-01'][0].background, 's39-alice-damir-cafe-walk');
+  assert.equal(presentation.beats['s39-common-01'][0].id, 'visual-s39-alice-damir-cafe-walk-1');
+  assert.equal(presentation.beats['s39-common-01'][0].cg.mediaId, 's39-damir-invites-alice-to-buy-bread');
+  assert.equal(presentation.beats['s39-common-01'][0].cg.mode, 'replace-stage');
+  assert.equal(presentation.beats['s39-common-01'][0].background, undefined);
 });

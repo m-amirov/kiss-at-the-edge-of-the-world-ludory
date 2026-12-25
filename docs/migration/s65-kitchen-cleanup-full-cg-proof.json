@@ -1,0 +1,35 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s65-group-cleans-unlocked-kitchen",
+      "ru": "Четверо друзей убирают только что открытую кухню",
+      "en": "Four friends clean the newly unlocked kitchen together",
+      "refs": [
+        "alice-master",
+        "eric-master",
+        "nick-master",
+        "damir-master",
+        "guesthouse-common-kitchen-evening"
+      ],
+      "beats": [
+        "s65-guesthouse-48"
+      ],
+      "landscapeSha": "94d5f803deef0a091ec8f9474522f75e986cfe6ba37dc463a8231b90a8ad2965",
+      "portraitSha": "a2687eac4f3bf4993dc16518e4fd7835ca8867b5b33c3e8c922deaa043626b70"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s65-guesthouse-48",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-group-cleans-unlocked-kitchen"
+    }
+  ]
+}

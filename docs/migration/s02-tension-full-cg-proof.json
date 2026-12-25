@@ -1,0 +1,156 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s02-cafe-damir-tension",
+      "ru": "Разговор Алисы и Дамира становится серьёзным, остальные дают им пространство",
+      "en": "The café conversation between Alice and Damir becomes serious as the others give them space",
+      "refs": [
+        "alice-master",
+        "eric-master",
+        "nick-master",
+        "damir-master",
+        "s02-group-interview-at-cafe"
+      ],
+      "beats": [
+        "s02-road-54",
+        "s02-road-55",
+        "s02-road-56",
+        "s02-road-57",
+        "s02-road-58",
+        "s02-road-59",
+        "s02-road-60",
+        "s02-road-61",
+        "s02-road-62",
+        "s02-career-choice",
+        "s02-people-01",
+        "s02-people-02"
+      ],
+      "landscapeSha": "9d3d0614f7ba504968f70888aa8ad90141db361339e6a55362c2e9809264ae04",
+      "portraitSha": "e415a5320d923e9cc4ee9b60b5d684a7db57b03bdd7e6a21d94de39dabbc8eb8"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s02-road-54",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-damir-tension"
+    },
+    {
+      "beat": "s02-road-55",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-damir-tension"
+    },
+    {
+      "beat": "s02-road-56",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-damir-tension"
+    },
+    {
+      "beat": "s02-road-57",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-damir-tension"
+    },
+    {
+      "beat": "s02-road-58",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-damir-tension"
+    },
+    {
+      "beat": "s02-road-59",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-damir-tension"
+    },
+    {
+      "beat": "s02-road-60",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-damir-tension"
+    },
+    {
+      "beat": "s02-road-61",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-damir-tension"
+    },
+    {
+      "beat": "s02-road-62",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-damir-tension"
+    },
+    {
+      "beat": "s02-career-choice",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-damir-tension"
+    },
+    {
+      "beat": "s02-people-01",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-damir-tension"
+    },
+    {
+      "beat": "s02-people-02",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-damir-tension"
+    }
+  ]
+}

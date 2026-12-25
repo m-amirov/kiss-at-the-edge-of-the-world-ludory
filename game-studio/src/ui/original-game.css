@@ -23,13 +23,27 @@ body.original-game {
 html[data-mobile-preference="portrait"] body.original-game { display: block; height: 100dvh; }
 body.original-game #game { width: 100%; height: 100dvh; min-height: 0; overflow: hidden; }
 
+/* These are the game's interactive surfaces, not the surrounding browser.
+   Disable native text highlights and iOS image/text callouts; preserve native
+   selection/callouts for real editable fields and do not disable scrolling. */
+body.original-game :is(#game, .reader-chrome, .original-home) {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+body.original-game :is(#game, .reader-chrome, .original-home) :is(input, textarea, select, [contenteditable]:not([contenteditable="false"])) {
+  -webkit-user-select: auto;
+  user-select: auto;
+  -webkit-touch-callout: default;
+}
+
 /* The original game has a translucent top HUD, never a document header. */
 .reader-chrome {
   position: absolute; z-index: 9; inset: 0 auto auto 0; left: 0;
   display: flex; align-items: center; justify-content: flex-start; gap: 14px;
   min-height: 62px;
   padding: max(10px, env(safe-area-inset-top, 0px)) max(14px, env(safe-area-inset-left, 0px));
-  background: linear-gradient(180deg, rgba(12,22,37,.6), transparent);
+  background: transparent;
   pointer-events: none;
 }
 header.reader-chrome { max-width: none; margin: 0; flex-wrap: nowrap; }
@@ -41,13 +55,14 @@ html[data-mobile-preference="portrait"] header.reader-chrome .reader-chrome__act
   overflow: hidden; clip-path: inset(50%); white-space: nowrap;
 }
 .reader-chrome__actions { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 7px; pointer-events: auto; }
+/* Text-only controls float over the illustration with a large invisible touch target. */
 .reader-chrome__actions button {
-  min-height: 44px; border: 1px solid rgba(214,171,126,.63);
-  border-radius: 11px; padding: 7px 11px;
-  color: var(--novel-ink); background: rgba(12,24,32,.68);
-  font: 600 13px/1.2 'Cinematic Manrope',Arial,sans-serif; cursor: pointer;
+  min-height: 44px; min-width: 44px; border: 0; border-radius: 0; padding: 7px 12px;
+  color: #fff8ea; background: transparent; box-shadow: none; backdrop-filter: none;
+  text-shadow: 0 1px 3px #000, 0 2px 6px #000, 0 0 10px rgba(0,0,0,.92);
+  font: 500 14px/1.2 'Cinematic Manrope',Arial,sans-serif; cursor: pointer;
 }
-.reader-chrome__actions button:hover { background: rgba(118,87,68,.93); }
+.reader-chrome__actions button:hover { color: #f3d2a8; background: transparent; }
 .reader-chrome__actions button:focus-visible { outline: 2px solid #f3d2a8; outline-offset: 2px; }
 .reader-status {
   position: absolute; width: 1px; height: 1px;
@@ -57,7 +72,7 @@ html[data-mobile-preference="portrait"] header.reader-chrome .reader-chrome__act
 /* Source menu geometry: editorial title column over the admitted original cover. */
 .original-home {
   position: fixed; z-index: 25; inset: 0;
-  display: flex; align-items: center; overflow-y: auto;
+  display: flex; align-items: safe center; overflow-y: auto;
   padding: clamp(28px,6vw,88px) clamp(22px,8vw,150px);
   background-color: #0c1722;
   background-image: linear-gradient(90deg,rgba(5,13,20,.92),rgba(5,13,20,.66) 42%,rgba(5,13,20,.12) 78%),
@@ -93,6 +108,16 @@ html[data-mobile-preference="portrait"] header.reader-chrome .reader-chrome__act
 .original-home__secondary button { flex: 1 1 auto; }
 .original-home__settings { padding: 15px 0; color: #f4dabb; }
 .original-home__settings button { min-height: 44px; margin: 0 8px 8px 0; }
+.original-home__settings label { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 12px; }
+.original-home__settings input[type=range] { width: min(220px,100%); min-height: 44px; accent-color: #e8be9c; }
+@media (min-width: 681px) and (max-height: 760px) {
+  .original-home:has(.original-home__settings:not([hidden])) { padding-block: 24px; }
+  .original-home:has(.original-home__settings:not([hidden])) h1 { font-size: clamp(44px,5vw,56px); margin: 6px 0 10px; }
+  .original-home:has(.original-home__settings:not([hidden])) .original-home__summary { font-size: 16px; line-height: 1.4; }
+  .original-home:has(.original-home__settings:not([hidden])) .original-home__actions { margin-top: 12px; }
+  .original-home:has(.original-home__settings:not([hidden])) button { min-height: 44px; }
+  .original-home:has(.original-home__settings:not([hidden])) .original-home__settings { padding-block: 8px; }
+}
 body.original-game[data-reading-size="large"] #game .ludory-narrative__panel > p { font-size: clamp(20px,2.6vw,25px); }
 
 /* Higher specificity overrides renderer-scoped defaults without editing them. */
@@ -106,6 +131,8 @@ body.original-game #game .ludory-narrative__stage {
   position: absolute; z-index: 0; inset: 0; overflow: hidden;
   background: radial-gradient(ellipse at 67% 20%,#466276 0%,#273e50 39%,#152331 78%,#0d1723 100%);
 }
+body.original-game #game .original-stage-hold { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: none; }
+body.original-game #game .ludory-narrative__stage[data-original-stage-holding]::after { z-index: 3; }
 body.original-game #game .ludory-narrative__stage::after {
   content: ''; position: absolute; z-index: 1; inset: 0; pointer-events: none;
   background: linear-gradient(180deg,rgba(4,12,18,.2),rgba(6,15,22,.1) 42%,rgba(6,15,22,.8) 92%);
@@ -116,7 +143,7 @@ body.original-game #game .ludory-narrative__cg {
   object-fit: cover; object-position: var(--focus,50% 50%);
 }
 body.original-game #game .ludory-narrative__portrait {
-  position: absolute; bottom: 0; width: min(31vw,360px); height: 83%;
+  position: absolute; bottom: 0; width: min(44vw,720px); height: 90%;
   object-fit: contain; object-position: center bottom;
   filter: drop-shadow(0 14px 18px rgba(0,0,0,.46));
 }
@@ -145,14 +172,17 @@ body.original-game #game .ludory-narrative__panel h2 {
 }
 body.original-game #game .ludory-narrative__toolbar {
   position: fixed; z-index: 10;
-  top: max(13px,env(safe-area-inset-top,0px));
+  top: max(10px,env(safe-area-inset-top,0px));
   right: max(13px,env(safe-area-inset-right,0px));
   display: flex; width: auto; margin: 0; gap: 8px;
 }
 body.original-game #game .ludory-narrative__toolbar button {
-  min-height: 44px; padding: 7px 11px; border-radius: 11px;
-  background: rgba(12,24,32,.68); font: 600 13px/1.2 'Cinematic Manrope',Arial,sans-serif;
+  min-height: 44px; min-width: 44px; padding: 7px 12px; border: 0; border-radius: 0;
+  background: transparent; color: #fff8ea; box-shadow: none; backdrop-filter: none;
+  text-shadow: 0 1px 3px #000, 0 2px 6px #000, 0 0 10px rgba(0,0,0,.92);
+  font: 500 14px/1.2 'Cinematic Manrope',Arial,sans-serif; cursor: pointer;
 }
+body.original-game #game .ludory-narrative__toolbar button:hover { color: #f3d2a8; background: transparent; }
 body.original-game #game .ludory-narrative__actions {
   display: flex; flex-direction: column; align-items: stretch; gap: 11px; margin-top: 11px;
 }
@@ -209,9 +239,10 @@ body.original-game #game .ludory-narrative button:focus-visible { outline: 2px s
   .reader-chrome { gap: 5px; min-height: 55px; padding-inline: 12px; }
   .reader-chrome__title { font-size: 12px; max-width: 95px; }
   .reader-chrome__actions { gap: 4px; }
-  .reader-chrome__actions button { min-height: 44px; padding: 6px 7px; font-size: 11px; }
+  .reader-chrome__actions button { min-height: 44px; padding: 6px 10px; font-size: 14px; }
   body.original-game #game .ludory-narrative__stage {
-    --original-cg-safe-top: max(58px, calc(env(safe-area-inset-top, 0px) + 48px));
+    /* Art extends behind independently floating controls; only controls respect safe-area insets. */
+    --original-cg-safe-top: 0px;
   }
   body.original-game #game .ludory-narrative__cg {
     z-index: 1; object-fit: contain; object-position: center top; background: transparent;
@@ -271,9 +302,11 @@ body.original-game #game .ludory-narrative button:focus-visible { outline: 2px s
     padding: 46px 16px max(18px,env(safe-area-inset-bottom,0px));
   }
   body.original-game #game .ludory-narrative__panel > p { font-size: 17px; }
-  body.original-game #game .ludory-narrative__portrait { width: 58vw; height: 72%; }
-  body.original-game #game .ludory-narrative__portrait[data-slot="left"] { left: -6%; }
-  body.original-game #game .ludory-narrative__portrait[data-slot="right"] { right: -6%; }
+  body.original-game #game .ludory-narrative__portrait { width: 76vw; height: 82%; bottom: 13%; }
+  body.original-game #game .ludory-narrative__portrait[data-slot="left"] { left: -9%; }
+  body.original-game #game .ludory-narrative__portrait[data-slot="right"] { right: -9%; }
+  /* Keep three-character introductions readable on narrow displays. */
+  body.original-game #game .ludory-narrative__stage:has(.ludory-narrative__portrait[data-slot="center"]) .ludory-narrative__portrait { width: 62vw; bottom: 18%; }
   body.original-game #game .ludory-narrative__toolbar { top: max(10px,env(safe-area-inset-top,0px)); }
 }
 @media (max-width: 390px) {
@@ -282,6 +315,8 @@ body.original-game #game .ludory-narrative button:focus-visible { outline: 2px s
   body.original-game #game .ludory-narrative__panel { max-height: min(64dvh,560px); }
 }
 @media (max-width: 900px) and (max-height: 450px) and (orientation: landscape) {
+  /* A reserved top banner can make a landscape phone unusually short. Keep character faces in the visible upper frame. */
+  body.original-game #game .ludory-narrative__cg { object-position: center top; }
   body.original-game #game .ludory-narrative__panel { max-height: 80dvh; padding-top: 35px; }
   body.original-game #game .ludory-narrative__toolbar { top: 12px; }
 }

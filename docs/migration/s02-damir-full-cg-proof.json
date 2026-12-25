@@ -1,0 +1,121 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s02-damir-appointment-in-van",
+      "ru": "Дамир читает сообщение о встрече в фургоне",
+      "en": "Damir reads the meeting appointment in the van",
+      "refs": [
+        "damir-master",
+        "s01-road-trip-van-interior",
+        "s02-eric-nick-radio-dialogue"
+      ],
+      "beats": [
+        "s02-road-21",
+        "s02-road-22",
+        "s02-road-23",
+        "s02-road-24",
+        "s02-road-25",
+        "s02-c90-prompt",
+        "s02-c90-choice",
+        "s02-c90-answer-a-01",
+        "s02-c90-answer-b-01"
+      ],
+      "landscapeSha": "571c3055ee08531f270f86d127a05d63eee5693959a0cc0b8d31f8d1ce77cb87",
+      "portraitSha": "5a72f7a04d8fbe530ba3d5e301f49ec30f20898c80510d5304752ea508610e41"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s02-road-21",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-damir-appointment-in-van"
+    },
+    {
+      "beat": "s02-road-22",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-damir-appointment-in-van"
+    },
+    {
+      "beat": "s02-road-23",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-damir-appointment-in-van"
+    },
+    {
+      "beat": "s02-road-24",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-damir-appointment-in-van"
+    },
+    {
+      "beat": "s02-road-25",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-damir-appointment-in-van"
+    },
+    {
+      "beat": "s02-c90-prompt",
+      "before": [
+        {
+          "id": "original-prompt-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-damir-appointment-in-van"
+    },
+    {
+      "beat": "s02-c90-choice",
+      "before": [
+        {
+          "id": "original-s02-road-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-damir-appointment-in-van"
+    },
+    {
+      "beat": "s02-c90-answer-a-01",
+      "before": [
+        {
+          "id": "original-s02-road-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-damir-appointment-in-van"
+    },
+    {
+      "beat": "s02-c90-answer-b-01",
+      "before": [
+        {
+          "id": "original-s02-road-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-damir-appointment-in-van"
+    }
+  ]
+}

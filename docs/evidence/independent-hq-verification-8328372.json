@@ -1,0 +1,4391 @@
+{
+  "sourceDigest": "75a244e915dd13ee0aee1b6922ead5cbe42a84d5055f9c24e2a4d6df72737136",
+  "head": "8328372ac51e3451f210ef5a211f44a8e720e33d",
+  "sourceFilesVerified": 1226,
+  "newSourceFiles": [
+    "assets/vis-s02-alice-route-map-in-van-portrait.png",
+    "assets/vis-s02-alice-route-map-in-van.png",
+    "assets/vis-s03-alice-career-notebook-portrait.png",
+    "assets/vis-s03-alice-career-notebook.png",
+    "assets/vis-s03-alice-editor-morning-call-portrait.png",
+    "assets/vis-s03-alice-editor-morning-call.png",
+    "assets/vis-s04-alice-damir-understood-silence-portrait.png",
+    "assets/vis-s04-alice-damir-understood-silence.png",
+    "assets/vis-s04-alice-eric-overheard-question-portrait.png",
+    "assets/vis-s04-alice-eric-overheard-question.png",
+    "assets/vis-s04-alice-nick-water-path-portrait.png",
+    "assets/vis-s04-alice-nick-water-path.png",
+    "assets/vis-s04-alice-reviews-consented-clip-portrait.png",
+    "assets/vis-s04-alice-reviews-consented-clip.png",
+    "assets/vis-s04-damir-alice-walk-conversation-portrait.png",
+    "assets/vis-s04-damir-alice-walk-conversation.png",
+    "assets/vis-s04-damir-hat-joke-portrait.png",
+    "assets/vis-s04-damir-hat-joke.png",
+    "assets/vis-s04-four-friends-chocolate-bench-portrait.png",
+    "assets/vis-s04-four-friends-chocolate-bench.png",
+    "assets/vis-s04-four-friends-timer-photo-portrait.png",
+    "assets/vis-s04-four-friends-timer-photo.png",
+    "assets/vis-s04-four-friends-windy-trail-portrait.png",
+    "assets/vis-s04-four-friends-windy-trail.png",
+    "assets/vis-s04-group-discovers-red-mitten-portrait.png",
+    "assets/vis-s04-group-discovers-red-mitten.png",
+    "assets/vis-s04-mitten-left-on-post-portrait.png",
+    "assets/vis-s04-mitten-left-on-post.png",
+    "assets/vis-s04-nick-asks-camera-consent-portrait.png",
+    "assets/vis-s04-nick-asks-camera-consent.png",
+    "assets/vis-s04-nick-camera-away-portrait.png",
+    "assets/vis-s04-nick-camera-away.png",
+    "assets/vis-s04-nick-holds-lost-mitten-portrait.png",
+    "assets/vis-s04-nick-holds-lost-mitten.png",
+    "assets/vis-s04-nick-shows-mitten-frame-portrait.png",
+    "assets/vis-s04-nick-shows-mitten-frame.png",
+    "assets/vis-s04-return-van-nick-wakes-portrait.png",
+    "assets/vis-s04-return-van-nick-wakes.png",
+    "assets/vis-s04-return-van-quiet-conversation-portrait.png",
+    "assets/vis-s04-return-van-quiet-conversation.png",
+    "assets/vis-s65-alice-eric-private-pause-portrait.png",
+    "assets/vis-s65-alice-eric-private-pause.png",
+    "assets/vis-s65-alice-photographs-sign-portrait.png",
+    "assets/vis-s65-alice-photographs-sign.png",
+    "assets/vis-s65-barefoot-nick-enters-portrait.png",
+    "assets/vis-s65-barefoot-nick-enters.png",
+    "assets/vis-s65-damir-arrives-with-nuts-portrait.png",
+    "assets/vis-s65-damir-arrives-with-nuts.png",
+    "assets/vis-s65-eric-bun-before-sharing-portrait.png",
+    "assets/vis-s65-eric-bun-before-sharing.png",
+    "assets/vis-s65-group-cleans-unlocked-kitchen-portrait.png",
+    "assets/vis-s65-group-cleans-unlocked-kitchen.png",
+    "assets/vis-s65-midnight-four-friends-laugh-portrait.png",
+    "assets/vis-s65-midnight-four-friends-laugh.png",
+    "assets/vis-s65-nick-accidental-frame-consent-portrait.png",
+    "assets/vis-s65-nick-accidental-frame-consent.png",
+    "assets/vis-s65-nick-asks-photo-permission-portrait.png",
+    "assets/vis-s65-nick-asks-photo-permission.png",
+    "src/ui/autosave.js"
+  ],
+  "changedSourceFiles": [
+    "narrative-assets.json",
+    "src/presentation.js",
+    "src/story.js",
+    "src/ui/original-game-ui.js",
+    "src/ui/original-game.css",
+    "src/ui/reader-pagination.js"
+  ],
+  "allOriginalAssetsUnchanged": true,
+  "firstEpisodeScenes": 84,
+  "firstEpisodeBeats": 531,
+  "mandatoryAssets": 143,
+  "archives": {
+    "yandex": {
+      "zipBytes": 99382230,
+      "expandedBytes": 99174530,
+      "sha256": "d952b977c89f0abebe66863cafcbeba9c17ca34516c08fd2c9b9fc4c56d568c5",
+      "members": 1116,
+      "headroomBytes": 825470,
+      "imageDecodes": 1099,
+      "verifiedAudioOriginalBytes": 8,
+      "sourcePreservedOmittedRedundantOggs": 8,
+      "derivations": 1075,
+      "tiers": {
+        "preserved": 10,
+        "compact": 885,
+        "episode": 141,
+        "baseline": 39
+      },
+      "mandatory": [
+        {
+          "source": "assets/vis-s01-alice-carousel-phone-portrait.png",
+          "derived": "assets/vis-s01-alice-carousel-phone-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 145108
+        },
+        {
+          "source": "assets/vis-s01-alice-carousel-phone.png",
+          "derived": "assets/vis-s01-alice-carousel-phone.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 158928
+        },
+        {
+          "source": "assets/vis-s01-alice-damir-back-seat-portrait.png",
+          "derived": "assets/vis-s01-alice-damir-back-seat-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 116110
+        },
+        {
+          "source": "assets/vis-s01-alice-damir-back-seat.png",
+          "derived": "assets/vis-s01-alice-damir-back-seat.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 187886
+        },
+        {
+          "source": "assets/vis-s01-alice-eric-front-seat-portrait.png",
+          "derived": "assets/vis-s01-alice-eric-front-seat-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 76482
+        },
+        {
+          "source": "assets/vis-s01-alice-eric-front-seat.png",
+          "derived": "assets/vis-s01-alice-eric-front-seat.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 138632
+        },
+        {
+          "source": "assets/vis-s01-alice-eric-nick-arrival-portrait.png",
+          "derived": "assets/vis-s01-alice-eric-nick-arrival-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 217300
+        },
+        {
+          "source": "assets/vis-s01-alice-eric-nick-arrival.png",
+          "derived": "assets/vis-s01-alice-eric-nick-arrival.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 230752
+        },
+        {
+          "source": "assets/vis-s01-alice-nick-back-seat-portrait.png",
+          "derived": "assets/vis-s01-alice-nick-back-seat-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 119008
+        },
+        {
+          "source": "assets/vis-s01-alice-nick-back-seat.png",
+          "derived": "assets/vis-s01-alice-nick-back-seat.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 190654
+        },
+        {
+          "source": "assets/vis-s01-alice-nick-first-meeting-portrait.png",
+          "derived": "assets/vis-s01-alice-nick-first-meeting-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 178446
+        },
+        {
+          "source": "assets/vis-s01-alice-nick-first-meeting.png",
+          "derived": "assets/vis-s01-alice-nick-first-meeting.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 209196
+        },
+        {
+          "source": "assets/vis-s01-alice-nick-suitcase-off-belt-portrait.png",
+          "derived": "assets/vis-s01-alice-nick-suitcase-off-belt-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 186196
+        },
+        {
+          "source": "assets/vis-s01-alice-nick-suitcase-off-belt.png",
+          "derived": "assets/vis-s01-alice-nick-suitcase-off-belt.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 199262
+        },
+        {
+          "source": "assets/vis-s01-four-friends-damir-coffee-reunion-portrait.png",
+          "derived": "assets/vis-s01-four-friends-damir-coffee-reunion-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 159066
+        },
+        {
+          "source": "assets/vis-s01-four-friends-damir-coffee-reunion.png",
+          "derived": "assets/vis-s01-four-friends-damir-coffee-reunion.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 194784
+        },
+        {
+          "source": "assets/vis-s01-road-trip-van-interior.webp",
+          "tier": "byte-exact",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "quality": null,
+          "bytes": 211934
+        },
+        {
+          "source": "assets/vis-s02-alice-calls-editor-at-cafe-portrait.png",
+          "derived": "assets/vis-s02-alice-calls-editor-at-cafe-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 192604
+        },
+        {
+          "source": "assets/vis-s02-alice-calls-editor-at-cafe.png",
+          "derived": "assets/vis-s02-alice-calls-editor-at-cafe.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 233266
+        },
+        {
+          "source": "assets/vis-s02-alice-route-map-in-van-portrait.png",
+          "derived": "assets/vis-s02-alice-route-map-in-van-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 148664
+        },
+        {
+          "source": "assets/vis-s02-alice-route-map-in-van.png",
+          "derived": "assets/vis-s02-alice-route-map-in-van.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 191466
+        },
+        {
+          "source": "assets/vis-s02-cafe-alice-damir-respects-boundaries-portrait.png",
+          "derived": "assets/vis-s02-cafe-alice-damir-respects-boundaries-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 170822
+        },
+        {
+          "source": "assets/vis-s02-cafe-alice-damir-respects-boundaries.png",
+          "derived": "assets/vis-s02-cafe-alice-damir-respects-boundaries.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 229016
+        },
+        {
+          "source": "assets/vis-s02-cafe-damir-tension-portrait.png",
+          "derived": "assets/vis-s02-cafe-damir-tension-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 139448
+        },
+        {
+          "source": "assets/vis-s02-cafe-damir-tension.png",
+          "derived": "assets/vis-s02-cafe-damir-tension.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 213282
+        },
+        {
+          "source": "assets/vis-s02-cafe-eric-map-and-alice-notes-portrait.png",
+          "derived": "assets/vis-s02-cafe-eric-map-and-alice-notes-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 206918
+        },
+        {
+          "source": "assets/vis-s02-cafe-eric-map-and-alice-notes.png",
+          "derived": "assets/vis-s02-cafe-eric-map-and-alice-notes.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 260382
+        },
+        {
+          "source": "assets/vis-s02-damir-appointment-in-van-portrait.png",
+          "derived": "assets/vis-s02-damir-appointment-in-van-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 119336
+        },
+        {
+          "source": "assets/vis-s02-damir-appointment-in-van.png",
+          "derived": "assets/vis-s02-damir-appointment-in-van.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 153640
+        },
+        {
+          "source": "assets/vis-s02-eric-damir-van-conversation-portrait.png",
+          "derived": "assets/vis-s02-eric-damir-van-conversation-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 109526
+        },
+        {
+          "source": "assets/vis-s02-eric-damir-van-conversation.png",
+          "derived": "assets/vis-s02-eric-damir-van-conversation.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 176182
+        },
+        {
+          "source": "assets/vis-s02-eric-nick-radio-dialogue-portrait.png",
+          "derived": "assets/vis-s02-eric-nick-radio-dialogue-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 99264
+        },
+        {
+          "source": "assets/vis-s02-eric-nick-radio-dialogue.png",
+          "derived": "assets/vis-s02-eric-nick-radio-dialogue.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 149686
+        },
+        {
+          "source": "assets/vis-s02-expedition-planning-iceland.png",
+          "derived": "assets/vis-s02-expedition-planning-iceland.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 173134
+        },
+        {
+          "source": "assets/vis-s02-group-interview-at-cafe-portrait.png",
+          "derived": "assets/vis-s02-group-interview-at-cafe-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 184010
+        },
+        {
+          "source": "assets/vis-s02-group-interview-at-cafe.png",
+          "derived": "assets/vis-s02-group-interview-at-cafe.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 233344
+        },
+        {
+          "source": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe-portrait.png",
+          "derived": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 235478
+        },
+        {
+          "source": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe.png",
+          "derived": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 253274
+        },
+        {
+          "source": "assets/vis-s02-roadside-cafe.png",
+          "derived": "assets/vis-s02-roadside-cafe.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 195790
+        },
+        {
+          "source": "assets/vis-s03-alice-career-notebook-portrait.png",
+          "derived": "assets/vis-s03-alice-career-notebook-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 148066
+        },
+        {
+          "source": "assets/vis-s03-alice-career-notebook.png",
+          "derived": "assets/vis-s03-alice-career-notebook.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 178050
+        },
+        {
+          "source": "assets/vis-s03-alice-damir-silent-green-crossing-portrait.png",
+          "derived": "assets/vis-s03-alice-damir-silent-green-crossing-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 217224
+        },
+        {
+          "source": "assets/vis-s03-alice-damir-silent-green-crossing.png",
+          "derived": "assets/vis-s03-alice-damir-silent-green-crossing.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 254294
+        },
+        {
+          "source": "assets/vis-s03-alice-damir-walk-to-pharmacy-portrait.png",
+          "derived": "assets/vis-s03-alice-damir-walk-to-pharmacy-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 267660
+        },
+        {
+          "source": "assets/vis-s03-alice-damir-walk-to-pharmacy.png",
+          "derived": "assets/vis-s03-alice-damir-walk-to-pharmacy.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 271694
+        },
+        {
+          "source": "assets/vis-s03-alice-editor-morning-call-portrait.png",
+          "derived": "assets/vis-s03-alice-editor-morning-call-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 132158
+        },
+        {
+          "source": "assets/vis-s03-alice-editor-morning-call.png",
+          "derived": "assets/vis-s03-alice-editor-morning-call.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 167174
+        },
+        {
+          "source": "assets/vis-s03-alice-private-message-entry-portrait.png",
+          "derived": "assets/vis-s03-alice-private-message-entry-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 148598
+        },
+        {
+          "source": "assets/vis-s03-alice-private-message-entry.png",
+          "derived": "assets/vis-s03-alice-private-message-entry.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 196228
+        },
+        {
+          "source": "assets/vis-s03-damir-alice-separate-walk-portrait.png",
+          "derived": "assets/vis-s03-damir-alice-separate-walk-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 197164
+        },
+        {
+          "source": "assets/vis-s03-damir-alice-separate-walk.png",
+          "derived": "assets/vis-s03-damir-alice-separate-walk.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 199336
+        },
+        {
+          "source": "assets/vis-s03-damir-city-crossing-portrait.png",
+          "derived": "assets/vis-s03-damir-city-crossing-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 179054
+        },
+        {
+          "source": "assets/vis-s03-damir-city-crossing.png",
+          "derived": "assets/vis-s03-damir-city-crossing.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 202412
+        },
+        {
+          "source": "assets/vis-s03-damir-pharmacy-purchases-portrait.png",
+          "derived": "assets/vis-s03-damir-pharmacy-purchases-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 118704
+        },
+        {
+          "source": "assets/vis-s03-damir-pharmacy-purchases.png",
+          "derived": "assets/vis-s03-damir-pharmacy-purchases.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 158978
+        },
+        {
+          "source": "assets/vis-s03-damir-pharmacy-receipt-portrait.png",
+          "derived": "assets/vis-s03-damir-pharmacy-receipt-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 175108
+        },
+        {
+          "source": "assets/vis-s03-damir-pharmacy-receipt.png",
+          "derived": "assets/vis-s03-damir-pharmacy-receipt.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 184486
+        },
+        {
+          "source": "assets/vis-s03-damir-portrait-v2.png",
+          "derived": "assets/vis-s03-damir-portrait-v2.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1024,
+            1536
+          ],
+          "dimensions": [
+            960,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 154344
+        },
+        {
+          "source": "assets/vis-s03-damir-waterfront-talk-portrait.png",
+          "derived": "assets/vis-s03-damir-waterfront-talk-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 197860
+        },
+        {
+          "source": "assets/vis-s03-damir-waterfront-talk.png",
+          "derived": "assets/vis-s03-damir-waterfront-talk.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 173224
+        },
+        {
+          "source": "assets/vis-s03-damir.png",
+          "derived": "assets/vis-s03-damir.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 126730
+        },
+        {
+          "source": "assets/vis-s03-group-dinner-ordinary-greeting-portrait.png",
+          "derived": "assets/vis-s03-group-dinner-ordinary-greeting-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 142150
+        },
+        {
+          "source": "assets/vis-s03-group-dinner-ordinary-greeting.png",
+          "derived": "assets/vis-s03-group-dinner-ordinary-greeting.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 164338
+        },
+        {
+          "source": "assets/vis-s03-guesthouse-morning.png",
+          "derived": "assets/vis-s03-guesthouse-morning.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1920,
+            900
+          ],
+          "dimensions": [
+            1600,
+            750
+          ],
+          "quality": 80,
+          "bytes": 75806
+        },
+        {
+          "source": "assets/vis-s04-alice-damir-understood-silence-portrait.png",
+          "derived": "assets/vis-s04-alice-damir-understood-silence-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 200650
+        },
+        {
+          "source": "assets/vis-s04-alice-damir-understood-silence.png",
+          "derived": "assets/vis-s04-alice-damir-understood-silence.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 225122
+        },
+        {
+          "source": "assets/vis-s04-alice-eric-overheard-question-portrait.png",
+          "derived": "assets/vis-s04-alice-eric-overheard-question-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 166394
+        },
+        {
+          "source": "assets/vis-s04-alice-eric-overheard-question.png",
+          "derived": "assets/vis-s04-alice-eric-overheard-question.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 169076
+        },
+        {
+          "source": "assets/vis-s04-alice-guesthouse-empty-draft-portrait.png",
+          "derived": "assets/vis-s04-alice-guesthouse-empty-draft-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 123134
+        },
+        {
+          "source": "assets/vis-s04-alice-guesthouse-empty-draft.png",
+          "derived": "assets/vis-s04-alice-guesthouse-empty-draft.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 149340
+        },
+        {
+          "source": "assets/vis-s04-alice-nick-water-path-portrait.png",
+          "derived": "assets/vis-s04-alice-nick-water-path-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 241974
+        },
+        {
+          "source": "assets/vis-s04-alice-nick-water-path.png",
+          "derived": "assets/vis-s04-alice-nick-water-path.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 224126
+        },
+        {
+          "source": "assets/vis-s04-alice-reviews-consented-clip-portrait.png",
+          "derived": "assets/vis-s04-alice-reviews-consented-clip-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 173342
+        },
+        {
+          "source": "assets/vis-s04-alice-reviews-consented-clip.png",
+          "derived": "assets/vis-s04-alice-reviews-consented-clip.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 199588
+        },
+        {
+          "source": "assets/vis-s04-damir-alice-walk-conversation-portrait.png",
+          "derived": "assets/vis-s04-damir-alice-walk-conversation-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 224942
+        },
+        {
+          "source": "assets/vis-s04-damir-alice-walk-conversation.png",
+          "derived": "assets/vis-s04-damir-alice-walk-conversation.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 257902
+        },
+        {
+          "source": "assets/vis-s04-damir-hat-joke-portrait.png",
+          "derived": "assets/vis-s04-damir-hat-joke-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 153236
+        },
+        {
+          "source": "assets/vis-s04-damir-hat-joke.png",
+          "derived": "assets/vis-s04-damir-hat-joke.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 218758
+        },
+        {
+          "source": "assets/vis-s04-eric-alice-windy-car-door-portrait.png",
+          "derived": "assets/vis-s04-eric-alice-windy-car-door-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 196968
+        },
+        {
+          "source": "assets/vis-s04-eric-alice-windy-car-door.png",
+          "derived": "assets/vis-s04-eric-alice-windy-car-door.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 236820
+        },
+        {
+          "source": "assets/vis-s04-four-friends-chocolate-bench-portrait.png",
+          "derived": "assets/vis-s04-four-friends-chocolate-bench-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            981,
+            1602
+          ],
+          "dimensions": [
+            882,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 235412
+        },
+        {
+          "source": "assets/vis-s04-four-friends-chocolate-bench.png",
+          "derived": "assets/vis-s04-four-friends-chocolate-bench.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 243016
+        },
+        {
+          "source": "assets/vis-s04-four-friends-timer-photo-portrait.png",
+          "derived": "assets/vis-s04-four-friends-timer-photo-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 190940
+        },
+        {
+          "source": "assets/vis-s04-four-friends-timer-photo.png",
+          "derived": "assets/vis-s04-four-friends-timer-photo.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 240288
+        },
+        {
+          "source": "assets/vis-s04-four-friends-windy-trail-portrait.png",
+          "derived": "assets/vis-s04-four-friends-windy-trail-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 246166
+        },
+        {
+          "source": "assets/vis-s04-four-friends-windy-trail.png",
+          "derived": "assets/vis-s04-four-friends-windy-trail.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 251068
+        },
+        {
+          "source": "assets/vis-s04-group-discovers-red-mitten-portrait.png",
+          "derived": "assets/vis-s04-group-discovers-red-mitten-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 154604
+        },
+        {
+          "source": "assets/vis-s04-group-discovers-red-mitten.png",
+          "derived": "assets/vis-s04-group-discovers-red-mitten.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 199164
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-doorway-arrival-portrait.png",
+          "derived": "assets/vis-s04-guesthouse-doorway-arrival-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 213152
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-doorway-arrival.png",
+          "derived": "assets/vis-s04-guesthouse-doorway-arrival.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 276316
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-group-playback-portrait.png",
+          "derived": "assets/vis-s04-guesthouse-group-playback-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 124914
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-group-playback.png",
+          "derived": "assets/vis-s04-guesthouse-group-playback.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 141718
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-luggage-unload-portrait.png",
+          "derived": "assets/vis-s04-guesthouse-luggage-unload-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 194244
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-luggage-unload.png",
+          "derived": "assets/vis-s04-guesthouse-luggage-unload.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 224244
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-parking-wait-portrait.png",
+          "derived": "assets/vis-s04-guesthouse-parking-wait-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 196894
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-parking-wait.png",
+          "derived": "assets/vis-s04-guesthouse-parking-wait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 184112
+        },
+        {
+          "source": "assets/vis-s04-mitten-left-on-post-portrait.png",
+          "derived": "assets/vis-s04-mitten-left-on-post-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 231404
+        },
+        {
+          "source": "assets/vis-s04-mitten-left-on-post.png",
+          "derived": "assets/vis-s04-mitten-left-on-post.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 284424
+        },
+        {
+          "source": "assets/vis-s04-nick-asks-camera-consent-portrait.png",
+          "derived": "assets/vis-s04-nick-asks-camera-consent-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            940,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 171132
+        },
+        {
+          "source": "assets/vis-s04-nick-asks-camera-consent.png",
+          "derived": "assets/vis-s04-nick-asks-camera-consent.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 225928
+        },
+        {
+          "source": "assets/vis-s04-nick-camera-away-portrait.png",
+          "derived": "assets/vis-s04-nick-camera-away-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 190256
+        },
+        {
+          "source": "assets/vis-s04-nick-camera-away.png",
+          "derived": "assets/vis-s04-nick-camera-away.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 224936
+        },
+        {
+          "source": "assets/vis-s04-nick-holds-lost-mitten-portrait.png",
+          "derived": "assets/vis-s04-nick-holds-lost-mitten-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 156592
+        },
+        {
+          "source": "assets/vis-s04-nick-holds-lost-mitten.png",
+          "derived": "assets/vis-s04-nick-holds-lost-mitten.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 217706
+        },
+        {
+          "source": "assets/vis-s04-nick-shows-mitten-frame-portrait.png",
+          "derived": "assets/vis-s04-nick-shows-mitten-frame-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 152788
+        },
+        {
+          "source": "assets/vis-s04-nick-shows-mitten-frame.png",
+          "derived": "assets/vis-s04-nick-shows-mitten-frame.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 198174
+        },
+        {
+          "source": "assets/vis-s04-return-van-nick-wakes-portrait.png",
+          "derived": "assets/vis-s04-return-van-nick-wakes-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 139100
+        },
+        {
+          "source": "assets/vis-s04-return-van-nick-wakes.png",
+          "derived": "assets/vis-s04-return-van-nick-wakes.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 202020
+        },
+        {
+          "source": "assets/vis-s04-return-van-quiet-conversation-portrait.png",
+          "derived": "assets/vis-s04-return-van-quiet-conversation-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 115598
+        },
+        {
+          "source": "assets/vis-s04-return-van-quiet-conversation.png",
+          "derived": "assets/vis-s04-return-van-quiet-conversation.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 194062
+        },
+        {
+          "source": "assets/vis-s04-thingvellir-trail.webp",
+          "tier": "byte-exact",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "quality": null,
+          "bytes": 443746
+        },
+        {
+          "source": "assets/vis-s65-alice-eric-private-pause-portrait.png",
+          "derived": "assets/vis-s65-alice-eric-private-pause-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 149730
+        },
+        {
+          "source": "assets/vis-s65-alice-eric-private-pause.png",
+          "derived": "assets/vis-s65-alice-eric-private-pause.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 224118
+        },
+        {
+          "source": "assets/vis-s65-alice-midnight-stair-descent-portrait.png",
+          "derived": "assets/vis-s65-alice-midnight-stair-descent-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1671
+          ],
+          "dimensions": [
+            811,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 77192
+        },
+        {
+          "source": "assets/vis-s65-alice-midnight-stair-descent.png",
+          "derived": "assets/vis-s65-alice-midnight-stair-descent.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 79302
+        },
+        {
+          "source": "assets/vis-s65-alice-photographs-sign-portrait.png",
+          "derived": "assets/vis-s65-alice-photographs-sign-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 123490
+        },
+        {
+          "source": "assets/vis-s65-alice-photographs-sign.png",
+          "derived": "assets/vis-s65-alice-photographs-sign.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 150924
+        },
+        {
+          "source": "assets/vis-s65-alice-revises-private-notebook-portrait.png",
+          "derived": "assets/vis-s65-alice-revises-private-notebook-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 82800
+        },
+        {
+          "source": "assets/vis-s65-alice-revises-private-notebook.png",
+          "derived": "assets/vis-s65-alice-revises-private-notebook.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 111454
+        },
+        {
+          "source": "assets/vis-s65-barefoot-nick-enters-portrait.png",
+          "derived": "assets/vis-s65-barefoot-nick-enters-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 163152
+        },
+        {
+          "source": "assets/vis-s65-barefoot-nick-enters.png",
+          "derived": "assets/vis-s65-barefoot-nick-enters.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 195604
+        },
+        {
+          "source": "assets/vis-s65-corridor-improvised-dinner-portrait.png",
+          "derived": "assets/vis-s65-corridor-improvised-dinner-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 162442
+        },
+        {
+          "source": "assets/vis-s65-corridor-improvised-dinner.png",
+          "derived": "assets/vis-s65-corridor-improvised-dinner.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 191436
+        },
+        {
+          "source": "assets/vis-s65-damir-arrives-with-nuts-portrait.png",
+          "derived": "assets/vis-s65-damir-arrives-with-nuts-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 166354
+        },
+        {
+          "source": "assets/vis-s65-damir-arrives-with-nuts.png",
+          "derived": "assets/vis-s65-damir-arrives-with-nuts.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 218088
+        },
+        {
+          "source": "assets/vis-s65-damir-kind-word-at-doorway-portrait.png",
+          "derived": "assets/vis-s65-damir-kind-word-at-doorway-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 138218
+        },
+        {
+          "source": "assets/vis-s65-damir-kind-word-at-doorway.png",
+          "derived": "assets/vis-s65-damir-kind-word-at-doorway.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 163718
+        },
+        {
+          "source": "assets/vis-s65-eric-bun-before-sharing-portrait.png",
+          "derived": "assets/vis-s65-eric-bun-before-sharing-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 155730
+        },
+        {
+          "source": "assets/vis-s65-eric-bun-before-sharing.png",
+          "derived": "assets/vis-s65-eric-bun-before-sharing.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 191440
+        },
+        {
+          "source": "assets/vis-s65-first-grocery-shop-portrait.png",
+          "derived": "assets/vis-s65-first-grocery-shop-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 199178
+        },
+        {
+          "source": "assets/vis-s65-first-grocery-shop.png",
+          "derived": "assets/vis-s65-first-grocery-shop.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 243858
+        },
+        {
+          "source": "assets/vis-s65-group-cleans-unlocked-kitchen-portrait.png",
+          "derived": "assets/vis-s65-group-cleans-unlocked-kitchen-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 183336
+        },
+        {
+          "source": "assets/vis-s65-group-cleans-unlocked-kitchen.png",
+          "derived": "assets/vis-s65-group-cleans-unlocked-kitchen.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 225238
+        },
+        {
+          "source": "assets/vis-s65-guesthouse-locked-kitchen-portrait.png",
+          "derived": "assets/vis-s65-guesthouse-locked-kitchen-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 151746
+        },
+        {
+          "source": "assets/vis-s65-guesthouse-locked-kitchen.png",
+          "derived": "assets/vis-s65-guesthouse-locked-kitchen.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 165858
+        },
+        {
+          "source": "assets/vis-s65-midnight-eric-alice-portrait.png",
+          "derived": "assets/vis-s65-midnight-eric-alice-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 161264
+        },
+        {
+          "source": "assets/vis-s65-midnight-eric-alice.png",
+          "derived": "assets/vis-s65-midnight-eric-alice.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 199140
+        },
+        {
+          "source": "assets/vis-s65-midnight-four-friends-laugh-portrait.png",
+          "derived": "assets/vis-s65-midnight-four-friends-laugh-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 168396
+        },
+        {
+          "source": "assets/vis-s65-midnight-four-friends-laugh.png",
+          "derived": "assets/vis-s65-midnight-four-friends-laugh.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 196502
+        },
+        {
+          "source": "assets/vis-s65-nick-accidental-frame-consent-portrait.png",
+          "derived": "assets/vis-s65-nick-accidental-frame-consent-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            940,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 122582
+        },
+        {
+          "source": "assets/vis-s65-nick-accidental-frame-consent.png",
+          "derived": "assets/vis-s65-nick-accidental-frame-consent.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 156150
+        },
+        {
+          "source": "assets/vis-s65-nick-asks-photo-permission-portrait.png",
+          "derived": "assets/vis-s65-nick-asks-photo-permission-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 166602
+        },
+        {
+          "source": "assets/vis-s65-nick-asks-photo-permission.png",
+          "derived": "assets/vis-s65-nick-asks-photo-permission.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 184580
+        }
+      ],
+      "mandatoryBytes": 26314228
+    },
+    "vk": {
+      "zipBytes": 99391235,
+      "expandedBytes": 99183185,
+      "sha256": "e7e6027e76d9d3b1b4b49db0aa55d309d5e3f4de2cf467787e59474b7b67444f",
+      "members": 1119,
+      "headroomBytes": 816815,
+      "imageDecodes": 1099,
+      "verifiedAudioOriginalBytes": 8,
+      "sourcePreservedOmittedRedundantOggs": 8,
+      "derivations": 1075,
+      "tiers": {
+        "preserved": 10,
+        "compact": 885,
+        "episode": 141,
+        "baseline": 39
+      },
+      "mandatory": [
+        {
+          "source": "assets/vis-s01-alice-carousel-phone-portrait.png",
+          "derived": "assets/vis-s01-alice-carousel-phone-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 145108
+        },
+        {
+          "source": "assets/vis-s01-alice-carousel-phone.png",
+          "derived": "assets/vis-s01-alice-carousel-phone.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 158928
+        },
+        {
+          "source": "assets/vis-s01-alice-damir-back-seat-portrait.png",
+          "derived": "assets/vis-s01-alice-damir-back-seat-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 116110
+        },
+        {
+          "source": "assets/vis-s01-alice-damir-back-seat.png",
+          "derived": "assets/vis-s01-alice-damir-back-seat.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 187886
+        },
+        {
+          "source": "assets/vis-s01-alice-eric-front-seat-portrait.png",
+          "derived": "assets/vis-s01-alice-eric-front-seat-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 76482
+        },
+        {
+          "source": "assets/vis-s01-alice-eric-front-seat.png",
+          "derived": "assets/vis-s01-alice-eric-front-seat.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 138632
+        },
+        {
+          "source": "assets/vis-s01-alice-eric-nick-arrival-portrait.png",
+          "derived": "assets/vis-s01-alice-eric-nick-arrival-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 217300
+        },
+        {
+          "source": "assets/vis-s01-alice-eric-nick-arrival.png",
+          "derived": "assets/vis-s01-alice-eric-nick-arrival.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 230752
+        },
+        {
+          "source": "assets/vis-s01-alice-nick-back-seat-portrait.png",
+          "derived": "assets/vis-s01-alice-nick-back-seat-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 119008
+        },
+        {
+          "source": "assets/vis-s01-alice-nick-back-seat.png",
+          "derived": "assets/vis-s01-alice-nick-back-seat.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 190654
+        },
+        {
+          "source": "assets/vis-s01-alice-nick-first-meeting-portrait.png",
+          "derived": "assets/vis-s01-alice-nick-first-meeting-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 178446
+        },
+        {
+          "source": "assets/vis-s01-alice-nick-first-meeting.png",
+          "derived": "assets/vis-s01-alice-nick-first-meeting.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 209196
+        },
+        {
+          "source": "assets/vis-s01-alice-nick-suitcase-off-belt-portrait.png",
+          "derived": "assets/vis-s01-alice-nick-suitcase-off-belt-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 186196
+        },
+        {
+          "source": "assets/vis-s01-alice-nick-suitcase-off-belt.png",
+          "derived": "assets/vis-s01-alice-nick-suitcase-off-belt.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 199262
+        },
+        {
+          "source": "assets/vis-s01-four-friends-damir-coffee-reunion-portrait.png",
+          "derived": "assets/vis-s01-four-friends-damir-coffee-reunion-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 159066
+        },
+        {
+          "source": "assets/vis-s01-four-friends-damir-coffee-reunion.png",
+          "derived": "assets/vis-s01-four-friends-damir-coffee-reunion.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 194784
+        },
+        {
+          "source": "assets/vis-s01-road-trip-van-interior.webp",
+          "tier": "byte-exact",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "quality": null,
+          "bytes": 211934
+        },
+        {
+          "source": "assets/vis-s02-alice-calls-editor-at-cafe-portrait.png",
+          "derived": "assets/vis-s02-alice-calls-editor-at-cafe-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 192604
+        },
+        {
+          "source": "assets/vis-s02-alice-calls-editor-at-cafe.png",
+          "derived": "assets/vis-s02-alice-calls-editor-at-cafe.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 233266
+        },
+        {
+          "source": "assets/vis-s02-alice-route-map-in-van-portrait.png",
+          "derived": "assets/vis-s02-alice-route-map-in-van-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 148664
+        },
+        {
+          "source": "assets/vis-s02-alice-route-map-in-van.png",
+          "derived": "assets/vis-s02-alice-route-map-in-van.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 191466
+        },
+        {
+          "source": "assets/vis-s02-cafe-alice-damir-respects-boundaries-portrait.png",
+          "derived": "assets/vis-s02-cafe-alice-damir-respects-boundaries-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 170822
+        },
+        {
+          "source": "assets/vis-s02-cafe-alice-damir-respects-boundaries.png",
+          "derived": "assets/vis-s02-cafe-alice-damir-respects-boundaries.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 229016
+        },
+        {
+          "source": "assets/vis-s02-cafe-damir-tension-portrait.png",
+          "derived": "assets/vis-s02-cafe-damir-tension-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 139448
+        },
+        {
+          "source": "assets/vis-s02-cafe-damir-tension.png",
+          "derived": "assets/vis-s02-cafe-damir-tension.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 213282
+        },
+        {
+          "source": "assets/vis-s02-cafe-eric-map-and-alice-notes-portrait.png",
+          "derived": "assets/vis-s02-cafe-eric-map-and-alice-notes-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 206918
+        },
+        {
+          "source": "assets/vis-s02-cafe-eric-map-and-alice-notes.png",
+          "derived": "assets/vis-s02-cafe-eric-map-and-alice-notes.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 260382
+        },
+        {
+          "source": "assets/vis-s02-damir-appointment-in-van-portrait.png",
+          "derived": "assets/vis-s02-damir-appointment-in-van-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 119336
+        },
+        {
+          "source": "assets/vis-s02-damir-appointment-in-van.png",
+          "derived": "assets/vis-s02-damir-appointment-in-van.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 153640
+        },
+        {
+          "source": "assets/vis-s02-eric-damir-van-conversation-portrait.png",
+          "derived": "assets/vis-s02-eric-damir-van-conversation-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 109526
+        },
+        {
+          "source": "assets/vis-s02-eric-damir-van-conversation.png",
+          "derived": "assets/vis-s02-eric-damir-van-conversation.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 176182
+        },
+        {
+          "source": "assets/vis-s02-eric-nick-radio-dialogue-portrait.png",
+          "derived": "assets/vis-s02-eric-nick-radio-dialogue-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 99264
+        },
+        {
+          "source": "assets/vis-s02-eric-nick-radio-dialogue.png",
+          "derived": "assets/vis-s02-eric-nick-radio-dialogue.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 149686
+        },
+        {
+          "source": "assets/vis-s02-expedition-planning-iceland.png",
+          "derived": "assets/vis-s02-expedition-planning-iceland.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 173134
+        },
+        {
+          "source": "assets/vis-s02-group-interview-at-cafe-portrait.png",
+          "derived": "assets/vis-s02-group-interview-at-cafe-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 184010
+        },
+        {
+          "source": "assets/vis-s02-group-interview-at-cafe.png",
+          "derived": "assets/vis-s02-group-interview-at-cafe.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 233344
+        },
+        {
+          "source": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe-portrait.png",
+          "derived": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 235478
+        },
+        {
+          "source": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe.png",
+          "derived": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 253274
+        },
+        {
+          "source": "assets/vis-s02-roadside-cafe.png",
+          "derived": "assets/vis-s02-roadside-cafe.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 195790
+        },
+        {
+          "source": "assets/vis-s03-alice-career-notebook-portrait.png",
+          "derived": "assets/vis-s03-alice-career-notebook-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 148066
+        },
+        {
+          "source": "assets/vis-s03-alice-career-notebook.png",
+          "derived": "assets/vis-s03-alice-career-notebook.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 178050
+        },
+        {
+          "source": "assets/vis-s03-alice-damir-silent-green-crossing-portrait.png",
+          "derived": "assets/vis-s03-alice-damir-silent-green-crossing-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 217224
+        },
+        {
+          "source": "assets/vis-s03-alice-damir-silent-green-crossing.png",
+          "derived": "assets/vis-s03-alice-damir-silent-green-crossing.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 254294
+        },
+        {
+          "source": "assets/vis-s03-alice-damir-walk-to-pharmacy-portrait.png",
+          "derived": "assets/vis-s03-alice-damir-walk-to-pharmacy-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 267660
+        },
+        {
+          "source": "assets/vis-s03-alice-damir-walk-to-pharmacy.png",
+          "derived": "assets/vis-s03-alice-damir-walk-to-pharmacy.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 271694
+        },
+        {
+          "source": "assets/vis-s03-alice-editor-morning-call-portrait.png",
+          "derived": "assets/vis-s03-alice-editor-morning-call-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 132158
+        },
+        {
+          "source": "assets/vis-s03-alice-editor-morning-call.png",
+          "derived": "assets/vis-s03-alice-editor-morning-call.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 167174
+        },
+        {
+          "source": "assets/vis-s03-alice-private-message-entry-portrait.png",
+          "derived": "assets/vis-s03-alice-private-message-entry-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 148598
+        },
+        {
+          "source": "assets/vis-s03-alice-private-message-entry.png",
+          "derived": "assets/vis-s03-alice-private-message-entry.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 196228
+        },
+        {
+          "source": "assets/vis-s03-damir-alice-separate-walk-portrait.png",
+          "derived": "assets/vis-s03-damir-alice-separate-walk-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 197164
+        },
+        {
+          "source": "assets/vis-s03-damir-alice-separate-walk.png",
+          "derived": "assets/vis-s03-damir-alice-separate-walk.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 199336
+        },
+        {
+          "source": "assets/vis-s03-damir-city-crossing-portrait.png",
+          "derived": "assets/vis-s03-damir-city-crossing-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 179054
+        },
+        {
+          "source": "assets/vis-s03-damir-city-crossing.png",
+          "derived": "assets/vis-s03-damir-city-crossing.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 202412
+        },
+        {
+          "source": "assets/vis-s03-damir-pharmacy-purchases-portrait.png",
+          "derived": "assets/vis-s03-damir-pharmacy-purchases-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 118704
+        },
+        {
+          "source": "assets/vis-s03-damir-pharmacy-purchases.png",
+          "derived": "assets/vis-s03-damir-pharmacy-purchases.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 158978
+        },
+        {
+          "source": "assets/vis-s03-damir-pharmacy-receipt-portrait.png",
+          "derived": "assets/vis-s03-damir-pharmacy-receipt-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 175108
+        },
+        {
+          "source": "assets/vis-s03-damir-pharmacy-receipt.png",
+          "derived": "assets/vis-s03-damir-pharmacy-receipt.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 184486
+        },
+        {
+          "source": "assets/vis-s03-damir-portrait-v2.png",
+          "derived": "assets/vis-s03-damir-portrait-v2.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1024,
+            1536
+          ],
+          "dimensions": [
+            960,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 154344
+        },
+        {
+          "source": "assets/vis-s03-damir-waterfront-talk-portrait.png",
+          "derived": "assets/vis-s03-damir-waterfront-talk-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 197860
+        },
+        {
+          "source": "assets/vis-s03-damir-waterfront-talk.png",
+          "derived": "assets/vis-s03-damir-waterfront-talk.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 173224
+        },
+        {
+          "source": "assets/vis-s03-damir.png",
+          "derived": "assets/vis-s03-damir.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 126730
+        },
+        {
+          "source": "assets/vis-s03-group-dinner-ordinary-greeting-portrait.png",
+          "derived": "assets/vis-s03-group-dinner-ordinary-greeting-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 142150
+        },
+        {
+          "source": "assets/vis-s03-group-dinner-ordinary-greeting.png",
+          "derived": "assets/vis-s03-group-dinner-ordinary-greeting.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 164338
+        },
+        {
+          "source": "assets/vis-s03-guesthouse-morning.png",
+          "derived": "assets/vis-s03-guesthouse-morning.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1920,
+            900
+          ],
+          "dimensions": [
+            1600,
+            750
+          ],
+          "quality": 80,
+          "bytes": 75806
+        },
+        {
+          "source": "assets/vis-s04-alice-damir-understood-silence-portrait.png",
+          "derived": "assets/vis-s04-alice-damir-understood-silence-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 200650
+        },
+        {
+          "source": "assets/vis-s04-alice-damir-understood-silence.png",
+          "derived": "assets/vis-s04-alice-damir-understood-silence.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 225122
+        },
+        {
+          "source": "assets/vis-s04-alice-eric-overheard-question-portrait.png",
+          "derived": "assets/vis-s04-alice-eric-overheard-question-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 166394
+        },
+        {
+          "source": "assets/vis-s04-alice-eric-overheard-question.png",
+          "derived": "assets/vis-s04-alice-eric-overheard-question.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 169076
+        },
+        {
+          "source": "assets/vis-s04-alice-guesthouse-empty-draft-portrait.png",
+          "derived": "assets/vis-s04-alice-guesthouse-empty-draft-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 123134
+        },
+        {
+          "source": "assets/vis-s04-alice-guesthouse-empty-draft.png",
+          "derived": "assets/vis-s04-alice-guesthouse-empty-draft.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 149340
+        },
+        {
+          "source": "assets/vis-s04-alice-nick-water-path-portrait.png",
+          "derived": "assets/vis-s04-alice-nick-water-path-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 241974
+        },
+        {
+          "source": "assets/vis-s04-alice-nick-water-path.png",
+          "derived": "assets/vis-s04-alice-nick-water-path.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 224126
+        },
+        {
+          "source": "assets/vis-s04-alice-reviews-consented-clip-portrait.png",
+          "derived": "assets/vis-s04-alice-reviews-consented-clip-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 173342
+        },
+        {
+          "source": "assets/vis-s04-alice-reviews-consented-clip.png",
+          "derived": "assets/vis-s04-alice-reviews-consented-clip.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 199588
+        },
+        {
+          "source": "assets/vis-s04-damir-alice-walk-conversation-portrait.png",
+          "derived": "assets/vis-s04-damir-alice-walk-conversation-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 224942
+        },
+        {
+          "source": "assets/vis-s04-damir-alice-walk-conversation.png",
+          "derived": "assets/vis-s04-damir-alice-walk-conversation.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 257902
+        },
+        {
+          "source": "assets/vis-s04-damir-hat-joke-portrait.png",
+          "derived": "assets/vis-s04-damir-hat-joke-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 153236
+        },
+        {
+          "source": "assets/vis-s04-damir-hat-joke.png",
+          "derived": "assets/vis-s04-damir-hat-joke.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 218758
+        },
+        {
+          "source": "assets/vis-s04-eric-alice-windy-car-door-portrait.png",
+          "derived": "assets/vis-s04-eric-alice-windy-car-door-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 196968
+        },
+        {
+          "source": "assets/vis-s04-eric-alice-windy-car-door.png",
+          "derived": "assets/vis-s04-eric-alice-windy-car-door.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 236820
+        },
+        {
+          "source": "assets/vis-s04-four-friends-chocolate-bench-portrait.png",
+          "derived": "assets/vis-s04-four-friends-chocolate-bench-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            981,
+            1602
+          ],
+          "dimensions": [
+            882,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 235412
+        },
+        {
+          "source": "assets/vis-s04-four-friends-chocolate-bench.png",
+          "derived": "assets/vis-s04-four-friends-chocolate-bench.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 243016
+        },
+        {
+          "source": "assets/vis-s04-four-friends-timer-photo-portrait.png",
+          "derived": "assets/vis-s04-four-friends-timer-photo-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 190940
+        },
+        {
+          "source": "assets/vis-s04-four-friends-timer-photo.png",
+          "derived": "assets/vis-s04-four-friends-timer-photo.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 240288
+        },
+        {
+          "source": "assets/vis-s04-four-friends-windy-trail-portrait.png",
+          "derived": "assets/vis-s04-four-friends-windy-trail-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 246166
+        },
+        {
+          "source": "assets/vis-s04-four-friends-windy-trail.png",
+          "derived": "assets/vis-s04-four-friends-windy-trail.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 251068
+        },
+        {
+          "source": "assets/vis-s04-group-discovers-red-mitten-portrait.png",
+          "derived": "assets/vis-s04-group-discovers-red-mitten-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 154604
+        },
+        {
+          "source": "assets/vis-s04-group-discovers-red-mitten.png",
+          "derived": "assets/vis-s04-group-discovers-red-mitten.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 199164
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-doorway-arrival-portrait.png",
+          "derived": "assets/vis-s04-guesthouse-doorway-arrival-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 213152
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-doorway-arrival.png",
+          "derived": "assets/vis-s04-guesthouse-doorway-arrival.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 276316
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-group-playback-portrait.png",
+          "derived": "assets/vis-s04-guesthouse-group-playback-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 124914
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-group-playback.png",
+          "derived": "assets/vis-s04-guesthouse-group-playback.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 141718
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-luggage-unload-portrait.png",
+          "derived": "assets/vis-s04-guesthouse-luggage-unload-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 194244
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-luggage-unload.png",
+          "derived": "assets/vis-s04-guesthouse-luggage-unload.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 224244
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-parking-wait-portrait.png",
+          "derived": "assets/vis-s04-guesthouse-parking-wait-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 196894
+        },
+        {
+          "source": "assets/vis-s04-guesthouse-parking-wait.png",
+          "derived": "assets/vis-s04-guesthouse-parking-wait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 184112
+        },
+        {
+          "source": "assets/vis-s04-mitten-left-on-post-portrait.png",
+          "derived": "assets/vis-s04-mitten-left-on-post-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 231404
+        },
+        {
+          "source": "assets/vis-s04-mitten-left-on-post.png",
+          "derived": "assets/vis-s04-mitten-left-on-post.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 284424
+        },
+        {
+          "source": "assets/vis-s04-nick-asks-camera-consent-portrait.png",
+          "derived": "assets/vis-s04-nick-asks-camera-consent-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            940,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 171132
+        },
+        {
+          "source": "assets/vis-s04-nick-asks-camera-consent.png",
+          "derived": "assets/vis-s04-nick-asks-camera-consent.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 225928
+        },
+        {
+          "source": "assets/vis-s04-nick-camera-away-portrait.png",
+          "derived": "assets/vis-s04-nick-camera-away-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 190256
+        },
+        {
+          "source": "assets/vis-s04-nick-camera-away.png",
+          "derived": "assets/vis-s04-nick-camera-away.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 224936
+        },
+        {
+          "source": "assets/vis-s04-nick-holds-lost-mitten-portrait.png",
+          "derived": "assets/vis-s04-nick-holds-lost-mitten-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 156592
+        },
+        {
+          "source": "assets/vis-s04-nick-holds-lost-mitten.png",
+          "derived": "assets/vis-s04-nick-holds-lost-mitten.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 217706
+        },
+        {
+          "source": "assets/vis-s04-nick-shows-mitten-frame-portrait.png",
+          "derived": "assets/vis-s04-nick-shows-mitten-frame-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 152788
+        },
+        {
+          "source": "assets/vis-s04-nick-shows-mitten-frame.png",
+          "derived": "assets/vis-s04-nick-shows-mitten-frame.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 198174
+        },
+        {
+          "source": "assets/vis-s04-return-van-nick-wakes-portrait.png",
+          "derived": "assets/vis-s04-return-van-nick-wakes-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 139100
+        },
+        {
+          "source": "assets/vis-s04-return-van-nick-wakes.png",
+          "derived": "assets/vis-s04-return-van-nick-wakes.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 202020
+        },
+        {
+          "source": "assets/vis-s04-return-van-quiet-conversation-portrait.png",
+          "derived": "assets/vis-s04-return-van-quiet-conversation-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 115598
+        },
+        {
+          "source": "assets/vis-s04-return-van-quiet-conversation.png",
+          "derived": "assets/vis-s04-return-van-quiet-conversation.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 194062
+        },
+        {
+          "source": "assets/vis-s04-thingvellir-trail.webp",
+          "tier": "byte-exact",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "quality": null,
+          "bytes": 443746
+        },
+        {
+          "source": "assets/vis-s65-alice-eric-private-pause-portrait.png",
+          "derived": "assets/vis-s65-alice-eric-private-pause-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 149730
+        },
+        {
+          "source": "assets/vis-s65-alice-eric-private-pause.png",
+          "derived": "assets/vis-s65-alice-eric-private-pause.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 224118
+        },
+        {
+          "source": "assets/vis-s65-alice-midnight-stair-descent-portrait.png",
+          "derived": "assets/vis-s65-alice-midnight-stair-descent-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1671
+          ],
+          "dimensions": [
+            811,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 77192
+        },
+        {
+          "source": "assets/vis-s65-alice-midnight-stair-descent.png",
+          "derived": "assets/vis-s65-alice-midnight-stair-descent.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 79302
+        },
+        {
+          "source": "assets/vis-s65-alice-photographs-sign-portrait.png",
+          "derived": "assets/vis-s65-alice-photographs-sign-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 123490
+        },
+        {
+          "source": "assets/vis-s65-alice-photographs-sign.png",
+          "derived": "assets/vis-s65-alice-photographs-sign.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 150924
+        },
+        {
+          "source": "assets/vis-s65-alice-revises-private-notebook-portrait.png",
+          "derived": "assets/vis-s65-alice-revises-private-notebook-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 82800
+        },
+        {
+          "source": "assets/vis-s65-alice-revises-private-notebook.png",
+          "derived": "assets/vis-s65-alice-revises-private-notebook.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 111454
+        },
+        {
+          "source": "assets/vis-s65-barefoot-nick-enters-portrait.png",
+          "derived": "assets/vis-s65-barefoot-nick-enters-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 163152
+        },
+        {
+          "source": "assets/vis-s65-barefoot-nick-enters.png",
+          "derived": "assets/vis-s65-barefoot-nick-enters.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 195604
+        },
+        {
+          "source": "assets/vis-s65-corridor-improvised-dinner-portrait.png",
+          "derived": "assets/vis-s65-corridor-improvised-dinner-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 162442
+        },
+        {
+          "source": "assets/vis-s65-corridor-improvised-dinner.png",
+          "derived": "assets/vis-s65-corridor-improvised-dinner.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 191436
+        },
+        {
+          "source": "assets/vis-s65-damir-arrives-with-nuts-portrait.png",
+          "derived": "assets/vis-s65-damir-arrives-with-nuts-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 166354
+        },
+        {
+          "source": "assets/vis-s65-damir-arrives-with-nuts.png",
+          "derived": "assets/vis-s65-damir-arrives-with-nuts.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 218088
+        },
+        {
+          "source": "assets/vis-s65-damir-kind-word-at-doorway-portrait.png",
+          "derived": "assets/vis-s65-damir-kind-word-at-doorway-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 138218
+        },
+        {
+          "source": "assets/vis-s65-damir-kind-word-at-doorway.png",
+          "derived": "assets/vis-s65-damir-kind-word-at-doorway.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 163718
+        },
+        {
+          "source": "assets/vis-s65-eric-bun-before-sharing-portrait.png",
+          "derived": "assets/vis-s65-eric-bun-before-sharing-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 155730
+        },
+        {
+          "source": "assets/vis-s65-eric-bun-before-sharing.png",
+          "derived": "assets/vis-s65-eric-bun-before-sharing.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 191440
+        },
+        {
+          "source": "assets/vis-s65-first-grocery-shop-portrait.png",
+          "derived": "assets/vis-s65-first-grocery-shop-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 199178
+        },
+        {
+          "source": "assets/vis-s65-first-grocery-shop.png",
+          "derived": "assets/vis-s65-first-grocery-shop.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 243858
+        },
+        {
+          "source": "assets/vis-s65-group-cleans-unlocked-kitchen-portrait.png",
+          "derived": "assets/vis-s65-group-cleans-unlocked-kitchen-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 183336
+        },
+        {
+          "source": "assets/vis-s65-group-cleans-unlocked-kitchen.png",
+          "derived": "assets/vis-s65-group-cleans-unlocked-kitchen.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 225238
+        },
+        {
+          "source": "assets/vis-s65-guesthouse-locked-kitchen-portrait.png",
+          "derived": "assets/vis-s65-guesthouse-locked-kitchen-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 151746
+        },
+        {
+          "source": "assets/vis-s65-guesthouse-locked-kitchen.png",
+          "derived": "assets/vis-s65-guesthouse-locked-kitchen.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 165858
+        },
+        {
+          "source": "assets/vis-s65-midnight-eric-alice-portrait.png",
+          "derived": "assets/vis-s65-midnight-eric-alice-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 161264
+        },
+        {
+          "source": "assets/vis-s65-midnight-eric-alice.png",
+          "derived": "assets/vis-s65-midnight-eric-alice.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 199140
+        },
+        {
+          "source": "assets/vis-s65-midnight-four-friends-laugh-portrait.png",
+          "derived": "assets/vis-s65-midnight-four-friends-laugh-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 168396
+        },
+        {
+          "source": "assets/vis-s65-midnight-four-friends-laugh.png",
+          "derived": "assets/vis-s65-midnight-four-friends-laugh.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 196502
+        },
+        {
+          "source": "assets/vis-s65-nick-accidental-frame-consent-portrait.png",
+          "derived": "assets/vis-s65-nick-accidental-frame-consent-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            940,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 122582
+        },
+        {
+          "source": "assets/vis-s65-nick-accidental-frame-consent.png",
+          "derived": "assets/vis-s65-nick-accidental-frame-consent.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 156150
+        },
+        {
+          "source": "assets/vis-s65-nick-asks-photo-permission-portrait.png",
+          "derived": "assets/vis-s65-nick-asks-photo-permission-portrait.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            941,
+            1672
+          ],
+          "dimensions": [
+            810,
+            1440
+          ],
+          "quality": 78,
+          "bytes": 166602
+        },
+        {
+          "source": "assets/vis-s65-nick-asks-photo-permission.png",
+          "derived": "assets/vis-s65-nick-asks-photo-permission.webp",
+          "tier": "episode",
+          "sourceDimensions": [
+            1672,
+            941
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "quality": 80,
+          "bytes": 184580
+        }
+      ],
+      "mandatoryBytes": 26314228
+    }
+  },
+  "sameWebpBytesBothTargets": true
+}

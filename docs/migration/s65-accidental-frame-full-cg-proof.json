@@ -1,0 +1,89 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s65-nick-accidental-frame-consent",
+      "ru": "Ник предлагает удалить случайный кадр, Алиса решает",
+      "en": "Nick offers to delete the accidental frame and Alice decides",
+      "refs": [
+        "alice-master",
+        "eric-master",
+        "nick-master",
+        "s65-barefoot-nick-enters"
+      ],
+      "beats": [
+        "s65-guesthouse-81",
+        "s65-guesthouse-82",
+        "s65-guesthouse-83",
+        "s65-guesthouse-84",
+        "s65-guesthouse-85",
+        "s65-guesthouse-86"
+      ],
+      "landscapeSha": "c45d8e68b8ecefbf4b30629e3bfe801e2b29ee22615b55559c6f9a5b763aa831",
+      "portraitSha": "42f6091d7c185ec880d676cf1efd2c7be6bfa018d00e4b1e1ca3dad57f3fbb0d"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s65-guesthouse-81",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-nick-accidental-frame-consent"
+    },
+    {
+      "beat": "s65-guesthouse-82",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-nick-accidental-frame-consent"
+    },
+    {
+      "beat": "s65-guesthouse-83",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-nick-accidental-frame-consent"
+    },
+    {
+      "beat": "s65-guesthouse-84",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-nick-accidental-frame-consent"
+    },
+    {
+      "beat": "s65-guesthouse-85",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-nick-accidental-frame-consent"
+    },
+    {
+      "beat": "s65-guesthouse-86",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-nick-accidental-frame-consent"
+    }
+  ]
+}

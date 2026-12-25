@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {presentationData} from '../game-studio/src/story.js';
+
+import {readFileSync} from 'node:fs';
+test('S04 water path, frame review, candid walk and chocolate bench have complete CG',()=>{
+ const rows=[{"id": "s04-alice-nick-water-path", "beats": ["s04-common-24", "s04-common-25", "s04-common-26", "s04-common-27", "s04-common-28", "s04-common-29", "s04-common-30", "s04-c90-answer-a-01", "s04-pacing-after-24-choice"], "desktopSha": "76c06e882ea4aae4330834d6430a2553e8c5cb42a5ba886297f7265bc2055b06", "portraitSha": "1d675c088758d01bc8ede874cec6035395b39698236c2ea462dec305b6316295"}, {"id": "s04-nick-shows-mitten-frame", "beats": ["s04-common-31", "s04-common-32", "s04-common-33", "s04-common-34", "s04-common-35", "s04-common-36"], "desktopSha": "0ccfcd898c9c9b6c6927afd6be725f2d0fa58c37348094c6378f68488958e5f8", "portraitSha": "3f26829417d37db968555ca825204327d117fea422957993641c8cfdeff33337"}, {"id": "s04-damir-alice-walk-conversation", "beats": ["s04-common-37", "s04-common-38", "s04-common-39", "s04-common-40", "s04-common-41", "s04-common-42", "s04-common-43", "s04-common-44", "s04-common-45", "s04-common-46", "s04-common-47", "s04-common-48", "s04-common-49"], "desktopSha": "10da67041794680d751e82c5d7f7c6fe979c2a65edb03be30217debf6eb0c239", "portraitSha": "9786d03b4579f5e16baafff961ed8da91551439d22ee2347b876db7e69e75e52"}, {"id": "s04-four-friends-chocolate-bench", "beats": ["s04-common-50", "s04-common-51", "s04-common-52", "s04-common-53", "s04-common-54", "s04-common-55", "s04-common-56", "s04-common-57", "s04-common-58", "s04-common-59", "s04-common-60"], "desktopSha": "9e933c8e6b0883a487ab2b3cbe39b55f2b9daf141a3cb576e5c9e77b792b618e", "portraitSha": "ffe6a2811c8314322656cd5308fd4aec0fc55ffb5a908fd714066162cfe7390a"}];
+ for(const row of rows){const media=presentationData.media[row.id];assert.equal(media?.kind,'cg',row.id);for(const [file,sha] of [[media.src,row.desktopSha],['assets/vis-'+row.id+'-portrait.png',row.portraitSha]])assert.equal(createHash('sha256').update(readFileSync(new URL('../game-studio/'+file,import.meta.url))).digest('hex'),sha);for(const id of row.beats){const variant=presentationData.beats[id][0];assert.deepEqual(variant.cg,{mediaId:row.id,mode:'replace-stage'},id);assert.equal(variant.portraits,undefined,id);}}assert.equal(presentationData.beats['s04-intro-05'][0].background,'s04-thingvellir-trail');
+});
+
+test('C90 choice does not pre-reveal Nick pointing; the two answers use distinct CGs',()=>{
+ for(const id of ["s04-c90-prompt", "s04-c90-choice", "s04-c90-answer-b-01", "s04-pacing-resume-90-choice"]){assert.deepEqual(presentationData.beats[id][0].cg,{mediaId:'s04-nick-camera-away',mode:'replace-stage'},id);}assert.equal(presentationData.beats['s04-c90-answer-a-01'][0].cg.mediaId,'s04-alice-nick-water-path');
+});

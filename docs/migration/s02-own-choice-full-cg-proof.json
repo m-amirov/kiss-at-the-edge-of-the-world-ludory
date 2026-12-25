@@ -1,0 +1,99 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s02-cafe-alice-damir-respects-boundaries",
+      "ru": "Алиса уважает границы Дамира, заметки остаются закрытыми",
+      "en": "Alice respects Damir’s boundaries and closes her notebook",
+      "refs": [
+        "alice-master",
+        "damir-master",
+        "s02-cafe-damir-tension"
+      ],
+      "beats": [
+        "s02-own-choice-01",
+        "s02-own-choice-02",
+        "s02-own-choice-03",
+        "s02-own-choice-04",
+        "s02-own-choice-05",
+        "s02-own-choice-06",
+        "s02-own-choice-07"
+      ],
+      "landscapeSha": "c049080f3f4682ce5a4a55dc28db3a69b16c1dc650eeaa35e3df7eb7028657a8",
+      "portraitSha": "098dc1b07a3371447adcd7b6dfe6985a11c238b3e38e16ea23392b6cf402de7a"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s02-own-choice-01",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-alice-damir-respects-boundaries"
+    },
+    {
+      "beat": "s02-own-choice-02",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-alice-damir-respects-boundaries"
+    },
+    {
+      "beat": "s02-own-choice-03",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-alice-damir-respects-boundaries"
+    },
+    {
+      "beat": "s02-own-choice-04",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-alice-damir-respects-boundaries"
+    },
+    {
+      "beat": "s02-own-choice-05",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-alice-damir-respects-boundaries"
+    },
+    {
+      "beat": "s02-own-choice-06",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-alice-damir-respects-boundaries"
+    },
+    {
+      "beat": "s02-own-choice-07",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-alice-damir-respects-boundaries"
+    }
+  ]
+}

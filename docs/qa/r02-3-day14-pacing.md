@@ -1,0 +1,5 @@
+# R02.3 — day-14 authored pacing
+
+Baseline `c50abb8dc45f0e5a5cccafca40cbddfe18a3ff74`: M3 [50036001635](https://github.com/m-amirov/kiss-at-the-edge-of-the-world-ludory/actions/runs/50036001635) and M4 [50036001338](https://github.com/m-amirov/kiss-at-the-edge-of-the-world-ludory/actions/runs/50036001338) SUCCESS, M4 90 pass / 0 fail / 1 skip and actual Chromium. Restore S59, S28, S49, S29, S52, S30, S55, S31, S62 C90 at source paragraphs 4,7,5,4,6,6,5,5,3. Each is in unconditional intro prose before the original canonical choice. No new flags, romance effects, art or runtime changes.
+
+Structural comparison of actual scene blocks: 864 combinations, 136 original beats unchanged, nine approved split scenes, 36 new nodes. Eight isolated native runtime-core traversals of actual scene blocks with synthetic entry and exits passed, covering both answers across four routes. Native full-game 8-route regression including Back and JSON replay and browser checks added, pending exact-head CI. Legacy save migration still open. 70/96 present, 26 absent, 52 boundary-only; 9 previously verified exact placements, 9 new candidates. Draft only.

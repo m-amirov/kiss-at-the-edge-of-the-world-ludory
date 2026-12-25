@@ -1,0 +1,77 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s65-eric-bun-before-sharing",
+      "ru": "Алиса застает Эрика за булочкой и прогнозом погоды",
+      "en": "Alice finds Eric eating a bun over the weather forecast",
+      "refs": [
+        "alice-master",
+        "eric-master",
+        "s65-midnight-eric-alice"
+      ],
+      "beats": [
+        "s65-guesthouse-56",
+        "s65-guesthouse-57",
+        "s65-guesthouse-58",
+        "s65-guesthouse-59",
+        "s65-guesthouse-60"
+      ],
+      "landscapeSha": "411e201b9cfd91b23bb045a6c7d5a8ca3b89fd68dbeaa78ba56996cf592a02d2",
+      "portraitSha": "6d4f88d28c2a3e29fb861de59070eb8d0d310d293d9a060a5462a19d37218d73"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s65-guesthouse-56",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-eric-bun-before-sharing"
+    },
+    {
+      "beat": "s65-guesthouse-57",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-eric-bun-before-sharing"
+    },
+    {
+      "beat": "s65-guesthouse-58",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-eric-bun-before-sharing"
+    },
+    {
+      "beat": "s65-guesthouse-59",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-eric-bun-before-sharing"
+    },
+    {
+      "beat": "s65-guesthouse-60",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-eric-bun-before-sharing"
+    }
+  ]
+}

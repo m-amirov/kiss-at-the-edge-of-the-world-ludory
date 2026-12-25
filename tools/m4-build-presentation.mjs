@@ -63,6 +63,7 @@ export function validateMobileAssets({ projectRoot, presentation }) {
       'sha256', 'dimensions', 'sourceBlobSha', 'licenseEvidence', 'referenceSources', 'admissionEvidence'],
     ['id', 'desktopMediaId', 'desktopPath', 'portraitPath', 'sourceKind', 'status', 'artStatus', 'useOnMobile', 'sha256', 'dimensions',
       'licenseEvidence', 'admissionEvidence'], `mobile entry ${entry.id}`);
+    if (!MEDIA_ID.test(entry.id)) throw new Error(`mobile provenance: unsafe Studio proof ID ${entry.id}`);
     if (seen.has(entry.id)) throw new Error(`mobile provenance: duplicate entry ${entry.id}`);
     seen.add(entry.id);
     if (!entry.useOnMobile || entry.status !== 'accepted') throw new Error(`mobile entry ${entry.id}: not admitted for mobile use`);

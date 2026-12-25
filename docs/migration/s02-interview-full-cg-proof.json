@@ -1,0 +1,266 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s02-group-interview-at-cafe",
+      "ru": "Алиса берёт интервью у троих друзей за столом в кафе",
+      "en": "Alice interviews her three companions at the café table",
+      "refs": [
+        "alice-master",
+        "eric-master",
+        "nick-master",
+        "damir-master",
+        "s02-alice-calls-editor-at-cafe"
+      ],
+      "beats": [
+        "s02-road-36",
+        "s02-road-37",
+        "s02-road-38",
+        "s02-road-39",
+        "s02-road-40",
+        "s02-road-41",
+        "s02-road-42",
+        "s02-road-43",
+        "s02-road-44",
+        "s02-road-45",
+        "s02-road-46",
+        "s02-road-47",
+        "s02-road-48",
+        "s02-road-49",
+        "s02-road-50",
+        "s02-road-51",
+        "s02-road-52",
+        "s02-road-53",
+        "s02-c91-prompt",
+        "s02-c91-choice",
+        "s02-c91-answer-a-01",
+        "s02-c91-answer-b-01"
+      ],
+      "landscapeSha": "b242745138a1672e7c7165789b6bd92b694578bcae25a4d8a05ead8bafe477c8",
+      "portraitSha": "0f19303625665e584890ed9ad1a39a2338514121899f9719da9d2858d20ad0b4"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s02-road-36",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-37",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-38",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-39",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-40",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-41",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-42",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-43",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-44",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-45",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-46",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-47",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-48",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-49",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-50",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-51",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-52",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-road-53",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-c91-prompt",
+      "before": [
+        {
+          "id": "original-prompt-art-continuity",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-c91-choice",
+      "before": [
+        {
+          "id": "original-s02-cafe-continuity",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-c91-answer-a-01",
+      "before": [
+        {
+          "id": "original-s02-cafe-continuity",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    },
+    {
+      "beat": "s02-c91-answer-b-01",
+      "before": [
+        {
+          "id": "original-s02-cafe-continuity",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-group-interview-at-cafe"
+    }
+  ]
+}

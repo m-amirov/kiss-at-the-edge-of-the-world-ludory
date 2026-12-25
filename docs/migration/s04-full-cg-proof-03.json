@@ -1,0 +1,98 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s04-alice-reviews-consented-clip",
+      "ru": "Ник остановил запись и показывает Алисе снятый с разрешения фрагмент",
+      "en": "Nick stops recording and shows Alice the clip she permitted him to film",
+      "refs": [
+        "alice-master",
+        "damir-master",
+        "nick-master",
+        "s04-thingvellir-trail"
+      ],
+      "beats": [
+        "s04-accepted-02",
+        "s04-accepted-03",
+        "s04-accepted-04"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "7ef35cac82ba77a8123f16cf35f1d8597881a97ed8f63cd93dd80507e1275bc7",
+      "portraitDimensions": "941x1672",
+      "portraitSha": "b94c42aff7752647e02285d20ea2442508b84ee07f48e0ca396ba0bc8ef6d095"
+    },
+    {
+      "id": "s04-four-friends-timer-photo",
+      "ru": "Четверо друзей встают перед камерой на перилах, Эрик наклоняется в кадр",
+      "en": "All four friends gather for the agreed timer photo, with Eric bending into frame",
+      "refs": [
+        "alice-master",
+        "damir-master",
+        "nick-master",
+        "eric-master",
+        "s04-thingvellir-trail"
+      ],
+      "beats": [
+        "s04-negotiated-02",
+        "s04-negotiated-03"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "194f87a9e985e19496be559a7e0b7424b81ab2b9fa15b8ea5770cf252fd69dea",
+      "portraitDimensions": "941x1672",
+      "portraitSha": "2495169990dc0c1fd7cdfc737fc5d6fb13c37ebd4988fe6fc413d2158df122cf"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s04-accepted-02",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-reviews-consented-clip"
+    },
+    {
+      "beat": "s04-accepted-03",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-reviews-consented-clip"
+    },
+    {
+      "beat": "s04-accepted-04",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-reviews-consented-clip"
+    },
+    {
+      "beat": "s04-negotiated-02",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-timer-photo"
+    },
+    {
+      "beat": "s04-negotiated-03",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-timer-photo"
+    }
+  ]
+}

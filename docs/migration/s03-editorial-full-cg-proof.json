@@ -1,0 +1,233 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s03-alice-editor-morning-call",
+      "ru": "Алиса одна в гостиной говорит с редактором по телефону",
+      "en": "Alice speaks to her editor on the phone alone in the guesthouse",
+      "refs": [
+        "alice-master",
+        "s03-reykjavik-guesthouse-morning",
+        "s03-editor-call-damir"
+      ],
+      "beats": [
+        "s03-editorial-03",
+        "s03-editorial-04",
+        "s03-editorial-05",
+        "s03-editorial-06",
+        "s03-editorial-07",
+        "s03-editorial-08",
+        "s03-editorial-09",
+        "s03-editorial-10",
+        "s03-editorial-11",
+        "s03-editorial-12",
+        "s03-editorial-13",
+        "s03-editorial-14",
+        "s03-editorial-15"
+      ],
+      "landscapeSha": "c870c22b87c05464028bce9d11d83d95d4993ec6311bd0617e3e02f5fa46c3b4",
+      "portraitSha": "70f4f66ab2c3cfffc3b580cafde4596b505fcd19495308b3dd9e25cf6c8b6699"
+    },
+    {
+      "id": "s03-alice-career-notebook",
+      "ru": "После звонка Алиса работает над записями в блокноте",
+      "en": "After the call Alice works on her notes in the notebook",
+      "refs": [
+        "alice-master",
+        "s03-alice-editor-morning-call"
+      ],
+      "beats": [
+        "s03-editorial-16",
+        "s03-career-dispatch",
+        "s03-career-people-01",
+        "s03-career-place-01",
+        "s03-career-own-01"
+      ],
+      "landscapeSha": "2e34a9a6c65d953ed7ab76cd2d4ca314b1d47d3b4052046d858eac35c2557e29",
+      "portraitSha": "51f3d8a58578109d63d065d80fc25eac42cfa873daebf22e4a6cffe751c45a8b"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s03-editorial-03",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-editor-morning-call"
+    },
+    {
+      "beat": "s03-editorial-04",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-editor-morning-call"
+    },
+    {
+      "beat": "s03-editorial-05",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-editor-morning-call"
+    },
+    {
+      "beat": "s03-editorial-06",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-editor-morning-call"
+    },
+    {
+      "beat": "s03-editorial-07",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-editor-morning-call"
+    },
+    {
+      "beat": "s03-editorial-08",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-editor-morning-call"
+    },
+    {
+      "beat": "s03-editorial-09",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-editor-morning-call"
+    },
+    {
+      "beat": "s03-editorial-10",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-editor-morning-call"
+    },
+    {
+      "beat": "s03-editorial-11",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-editor-morning-call"
+    },
+    {
+      "beat": "s03-editorial-12",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-editor-morning-call"
+    },
+    {
+      "beat": "s03-editorial-13",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-editor-morning-call"
+    },
+    {
+      "beat": "s03-editorial-14",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-editor-morning-call"
+    },
+    {
+      "beat": "s03-editorial-15",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-editor-morning-call"
+    },
+    {
+      "beat": "s03-editorial-16",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-career-notebook"
+    },
+    {
+      "beat": "s03-career-dispatch",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-career-notebook"
+    },
+    {
+      "beat": "s03-career-people-01",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-career-notebook"
+    },
+    {
+      "beat": "s03-career-place-01",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-career-notebook"
+    },
+    {
+      "beat": "s03-career-own-01",
+      "before": [
+        {
+          "id": "guesthouse-morning-continuation",
+          "background": "guesthouse-morning"
+        }
+      ],
+      "after": "s03-alice-career-notebook"
+    }
+  ]
+}

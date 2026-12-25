@@ -1,0 +1,154 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s02-eric-nick-radio-dialogue",
+      "ru": "Эрик за рулём, Ник беседует с ним с заднего ряда",
+      "en": "Eric drives while Nick chats from the back seat",
+      "refs": [
+        "eric-master",
+        "nick-master",
+        "s01-road-trip-van-interior"
+      ],
+      "beats": [
+        "s02-road-02",
+        "s02-road-03",
+        "s02-road-04",
+        "s02-road-05",
+        "s02-road-06",
+        "s02-road-07",
+        "s02-road-08",
+        "s02-road-16",
+        "s02-road-17",
+        "s02-road-18",
+        "s02-road-19",
+        "s02-road-20"
+      ],
+      "landscapeSha": "1b2dc726fb057dc545117d7690040cc034963a5acad230854938b0a6aef0ae12",
+      "portraitSha": "a24e7266d885869d1b5233eb51c3a2f3d954f666ddfbb69be4dc7eea3362651f"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s02-road-02",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-nick-radio-dialogue"
+    },
+    {
+      "beat": "s02-road-03",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-nick-radio-dialogue"
+    },
+    {
+      "beat": "s02-road-04",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-nick-radio-dialogue"
+    },
+    {
+      "beat": "s02-road-05",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-nick-radio-dialogue"
+    },
+    {
+      "beat": "s02-road-06",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-nick-radio-dialogue"
+    },
+    {
+      "beat": "s02-road-07",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-nick-radio-dialogue"
+    },
+    {
+      "beat": "s02-road-08",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-nick-radio-dialogue"
+    },
+    {
+      "beat": "s02-road-16",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-nick-radio-dialogue"
+    },
+    {
+      "beat": "s02-road-17",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-nick-radio-dialogue"
+    },
+    {
+      "beat": "s02-road-18",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-nick-radio-dialogue"
+    },
+    {
+      "beat": "s02-road-19",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-nick-radio-dialogue"
+    },
+    {
+      "beat": "s02-road-20",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s02-eric-nick-radio-dialogue"
+    }
+  ]
+}

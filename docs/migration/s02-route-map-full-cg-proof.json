@@ -1,0 +1,112 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s02-alice-route-map-in-van",
+      "ru": "В машине Алиса внимательно рассматривает маршрут и слушает объяснения",
+      "en": "In the van Alice studies the route map and listens to the explanations",
+      "refs": [
+        "alice-master",
+        "s01-road-trip-van-interior",
+        "s02-eric-damir-van-conversation"
+      ],
+      "beats": [
+        "s02-road-10",
+        "s02-road-11",
+        "s02-road-12",
+        "s02-road-13",
+        "s02-road-14",
+        "s02-road-15"
+      ],
+      "landscapeSha": "b873f4afa96ebde20f246bd39697fb69033933d871634c653d6501a56f257867",
+      "portraitSha": "832b54efcf4736199549422e22c12ad6d4c9eea5c063b77a83a1a390e6c8a645"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s02-road-10",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior",
+          "cg": {
+            "mediaId": "s02-expedition-planning-iceland",
+            "mode": "replace-stage"
+          }
+        }
+      ],
+      "after": "s02-alice-route-map-in-van"
+    },
+    {
+      "beat": "s02-road-11",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior",
+          "cg": {
+            "mediaId": "s02-expedition-planning-iceland",
+            "mode": "replace-stage"
+          }
+        }
+      ],
+      "after": "s02-alice-route-map-in-van"
+    },
+    {
+      "beat": "s02-road-12",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior",
+          "cg": {
+            "mediaId": "s02-expedition-planning-iceland",
+            "mode": "replace-stage"
+          }
+        }
+      ],
+      "after": "s02-alice-route-map-in-van"
+    },
+    {
+      "beat": "s02-road-13",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior",
+          "cg": {
+            "mediaId": "s02-expedition-planning-iceland",
+            "mode": "replace-stage"
+          }
+        }
+      ],
+      "after": "s02-alice-route-map-in-van"
+    },
+    {
+      "beat": "s02-road-14",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior",
+          "cg": {
+            "mediaId": "s02-expedition-planning-iceland",
+            "mode": "replace-stage"
+          }
+        }
+      ],
+      "after": "s02-alice-route-map-in-van"
+    },
+    {
+      "beat": "s02-road-15",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior",
+          "cg": {
+            "mediaId": "s02-expedition-planning-iceland",
+            "mode": "replace-stage"
+          }
+        }
+      ],
+      "after": "s02-alice-route-map-in-van"
+    }
+  ]
+}

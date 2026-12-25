@@ -1,0 +1,44 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s65-alice-photographs-sign",
+      "ru": "Алиса фотографирует картонную табличку из аэропорта",
+      "en": "Alice takes a phone photograph of the cardboard airport sign",
+      "refs": [
+        "alice-master",
+        "guesthouse-common-kitchen-evening",
+        "s65-nick-asks-photo-permission"
+      ],
+      "beats": [
+        "s65-guesthouse-49",
+        "s65-guesthouse-50"
+      ],
+      "landscapeSha": "fdc1b89a96d681f9f52bb3540a809a32cae87ee57fa8ce37a26b186e18623819",
+      "portraitSha": "16ad9b4f7d9555b82a032c2f8c129ab6a43c07f0e32b05e9bfd0ea3116e22b11"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s65-guesthouse-49",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-alice-photographs-sign"
+    },
+    {
+      "beat": "s65-guesthouse-50",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-alice-photographs-sign"
+    }
+  ]
+}
