@@ -6,6 +6,9 @@ const contracts = [
   'tests/ci-draft-contract.test.mjs',
   'tests/m4-fresh-studio.test.mjs',
   'tests/m4-original-choice-placement.test.mjs',
+  'tests/z-m4-autosave.test.mjs',
+  'tests/z-m4-first-episode-quality-profile.test.mjs',
+  'tests/z-m4-first-episode-audio-alternatives.test.mjs',
 ];
 
 export function selectDraftTests(tracked, paths) {

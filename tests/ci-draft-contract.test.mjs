@@ -67,3 +67,12 @@ test('full CI assigns every test file exactly once and fails closed if finale is
   assert.throws(() => selectFullShard([...files, files[0]], '2'), /duplicate files/);
   assert.throws(() => selectFullShard(files, '5'), /Invalid full CI shard/);
 });
+
+// The new policy and persistence regressions are deliberate small draft gates;
+// the expensive branch matrices remain reserved for explicit full CI.
+test('draft keeps trusted input, autosave, episode quality and audio proof regressions',async()=>{
+ const { selectDraftTests } = await import('../tools/ci-draft-tests.mjs');
+ const required=['tests/z-m4-autosave.test.mjs','tests/z-m4-first-episode-quality-profile.test.mjs','tests/z-m4-first-episode-audio-alternatives.test.mjs'];
+ assert.deepEqual(selectDraftTests(required,[]),[...required].sort());
+ assert.match(m4,/run: node tests\/m4-input-browser-qa\.mjs/);
+});
