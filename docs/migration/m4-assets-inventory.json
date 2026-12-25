@@ -28367,6 +28367,161 @@
         "verifiedOn": "2026-12-25",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s04-mitten-left-on-post",
+      "role": "cg",
+      "path": "assets/vis-s04-mitten-left-on-post.png",
+      "targetPath": "assets/vis-s04-mitten-left-on-post.png",
+      "sourceBlobSha": null,
+      "sha256": "1b6de6d1fe78aba3f1259009292848c323b7e884b7705fca7b30b373e2afffed",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s04-mitten-left-on-post.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "1b6de6d1fe78aba3f1259009292848c323b7e884b7705fca7b30b373e2afffed"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s04-mitten-left-on-post.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s04-group-discovers-red-mitten.png",
+          "sourceBlobSha": null,
+          "sha256": "260c923a07f14a52d5b4f47aa2cbe5f0ad9084898c3fabe7d98be370f3a0fd4a"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s04-return-van-nick-wakes",
+      "role": "cg",
+      "path": "assets/vis-s04-return-van-nick-wakes.png",
+      "targetPath": "assets/vis-s04-return-van-nick-wakes.png",
+      "sourceBlobSha": null,
+      "sha256": "f21364a8b8a3ae884ef59adfef3e5bceb1bb4ef4053ed3810814dd600365356a",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s04-return-van-nick-wakes.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "f21364a8b8a3ae884ef59adfef3e5bceb1bb4ef4053ed3810814dd600365356a"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s04-return-van-nick-wakes.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s04-return-van-quiet-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "8aa0fa92f0647b1feeed273e33d6269436477aade4bfabdb4fb5736bc6ddb3fa"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s04-alice-damir-understood-silence",
+      "role": "cg",
+      "path": "assets/vis-s04-alice-damir-understood-silence.png",
+      "targetPath": "assets/vis-s04-alice-damir-understood-silence.png",
+      "sourceBlobSha": null,
+      "sha256": "6fbf3831a4de25f36a361b7ca3c8a30c44e4d7de2e0f3655873163e5d32742c6",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s04-alice-damir-understood-silence.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "6fbf3831a4de25f36a361b7ca3c8a30c44e4d7de2e0f3655873163e5d32742c6"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s04-alice-damir-understood-silence.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/backgrounds/thingvellir-master.webp",
+          "sourceBlobSha": "cc3fb0434a5365dc9a3981766211c13d695e0e1f",
+          "sha256": "bd2dc9a7e5b74a92506a0da81ac8e81eec546d499f65e831c732f218b8c8b7a2"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

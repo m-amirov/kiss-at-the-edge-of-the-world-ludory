@@ -4602,6 +4602,30 @@ export const presentationData = {
         "ru": "Четверо друзей делят шоколад на скамейке и шутят",
         "en": "The four friends share chocolate and joke at the bench"
       }
+    },
+    "s04-mitten-left-on-post": {
+      "kind": "cg",
+      "src": "assets/vis-s04-mitten-left-on-post.png",
+      "alt": {
+        "ru": "Красная варежка оставлена на столбике, Ник снимает широкий план озера",
+        "en": "The red mitten waits on the post as Nick films a wide view of the lake"
+      }
+    },
+    "s04-return-van-nick-wakes": {
+      "kind": "cg",
+      "src": "assets/vis-s04-return-van-nick-wakes.png",
+      "alt": {
+        "ru": "Ник просыпается и шутит на обратном пути; Алиса улыбается",
+        "en": "Nick wakes and jokes on the return drive; Alice smiles"
+      }
+    },
+    "s04-alice-damir-understood-silence": {
+      "kind": "cg",
+      "src": "assets/vis-s04-alice-damir-understood-silence.png",
+      "alt": {
+        "ru": "Алиса и Дамир встречаются взглядом и идут рядом без прикосновений",
+        "en": "Alice and Damir meet each other’s gaze and walk together without touching"
+      }
     }
   },
   "beats": {
@@ -9459,25 +9483,37 @@ export const presentationData = {
     "s04-common-20": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-mitten-left-on-post",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-21": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-mitten-left-on-post",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-22": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-mitten-left-on-post",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-23": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-windy-trail",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-24": [
@@ -21007,25 +21043,37 @@ export const presentationData = {
     "s04-common-72": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-nick-wakes",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-73": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-nick-wakes",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-74": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-nick-wakes",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-75": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-nick-wakes",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s13-intro-09": [
@@ -21064,13 +21112,19 @@ export const presentationData = {
     "s04-after-message-01": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-damir-understood-silence",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-after-silence-01": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-damir-understood-silence",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s13-intro-07": [
@@ -31932,7 +31986,10 @@ export const presentationData = {
     "s04-pacing-enter-90-choice": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-windy-trail",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-pacing-after-24-choice": [

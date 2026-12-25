@@ -46,6 +46,10 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s04-mitten-left-on-post', 'vis-s04-mitten-left-on-post-portrait.png'],
+  ['s04-return-van-nick-wakes', 'vis-s04-return-van-nick-wakes-portrait.png'],
+  ['s04-alice-damir-understood-silence', 'vis-s04-alice-damir-understood-silence-portrait.png'],
+
   ['s04-alice-nick-water-path', 'vis-s04-alice-nick-water-path-portrait.png'],
   ['s04-nick-shows-mitten-frame', 'vis-s04-nick-shows-mitten-frame-portrait.png'],
   ['s04-damir-alice-walk-conversation', 'vis-s04-damir-alice-walk-conversation-portrait.png'],
@@ -745,6 +749,10 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
     const image = images.first();
     const files = {
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
+      's04-mitten-left-on-post': 'vis-s04-mitten-left-on-post.png',
+      's04-return-van-nick-wakes': 'vis-s04-return-van-nick-wakes.png',
+      's04-alice-damir-understood-silence': 'vis-s04-alice-damir-understood-silence.png',
+
       's04-alice-nick-water-path': 'vis-s04-alice-nick-water-path.png',
       's04-nick-shows-mitten-frame': 'vis-s04-nick-shows-mitten-frame.png',
       's04-damir-alice-walk-conversation': 'vis-s04-damir-alice-walk-conversation.png',

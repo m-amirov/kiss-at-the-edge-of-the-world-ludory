@@ -21728,6 +21728,155 @@
         "verifiedOn": "2026-12-25",
         "verification": "Landscape output fingerprint and source characters recorded; visual cast and placement reviewed; independent review pending."
       }
+    },
+    {
+      "id": "s04-mitten-left-on-post-portrait",
+      "desktopMediaId": "s04-mitten-left-on-post",
+      "desktopPath": "assets/vis-s04-mitten-left-on-post.png",
+      "portraitPath": "assets/vis-s04-mitten-left-on-post-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "4497433e812ec6bffdeb341ce8e0341111f11345154ebe97529b486abdeb93cb",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from pinned character masters and source location references; separate vertical framing, not crop; explicit owner authorization",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "sha256": "4497433e812ec6bffdeb341ce8e0341111f11345154ebe97529b486abdeb93cb"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s04-group-discovers-red-mitten.png",
+          "sourceBlobSha": null,
+          "sha256": "260c923a07f14a52d5b4f47aa2cbe5f0ad9084898c3fabe7d98be370f3a0fd4a"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Source location and character fingerprints recorded; visual cast and placement reviewed; independent review pending."
+      }
+    },
+    {
+      "id": "s04-return-van-nick-wakes-portrait",
+      "desktopMediaId": "s04-return-van-nick-wakes",
+      "desktopPath": "assets/vis-s04-return-van-nick-wakes.png",
+      "portraitPath": "assets/vis-s04-return-van-nick-wakes-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "1f75cde0e4f0727b7e8d048479d8ed1307bc8d7a68cc14094764ad9b34258d7d",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from pinned character masters and source location references; separate vertical framing, not crop; explicit owner authorization",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "sha256": "1f75cde0e4f0727b7e8d048479d8ed1307bc8d7a68cc14094764ad9b34258d7d"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s04-return-van-quiet-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "8aa0fa92f0647b1feeed273e33d6269436477aade4bfabdb4fb5736bc6ddb3fa"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Source location and character fingerprints recorded; visual cast and placement reviewed; independent review pending."
+      }
+    },
+    {
+      "id": "s04-alice-damir-understood-silence-portrait",
+      "desktopMediaId": "s04-alice-damir-understood-silence",
+      "desktopPath": "assets/vis-s04-alice-damir-understood-silence.png",
+      "portraitPath": "assets/vis-s04-alice-damir-understood-silence-portrait.png",
+      "sourceKind": "generated-source-bound",
+      "status": "accepted",
+      "artStatus": "pending-independent-review",
+      "useOnMobile": true,
+      "sha256": "cd5b70e9767ac48bdd49622dd4736baa3a9055aee6e2ccb2ebe38e82c448b418",
+      "dimensions": "941x1672",
+      "sourceBlobSha": null,
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-mobile-assets.json",
+        "license": "generated for this project",
+        "method": "Built-in image generation from pinned character masters and source location references; separate vertical framing, not crop; explicit owner authorization",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "sha256": "cd5b70e9767ac48bdd49622dd4736baa3a9055aee6e2ccb2ebe38e82c448b418"
+      },
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/backgrounds/thingvellir-master.webp",
+          "sourceBlobSha": "cc3fb0434a5365dc9a3981766211c13d695e0e1f",
+          "sha256": "bd2dc9a7e5b74a92506a0da81ac8e81eec546d499f65e831c732f218b8c8b7a2"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred without recompression; SHA-256 and dimensions verified",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Source location and character fingerprints recorded; visual cast and placement reviewed; independent review pending."
+      }
     }
   ],
   "rejectedCandidates": [

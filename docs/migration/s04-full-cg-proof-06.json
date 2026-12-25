@@ -1,0 +1,181 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s04-mitten-left-on-post",
+      "ru": "Красная варежка оставлена на столбике, Ник снимает широкий план озера",
+      "en": "The red mitten waits on the post as Nick films a wide view of the lake",
+      "refs": [
+        "alice-master",
+        "damir-master",
+        "nick-master",
+        "eric-master",
+        "s04-group-discovers-red-mitten"
+      ],
+      "beats": [
+        "s04-common-20",
+        "s04-common-21",
+        "s04-common-22"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "1b6de6d1fe78aba3f1259009292848c323b7e884b7705fca7b30b373e2afffed",
+      "portraitDimensions": "941x1672",
+      "portraitSha": "4497433e812ec6bffdeb341ce8e0341111f11345154ebe97529b486abdeb93cb"
+    },
+    {
+      "id": "s04-return-van-nick-wakes",
+      "ru": "Ник просыпается и шутит на обратном пути; Алиса улыбается",
+      "en": "Nick wakes and jokes on the return drive; Alice smiles",
+      "refs": [
+        "alice-master",
+        "damir-master",
+        "nick-master",
+        "eric-master",
+        "s04-return-van-quiet-conversation"
+      ],
+      "beats": [
+        "s04-common-72",
+        "s04-common-73",
+        "s04-common-74",
+        "s04-common-75"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "f21364a8b8a3ae884ef59adfef3e5bceb1bb4ef4053ed3810814dd600365356a",
+      "portraitDimensions": "941x1672",
+      "portraitSha": "1f75cde0e4f0727b7e8d048479d8ed1307bc8d7a68cc14094764ad9b34258d7d"
+    },
+    {
+      "id": "s04-alice-damir-understood-silence",
+      "ru": "Алиса и Дамир встречаются взглядом и идут рядом без прикосновений",
+      "en": "Alice and Damir meet each other’s gaze and walk together without touching",
+      "refs": [
+        "alice-master",
+        "damir-master",
+        "s04-thingvellir-trail"
+      ],
+      "beats": [
+        "s04-after-message-01",
+        "s04-after-silence-01"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "6fbf3831a4de25f36a361b7ca3c8a30c44e4d7de2e0f3655873163e5d32742c6",
+      "portraitDimensions": "941x1672",
+      "portraitSha": "cd5b70e9767ac48bdd49622dd4736baa3a9055aee6e2ccb2ebe38e82c448b418"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s04-common-20",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-mitten-left-on-post"
+    },
+    {
+      "beat": "s04-common-21",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-mitten-left-on-post"
+    },
+    {
+      "beat": "s04-common-22",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-mitten-left-on-post"
+    },
+    {
+      "beat": "s04-common-72",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-nick-wakes"
+    },
+    {
+      "beat": "s04-common-73",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-nick-wakes"
+    },
+    {
+      "beat": "s04-common-74",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-nick-wakes"
+    },
+    {
+      "beat": "s04-common-75",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-nick-wakes"
+    },
+    {
+      "beat": "s04-after-message-01",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-damir-understood-silence"
+    },
+    {
+      "beat": "s04-after-silence-01",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-damir-understood-silence"
+    },
+    {
+      "beat": "s04-common-23",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-windy-trail",
+      "reused": true
+    },
+    {
+      "beat": "s04-pacing-enter-90-choice",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-windy-trail",
+      "reused": true
+    }
+  ]
+}

@@ -18,3 +18,22 @@ test('the first-episode quality profile includes every branch through S05, every
  assert.ok(p.requiredHighQuality.every(a=>/^[a-f0-9]{64}$/.test(a.sha256)));
  assert.ok(p.mediaIds.every(id=>presentationData.media[id]));assert.ok(graphData.scenes.some(s=>s.id==='s05-intro'));
 });
+
+// Intentional establishing shots and quiet recollections alone may use the
+// landscape; no human dialogue or visible choice may silently fall back to it.
+test('first episode contains no accidental background-only dialogue/choice variants',()=>{
+ const allowed=new Set([
+  's01-common-01', // rainy road establishing image
+  's02-road-01', // brief silence and windshield wipers
+  's02-c90-echo-route','s02-c90-echo-a-01','s02-c90-echo-b-01', // technical continue + internal recollection
+  's03-editorial-01','s03-editorial-02', // explicitly empty room and coffee jar
+  's03-s65-c90-echo-dispatch','s03-s65-c90-echo-a-01','s03-s65-c90-echo-b-01', // internal recollection
+  's04-intro-05' // Þingvellir establishing shot before character conversation
+ ]);
+ const found=new Set();
+ for(const scene of graphData.scenes.filter(s=>/^(s01|s02|s03|s04|s65)(?:-|$)/.test(s.id)))for(const beat of scene.beats){
+  const variants=presentationData.beats[beat.id];assert.ok(variants?.length,beat.id);
+  if(variants.some(v=>!v.cg&&!v.portraits?.length)){assert.ok(allowed.has(beat.id),beat.id);found.add(beat.id);}
+ }
+ assert.deepEqual([...found].sort(),[...allowed].sort());
+});
