@@ -45,7 +45,7 @@ test('S65 and S03 recover four exact authored C90/C91 choices and original S03 d
   }
 });
 
-test('S65/S03 choices are playable for all combinations without disrupting canonical S03 choices', () => {
+test('[full] S65/S03 choices are playable for all combinations without disrupting canonical S03 choices', () => {
   const graph = defineNarrativeGraph(graphData);
   const catalog = defineNarrativeCatalog(catalogData);
   for (const s65first of ['a', 'b']) for (const s65second of ['a', 'b'])
