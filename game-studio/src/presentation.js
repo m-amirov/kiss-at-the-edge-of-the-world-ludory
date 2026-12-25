@@ -4410,6 +4410,14 @@ export const presentationData = {
         "ru": "После звонка Алиса работает над записями в блокноте",
         "en": "After the call Alice works on her notes in the notebook"
       }
+    },
+    "s02-alice-route-map-in-van": {
+      "kind": "cg",
+      "src": "assets/vis-s02-alice-route-map-in-van.png",
+      "alt": {
+        "ru": "В машине Алиса внимательно рассматривает маршрут и слушает объяснения",
+        "en": "In the van Alice studies the route map and listens to the explanations"
+      }
     }
   },
   "beats": {
@@ -6528,9 +6536,8 @@ export const presentationData = {
     "s02-road-10": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior",
         "cg": {
-          "mediaId": "s02-expedition-planning-iceland",
+          "mediaId": "s02-alice-route-map-in-van",
           "mode": "replace-stage"
         }
       }
@@ -6538,9 +6545,8 @@ export const presentationData = {
     "s02-road-11": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior",
         "cg": {
-          "mediaId": "s02-expedition-planning-iceland",
+          "mediaId": "s02-alice-route-map-in-van",
           "mode": "replace-stage"
         }
       }
@@ -6548,9 +6554,8 @@ export const presentationData = {
     "s02-road-12": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior",
         "cg": {
-          "mediaId": "s02-expedition-planning-iceland",
+          "mediaId": "s02-alice-route-map-in-van",
           "mode": "replace-stage"
         }
       }
@@ -6558,9 +6563,8 @@ export const presentationData = {
     "s02-road-13": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior",
         "cg": {
-          "mediaId": "s02-expedition-planning-iceland",
+          "mediaId": "s02-alice-route-map-in-van",
           "mode": "replace-stage"
         }
       }
@@ -6568,9 +6572,8 @@ export const presentationData = {
     "s02-road-14": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior",
         "cg": {
-          "mediaId": "s02-expedition-planning-iceland",
+          "mediaId": "s02-alice-route-map-in-van",
           "mode": "replace-stage"
         }
       }
@@ -6578,9 +6581,8 @@ export const presentationData = {
     "s02-road-15": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior",
         "cg": {
-          "mediaId": "s02-expedition-planning-iceland",
+          "mediaId": "s02-alice-route-map-in-van",
           "mode": "replace-stage"
         }
       }

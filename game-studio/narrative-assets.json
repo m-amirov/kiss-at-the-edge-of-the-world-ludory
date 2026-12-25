@@ -106,6 +106,10 @@
       "path": "assets/vis-s02-alice-calls-editor-at-cafe.png",
       "sha256": "b0078c7bbc2b75110b29e174328e8551cb3df66accca33d1a961696cb33b70fb"
     },
+    "s02-alice-route-map-in-van": {
+      "path": "assets/vis-s02-alice-route-map-in-van.png",
+      "sha256": "b873f4afa96ebde20f246bd39697fb69033933d871634c653d6501a56f257867"
+    },
     "s02-cafe-alice-damir-respects-boundaries": {
       "path": "assets/vis-s02-cafe-alice-damir-respects-boundaries.png",
       "sha256": "c049080f3f4682ce5a4a55dc28db3a69b16c1dc650eeaa35e3df7eb7028657a8"
@@ -6623,6 +6627,15 @@
       "desktopPath": "assets/vis-s03-alice-career-notebook.png",
       "portraitPath": "assets/vis-s03-alice-career-notebook-portrait.png",
       "sha256": "51f3d8a58578109d63d065d80fc25eac42cfa873daebf22e4a6cffe751c45a8b",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s02-alice-route-map-in-van-portrait": {
+      "desktopMediaId": "s02-alice-route-map-in-van",
+      "desktopPath": "assets/vis-s02-alice-route-map-in-van.png",
+      "portraitPath": "assets/vis-s02-alice-route-map-in-van-portrait.png",
+      "sha256": "832b54efcf4736199549422e22c12ad6d4c9eea5c063b77a83a1a390e6c8a645",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

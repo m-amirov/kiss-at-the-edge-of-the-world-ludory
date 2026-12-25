@@ -27137,6 +27137,51 @@
         "verifiedOn": "2026-12-25",
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
       }
+    },
+    {
+      "id": "s02-alice-route-map-in-van",
+      "role": "cg",
+      "path": "assets/vis-s02-alice-route-map-in-van.png",
+      "targetPath": "assets/vis-s02-alice-route-map-in-van.png",
+      "sourceBlobSha": null,
+      "sha256": "b873f4afa96ebde20f246bd39697fb69033933d871634c653d6501a56f257867",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s02-alice-route-map-in-van.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "b873f4afa96ebde20f246bd39697fb69033933d871634c653d6501a56f257867"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s02-alice-route-map-in-van.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/backgrounds/road-trip-van-interior-rain.webp",
+          "sourceBlobSha": "7053040d378ddc3bff62966ca5397854421c7b8a",
+          "sha256": "84cf38930c45d7cadb49dc0f64ad0eb7fbbf256a2e61a11e27ee1b323e646dcd"
+        },
+        {
+          "path": "assets/vis-s02-eric-damir-van-conversation.png",
+          "sourceBlobSha": null,
+          "sha256": "ded3a57cfa68b0b7ddef48064ab577c58ffcc8ea7af6052f110af259c5e34474"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

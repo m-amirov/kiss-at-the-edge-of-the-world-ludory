@@ -28,7 +28,7 @@ const admitted = [
   },
 ];
 
-test('studio admits all 551 game images with byte-identical proof', () => {
+test('studio admits all 552 game images with byte-identical proof', () => {
   const entries = read(inventory).entries;
   const proof = read(join(studio, 'narrative-assets.json'));
   const presentation = read(join(studio, 'visuals/presentation.json'));
@@ -40,7 +40,7 @@ test('studio admits all 551 game images with byte-identical proof', () => {
     's13-skaftafell-travelers-original': 's13-skaftafell-travelers',
     's18-hofn-dance-lights-original': 's18-hofn-dance-lights',
   }[entry.id] ?? entry.id);
-  assert.equal(storyEntries.length, 551);
+  assert.equal(storyEntries.length, 552);
   for (const entry of storyEntries) {
     const id = mediaId(entry);
     assert.equal(entry.status, 'accepted', `${entry.id}: admission missing`);
@@ -113,6 +113,7 @@ test('original opening WebP assets are byte-identical pinned source blobs; chara
   for (let i = 1; i <= 31; i++) {
     const v=p.beats[`s02-road-${String(i).padStart(2,'0')}`][0];
     if ((i>=2&&i<=8)||(i>=16&&i<=20)) assert.equal(v.cg.mediaId,'s02-eric-nick-radio-dialogue');
+    else if(i>=10&&i<=15) assert.equal(v.cg.mediaId,'s02-alice-route-map-in-van');
     else if(i>=21&&i<=25) assert.equal(v.cg.mediaId,'s02-damir-appointment-in-van');
     else if(i>=26&&i<=31) assert.equal(v.cg.mediaId,'s02-eric-damir-van-conversation');
     else assert.equal(v.background,'s01-road-trip-van-interior');
