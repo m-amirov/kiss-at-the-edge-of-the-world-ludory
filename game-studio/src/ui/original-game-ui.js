@@ -628,6 +628,19 @@ export async function installOriginalGameUi({ document: doc, start = null }) {
     </div>`;
   doc.body.append(home);
 
+  // The actual game, its HUD and the title/settings panel are the authored
+  // play surface. Keep native menus/selection/image drag out of that surface
+  // without cancelling clicks, pointer movement, scrolling or form editing.
+  const nativeFormControl = 'input, textarea, select, [contenteditable]:not([contenteditable="false"])';
+  const suppressNativeGesture = event => {
+    if (!event.target?.closest?.(nativeFormControl)) event.preventDefault();
+  };
+  for (const surface of [root, visualChrome, home]) {
+    for (const event of ['contextmenu', 'selectstart', 'dragstart']) {
+      surface.addEventListener(event, suppressNativeGesture, { capture: true, passive: false });
+    }
+  }
+
   const settingsPanel = home.querySelector('[data-ui="settings-panel"]');
 
   // Music is an authored UI setting independent of narrative saves.

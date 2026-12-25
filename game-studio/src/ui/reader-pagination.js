@@ -243,17 +243,24 @@ export function installReaderPagination({ root, document: doc, isMenuOpen }) {
   }, true);
 
   root.addEventListener('pointerdown', event => {
-    if (event.isPrimary === false) return;
-    dragStart = { x: event.clientX, y: event.clientY };
+    if (event.isPrimary === false || event.button !== 0) return;
+    dragStart = { id: event.pointerId, x: event.clientX, y: event.clientY,
+      heldSince: event.pointerType === 'touch' || event.pointerType === 'pen' ? doc.defaultView.performance.now() : null };
     gestureDragged = false;
   }, { passive: true });
   root.addEventListener('pointermove', event => {
-    if (dragStart && Math.hypot(event.clientX - dragStart.x, event.clientY - dragStart.y) > 8) {
+    if (dragStart?.id === event.pointerId &&
+        Math.hypot(event.clientX - dragStart.x, event.clientY - dragStart.y) > 8) {
       gestureDragged = true;
     }
   }, { passive: true });
-  const endPointerGesture = () => {
-    if (gestureDragged) ignoreClickUntil = doc.defaultView.performance.now() + 350;
+  const endPointerGesture = event => {
+    if (!dragStart || dragStart.id !== event.pointerId) return;
+    const now = doc.defaultView.performance.now();
+    // A mobile/pen long hold can still synthesize an ordinary click even when
+    // CSS disables the callout. Never treat its release as a reading tap.
+    const held = dragStart.heldSince !== null && now - dragStart.heldSince >= 500;
+    if (gestureDragged || held || event.type === 'pointercancel') ignoreClickUntil = now + 350;
     dragStart = null;
     gestureDragged = false;
   };
@@ -278,8 +285,7 @@ export function installReaderPagination({ root, document: doc, isMenuOpen }) {
     advance,
     repaginate,
     shouldIgnoreTap() {
-      return isMenuOpen() || doc.defaultView.performance.now() < ignoreClickUntil ||
-        Boolean(doc.defaultView.getSelection?.()?.toString().trim());
+      return isMenuOpen() || doc.defaultView.performance.now() < ignoreClickUntil;
     },
   };
 }

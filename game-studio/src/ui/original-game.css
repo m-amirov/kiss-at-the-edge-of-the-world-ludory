@@ -23,6 +23,20 @@ body.original-game {
 html[data-mobile-preference="portrait"] body.original-game { display: block; height: 100dvh; }
 body.original-game #game { width: 100%; height: 100dvh; min-height: 0; overflow: hidden; }
 
+/* These are the game's interactive surfaces, not the surrounding browser.
+   Disable native text highlights and iOS image/text callouts; preserve native
+   selection/callouts for real editable fields and do not disable scrolling. */
+body.original-game :is(#game, .reader-chrome, .original-home) {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+body.original-game :is(#game, .reader-chrome, .original-home) :is(input, textarea, select, [contenteditable]:not([contenteditable="false"])) {
+  -webkit-user-select: auto;
+  user-select: auto;
+  -webkit-touch-callout: default;
+}
+
 /* The original game has a translucent top HUD, never a document header. */
 .reader-chrome {
   position: absolute; z-index: 9; inset: 0 auto auto 0; left: 0;
