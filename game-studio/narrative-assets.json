@@ -194,6 +194,10 @@
       "path": "assets/vis-s04-alice-guesthouse-empty-draft.png",
       "sha256": "98ea1913b40abe35ed9b41b2ebdd7c2b60db7e7b0eb95cc82a29f67e79bd4873"
     },
+    "s04-damir-hat-joke": {
+      "path": "assets/vis-s04-damir-hat-joke.png",
+      "sha256": "31f9a66347e1f7028d560241e8de2e71ff837038ab31c49f1765c0414db83460"
+    },
     "s04-eric-alice-windy-car-door": {
       "path": "assets/vis-s04-eric-alice-windy-car-door.png",
       "sha256": "6e8c2e83c30acf0cbb5ba7ecde4bf09bd5d85d68a2b972a8eb58950c741a0fef"
@@ -213,6 +217,14 @@
     "s04-guesthouse-parking-wait": {
       "path": "assets/vis-s04-guesthouse-parking-wait.png",
       "sha256": "21cf5431c6b105bd6e9c93caa86b32f1033c4de78c84975f3af82abe4e9bc3ed"
+    },
+    "s04-nick-asks-camera-consent": {
+      "path": "assets/vis-s04-nick-asks-camera-consent.png",
+      "sha256": "05761d520342addc991674d55192ee3f03658d5570f6ccb8b22bcc7335b1713e"
+    },
+    "s04-nick-camera-away": {
+      "path": "assets/vis-s04-nick-camera-away.png",
+      "sha256": "0113f7143006eac93ba47705d10b94bf1229862e01688aefdc8278b523acb82f"
     },
     "s04-thingvellir-trail": {
       "path": "assets/vis-s04-thingvellir-trail.webp",
@@ -6637,6 +6649,33 @@
       "portraitPath": "assets/vis-s02-alice-route-map-in-van-portrait.png",
       "sha256": "832b54efcf4736199549422e22c12ad6d4c9eea5c063b77a83a1a390e6c8a645",
       "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s04-damir-hat-joke-portrait": {
+      "desktopMediaId": "s04-damir-hat-joke",
+      "desktopPath": "assets/vis-s04-damir-hat-joke.png",
+      "portraitPath": "assets/vis-s04-damir-hat-joke-portrait.png",
+      "sha256": "4c8725f416c9b329152e6d1956ac69b7d87cee2701fd52096413de412c35a095",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s04-nick-camera-away-portrait": {
+      "desktopMediaId": "s04-nick-camera-away",
+      "desktopPath": "assets/vis-s04-nick-camera-away.png",
+      "portraitPath": "assets/vis-s04-nick-camera-away-portrait.png",
+      "sha256": "f8ece71d9fe23fcdb77a6e76394523a055c23af504eb2c378465f755e77db7c1",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s04-nick-asks-camera-consent-portrait": {
+      "desktopMediaId": "s04-nick-asks-camera-consent",
+      "desktopPath": "assets/vis-s04-nick-asks-camera-consent.png",
+      "portraitPath": "assets/vis-s04-nick-asks-camera-consent-portrait.png",
+      "sha256": "a9cc1bb893bd48ca1209a25ff9a7222dcec42e8e8cf818233cefc0af02f42864",
+      "dimensions": "940x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

@@ -1,0 +1,152 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s04-damir-hat-joke",
+      "ru": "Алиса улыбается старой шутке Дамира о шапке; Ник и Эрик идут следом",
+      "en": "Alice laughs at the familiar joke about Damir’s low hat on the windy trail",
+      "refs": [
+        "alice-master",
+        "damir-master",
+        "nick-master",
+        "eric-master",
+        "s04-thingvellir-trail"
+      ],
+      "beats": [
+        "s04-intro-06",
+        "s04-intro-07",
+        "s04-intro-08",
+        "s04-intro-09",
+        "s04-intro-10",
+        "s04-intro-11",
+        "s04-intro-12"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "31f9a66347e1f7028d560241e8de2e71ff837038ab31c49f1765c0414db83460",
+      "portraitDimensions": "941x1672",
+      "portraitSha": "4c8725f416c9b329152e6d1956ac69b7d87cee2701fd52096413de412c35a095"
+    },
+    {
+      "id": "s04-nick-camera-away",
+      "ru": "Ник убрал камеру в чехол и спокойно идёт рядом с Алисой",
+      "en": "Nick has put the camera away in its case and walks beside Alice",
+      "refs": [
+        "alice-master",
+        "nick-master",
+        "s04-thingvellir-trail"
+      ],
+      "beats": [
+        "s04-declined-02",
+        "s04-declined-03",
+        "s04-declined-04"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "0113f7143006eac93ba47705d10b94bf1229862e01688aefdc8278b523acb82f",
+      "portraitDimensions": "941x1672",
+      "portraitSha": "f8ece71d9fe23fcdb77a6e76394523a055c23af504eb2c378465f755e77db7c1"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s04-intro-06",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-hat-joke"
+    },
+    {
+      "beat": "s04-intro-07",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-hat-joke"
+    },
+    {
+      "beat": "s04-intro-08",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-hat-joke"
+    },
+    {
+      "beat": "s04-intro-09",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-hat-joke"
+    },
+    {
+      "beat": "s04-intro-10",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-hat-joke"
+    },
+    {
+      "beat": "s04-intro-11",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-hat-joke"
+    },
+    {
+      "beat": "s04-intro-12",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-hat-joke"
+    },
+    {
+      "beat": "s04-declined-02",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-camera-away"
+    },
+    {
+      "beat": "s04-declined-03",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-camera-away"
+    },
+    {
+      "beat": "s04-declined-04",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-camera-away"
+    }
+  ]
+}

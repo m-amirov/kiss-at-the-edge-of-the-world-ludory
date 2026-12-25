@@ -1,0 +1,102 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s04-nick-asks-camera-consent",
+      "ru": "Ник ждёт разрешения Алисы, не начав съёмку; Дамир оставляет ей решение",
+      "en": "Nick waits for Alice’s permission without recording; Damir leaves the choice to her",
+      "refs": [
+        "alice-master",
+        "damir-master",
+        "nick-master",
+        "s04-thingvellir-trail"
+      ],
+      "beats": [
+        "s04-intro-13",
+        "s04-intro-14",
+        "s04-intro-15",
+        "s04-camera-consent-choice",
+        "s04-accepted-01",
+        "s04-declined-01",
+        "s04-negotiated-01"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "05761d520342addc991674d55192ee3f03658d5570f6ccb8b22bcc7335b1713e",
+      "portraitDimensions": "940x1672",
+      "portraitSha": "a9cc1bb893bd48ca1209a25ff9a7222dcec42e8e8cf818233cefc0af02f42864"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s04-intro-13",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-asks-camera-consent"
+    },
+    {
+      "beat": "s04-intro-14",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-asks-camera-consent"
+    },
+    {
+      "beat": "s04-intro-15",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-asks-camera-consent"
+    },
+    {
+      "beat": "s04-camera-consent-choice",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-asks-camera-consent"
+    },
+    {
+      "beat": "s04-accepted-01",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-asks-camera-consent"
+    },
+    {
+      "beat": "s04-declined-01",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-asks-camera-consent"
+    },
+    {
+      "beat": "s04-negotiated-01",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-asks-camera-consent"
+    }
+  ]
+}

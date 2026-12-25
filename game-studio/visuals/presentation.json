@@ -4416,6 +4416,30 @@
         "ru": "В машине Алиса внимательно рассматривает маршрут и слушает объяснения",
         "en": "In the van Alice studies the route map and listens to the explanations"
       }
+    },
+    "s04-damir-hat-joke": {
+      "kind": "cg",
+      "src": "assets/vis-s04-damir-hat-joke.png",
+      "alt": {
+        "ru": "Алиса улыбается старой шутке Дамира о шапке; Ник и Эрик идут следом",
+        "en": "Alice laughs at the familiar joke about Damir’s low hat on the windy trail"
+      }
+    },
+    "s04-nick-camera-away": {
+      "kind": "cg",
+      "src": "assets/vis-s04-nick-camera-away.png",
+      "alt": {
+        "ru": "Ник убрал камеру в чехол и спокойно идёт рядом с Алисой",
+        "en": "Nick has put the camera away in its case and walks beside Alice"
+      }
+    },
+    "s04-nick-asks-camera-consent": {
+      "kind": "cg",
+      "src": "assets/vis-s04-nick-asks-camera-consent.png",
+      "alt": {
+        "ru": "Ник ждёт разрешения Алисы, не начав съёмку; Дамир оставляет ей решение",
+        "en": "Nick waits for Alice’s permission without recording; Damir leaves the choice to her"
+      }
     }
   },
   "beats": {
@@ -9006,49 +9030,73 @@
     "s04-intro-06": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-hat-joke",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-intro-07": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-hat-joke",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-intro-08": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-hat-joke",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-intro-09": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-hat-joke",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-intro-10": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-hat-joke",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-intro-11": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-hat-joke",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-intro-12": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-hat-joke",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-intro-13": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-asks-camera-consent",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-01": [
@@ -20251,19 +20299,28 @@
     "s04-intro-14": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-asks-camera-consent",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-intro-15": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-asks-camera-consent",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-accepted-01": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-asks-camera-consent",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-accepted-02": [
@@ -20287,31 +20344,46 @@
     "s04-declined-01": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-asks-camera-consent",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-declined-02": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-camera-away",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-declined-03": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-camera-away",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-declined-04": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-camera-away",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-negotiated-01": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-asks-camera-consent",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-negotiated-02": [
@@ -20443,7 +20515,10 @@
     "s04-camera-consent-choice": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-asks-camera-consent",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-after-message-01": [
