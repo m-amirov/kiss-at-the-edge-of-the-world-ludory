@@ -194,6 +194,10 @@
       "path": "assets/vis-s04-alice-guesthouse-empty-draft.png",
       "sha256": "98ea1913b40abe35ed9b41b2ebdd7c2b60db7e7b0eb95cc82a29f67e79bd4873"
     },
+    "s04-alice-reviews-consented-clip": {
+      "path": "assets/vis-s04-alice-reviews-consented-clip.png",
+      "sha256": "7ef35cac82ba77a8123f16cf35f1d8597881a97ed8f63cd93dd80507e1275bc7"
+    },
     "s04-damir-hat-joke": {
       "path": "assets/vis-s04-damir-hat-joke.png",
       "sha256": "31f9a66347e1f7028d560241e8de2e71ff837038ab31c49f1765c0414db83460"
@@ -201,6 +205,10 @@
     "s04-eric-alice-windy-car-door": {
       "path": "assets/vis-s04-eric-alice-windy-car-door.png",
       "sha256": "6e8c2e83c30acf0cbb5ba7ecde4bf09bd5d85d68a2b972a8eb58950c741a0fef"
+    },
+    "s04-four-friends-timer-photo": {
+      "path": "assets/vis-s04-four-friends-timer-photo.png",
+      "sha256": "194f87a9e985e19496be559a7e0b7424b81ab2b9fa15b8ea5770cf252fd69dea"
     },
     "s04-guesthouse-doorway-arrival": {
       "path": "assets/vis-s04-guesthouse-doorway-arrival.png",
@@ -6727,6 +6735,24 @@
       "desktopPath": "assets/vis-s65-barefoot-nick-enters.png",
       "portraitPath": "assets/vis-s65-barefoot-nick-enters-portrait.png",
       "sha256": "e5e5f8bec61096079b41da140924f101026e230ec7d1e2f49ffcf0b75cf53a57",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s04-alice-reviews-consented-clip-portrait": {
+      "desktopMediaId": "s04-alice-reviews-consented-clip",
+      "desktopPath": "assets/vis-s04-alice-reviews-consented-clip.png",
+      "portraitPath": "assets/vis-s04-alice-reviews-consented-clip-portrait.png",
+      "sha256": "b94c42aff7752647e02285d20ea2442508b84ee07f48e0ca396ba0bc8ef6d095",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s04-four-friends-timer-photo-portrait": {
+      "desktopMediaId": "s04-four-friends-timer-photo",
+      "desktopPath": "assets/vis-s04-four-friends-timer-photo.png",
+      "portraitPath": "assets/vis-s04-four-friends-timer-photo-portrait.png",
+      "sha256": "2495169990dc0c1fd7cdfc737fc5d6fb13c37ebd4988fe6fc413d2158df122cf",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

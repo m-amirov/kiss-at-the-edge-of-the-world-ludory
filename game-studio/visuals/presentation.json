@@ -4472,6 +4472,22 @@
         "ru": "Босой Ник входит на кухню с камерой и одним носком",
         "en": "Barefoot Nick arrives at the kitchen holding his camera and one sock"
       }
+    },
+    "s04-alice-reviews-consented-clip": {
+      "kind": "cg",
+      "src": "assets/vis-s04-alice-reviews-consented-clip.png",
+      "alt": {
+        "ru": "Ник остановил запись и показывает Алисе снятый с разрешения фрагмент",
+        "en": "Nick stops recording and shows Alice the clip she permitted him to film"
+      }
+    },
+    "s04-four-friends-timer-photo": {
+      "kind": "cg",
+      "src": "assets/vis-s04-four-friends-timer-photo.png",
+      "alt": {
+        "ru": "Четверо друзей встают перед камерой на перилах, Эрик наклоняется в кадр",
+        "en": "All four friends gather for the agreed timer photo, with Eric bending into frame"
+      }
     }
   },
   "beats": {
@@ -20439,19 +20455,28 @@
     "s04-accepted-02": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-reviews-consented-clip",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-accepted-03": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-reviews-consented-clip",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-accepted-04": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-reviews-consented-clip",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-declined-01": [
@@ -20502,13 +20527,19 @@
     "s04-negotiated-02": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-timer-photo",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-negotiated-03": [
       {
         "id": "source-art-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-timer-photo",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-61": [
