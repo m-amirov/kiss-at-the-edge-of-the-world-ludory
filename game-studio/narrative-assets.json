@@ -2126,6 +2126,10 @@
       "path": "assets/vis-s65-alice-revises-private-notebook.png",
       "sha256": "555886abbaff51a1b7dca767283e0bac3000a2a982137d14b7e25553bb034caa"
     },
+    "s65-barefoot-nick-enters": {
+      "path": "assets/vis-s65-barefoot-nick-enters.png",
+      "sha256": "c7f71e90cf94ca2092f8de19320d947d353193b2d38dc33bc2aea2dc8dcee13e"
+    },
     "s65-corridor-improvised-dinner": {
       "path": "assets/vis-s65-corridor-improvised-dinner.png",
       "sha256": "a7ef30c51d4376e926f5597d1ea62f85d295e13efceed3a22e18babbd5d9dc78"
@@ -6714,6 +6718,15 @@
       "desktopPath": "assets/vis-s65-alice-eric-private-pause.png",
       "portraitPath": "assets/vis-s65-alice-eric-private-pause-portrait.png",
       "sha256": "723098899e52488b1a33b46206cf74c7e5800787183c565c7a345cd5a45af84a",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s65-barefoot-nick-enters-portrait": {
+      "desktopMediaId": "s65-barefoot-nick-enters",
+      "desktopPath": "assets/vis-s65-barefoot-nick-enters.png",
+      "portraitPath": "assets/vis-s65-barefoot-nick-enters-portrait.png",
+      "sha256": "e5e5f8bec61096079b41da140924f101026e230ec7d1e2f49ffcf0b75cf53a57",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

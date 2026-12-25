@@ -4466,6 +4466,14 @@ export const presentationData = {
         "ru": "Тихая пауза за столом между Алисой и Эриком",
         "en": "A quiet pause at the kitchen table between Alice and Eric"
       }
+    },
+    "s65-barefoot-nick-enters": {
+      "kind": "cg",
+      "src": "assets/vis-s65-barefoot-nick-enters.png",
+      "alt": {
+        "ru": "Босой Ник входит на кухню с камерой и одним носком",
+        "en": "Barefoot Nick arrives at the kitchen holding his camera and one sock"
+      }
     }
   },
   "beats": {
@@ -14210,61 +14218,91 @@ export const presentationData = {
     "s65-guesthouse-71": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-barefoot-nick-enters",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-72": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-barefoot-nick-enters",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-73": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-barefoot-nick-enters",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-74": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-barefoot-nick-enters",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-75": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-barefoot-nick-enters",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-76": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-barefoot-nick-enters",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-77": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-barefoot-nick-enters",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-78": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-barefoot-nick-enters",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-79": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-barefoot-nick-enters",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-80": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-barefoot-nick-enters",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-81": [

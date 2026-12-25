@@ -46,6 +46,8 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s65-barefoot-nick-enters', 'vis-s65-barefoot-nick-enters-portrait.png'],
+
   ['s65-alice-eric-private-pause', 'vis-s65-alice-eric-private-pause-portrait.png'],
 
   ['s65-midnight-four-friends-laugh', 'vis-s65-midnight-four-friends-laugh-portrait.png'],
@@ -718,6 +720,8 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
     const image = images.first();
     const files = {
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
+      's65-barefoot-nick-enters': 'vis-s65-barefoot-nick-enters.png',
+
       's65-alice-eric-private-pause': 'vis-s65-alice-eric-private-pause.png',
 
       's65-midnight-four-friends-laugh': 'vis-s65-midnight-four-friends-laugh.png',
