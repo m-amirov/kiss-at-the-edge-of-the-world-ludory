@@ -13,7 +13,7 @@ trust records to bypass the exporter.
    original SHA-256 digests before returning requiredHighQuality.
 3. In the native host-trusted local Studio project, use
    planNarrativePlatformExport with adaptive.maxExpandedBytes = 98566144
-   (94 MiB, below the platform's 100,000,000-byte uncompressed limit),
+   (94 MiB default; the final HD candidate may explicitly use up to 99,250,000 bytes after measured budget analysis, with both ZIP and expanded-size gates below the platform's 100,000,000-byte limit),
    minimumTier = "compact", priorityMaxTier = "baseline",
    requiredHighQuality from step 2, and the optional priority list (source SHA
    bound; may never override mandatory quality). The engine must be at local
