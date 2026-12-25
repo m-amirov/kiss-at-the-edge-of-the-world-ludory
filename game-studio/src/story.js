@@ -2755,3 +2755,6 @@ export { presentationData } from './presentation.js';
 export { narrativeAudioPort } from './ui/music-director.js';
 // Optional authored interruption policy; only the Yandex derived bootstrap supplies the capability.
 export { installNarrativeInterstitials } from './ui/interstitials.js';
+
+// Optional checkpoint storage and accepted-state autosave for platform exports.
+export { wrapNarrativeStorage, attachNarrativeAutosave } from './ui/autosave.js';
