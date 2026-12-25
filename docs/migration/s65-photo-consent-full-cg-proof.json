@@ -1,0 +1,66 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s65-nick-asks-photo-permission",
+      "ru": "Ник просит разрешение и смотрит снимок на телефоне Алисы",
+      "en": "Nick asks permission and looks at the photograph on Alice’s phone",
+      "refs": [
+        "alice-master",
+        "nick-master",
+        "guesthouse-common-kitchen-evening"
+      ],
+      "beats": [
+        "s65-guesthouse-51",
+        "s65-guesthouse-52",
+        "s65-guesthouse-53",
+        "s65-guesthouse-54"
+      ],
+      "landscapeSha": "8c79cb54c84729b9a278c76b5c25035ebfe9723a60d761738355c749d9782a02",
+      "portraitSha": "dab925a3ae85110202404b1ee1d90216b858d947df5d867aa7f051c2ec1cd326"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s65-guesthouse-51",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-nick-asks-photo-permission"
+    },
+    {
+      "beat": "s65-guesthouse-52",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-nick-asks-photo-permission"
+    },
+    {
+      "beat": "s65-guesthouse-53",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-nick-asks-photo-permission"
+    },
+    {
+      "beat": "s65-guesthouse-54",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-nick-asks-photo-permission"
+    }
+  ]
+}

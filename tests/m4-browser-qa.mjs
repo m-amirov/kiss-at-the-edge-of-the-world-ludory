@@ -46,6 +46,12 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s65-alice-eric-private-pause', 'vis-s65-alice-eric-private-pause-portrait.png'],
+
+  ['s65-midnight-four-friends-laugh', 'vis-s65-midnight-four-friends-laugh-portrait.png'],
+
+  ['s65-nick-asks-photo-permission', 'vis-s65-nick-asks-photo-permission-portrait.png'],
+
   ['s04-nick-asks-camera-consent', 'vis-s04-nick-asks-camera-consent-portrait.png'],
 
   ['s04-damir-hat-joke', 'vis-s04-damir-hat-joke-portrait.png'],
@@ -712,6 +718,12 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
     const image = images.first();
     const files = {
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
+      's65-alice-eric-private-pause': 'vis-s65-alice-eric-private-pause.png',
+
+      's65-midnight-four-friends-laugh': 'vis-s65-midnight-four-friends-laugh.png',
+
+      's65-nick-asks-photo-permission': 'vis-s65-nick-asks-photo-permission.png',
+
       's04-nick-asks-camera-consent': 'vis-s04-nick-asks-camera-consent.png',
 
       's04-damir-hat-joke': 'vis-s04-damir-hat-joke.png',

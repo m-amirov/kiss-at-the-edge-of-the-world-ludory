@@ -1,0 +1,66 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s65-alice-eric-private-pause",
+      "ru": "Тихая пауза за столом между Алисой и Эриком",
+      "en": "A quiet pause at the kitchen table between Alice and Eric",
+      "refs": [
+        "alice-master",
+        "eric-master",
+        "s65-midnight-eric-alice"
+      ],
+      "beats": [
+        "s65-c91-prompt",
+        "s65-c91-choice",
+        "s65-c91-answer-a-01",
+        "s65-c91-answer-b-01"
+      ],
+      "landscapeSha": "362954e9738d382bb14b12aae37804041c3f9cd46de6bf341162e43a5075ad77",
+      "portraitSha": "723098899e52488b1a33b46206cf74c7e5800787183c565c7a345cd5a45af84a"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s65-c91-prompt",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-alice-eric-private-pause"
+    },
+    {
+      "beat": "s65-c91-choice",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-alice-eric-private-pause"
+    },
+    {
+      "beat": "s65-c91-answer-a-01",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-alice-eric-private-pause"
+    },
+    {
+      "beat": "s65-c91-answer-b-01",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-alice-eric-private-pause"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s65-midnight-four-friends-laugh",
+      "ru": "Четверо друзей смеются за ночным столом",
+      "en": "Four friends laugh together around the midnight kitchen table",
+      "refs": [
+        "alice-master",
+        "nick-master",
+        "eric-master",
+        "damir-master",
+        "guesthouse-common-kitchen-evening"
+      ],
+      "beats": [
+        "s65-guesthouse-92",
+        "s65-guesthouse-93",
+        "s65-guesthouse-94",
+        "s65-guesthouse-95",
+        "s65-guesthouse-96",
+        "s65-guesthouse-97",
+        "s65-guesthouse-98",
+        "s65-guesthouse-99",
+        "s65-guesthouse-100"
+      ],
+      "landscapeSha": "509a3f39f12f6c6e3df71d3201b5af6a06602dbea1380028e16f3d9c76715af8",
+      "portraitSha": "d7304086299cb1b3aa26773ca1241b8f7c8c3c8d2d4923a275557fbd862fa183"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s65-guesthouse-92",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-midnight-four-friends-laugh"
+    },
+    {
+      "beat": "s65-guesthouse-93",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-midnight-four-friends-laugh"
+    },
+    {
+      "beat": "s65-guesthouse-94",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-midnight-four-friends-laugh"
+    },
+    {
+      "beat": "s65-guesthouse-95",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-midnight-four-friends-laugh"
+    },
+    {
+      "beat": "s65-guesthouse-96",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-midnight-four-friends-laugh"
+    },
+    {
+      "beat": "s65-guesthouse-97",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-midnight-four-friends-laugh"
+    },
+    {
+      "beat": "s65-guesthouse-98",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-midnight-four-friends-laugh"
+    },
+    {
+      "beat": "s65-guesthouse-99",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-midnight-four-friends-laugh"
+    },
+    {
+      "beat": "s65-guesthouse-100",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-midnight-four-friends-laugh"
+    }
+  ]
+}

@@ -2114,6 +2114,10 @@
       "path": "assets/vis-s64-nick-passes-hostess-note-alice-keeps-her-book.png",
       "sha256": "906318d4112f99e6b60e51083d95a832a43363027302354ce4928acd95ff3d19"
     },
+    "s65-alice-eric-private-pause": {
+      "path": "assets/vis-s65-alice-eric-private-pause.png",
+      "sha256": "362954e9738d382bb14b12aae37804041c3f9cd46de6bf341162e43a5075ad77"
+    },
     "s65-alice-midnight-stair-descent": {
       "path": "assets/vis-s65-alice-midnight-stair-descent.png",
       "sha256": "81ab0c91fa96b3417c4750fa1c811e3516939e6e9d600b45403a94aca9b47da8"
@@ -2141,6 +2145,14 @@
     "s65-midnight-eric-alice": {
       "path": "assets/vis-s65-midnight-eric-alice.png",
       "sha256": "424d53e4fba76bc490d22c399a6cd59304f28f60fe696bd2d719f3f2b30d17d5"
+    },
+    "s65-midnight-four-friends-laugh": {
+      "path": "assets/vis-s65-midnight-four-friends-laugh.png",
+      "sha256": "509a3f39f12f6c6e3df71d3201b5af6a06602dbea1380028e16f3d9c76715af8"
+    },
+    "s65-nick-asks-photo-permission": {
+      "path": "assets/vis-s65-nick-asks-photo-permission.png",
+      "sha256": "8c79cb54c84729b9a278c76b5c25035ebfe9723a60d761738355c749d9782a02"
     },
     "s66-alice-clips-hat-scarf-note": {
       "path": "assets/vis-s66-alice-clips-hat-scarf-note.png",
@@ -6676,6 +6688,33 @@
       "portraitPath": "assets/vis-s04-nick-asks-camera-consent-portrait.png",
       "sha256": "a9cc1bb893bd48ca1209a25ff9a7222dcec42e8e8cf818233cefc0af02f42864",
       "dimensions": "940x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s65-nick-asks-photo-permission-portrait": {
+      "desktopMediaId": "s65-nick-asks-photo-permission",
+      "desktopPath": "assets/vis-s65-nick-asks-photo-permission.png",
+      "portraitPath": "assets/vis-s65-nick-asks-photo-permission-portrait.png",
+      "sha256": "dab925a3ae85110202404b1ee1d90216b858d947df5d867aa7f051c2ec1cd326",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s65-midnight-four-friends-laugh-portrait": {
+      "desktopMediaId": "s65-midnight-four-friends-laugh",
+      "desktopPath": "assets/vis-s65-midnight-four-friends-laugh.png",
+      "portraitPath": "assets/vis-s65-midnight-four-friends-laugh-portrait.png",
+      "sha256": "d7304086299cb1b3aa26773ca1241b8f7c8c3c8d2d4923a275557fbd862fa183",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s65-alice-eric-private-pause-portrait": {
+      "desktopMediaId": "s65-alice-eric-private-pause",
+      "desktopPath": "assets/vis-s65-alice-eric-private-pause.png",
+      "portraitPath": "assets/vis-s65-alice-eric-private-pause-portrait.png",
+      "sha256": "723098899e52488b1a33b46206cf74c7e5800787183c565c7a345cd5a45af84a",
+      "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"
     }

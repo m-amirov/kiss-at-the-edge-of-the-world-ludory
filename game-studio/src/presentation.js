@@ -4442,6 +4442,30 @@ export const presentationData = {
         "ru": "Ник ждёт разрешения Алисы, не начав съёмку; Дамир оставляет ей решение",
         "en": "Nick waits for Alice’s permission without recording; Damir leaves the choice to her"
       }
+    },
+    "s65-nick-asks-photo-permission": {
+      "kind": "cg",
+      "src": "assets/vis-s65-nick-asks-photo-permission.png",
+      "alt": {
+        "ru": "Ник просит разрешение и смотрит снимок на телефоне Алисы",
+        "en": "Nick asks permission and looks at the photograph on Alice’s phone"
+      }
+    },
+    "s65-midnight-four-friends-laugh": {
+      "kind": "cg",
+      "src": "assets/vis-s65-midnight-four-friends-laugh.png",
+      "alt": {
+        "ru": "Четверо друзей смеются за ночным столом",
+        "en": "Four friends laugh together around the midnight kitchen table"
+      }
+    },
+    "s65-alice-eric-private-pause": {
+      "kind": "cg",
+      "src": "assets/vis-s65-alice-eric-private-pause.png",
+      "alt": {
+        "ru": "Тихая пауза за столом между Алисой и Эриком",
+        "en": "A quiet pause at the kitchen table between Alice and Eric"
+      }
     }
   },
   "beats": {
@@ -14030,25 +14054,37 @@ export const presentationData = {
     "s65-guesthouse-51": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-nick-asks-photo-permission",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-52": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-nick-asks-photo-permission",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-53": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-nick-asks-photo-permission",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-54": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-nick-asks-photo-permission",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-56": [
@@ -14300,79 +14336,118 @@ export const presentationData = {
     "s65-guesthouse-92": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-four-friends-laugh",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-93": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-four-friends-laugh",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-94": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-four-friends-laugh",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-95": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-four-friends-laugh",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-96": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-four-friends-laugh",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-97": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-four-friends-laugh",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-98": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-four-friends-laugh",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-99": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-four-friends-laugh",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-100": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-midnight-four-friends-laugh",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-c91-prompt": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-alice-eric-private-pause",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-c91-choice": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-alice-eric-private-pause",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-c91-answer-a-01": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-alice-eric-private-pause",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-c91-answer-b-01": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-alice-eric-private-pause",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s11-intro-01": [
