@@ -14,6 +14,22 @@ const evidenceDir = resolve(process.env.M4_BROWSER_EVIDENCE_DIR || 'artifacts/m4
 const types = new Map([['.html', 'text/html'], ['.js', 'text/javascript'], ['.json', 'application/json'],
   ['.css', 'text/css'], ['.svg', 'image/svg+xml'], ['.webp', 'image/webp'], ['.png', 'image/png'], ['.ogg', 'audio/ogg'], ['.mp3', 'audio/mpeg']]);
 const mobileCgCompositions = new Map([
+  ['s01-alice-carousel-phone', 'a1-portrait-original'],
+  ['s01-alice-damir-back-seat', 'a1-portrait-original'],
+  ['s01-alice-eric-front-seat', 'a1-portrait-original'],
+  ['s01-alice-eric-nick-arrival', 'a1-portrait-original'],
+  ['s01-alice-nick-back-seat', 'a1-portrait-original'],
+  ['s01-alice-nick-first-meeting', 'a1-portrait-original'],
+  ['s01-alice-nick-suitcase-off-belt', 'a1-portrait-original'],
+  ['s01-four-friends-damir-coffee-reunion', 'a1-portrait-original'],
+  ['s02-alice-calls-editor-at-cafe', 'a1-portrait-original'],
+  ['s02-cafe-alice-damir-respects-boundaries', 'a1-portrait-original'],
+  ['s02-cafe-damir-tension', 'a1-portrait-original'],
+  ['s02-cafe-eric-map-and-alice-notes', 'a1-portrait-original'],
+  ['s02-damir-appointment-in-van', 'a1-portrait-original'],
+  ['s02-eric-damir-van-conversation', 'a1-portrait-original'],
+  ['s02-eric-nick-radio-dialogue', 'a1-portrait-original'],
+  ['s02-group-interview-at-cafe', 'a1-portrait-original'],
   ['s38-alice-nick-camera-free-square-bench', 'a1-portrait-original'],
   ['s39-damir-invites-alice-to-buy-bread', 'a1-portrait-original'],
   ['s39-alice-damir-musical-postcard-shop', 'a1-portrait-original'],
@@ -1224,12 +1240,10 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
     const geometry = await image.boundingBox();
     assert.ok(geometry && geometry.width > 0 && geometry.height > 0, `${label}: image has no rendered area`);
     if (expectedComposition && await page.evaluate(() => innerWidth <= 680)) {
-      const navigationBottom = await page.evaluate(() => Math.max(
-        document.querySelector('[data-ui="open-menu"]')?.getBoundingClientRect().bottom ?? 0,
-        document.querySelector('.ludory-narrative__toolbar')?.getBoundingClientRect().bottom ?? 0,
-      ));
-      assert.ok(geometry.y >= navigationBottom - 1,
-        `${label}: main CG begins beneath mobile navigation safe area: ${JSON.stringify({ geometry, navigationBottom })}`);
+      assert.ok(Math.abs(geometry.y) <= 1,
+        `${label}: portrait must extend behind floating navigation (no empty header strip): ${JSON.stringify(geometry)}`);
+      const nav = await page.evaluate(() => [...document.querySelectorAll('.reader-chrome button,.ludory-narrative__toolbar button')].filter(e => e.getBoundingClientRect().width>0).map(e => { const css=getComputedStyle(e), rect=e.getBoundingClientRect();return {width:rect.width,height:rect.height,border:css.borderTopWidth,bg:css.backgroundColor,weight:css.fontWeight}; }));
+      assert.ok(nav.length >= 2 && nav.every(e=>e.width>=44&&e.height>=44&&e.border==='0px'&&e.bg==='rgba(0, 0, 0, 0)'&&e.weight==='500'), `${label}: floating text controls remain accessible ${JSON.stringify(nav)}`);
     }
     const intentionallyFramed = expectedComposition?.startsWith('a2-') && !(mobileViewport && sourceMode === 'portrait');
     if (!intentionallyFramed) {
@@ -1672,12 +1686,12 @@ async function main() {
       await mobile.page.screenshot({ path: join(evidenceDir, 'mobile-seat-choice.png'), fullPage: true });
       await mobile.page.locator('button[data-action="narrative:choose:s01-seat-choice:front-eric"]').click();
       await mobile.page.waitForFunction(() => document.querySelector('.ludory-narrative__panel')?.dataset.sceneId === 's01-eric');
-      await assertPilotCue(mobile.page, 's01-eric-01', 'car-eric', 'mobile S01 car with Eric', 's01-road-trip-van-interior');
+      await assertPilotCue(mobile.page, 's01-eric-01', 'car-eric', 'mobile S01 car with Eric', 's01-alice-eric-front-seat');
       await mobile.page.locator('button[data-action="narrative:back"]').click();
       await mobile.page.locator('button[data-action="narrative:choose:s01-seat-choice:back-nick"]').waitFor();
       await mobile.page.locator('button[data-action="narrative:choose:s01-seat-choice:back-nick"]').click();
       await mobile.page.waitForFunction(() => document.querySelector('.ludory-narrative__panel')?.dataset.sceneId === 's01-nick');
-      await assertPilotCue(mobile.page, 's01-nick-01', 'car-nick', 'mobile S01 car with Nick', 's01-road-trip-van-interior');
+      await assertPilotCue(mobile.page, 's01-nick-01', 'car-nick', 'mobile S01 car with Nick', 's01-alice-nick-back-seat');
       await openReaderSettings(mobile.page);
       await mobile.page.locator('#save').click();
       await mobile.page.waitForFunction(() => document.querySelector('#status')?.textContent === 'Сохранено');
@@ -1732,7 +1746,7 @@ async function main() {
       await advanceToSeatChoice(desktop.page);
       await desktop.page.locator('button[data-action="narrative:choose:s01-seat-choice:back-damir"]').click();
       await desktop.page.waitForFunction(() => document.querySelector('.ludory-narrative__panel')?.dataset.sceneId === 's01-damir');
-      await assertPilotCue(desktop.page, 's01-damir-01', 'car-damir', 'desktop S01 car with Damir', 's01-road-trip-van-interior');
+      await assertPilotCue(desktop.page, 's01-damir-01', 'car-damir', 'desktop S01 car with Damir', 's01-alice-damir-back-seat');
       await assertViewport(desktop.page, 'desktop-damir');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-damir.png'), fullPage: true });
       await advanceToBeat(desktop.page, 's01-common-01');
@@ -1748,9 +1762,9 @@ async function main() {
       await assertPilotCue(desktop.page, 's02-road-32', 'roadside-cafe', 'S02 roadside cafe', 's02-alice-calls-editor-at-cafe');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s02-cafe.png'), fullPage: true });
       await advanceToBeat(desktop.page, 's02-road-33');
-      await assertPilotCue(desktop.page, 's02-road-33', 'roadside-cafe-continuation', 'S02 café continuity', 'roadside-cafe');
+      await assertPilotCue(desktop.page, 's02-road-33', 'roadside-cafe-continuation', 'S02 café continuity', 's02-alice-calls-editor-at-cafe');
       await advanceToBeat(desktop.page, 's02-c91-choice');
-      await assertPilotCue(desktop.page, 's02-c91-choice', 'original-s02-cafe-continuity', 'S02 second choice at cafe', 'roadside-cafe');
+      await assertPilotCue(desktop.page, 's02-c91-choice', 'original-s02-cafe-continuity', 'S02 second choice at cafe', 's02-group-interview-at-cafe');
       await desktop.page.screenshot({path:join(evidenceDir,'desktop-s02-c91-choice.png'),fullPage:true});
       for (const beatId of ['s65-c90-choice','s65-c91-choice']) {
         await advanceToBeat(desktop.page, beatId);
