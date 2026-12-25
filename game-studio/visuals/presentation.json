@@ -4504,6 +4504,30 @@
         "ru": "Дамир приходит на ночную кухню и достаёт пакет орехов",
         "en": "Damir arrives at the midnight kitchen and takes out a packet of nuts"
       }
+    },
+    "s65-eric-bun-before-sharing": {
+      "kind": "cg",
+      "src": "assets/vis-s65-eric-bun-before-sharing.png",
+      "alt": {
+        "ru": "Алиса застает Эрика за булочкой и прогнозом погоды",
+        "en": "Alice finds Eric eating a bun over the weather forecast"
+      }
+    },
+    "s65-alice-photographs-sign": {
+      "kind": "cg",
+      "src": "assets/vis-s65-alice-photographs-sign.png",
+      "alt": {
+        "ru": "Алиса фотографирует картонную табличку из аэропорта",
+        "en": "Alice takes a phone photograph of the cardboard airport sign"
+      }
+    },
+    "s65-group-cleans-unlocked-kitchen": {
+      "kind": "cg",
+      "src": "assets/vis-s65-group-cleans-unlocked-kitchen.png",
+      "alt": {
+        "ru": "Четверо друзей убирают только что открытую кухню",
+        "en": "Four friends clean the newly unlocked kitchen together"
+      }
     }
   },
   "beats": {
@@ -14074,19 +14098,28 @@
     "s65-guesthouse-48": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-group-cleans-unlocked-kitchen",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-49": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-alice-photographs-sign",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-50": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-alice-photographs-sign",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-51": [
@@ -14128,31 +14161,46 @@
     "s65-guesthouse-56": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-eric-bun-before-sharing",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-57": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-eric-bun-before-sharing",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-58": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-eric-bun-before-sharing",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-59": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-eric-bun-before-sharing",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-60": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-eric-bun-before-sharing",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-61": [

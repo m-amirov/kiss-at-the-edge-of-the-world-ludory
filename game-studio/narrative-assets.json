@@ -2130,6 +2130,10 @@
       "path": "assets/vis-s65-alice-midnight-stair-descent.png",
       "sha256": "81ab0c91fa96b3417c4750fa1c811e3516939e6e9d600b45403a94aca9b47da8"
     },
+    "s65-alice-photographs-sign": {
+      "path": "assets/vis-s65-alice-photographs-sign.png",
+      "sha256": "fdc1b89a96d681f9f52bb3540a809a32cae87ee57fa8ce37a26b186e18623819"
+    },
     "s65-alice-revises-private-notebook": {
       "path": "assets/vis-s65-alice-revises-private-notebook.png",
       "sha256": "555886abbaff51a1b7dca767283e0bac3000a2a982137d14b7e25553bb034caa"
@@ -2150,9 +2154,17 @@
       "path": "assets/vis-s65-damir-kind-word-at-doorway.png",
       "sha256": "757943516ff4f4e8706813e8d1d582cd67f944d122650acccf70bc396da9a2e5"
     },
+    "s65-eric-bun-before-sharing": {
+      "path": "assets/vis-s65-eric-bun-before-sharing.png",
+      "sha256": "411e201b9cfd91b23bb045a6c7d5a8ca3b89fd68dbeaa78ba56996cf592a02d2"
+    },
     "s65-first-grocery-shop": {
       "path": "assets/vis-s65-first-grocery-shop.png",
       "sha256": "627370b9a02074fd29db4ed9113eef8dbd743ca762f11c423e8df3b7c444b7c1"
+    },
+    "s65-group-cleans-unlocked-kitchen": {
+      "path": "assets/vis-s65-group-cleans-unlocked-kitchen.png",
+      "sha256": "94d5f803deef0a091ec8f9474522f75e986cfe6ba37dc463a8231b90a8ad2965"
     },
     "s65-guesthouse-locked-kitchen": {
       "path": "assets/vis-s65-guesthouse-locked-kitchen.png",
@@ -6779,6 +6791,33 @@
       "desktopPath": "assets/vis-s65-damir-arrives-with-nuts.png",
       "portraitPath": "assets/vis-s65-damir-arrives-with-nuts-portrait.png",
       "sha256": "472169a0ec517016dae7123a0095e65483c95a3efd8fd9c2d71e1c369326c40b",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s65-eric-bun-before-sharing-portrait": {
+      "desktopMediaId": "s65-eric-bun-before-sharing",
+      "desktopPath": "assets/vis-s65-eric-bun-before-sharing.png",
+      "portraitPath": "assets/vis-s65-eric-bun-before-sharing-portrait.png",
+      "sha256": "6d4f88d28c2a3e29fb861de59070eb8d0d310d293d9a060a5462a19d37218d73",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s65-alice-photographs-sign-portrait": {
+      "desktopMediaId": "s65-alice-photographs-sign",
+      "desktopPath": "assets/vis-s65-alice-photographs-sign.png",
+      "portraitPath": "assets/vis-s65-alice-photographs-sign-portrait.png",
+      "sha256": "16ad9b4f7d9555b82a032c2f8c129ab6a43c07f0e32b05e9bfd0ea3116e22b11",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s65-group-cleans-unlocked-kitchen-portrait": {
+      "desktopMediaId": "s65-group-cleans-unlocked-kitchen",
+      "desktopPath": "assets/vis-s65-group-cleans-unlocked-kitchen.png",
+      "portraitPath": "assets/vis-s65-group-cleans-unlocked-kitchen-portrait.png",
+      "sha256": "a2687eac4f3bf4993dc16518e4fd7835ca8867b5b33c3e8c922deaa043626b70",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

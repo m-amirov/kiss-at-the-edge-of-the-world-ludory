@@ -46,6 +46,12 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s65-group-cleans-unlocked-kitchen', 'vis-s65-group-cleans-unlocked-kitchen-portrait.png'],
+
+  ['s65-alice-photographs-sign', 'vis-s65-alice-photographs-sign-portrait.png'],
+
+  ['s65-eric-bun-before-sharing', 'vis-s65-eric-bun-before-sharing-portrait.png'],
+
   ['s65-damir-arrives-with-nuts', 'vis-s65-damir-arrives-with-nuts-portrait.png'],
 
   ['s65-nick-accidental-frame-consent', 'vis-s65-nick-accidental-frame-consent-portrait.png'],
@@ -727,6 +733,12 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
     const image = images.first();
     const files = {
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
+      's65-group-cleans-unlocked-kitchen': 'vis-s65-group-cleans-unlocked-kitchen.png',
+
+      's65-alice-photographs-sign': 'vis-s65-alice-photographs-sign.png',
+
+      's65-eric-bun-before-sharing': 'vis-s65-eric-bun-before-sharing.png',
+
       's65-damir-arrives-with-nuts': 'vis-s65-damir-arrives-with-nuts.png',
 
       's65-nick-accidental-frame-consent': 'vis-s65-nick-accidental-frame-consent.png',
