@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Optional package-only substitution of byte-exact existing equivalent MP3 encodings; never delete or modify source audio.",
+  "evidence": {
+    "verifiedOn": "2026-12-25",
+    "sourceArchiveSha256": "c8d95eae0b6dc2504583fc607208d02b53b4b78a047df4cd4407abb627b625ae",
+    "sourceAudioPairCount": 8,
+    "codecSampleRateHz": 48000,
+    "channels": 2,
+    "decodedComparisonSampleRateHz": 8000,
+    "minChannelCorrelation": 0.9997173,
+    "maxLagMs": 0,
+    "derivedDirectorPlayback": "24/24 real HTMLAudio playback cases across Chromium 151, Firefox 153 and WebKit 26.5; actual server requested only retained MP3 files.",
+    "exportEngineCommit": "96345ba8f6706dc3922b14e8ce9c9d924ee06607"
+  },
+  "audioAlternatives": [
+    {
+      "sourcePath": "assets/audio/music/cafe.ogg",
+      "sourceSha256": "520bb76925ddaaccbc8bc3e9924924ceff3f7bf3b097768d77372f8e85c6e58b",
+      "replacementPath": "assets/audio/music/cafe.mp3",
+      "replacementSha256": "0f6e21a6b12cd5734a0c05e1256aae7ea7841f2f8d4c2f9a674098397e008917"
+    },
+    {
+      "sourcePath": "assets/audio/music/ending.ogg",
+      "sourceSha256": "9562ebec3527d252f85e599bfa465a8791e7652dd5d699cf1a601bf3d659aae3",
+      "replacementPath": "assets/audio/music/ending.mp3",
+      "replacementSha256": "f5f30b5124b72968f9a2a6812c09a8458f6e09ed655eabfd4ae2cbe23e1faf09"
+    },
+    {
+      "sourcePath": "assets/audio/music/iceland-calm.ogg",
+      "sourceSha256": "b71467ac89012eaa13077aff09276c328bec804d5def1af1d263b0b4020406a2",
+      "replacementPath": "assets/audio/music/iceland-calm.mp3",
+      "replacementSha256": "a1ac3650e025b9d60cd9a74ee456b1e7917cd6498757545395afc2a5871a0bc6"
+    },
+    {
+      "sourcePath": "assets/audio/music/main-theme.ogg",
+      "sourceSha256": "8b8d82236a89ebe5506ba7d6458ef72e09a66ac88671f3b968fa8cf81f266b4f",
+      "replacementPath": "assets/audio/music/main-theme.mp3",
+      "replacementSha256": "623f5733a74e5e3be6cd2b3ed65cba1aba9417dc2a33025d976d4bf9d7f17122"
+    },
+    {
+      "sourcePath": "assets/audio/music/road.ogg",
+      "sourceSha256": "a1b9859be4192f47f0c78b30bd4aa6650bc9348787bf1aa87b798d8493e8e160",
+      "replacementPath": "assets/audio/music/road.mp3",
+      "replacementSha256": "cd6f7cf87b6f827001823d2984e8ef7e8075e4756644e788f985554bc2222608"
+    },
+    {
+      "sourcePath": "assets/audio/music/romantic.ogg",
+      "sourceSha256": "806561a239df784c38ec7d6462af6a12eaf2b7d11e49933aeb0a1cb204da1d58",
+      "replacementPath": "assets/audio/music/romantic.mp3",
+      "replacementSha256": "67403a0018a27ca5eb77172f28d096cbb8e0e825f213fec1992f6a9519f35c93"
+    },
+    {
+      "sourcePath": "assets/audio/music/sad.ogg",
+      "sourceSha256": "1b89bea3e219e43df8f81ea22afe647273caa1b203c6a9fda6cd3930ae14b191",
+      "replacementPath": "assets/audio/music/sad.mp3",
+      "replacementSha256": "ddd2d680322b371bb89d2e948945dfa90b6c4a6c6bf193836a141a204e45532b"
+    },
+    {
+      "sourcePath": "assets/audio/music/tension.ogg",
+      "sourceSha256": "79116d5f5b1158e0c5c9b61985068768fddb6b983384e2ea2ace092503e2a0a3",
+      "replacementPath": "assets/audio/music/tension.mp3",
+      "replacementSha256": "779d59e0ab8d4f88cc4a82aefd01fa39bf85bb2a0a35ef3f93ff067c7ef602b7"
+    }
+  ]
+}
