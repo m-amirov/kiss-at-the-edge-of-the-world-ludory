@@ -64,6 +64,16 @@ export const s24s25Splits = Object.freeze({
 // Compare each original beat object, in order, within its exact approved
 // fragment; includes canonical choice labels, target, effects and conditions.
 // No prefix matching, blanket S24/S25 exclusion or unordered set substitution.
+// The historical migration deliberately used en=ru placeholders. Compare the
+// full Russian graph with those legacy placeholders while the new independent
+// bilingual gate verifies every restored English field against its source proof.
+export function canonicalRuProjection(value) {
+  if (Array.isArray(value)) return value.map(canonicalRuProjection);
+  if (!value || typeof value !== 'object') return value;
+  const result = Object.fromEntries(Object.entries(value).map(([k,v])=>[k,canonicalRuProjection(v)]));
+  if (typeof value.ru==='string' && typeof value.en==='string') result.en=value.ru;
+  return result;
+}
 export function assertCanonicalSplit(original, revised, segments) {
   assert.equal(segments[0][0], original.id, 'split must retain original scene ID');
   let offset = 0;
@@ -72,7 +82,7 @@ export function assertCanonicalSplit(original, revised, segments) {
     assert.ok(node, 'missing approved canonical fragment: ' + id);
     assert.ok(Number.isInteger(count) && count > 0 && offset + count <= original.beats.length,
       'invalid canonical fragment size: ' + id);
-    assert.deepEqual(node.beats, original.beats.slice(offset, offset + count),
+    assert.deepEqual(canonicalRuProjection(node.beats), original.beats.slice(offset, offset + count),
       'canonical fragment changed: ' + id);
     assert.equal(node.nextSceneId, next ?? undefined, 'unexpected fragment transition: ' + id);
     offset += count;

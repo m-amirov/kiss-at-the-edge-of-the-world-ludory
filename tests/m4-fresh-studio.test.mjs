@@ -4,7 +4,7 @@ import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { assertCanonicalSplit, s24s25Splits, s24s25AddedIds, s58s26s27Splits, s58s26s27AddedIds, day14Splits, day14AddedIds, day15Splits, day15Redirects, day15AddedIds, day18Splits, day18Redirects, day18AddedIds, day18PriorSplitOverrides, finaleSplits, finaleRedirects, finaleAddedIds, s65s03CorrectionSplits, s65s03CorrectionAddedIds, s01s02CorrectionSplits, s01s02CorrectionAddedIds, s05CorrectionSplits, s05CorrectionAddedIds, s04CorrectionSplits, s04CorrectionAddedIds, s06CorrectionSplits, s06CorrectionAddedIds, s07CorrectionSplits, s07CorrectionAddedIds, s08CorrectionSplits, s08CorrectionAddedIds, s66s09s10CorrectionSplits, s66s09s10CorrectionAddedIds, s11CorrectionSplits, s11CorrectionAddedIds, s12CorrectionSplits, s12CorrectionAddedIds, s13CorrectionSplits, s13CorrectionAddedIds, s14CorrectionSplits, s14CorrectionAddedIds, s15CorrectionSplits, s15CorrectionAddedIds, s16CorrectionSplits, s16CorrectionAddedIds, s17CorrectionSplits, s17CorrectionAddedIds, s18s20CorrectionSplits, s18s20CorrectionAddedIds, s19s21s61CorrectionSplits, s19s21s61CorrectionAddedIds, s22s23CorrectionSplits, s22s23CorrectionAddedIds } from './helpers/canonical-scene-preservation.mjs';
+import { canonicalRuProjection, assertCanonicalSplit, s24s25Splits, s24s25AddedIds, s58s26s27Splits, s58s26s27AddedIds, day14Splits, day14AddedIds, day15Splits, day15Redirects, day15AddedIds, day18Splits, day18Redirects, day18AddedIds, day18PriorSplitOverrides, finaleSplits, finaleRedirects, finaleAddedIds, s65s03CorrectionSplits, s65s03CorrectionAddedIds, s01s02CorrectionSplits, s01s02CorrectionAddedIds, s05CorrectionSplits, s05CorrectionAddedIds, s04CorrectionSplits, s04CorrectionAddedIds, s06CorrectionSplits, s06CorrectionAddedIds, s07CorrectionSplits, s07CorrectionAddedIds, s08CorrectionSplits, s08CorrectionAddedIds, s66s09s10CorrectionSplits, s66s09s10CorrectionAddedIds, s11CorrectionSplits, s11CorrectionAddedIds, s12CorrectionSplits, s12CorrectionAddedIds, s13CorrectionSplits, s13CorrectionAddedIds, s14CorrectionSplits, s14CorrectionAddedIds, s15CorrectionSplits, s15CorrectionAddedIds, s16CorrectionSplits, s16CorrectionAddedIds, s17CorrectionSplits, s17CorrectionAddedIds, s18s20CorrectionSplits, s18s20CorrectionAddedIds, s19s21s61CorrectionSplits, s19s21s61CorrectionAddedIds, s22s23CorrectionSplits, s22s23CorrectionAddedIds } from './helpers/canonical-scene-preservation.mjs';
 
 const repoRoot = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const original = join(repoRoot, 'game');
@@ -41,7 +41,7 @@ test('fresh Studio game is independently owned and consumes native presentation'
   const byBeatId = new Map(allBeats.map(beat => [beat.id, beat]));
   assert.equal(byBeatId.size, allBeats.length, 'duplicate beat IDs');
   for (const beat of baselineBeats) {
-    assert.deepEqual(byBeatId.get(beat.id), beat, 'canonical beat lost or changed: ' + beat.id);
+    assert.deepEqual(canonicalRuProjection(byBeatId.get(beat.id)), beat, 'canonical beat lost or changed: ' + beat.id);
   }
   const allSplits = { ...s24s25Splits, ...s58s26s27Splits, ...day14Splits, ...day15Splits, ...day18Splits, ...day18PriorSplitOverrides, ...finaleSplits, ...s65s03CorrectionSplits, ...s01s02CorrectionSplits, ...s05CorrectionSplits, ...s04CorrectionSplits, ...s06CorrectionSplits, ...s07CorrectionSplits, ...s08CorrectionSplits, ...s66s09s10CorrectionSplits, ...s11CorrectionSplits, ...s12CorrectionSplits, ...s13CorrectionSplits, ...s14CorrectionSplits, ...s15CorrectionSplits, ...s16CorrectionSplits, ...s17CorrectionSplits, ...s18s20CorrectionSplits, ...s19s21s61CorrectionSplits, ...s22s23CorrectionSplits };
   const splitFragments = new Set(Object.keys(allSplits));
@@ -69,7 +69,7 @@ test('fresh Studio game is independently owned and consumes native presentation'
       assertCanonicalSplit(originalScene, revised, split);
       continue;
     }
-    assert.deepEqual(current.beats, originalScene.beats, `canonical beat changed: ${originalScene.id}`);
+    assert.deepEqual(canonicalRuProjection(current.beats), originalScene.beats, `canonical beat changed: ${originalScene.id}`);
     const redirectedTransitions = {
       's01-common': 's02-road',
       's02-common': 's65-guesthouse',
@@ -107,12 +107,12 @@ test('fresh Studio game contains all approved visuals, with canonical proof', ()
   const admitted = readdirSync(join(studio, 'assets'))
     .filter(name => /^vis-.*\.png$/i.test(name) && !/-portrait(?:-v2)?\.png$/i.test(name))
     .sort();
-  assert.equal(admitted.length, 510);
+  assert.equal(admitted.length, 526);
   assert.ok(existsSync(join(studio, 'assets/branding/kiss-at-the-edge-icon.png')));
   assert.ok(admitted.includes('vis-s02-roadside-cafe.png'));
   assert.ok(admitted.includes('vis-s03-guesthouse-morning.png'));
   assert.ok(admitted.includes('vis-s03-damir.png'));
-  assert.equal(Object.keys(manifest.assets).length, 533);
+  assert.equal(Object.keys(manifest.assets).length, 549);
   assert.ok(existsSync(join(studio, 'assets/vis-s01-airport-arrivals.webp')));
   assert.ok(existsSync(join(studio, 'assets/vis-s01-road-trip-van-interior.webp')));
   assert.deepEqual(Object.keys(authored.media).sort(), Object.keys(manifest.assets).sort());

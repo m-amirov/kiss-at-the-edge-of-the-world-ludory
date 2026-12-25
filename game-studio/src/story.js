@@ -1,3 +1,4 @@
+import { restoreEnglishLocalization } from './localization-en.js';
 import { correctS22S23Pacing } from './correct-s22-s23-pacing.js';
 import { correctS19S21S61Pacing } from './correct-s19-s21-s61-pacing.js';
 import { correctS18S20Pacing } from './correct-s18-s20-pacing.js';
@@ -24,7 +25,7 @@ import { restoreS58S26S27Pacing } from './s58-s26-s27-pacing.js';
 import { restoreS24S25Pacing } from './s24-s25-pacing.js';
 import { originalS01ExtraScenes, originalS02ExtraScenes, originalS41EchoScenes, originalS65AndS03ExtraScenes, originalS04AndS05ExtraScenes, originalS06AndS07ExtraScenes, originalS08S66S09ExtraScenes, originalS10AndS11ExtraScenes, originalS12AndS13ExtraScenes, originalS14AndS15ExtraScenes, originalS16S17AndS22EchoScenes, originalS18ToS61ExtraScenes, originalS22AndS23ExtraScenes } from './extra-choice-scenes.js';
 // Source: kiss-at-the-edge-of-the-world@1e775f1, canonical S01–S66, episodes 3–9 through S60, and EP10 S41–S48.
-// Narrative end markers are not release acceptance. EN falls back to RU pending verified localization.
+// Narrative end markers are not release acceptance. Original English is restored by exact authored graph identity.
 import { s02Intro, s02People, s02Place, s02OwnChoice, s02Common } from './scenes/s02.js';
 import { s65Evening } from './scenes/s65.js';
 import {
@@ -2744,6 +2745,7 @@ graphData.scenes = correctS17Pacing(graphData.scenes, t);
 graphData.scenes = correctS18S20Pacing(graphData.scenes);
 graphData.scenes = correctS19S21S61Pacing(graphData.scenes, t);
 graphData.scenes = correctS22S23Pacing(graphData.scenes, t);
+restoreEnglishLocalization(graphData);
 export const labels = { intent: {}, tone: {}, recipient: {}, journal: {} };
 export const relationFacts = [];
 // Optional native M4 visual layer; graphData and narrative state remain unchanged.

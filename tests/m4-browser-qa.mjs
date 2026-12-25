@@ -30,6 +30,31 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s02-cafe-alice-damir-respects-boundaries', 'vis-s02-cafe-alice-damir-respects-boundaries-portrait.png'],
+
+  ['s02-cafe-eric-map-and-alice-notes', 'vis-s02-cafe-eric-map-and-alice-notes-portrait.png'],
+
+  ['s02-eric-damir-van-conversation', 'vis-s02-eric-damir-van-conversation-portrait.png'],
+
+  ['s02-cafe-damir-tension', 'vis-s02-cafe-damir-tension-portrait.png'],
+
+  ['s02-group-interview-at-cafe', 'vis-s02-group-interview-at-cafe-portrait.png'],
+
+  ['s02-alice-calls-editor-at-cafe', 'vis-s02-alice-calls-editor-at-cafe-portrait.png'],
+
+  ['s02-damir-appointment-in-van', 'vis-s02-damir-appointment-in-van-portrait.png'],
+
+  ['s02-eric-nick-radio-dialogue', 'vis-s02-eric-nick-radio-dialogue-portrait.png'],
+
+  ['s01-alice-carousel-phone', 'vis-s01-alice-carousel-phone-portrait.png'],
+  ['s01-alice-nick-first-meeting', 'vis-s01-alice-nick-first-meeting-portrait.png'],
+  ['s01-alice-nick-suitcase-off-belt', 'vis-s01-alice-nick-suitcase-off-belt-portrait.png'],
+  ['s01-alice-eric-nick-arrival', 'vis-s01-alice-eric-nick-arrival-portrait.png'],
+  ['s01-four-friends-damir-coffee-reunion', 'vis-s01-four-friends-damir-coffee-reunion-portrait.png'],
+  ['s01-alice-eric-front-seat', 'vis-s01-alice-eric-front-seat-portrait.png'],
+  ['s01-alice-nick-back-seat', 'vis-s01-alice-nick-back-seat-portrait.png'],
+  ['s01-alice-damir-back-seat', 'vis-s01-alice-damir-back-seat-portrait.png'],
+
   ['s45-alice-nick-consensual-forehead-touch-after-kiss', 'vis-s45-alice-nick-consensual-forehead-touch-after-kiss-portrait.png'],
   ['s31-alice-asks-host-and-saves-bakery-address', 'vis-s31-alice-asks-host-and-saves-bakery-address-portrait.png'],
   ['s17-alice-considers-four-coats-in-hofn-hall', 'vis-s17-alice-considers-four-coats-in-hofn-hall-portrait.png'],
@@ -661,6 +686,31 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
     const image = images.first();
     const files = {
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
+      's02-cafe-alice-damir-respects-boundaries': 'vis-s02-cafe-alice-damir-respects-boundaries.png',
+
+      's02-cafe-eric-map-and-alice-notes': 'vis-s02-cafe-eric-map-and-alice-notes.png',
+
+      's02-eric-damir-van-conversation': 'vis-s02-eric-damir-van-conversation.png',
+
+      's02-cafe-damir-tension': 'vis-s02-cafe-damir-tension.png',
+
+      's02-group-interview-at-cafe': 'vis-s02-group-interview-at-cafe.png',
+
+      's02-alice-calls-editor-at-cafe': 'vis-s02-alice-calls-editor-at-cafe.png',
+
+      's02-damir-appointment-in-van': 'vis-s02-damir-appointment-in-van.png',
+
+      's02-eric-nick-radio-dialogue': 'vis-s02-eric-nick-radio-dialogue.png',
+
+      's01-alice-carousel-phone': 'vis-s01-alice-carousel-phone.png',
+      's01-alice-nick-first-meeting': 'vis-s01-alice-nick-first-meeting.png',
+      's01-alice-nick-suitcase-off-belt': 'vis-s01-alice-nick-suitcase-off-belt.png',
+      's01-alice-eric-nick-arrival': 'vis-s01-alice-eric-nick-arrival.png',
+      's01-four-friends-damir-coffee-reunion': 'vis-s01-four-friends-damir-coffee-reunion.png',
+      's01-alice-eric-front-seat': 'vis-s01-alice-eric-front-seat.png',
+      's01-alice-nick-back-seat': 'vis-s01-alice-nick-back-seat.png',
+      's01-alice-damir-back-seat': 'vis-s01-alice-damir-back-seat.png',
+
       's01-road-trip-van-interior': 'vis-s01-road-trip-van-interior.webp',
       's04-thingvellir-trail': 'vis-s04-thingvellir-trail.webp',
       's45-alice-nick-consensual-forehead-touch-after-kiss': 'vis-s45-alice-nick-consensual-forehead-touch-after-kiss.png',
@@ -1528,7 +1578,7 @@ async function createPage(browser, name, viewport) {
     .filter({ hasText: /^s\d{2}-/ }).count(), 0, `${name}: raw scene ID visible as heading`);
   assert.equal(await page.locator('.ludory-narrative').getAttribute('data-visual'), 'true');
   await assertPilotCue(page, 's01-airport-01', 'opening',
-    `${name}: original opening airport art`, 's01-airport-arrivals');
+    `${name}: full character opening artwork`, 's01-alice-carousel-phone');
   await assertViewport(page, name);
   await page.screenshot({ path: join(evidenceDir, `${name}-start.png`), fullPage: true });
   return { context, page, errors };
@@ -1653,7 +1703,7 @@ async function main() {
         return;
       }
       await advanceToBeat(mobile.page, 's02-road-32');
-      await assertPilotCue(mobile.page, 's02-road-32', 'roadside-cafe', 'mobile S02 café', 'roadside-cafe');
+      await assertPilotCue(mobile.page, 's02-road-32', 'roadside-cafe', 'mobile S02 café', 's02-alice-calls-editor-at-cafe');
       await mobile.page.screenshot({ path: join(evidenceDir, 'mobile-s02-cafe.png'), fullPage: true });
       await advanceToBeat(mobile.page, 's03-editorial-01');
       await assertPilotCue(mobile.page, 's03-editorial-01', 'editor-call', 'mobile S03 guesthouse', 'guesthouse-morning');
@@ -1676,7 +1726,7 @@ async function main() {
       await verifyStageNavigation(desktop.page, 'desktop');
       for (const beatId of ['s01-c90-choice','s01-c91-choice']) {
         await advanceToBeat(desktop.page, beatId);
-        await assertPilotCue(desktop.page, beatId, 'source-art-continuity', beatId, 's01-airport-arrivals');
+        await assertPilotCue(desktop.page, beatId, 'source-art-continuity', beatId, beatId==='s01-c90-choice'?'s01-alice-nick-suitcase-off-belt':'s01-four-friends-damir-coffee-reunion');
         await desktop.page.screenshot({path:join(evidenceDir,'desktop-'+beatId+'.png'),fullPage:true});
       }
       await advanceToSeatChoice(desktop.page);
@@ -1693,9 +1743,9 @@ async function main() {
       await advanceToBeat(desktop.page, 's02-c90-echo-a-01');
       await assertPilotCue(desktop.page, 's02-c90-echo-a-01', 'source-art-continuity', 'S02 delayed S01 response', 's01-road-trip-van-interior');
       await advanceToBeat(desktop.page, 's02-c90-choice');
-      await assertPilotCue(desktop.page, 's02-c90-choice', 'original-s02-road-continuity', 'S02 early choice in van', 's01-road-trip-van-interior');
+      await assertPilotCue(desktop.page, 's02-c90-choice', 'original-s02-road-continuity', 'S02 early choice in van', 's02-damir-appointment-in-van');
       await advanceToBeat(desktop.page, 's02-road-32');
-      await assertPilotCue(desktop.page, 's02-road-32', 'roadside-cafe', 'S02 roadside cafe', 'roadside-cafe');
+      await assertPilotCue(desktop.page, 's02-road-32', 'roadside-cafe', 'S02 roadside cafe', 's02-alice-calls-editor-at-cafe');
       await desktop.page.screenshot({ path: join(evidenceDir, 'desktop-s02-cafe.png'), fullPage: true });
       await advanceToBeat(desktop.page, 's02-road-33');
       await assertPilotCue(desktop.page, 's02-road-33', 'roadside-cafe-continuation', 'S02 café continuity', 'roadside-cafe');

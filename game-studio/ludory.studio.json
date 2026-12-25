@@ -6,23 +6,23 @@
   },
   "template": {
     "id": "narrative-interactive",
-    "version": "1.2.3"
+    "version": "1.2.5"
   },
   "catalog": {
     "origin": "builtin",
     "profileSha256": "7493ec426dbd6722648833b3d7ee5e2ae44abe44ae3c06ae6db9feebd209240d",
-    "templateSha256": "3299aa475ad46701accbeefb3d64f47d1da624e535a1e10bbe43cbb1862f3502"
+    "templateSha256": "de81f6388bc3cd866d94e5141f280955cd322077f72547aa38f73ddee680e938"
   },
   "files": {
-    "ludory.project.json": "ec9f00c8b215ac4006dbbda0e9862db8b4e2c84515d2a060fafa2919814ebc86",
+    "ludory.project.json": "02d83bee5f9ae8e5d599e7ee61dc028c3e2c4ae1b3a39cad50236212578010e6",
     "index.html": "4be3787c2893b078fc48c38537e542dd5561505a809e458d347ef483d776871a",
     "src/entry.js": "a0a58029bf18bf14cd41f2ab1a90a255972420b4cd932994fbebf7a35bb0f669",
-    "src/main.js": "9c50a1fee60fb6156ce411286eb1dcf609f37fe9df462495fdec02f9f669cb8a",
+    "src/main.js": "3c6855df43381e831f6a9ad482b89ba887457d12aa864a76ce0b3332ca6d8da0",
     "src/story.js": "7a06e2d30e8ec3a6a9d829caf085b82159342db502016bc229e488da0ef70798",
     "narrative-assets.json": "73dd8f6a9af157ac70f9370f9a230ca8fcd600b68e8c2155674f020ddacf46e4",
     "assets/lighthouse.svg": "850eca9c5f6829f7c4a5c3fe2267d174236bc83de568ed494c16e500a30cf772",
     "assets/shoreline.svg": "b95df7d7019e16a4885deff503260c602832b0561f38eb2b190c06f44c85abb5",
-    "assets/ludory-narrative.js": "7a07bdd234be02046ae6889d8a9fc893a94765b9f4eb1d37cd4bf0b35259a032"
+    "assets/ludory-narrative.js": "08d8dd2d6fc0837f1987730353530579d92ac6ea6b5f00601455685d670b0723"
   },
   "componentOwnership": {
     "schemaVersion": 2,

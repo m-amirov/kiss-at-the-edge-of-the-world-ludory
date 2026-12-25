@@ -1,0 +1,66 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s02-cafe-eric-map-and-alice-notes",
+      "ru": "Эрик показывает Алисе поворот на карте, она записывает детали",
+      "en": "Eric shows Alice the road on a map while she notes details",
+      "refs": [
+        "alice-master",
+        "eric-master",
+        "s02-group-interview-at-cafe"
+      ],
+      "beats": [
+        "s02-place-01",
+        "s02-place-02",
+        "s02-place-03",
+        "s02-place-04"
+      ],
+      "landscapeSha": "0f1fdc0f8398720a54df6efa64c558893695c4e02141123ea0e373fffe2444bd",
+      "portraitSha": "fd836b2eb4587e05438fc5b2ccf5bf842f6ca750554e7aee18b43f3987e95149"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s02-place-01",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-eric-map-and-alice-notes"
+    },
+    {
+      "beat": "s02-place-02",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-eric-map-and-alice-notes"
+    },
+    {
+      "beat": "s02-place-03",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-eric-map-and-alice-notes"
+    },
+    {
+      "beat": "s02-place-04",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-cafe-eric-map-and-alice-notes"
+    }
+  ]
+}

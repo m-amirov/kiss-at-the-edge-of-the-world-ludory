@@ -26287,6 +26287,771 @@
         "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending.",
         "verificationDateBasis": "First Git admission date (local +03:00); exact source SHA and visual review recorded at admission."
       }
+    },
+    {
+      "id": "s01-alice-carousel-phone",
+      "role": "cg",
+      "path": "assets/vis-s01-alice-carousel-phone.png",
+      "targetPath": "assets/vis-s01-alice-carousel-phone.png",
+      "sourceBlobSha": null,
+      "sha256": "b29c3dde9e4baaaf768e0fa34dad539d3d708dd06610082832bc128b6a5a11ea",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s01-alice-carousel-phone.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "b29c3dde9e4baaaf768e0fa34dad539d3d708dd06610082832bc128b6a5a11ea"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s01-alice-carousel-phone.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/backgrounds/keflavik-airport-arrivals-v1.webp",
+          "sourceBlobSha": "8e1b5fd336808ecce16f6958b64c84ac195744c2",
+          "sha256": "1e0a93cba2ce8715296c5262a39a464fc9de8ed31479b060d43eff7c1a5aeb5a"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s01-alice-nick-first-meeting",
+      "role": "cg",
+      "path": "assets/vis-s01-alice-nick-first-meeting.png",
+      "targetPath": "assets/vis-s01-alice-nick-first-meeting.png",
+      "sourceBlobSha": null,
+      "sha256": "d354b0ee02f4f14474d15cd1e6b0b2bc2ef81c760c68d322da6a68719f5f382d",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s01-alice-nick-first-meeting.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "d354b0ee02f4f14474d15cd1e6b0b2bc2ef81c760c68d322da6a68719f5f382d"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s01-alice-nick-first-meeting.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/vis-s01-alice-carousel-phone.png",
+          "sourceBlobSha": null,
+          "sha256": "b29c3dde9e4baaaf768e0fa34dad539d3d708dd06610082832bc128b6a5a11ea"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s01-alice-nick-suitcase-off-belt",
+      "role": "cg",
+      "path": "assets/vis-s01-alice-nick-suitcase-off-belt.png",
+      "targetPath": "assets/vis-s01-alice-nick-suitcase-off-belt.png",
+      "sourceBlobSha": null,
+      "sha256": "8e77a4fe301d704fe7456fcc023f67a26831822b208292c7c4328122cc4906cc",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s01-alice-nick-suitcase-off-belt.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "8e77a4fe301d704fe7456fcc023f67a26831822b208292c7c4328122cc4906cc"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s01-alice-nick-suitcase-off-belt.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/vis-s01-alice-nick-first-meeting.png",
+          "sourceBlobSha": null,
+          "sha256": "d354b0ee02f4f14474d15cd1e6b0b2bc2ef81c760c68d322da6a68719f5f382d"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s01-alice-eric-nick-arrival",
+      "role": "cg",
+      "path": "assets/vis-s01-alice-eric-nick-arrival.png",
+      "targetPath": "assets/vis-s01-alice-eric-nick-arrival.png",
+      "sourceBlobSha": null,
+      "sha256": "f4ad3ab246d65f5997bb4dee3894f1bc2482616f0ba0b506606e5cd4371a5fdc",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s01-alice-eric-nick-arrival.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "f4ad3ab246d65f5997bb4dee3894f1bc2482616f0ba0b506606e5cd4371a5fdc"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s01-alice-eric-nick-arrival.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s01-alice-nick-first-meeting.png",
+          "sourceBlobSha": null,
+          "sha256": "d354b0ee02f4f14474d15cd1e6b0b2bc2ef81c760c68d322da6a68719f5f382d"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s01-four-friends-damir-coffee-reunion",
+      "role": "cg",
+      "path": "assets/vis-s01-four-friends-damir-coffee-reunion.png",
+      "targetPath": "assets/vis-s01-four-friends-damir-coffee-reunion.png",
+      "sourceBlobSha": null,
+      "sha256": "0c5224d585df7eb203bba988ef794b1ba2ba3b251636e0564bd0b4435b00f904",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s01-four-friends-damir-coffee-reunion.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "0c5224d585df7eb203bba988ef794b1ba2ba3b251636e0564bd0b4435b00f904"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s01-four-friends-damir-coffee-reunion.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s01-alice-eric-nick-arrival.png",
+          "sourceBlobSha": null,
+          "sha256": "f4ad3ab246d65f5997bb4dee3894f1bc2482616f0ba0b506606e5cd4371a5fdc"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s01-alice-eric-front-seat",
+      "role": "cg",
+      "path": "assets/vis-s01-alice-eric-front-seat.png",
+      "targetPath": "assets/vis-s01-alice-eric-front-seat.png",
+      "sourceBlobSha": null,
+      "sha256": "7eb815e6fa3ca45847a45cf6f0b810585b1237fdfceff3e944167a84d370f76e",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s01-alice-eric-front-seat.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "7eb815e6fa3ca45847a45cf6f0b810585b1237fdfceff3e944167a84d370f76e"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s01-alice-eric-front-seat.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/backgrounds/road-trip-van-interior-rain.webp",
+          "sourceBlobSha": "7053040d378ddc3bff62966ca5397854421c7b8a",
+          "sha256": "84cf38930c45d7cadb49dc0f64ad0eb7fbbf256a2e61a11e27ee1b323e646dcd"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s01-alice-nick-back-seat",
+      "role": "cg",
+      "path": "assets/vis-s01-alice-nick-back-seat.png",
+      "targetPath": "assets/vis-s01-alice-nick-back-seat.png",
+      "sourceBlobSha": null,
+      "sha256": "47ed00e3e359bcee2c8c985f85564787bf67e5a00db35f6a40cfc55e609caa76",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s01-alice-nick-back-seat.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "47ed00e3e359bcee2c8c985f85564787bf67e5a00db35f6a40cfc55e609caa76"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s01-alice-nick-back-seat.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/backgrounds/road-trip-van-interior-rain.webp",
+          "sourceBlobSha": "7053040d378ddc3bff62966ca5397854421c7b8a",
+          "sha256": "84cf38930c45d7cadb49dc0f64ad0eb7fbbf256a2e61a11e27ee1b323e646dcd"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s01-alice-damir-back-seat",
+      "role": "cg",
+      "path": "assets/vis-s01-alice-damir-back-seat.png",
+      "targetPath": "assets/vis-s01-alice-damir-back-seat.png",
+      "sourceBlobSha": null,
+      "sha256": "334add7c19a7e3adc6b0f6d86c1920c1997eb917d74bb2f6b3d4a3b93195e00d",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s01-alice-damir-back-seat.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "334add7c19a7e3adc6b0f6d86c1920c1997eb917d74bb2f6b3d4a3b93195e00d"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s01-alice-damir-back-seat.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s01-alice-nick-back-seat.png",
+          "sourceBlobSha": null,
+          "sha256": "47ed00e3e359bcee2c8c985f85564787bf67e5a00db35f6a40cfc55e609caa76"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s02-eric-nick-radio-dialogue",
+      "role": "cg",
+      "path": "assets/vis-s02-eric-nick-radio-dialogue.png",
+      "targetPath": "assets/vis-s02-eric-nick-radio-dialogue.png",
+      "sourceBlobSha": null,
+      "sha256": "1b2dc726fb057dc545117d7690040cc034963a5acad230854938b0a6aef0ae12",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s02-eric-nick-radio-dialogue.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "1b2dc726fb057dc545117d7690040cc034963a5acad230854938b0a6aef0ae12"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s02-eric-nick-radio-dialogue.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/backgrounds/road-trip-van-interior-rain.webp",
+          "sourceBlobSha": "7053040d378ddc3bff62966ca5397854421c7b8a",
+          "sha256": "84cf38930c45d7cadb49dc0f64ad0eb7fbbf256a2e61a11e27ee1b323e646dcd"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s02-damir-appointment-in-van",
+      "role": "cg",
+      "path": "assets/vis-s02-damir-appointment-in-van.png",
+      "targetPath": "assets/vis-s02-damir-appointment-in-van.png",
+      "sourceBlobSha": null,
+      "sha256": "571c3055ee08531f270f86d127a05d63eee5693959a0cc0b8d31f8d1ce77cb87",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s02-damir-appointment-in-van.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "571c3055ee08531f270f86d127a05d63eee5693959a0cc0b8d31f8d1ce77cb87"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s02-damir-appointment-in-van.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/backgrounds/road-trip-van-interior-rain.webp",
+          "sourceBlobSha": "7053040d378ddc3bff62966ca5397854421c7b8a",
+          "sha256": "84cf38930c45d7cadb49dc0f64ad0eb7fbbf256a2e61a11e27ee1b323e646dcd"
+        },
+        {
+          "path": "assets/vis-s02-eric-nick-radio-dialogue.png",
+          "sourceBlobSha": null,
+          "sha256": "1b2dc726fb057dc545117d7690040cc034963a5acad230854938b0a6aef0ae12"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s02-alice-calls-editor-at-cafe",
+      "role": "cg",
+      "path": "assets/vis-s02-alice-calls-editor-at-cafe.png",
+      "targetPath": "assets/vis-s02-alice-calls-editor-at-cafe.png",
+      "sourceBlobSha": null,
+      "sha256": "b0078c7bbc2b75110b29e174328e8551cb3df66accca33d1a961696cb33b70fb",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s02-alice-calls-editor-at-cafe.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "b0078c7bbc2b75110b29e174328e8551cb3df66accca33d1a961696cb33b70fb"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s02-alice-calls-editor-at-cafe.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/backgrounds/s02-roadside-cafe.png",
+          "sourceBlobSha": "e7f84b8674c4b232928e72e8854905fa06b95b42",
+          "sha256": "f6d2adc4a65d2b30e9eb86203e34a848cc79c69a206a9f81a5a6c9b823bb1c13"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s02-group-interview-at-cafe",
+      "role": "cg",
+      "path": "assets/vis-s02-group-interview-at-cafe.png",
+      "targetPath": "assets/vis-s02-group-interview-at-cafe.png",
+      "sourceBlobSha": null,
+      "sha256": "b242745138a1672e7c7165789b6bd92b694578bcae25a4d8a05ead8bafe477c8",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s02-group-interview-at-cafe.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "b242745138a1672e7c7165789b6bd92b694578bcae25a4d8a05ead8bafe477c8"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s02-group-interview-at-cafe.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s02-alice-calls-editor-at-cafe.png",
+          "sourceBlobSha": null,
+          "sha256": "b0078c7bbc2b75110b29e174328e8551cb3df66accca33d1a961696cb33b70fb"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s02-cafe-damir-tension",
+      "role": "cg",
+      "path": "assets/vis-s02-cafe-damir-tension.png",
+      "targetPath": "assets/vis-s02-cafe-damir-tension.png",
+      "sourceBlobSha": null,
+      "sha256": "9d3d0614f7ba504968f70888aa8ad90141db361339e6a55362c2e9809264ae04",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s02-cafe-damir-tension.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "9d3d0614f7ba504968f70888aa8ad90141db361339e6a55362c2e9809264ae04"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s02-cafe-damir-tension.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/characters/nick-master.png",
+          "sourceBlobSha": "4e83b42378441c4b975e09d03cd3e1445bb22168",
+          "sha256": "a1c4aae9230b21a7ce9eaf4605a62ed54e225e35ab1b2470049902a63fe44fdd"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s02-group-interview-at-cafe.png",
+          "sourceBlobSha": null,
+          "sha256": "b242745138a1672e7c7165789b6bd92b694578bcae25a4d8a05ead8bafe477c8"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s02-eric-damir-van-conversation",
+      "role": "cg",
+      "path": "assets/vis-s02-eric-damir-van-conversation.png",
+      "targetPath": "assets/vis-s02-eric-damir-van-conversation.png",
+      "sourceBlobSha": null,
+      "sha256": "ded3a57cfa68b0b7ddef48064ab577c58ffcc8ea7af6052f110af259c5e34474",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s02-eric-damir-van-conversation.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "ded3a57cfa68b0b7ddef48064ab577c58ffcc8ea7af6052f110af259c5e34474"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s02-eric-damir-van-conversation.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s02-eric-nick-radio-dialogue.png",
+          "sourceBlobSha": null,
+          "sha256": "1b2dc726fb057dc545117d7690040cc034963a5acad230854938b0a6aef0ae12"
+        },
+        {
+          "path": "assets/vis-s02-damir-appointment-in-van.png",
+          "sourceBlobSha": null,
+          "sha256": "571c3055ee08531f270f86d127a05d63eee5693959a0cc0b8d31f8d1ce77cb87"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s02-cafe-eric-map-and-alice-notes",
+      "role": "cg",
+      "path": "assets/vis-s02-cafe-eric-map-and-alice-notes.png",
+      "targetPath": "assets/vis-s02-cafe-eric-map-and-alice-notes.png",
+      "sourceBlobSha": null,
+      "sha256": "0f1fdc0f8398720a54df6efa64c558893695c4e02141123ea0e373fffe2444bd",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s02-cafe-eric-map-and-alice-notes.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "0f1fdc0f8398720a54df6efa64c558893695c4e02141123ea0e373fffe2444bd"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s02-cafe-eric-map-and-alice-notes.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/eric-master.png",
+          "sourceBlobSha": "d9d09f068a54414b1186bd6ce2c53b085acb96ee",
+          "sha256": "aa66cc7e0a58bd409b1066dbc07cd5780796245fd79a7eb5c8e0fb98f0322f14"
+        },
+        {
+          "path": "assets/vis-s02-group-interview-at-cafe.png",
+          "sourceBlobSha": null,
+          "sha256": "b242745138a1672e7c7165789b6bd92b694578bcae25a4d8a05ead8bafe477c8"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
+    },
+    {
+      "id": "s02-cafe-alice-damir-respects-boundaries",
+      "role": "cg",
+      "path": "assets/vis-s02-cafe-alice-damir-respects-boundaries.png",
+      "targetPath": "assets/vis-s02-cafe-alice-damir-respects-boundaries.png",
+      "sourceBlobSha": null,
+      "sha256": "c049080f3f4682ce5a4a55dc28db3a69b16c1dc650eeaa35e3df7eb7028657a8",
+      "status": "accepted",
+      "reason": "owner_authorized_source_bound_generation_2026-12-22",
+      "licenseEvidence": {
+        "manifestPath": "docs/migration/m4-assets-inventory.json",
+        "path": "assets/vis-s02-cafe-alice-damir-respects-boundaries.png",
+        "method": "Built-in image generation from exact original character masters and scene/location references; explicit owner authorization; source originals retained.",
+        "source": "Built-in image_gen; admission verified 2026-12-25",
+        "license": "generated for this project",
+        "sha256": "c049080f3f4682ce5a4a55dc28db3a69b16c1dc650eeaa35e3df7eb7028657a8"
+      },
+      "sourceVariants": [],
+      "admittedPath": "assets/vis-s02-cafe-alice-damir-respects-boundaries.png",
+      "admittedProject": "game-studio",
+      "sourceKind": "generated-source-bound",
+      "referenceSources": [
+        {
+          "path": "assets/characters/alice-master.png",
+          "sourceBlobSha": "e46ddd373ab407bdbfcfff7d68fa1409e7dd9bce",
+          "sha256": "d261c464d1d40913e3bd377b206b9d59e86310ecfbedc0357d6fe4def1179d5d"
+        },
+        {
+          "path": "assets/characters/damir-master.png",
+          "sourceBlobSha": "41a6c2c80f18da19d225ca9fe36630e91eadc830",
+          "sha256": "221df2cdd61880de169b500fa56095c99c9784595d156201ee65f15f76c69ef3"
+        },
+        {
+          "path": "assets/vis-s02-cafe-damir-tension.png",
+          "sourceBlobSha": null,
+          "sha256": "9d3d0614f7ba504968f70888aa8ad90141db361339e6a55362c2e9809264ae04"
+        }
+      ],
+      "admissionEvidence": {
+        "method": "Generated PNG transferred and checked without recompression",
+        "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+        "verifiedOn": "2026-12-25",
+        "verification": "Exact generated SHA-256, 1672x941, canonical characters, source location/action and visual consistency reviewed. Independent art review pending."
+      }
     }
   ],
   "summary": {

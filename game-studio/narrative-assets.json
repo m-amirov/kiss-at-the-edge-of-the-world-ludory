@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "storySha256": "ebc930206cd11fd8db110f314b23862cd5b02d1bebd32e4207a014821c1ef765",
+  "storySha256": "bb0e60dae1cc56baf34d56f595f555c28f42e259e8edccd18e7a829b3847eddb",
   "assets": {
     "akureyri-street-master": {
       "path": "assets/vis-akureyri-street-master.png",
@@ -66,13 +66,77 @@
       "path": "assets/vis-s01-airport-arrivals.webp",
       "sha256": "1e0a93cba2ce8715296c5262a39a464fc9de8ed31479b060d43eff7c1a5aeb5a"
     },
+    "s01-alice-carousel-phone": {
+      "path": "assets/vis-s01-alice-carousel-phone.png",
+      "sha256": "b29c3dde9e4baaaf768e0fa34dad539d3d708dd06610082832bc128b6a5a11ea"
+    },
+    "s01-alice-damir-back-seat": {
+      "path": "assets/vis-s01-alice-damir-back-seat.png",
+      "sha256": "334add7c19a7e3adc6b0f6d86c1920c1997eb917d74bb2f6b3d4a3b93195e00d"
+    },
+    "s01-alice-eric-front-seat": {
+      "path": "assets/vis-s01-alice-eric-front-seat.png",
+      "sha256": "7eb815e6fa3ca45847a45cf6f0b810585b1237fdfceff3e944167a84d370f76e"
+    },
+    "s01-alice-eric-nick-arrival": {
+      "path": "assets/vis-s01-alice-eric-nick-arrival.png",
+      "sha256": "f4ad3ab246d65f5997bb4dee3894f1bc2482616f0ba0b506606e5cd4371a5fdc"
+    },
+    "s01-alice-nick-back-seat": {
+      "path": "assets/vis-s01-alice-nick-back-seat.png",
+      "sha256": "47ed00e3e359bcee2c8c985f85564787bf67e5a00db35f6a40cfc55e609caa76"
+    },
+    "s01-alice-nick-first-meeting": {
+      "path": "assets/vis-s01-alice-nick-first-meeting.png",
+      "sha256": "d354b0ee02f4f14474d15cd1e6b0b2bc2ef81c760c68d322da6a68719f5f382d"
+    },
+    "s01-alice-nick-suitcase-off-belt": {
+      "path": "assets/vis-s01-alice-nick-suitcase-off-belt.png",
+      "sha256": "8e77a4fe301d704fe7456fcc023f67a26831822b208292c7c4328122cc4906cc"
+    },
+    "s01-four-friends-damir-coffee-reunion": {
+      "path": "assets/vis-s01-four-friends-damir-coffee-reunion.png",
+      "sha256": "0c5224d585df7eb203bba988ef794b1ba2ba3b251636e0564bd0b4435b00f904"
+    },
     "s01-road-trip-van-interior": {
       "path": "assets/vis-s01-road-trip-van-interior.webp",
       "sha256": "84cf38930c45d7cadb49dc0f64ad0eb7fbbf256a2e61a11e27ee1b323e646dcd"
     },
+    "s02-alice-calls-editor-at-cafe": {
+      "path": "assets/vis-s02-alice-calls-editor-at-cafe.png",
+      "sha256": "b0078c7bbc2b75110b29e174328e8551cb3df66accca33d1a961696cb33b70fb"
+    },
+    "s02-cafe-alice-damir-respects-boundaries": {
+      "path": "assets/vis-s02-cafe-alice-damir-respects-boundaries.png",
+      "sha256": "c049080f3f4682ce5a4a55dc28db3a69b16c1dc650eeaa35e3df7eb7028657a8"
+    },
+    "s02-cafe-damir-tension": {
+      "path": "assets/vis-s02-cafe-damir-tension.png",
+      "sha256": "9d3d0614f7ba504968f70888aa8ad90141db361339e6a55362c2e9809264ae04"
+    },
+    "s02-cafe-eric-map-and-alice-notes": {
+      "path": "assets/vis-s02-cafe-eric-map-and-alice-notes.png",
+      "sha256": "0f1fdc0f8398720a54df6efa64c558893695c4e02141123ea0e373fffe2444bd"
+    },
+    "s02-damir-appointment-in-van": {
+      "path": "assets/vis-s02-damir-appointment-in-van.png",
+      "sha256": "571c3055ee08531f270f86d127a05d63eee5693959a0cc0b8d31f8d1ce77cb87"
+    },
+    "s02-eric-damir-van-conversation": {
+      "path": "assets/vis-s02-eric-damir-van-conversation.png",
+      "sha256": "ded3a57cfa68b0b7ddef48064ab577c58ffcc8ea7af6052f110af259c5e34474"
+    },
+    "s02-eric-nick-radio-dialogue": {
+      "path": "assets/vis-s02-eric-nick-radio-dialogue.png",
+      "sha256": "1b2dc726fb057dc545117d7690040cc034963a5acad230854938b0a6aef0ae12"
+    },
     "s02-expedition-planning-iceland": {
       "path": "assets/vis-s02-expedition-planning-iceland.png",
       "sha256": "fbb61e3cc29b1185f0fb901d0a0f72d433e1c7c3dfa9eca6d28cc57a819378e8"
+    },
+    "s02-group-interview-at-cafe": {
+      "path": "assets/vis-s02-group-interview-at-cafe.png",
+      "sha256": "b242745138a1672e7c7165789b6bd92b694578bcae25a4d8a05ead8bafe477c8"
     },
     "s02-nick-shares-half-bun-as-group-leaves-cafe": {
       "path": "assets/vis-s02-nick-shares-half-bun-as-group-leaves-cafe.png",
@@ -6389,6 +6453,150 @@
       "desktopPath": "assets/vis-s45-alice-nick-consensual-forehead-touch-after-kiss.png",
       "portraitPath": "assets/vis-s45-alice-nick-consensual-forehead-touch-after-kiss-portrait.png",
       "sha256": "cfd5d4b08977cc908ee2209770076e6e86b21f64fd47645adcd4e5187c4366b7",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s01-alice-carousel-phone-portrait": {
+      "desktopMediaId": "s01-alice-carousel-phone",
+      "desktopPath": "assets/vis-s01-alice-carousel-phone.png",
+      "portraitPath": "assets/vis-s01-alice-carousel-phone-portrait.png",
+      "sha256": "5e0c9b9dcb5cd927735eeb68dd1d730f9d403894b3185b62a012edec7c186168",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s01-alice-nick-first-meeting-portrait": {
+      "desktopMediaId": "s01-alice-nick-first-meeting",
+      "desktopPath": "assets/vis-s01-alice-nick-first-meeting.png",
+      "portraitPath": "assets/vis-s01-alice-nick-first-meeting-portrait.png",
+      "sha256": "8a8424fb8efbdf65aa9d196809d791feb19c269c962b90e14e86cd8f4c5f236f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s01-alice-nick-suitcase-off-belt-portrait": {
+      "desktopMediaId": "s01-alice-nick-suitcase-off-belt",
+      "desktopPath": "assets/vis-s01-alice-nick-suitcase-off-belt.png",
+      "portraitPath": "assets/vis-s01-alice-nick-suitcase-off-belt-portrait.png",
+      "sha256": "ced868a2b2109014ff55aec0ccf50e75512357d11795356e21ae2eac6cefc76b",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s01-alice-eric-nick-arrival-portrait": {
+      "desktopMediaId": "s01-alice-eric-nick-arrival",
+      "desktopPath": "assets/vis-s01-alice-eric-nick-arrival.png",
+      "portraitPath": "assets/vis-s01-alice-eric-nick-arrival-portrait.png",
+      "sha256": "e0c713459969583abb612ee20b5a09a5acb68fdb06b4fad9b82446034bfb7c8a",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s01-four-friends-damir-coffee-reunion-portrait": {
+      "desktopMediaId": "s01-four-friends-damir-coffee-reunion",
+      "desktopPath": "assets/vis-s01-four-friends-damir-coffee-reunion.png",
+      "portraitPath": "assets/vis-s01-four-friends-damir-coffee-reunion-portrait.png",
+      "sha256": "a45256f9d44a145a05ffb3a2a1b058522f893e488a4775544fe2f8c4a52184a7",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s01-alice-eric-front-seat-portrait": {
+      "desktopMediaId": "s01-alice-eric-front-seat",
+      "desktopPath": "assets/vis-s01-alice-eric-front-seat.png",
+      "portraitPath": "assets/vis-s01-alice-eric-front-seat-portrait.png",
+      "sha256": "374a71744755ddab5b618ffa585709eb6fcc19c2f5bcedcaeec060d7d9a04e29",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s01-alice-nick-back-seat-portrait": {
+      "desktopMediaId": "s01-alice-nick-back-seat",
+      "desktopPath": "assets/vis-s01-alice-nick-back-seat.png",
+      "portraitPath": "assets/vis-s01-alice-nick-back-seat-portrait.png",
+      "sha256": "48b774082bae6127819e34f0581fb362296a81b007e002c011528208619d8eb3",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s01-alice-damir-back-seat-portrait": {
+      "desktopMediaId": "s01-alice-damir-back-seat",
+      "desktopPath": "assets/vis-s01-alice-damir-back-seat.png",
+      "portraitPath": "assets/vis-s01-alice-damir-back-seat-portrait.png",
+      "sha256": "ccc4a82468ae18aa3e0c5ee81e8f7c6369c51cd40114f5012ea425f9b62913f8",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s02-eric-nick-radio-dialogue-portrait": {
+      "desktopMediaId": "s02-eric-nick-radio-dialogue",
+      "desktopPath": "assets/vis-s02-eric-nick-radio-dialogue.png",
+      "portraitPath": "assets/vis-s02-eric-nick-radio-dialogue-portrait.png",
+      "sha256": "a24e7266d885869d1b5233eb51c3a2f3d954f666ddfbb69be4dc7eea3362651f",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s02-damir-appointment-in-van-portrait": {
+      "desktopMediaId": "s02-damir-appointment-in-van",
+      "desktopPath": "assets/vis-s02-damir-appointment-in-van.png",
+      "portraitPath": "assets/vis-s02-damir-appointment-in-van-portrait.png",
+      "sha256": "5a72f7a04d8fbe530ba3d5e301f49ec30f20898c80510d5304752ea508610e41",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s02-alice-calls-editor-at-cafe-portrait": {
+      "desktopMediaId": "s02-alice-calls-editor-at-cafe",
+      "desktopPath": "assets/vis-s02-alice-calls-editor-at-cafe.png",
+      "portraitPath": "assets/vis-s02-alice-calls-editor-at-cafe-portrait.png",
+      "sha256": "8919f4b56278ffc7b42d5d84cc29b45bb8f7347597c453904510f9512bf6f75b",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s02-group-interview-at-cafe-portrait": {
+      "desktopMediaId": "s02-group-interview-at-cafe",
+      "desktopPath": "assets/vis-s02-group-interview-at-cafe.png",
+      "portraitPath": "assets/vis-s02-group-interview-at-cafe-portrait.png",
+      "sha256": "0f19303625665e584890ed9ad1a39a2338514121899f9719da9d2858d20ad0b4",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s02-cafe-damir-tension-portrait": {
+      "desktopMediaId": "s02-cafe-damir-tension",
+      "desktopPath": "assets/vis-s02-cafe-damir-tension.png",
+      "portraitPath": "assets/vis-s02-cafe-damir-tension-portrait.png",
+      "sha256": "e415a5320d923e9cc4ee9b60b5d684a7db57b03bdd7e6a21d94de39dabbc8eb8",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s02-eric-damir-van-conversation-portrait": {
+      "desktopMediaId": "s02-eric-damir-van-conversation",
+      "desktopPath": "assets/vis-s02-eric-damir-van-conversation.png",
+      "portraitPath": "assets/vis-s02-eric-damir-van-conversation-portrait.png",
+      "sha256": "e432c88543a1900502e4517d98cbc675d8da67d92c46debacf0de195ee817c5e",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s02-cafe-eric-map-and-alice-notes-portrait": {
+      "desktopMediaId": "s02-cafe-eric-map-and-alice-notes",
+      "desktopPath": "assets/vis-s02-cafe-eric-map-and-alice-notes.png",
+      "portraitPath": "assets/vis-s02-cafe-eric-map-and-alice-notes-portrait.png",
+      "sha256": "fd836b2eb4587e05438fc5b2ccf5bf842f6ca750554e7aee18b43f3987e95149",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s02-cafe-alice-damir-respects-boundaries-portrait": {
+      "desktopMediaId": "s02-cafe-alice-damir-respects-boundaries",
+      "desktopPath": "assets/vis-s02-cafe-alice-damir-respects-boundaries.png",
+      "portraitPath": "assets/vis-s02-cafe-alice-damir-respects-boundaries-portrait.png",
+      "sha256": "098dc1b07a3371447adcd7b6dfe6985a11c238b3e38e16ea23392b6cf402de7a",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

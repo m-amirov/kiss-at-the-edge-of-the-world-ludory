@@ -79,7 +79,9 @@ test('approved mobile CG compositions are explicit and keep the runtime controls
   assert.match(source, /data-original-cg-composition\][\s\S]*?object-fit:\s*contain/);
   assert.match(source, /data-original-cg-mobile-fallback="true"[\s\S]*?\.ludory-narrative__background[\s\S]*?object-fit:\s*cover/);
   assert.match(source, /data-original-cg-mobile-fallback="true"[\s\S]*?object-position:\s*center center/);
-  assert.match(source, /--original-cg-safe-top:\s*max\(58px,[\s\S]*?env\(safe-area-inset-top/);
+  assert.match(source, /--original-cg-safe-top:\s*0px/);
+  assert.match(source, /\.reader-chrome\s*\{[^}]*background:\s*transparent/);
+  assert.match(source, /\.reader-chrome\s*\{[^}]*env\(safe-area-inset-top/);
   assert.match(source, /data-original-cg-media="vis-s39-alice-damir-cafe-walk\.png"\]\[data-original-cg-source-mode="portrait"\][\s\S]*?\.ludory-narrative__background[\s\S]*?top:\s*var\(--original-cg-safe-top\)/);
   assert.match(source, /data-original-cg-composition\][\s\S]*?top:\s*var\(--original-cg-safe-top\)/);
   assert.match(source, /data-original-cg-mobile-fallback="true"[\s\S]*?\.ludory-narrative__background[\s\S]*?top:\s*0/);

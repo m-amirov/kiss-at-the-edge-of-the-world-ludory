@@ -3,7 +3,8 @@
   "id": "kiss-at-the-edge-of-the-world",
   "version": "0.1.0",
   "title": {
-    "ru": "Поцелуй на краю света"
+    "ru": "Поцелуй на краю света",
+    "en": "Kiss at the Edge of the World"
   },
   "engine": "web",
   "targets": [

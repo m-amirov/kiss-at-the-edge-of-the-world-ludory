@@ -22,16 +22,12 @@ test('original transparent stage sprites and route-planning CG are byte exact',(
 });
 test('first introductions show only the appropriate characters and preserve complete CG without sprites',()=>{
  const beat=id=>presentationData.beats[id][0];
- const cast=id=>(beat(id).portraits??[]).map(x=>x.characterId).sort();
- assert.deepEqual(cast('s01-airport-01'),[]);
- assert.deepEqual(cast('s01-airport-05'),['alice','nick']);
- assert.deepEqual(cast('s01-airport-17'),['alice','eric','nick']);
- assert.deepEqual(cast('s01-airport-25'),['alice','damir']);
+ for(const [id,media] of [['s01-airport-01','s01-alice-carousel-phone'],['s01-airport-05','s01-alice-nick-first-meeting'],['s01-airport-17','s01-alice-eric-nick-arrival'],['s01-airport-25','s01-four-friends-damir-coffee-reunion']]) {assert.equal(beat(id).cg.mediaId,media);assert.equal(beat(id).portraits,undefined);}
  for(let i=9;i<=15;i++){
   const b=beat(`s02-road-${String(i).padStart(2,'0')}`);assert.deepEqual(b.cg,{mediaId:'s02-expedition-planning-iceland',mode:'replace-stage'});assert.equal(b.portraits,undefined);
  }
- assert.equal(beat('s02-road-08').cg,undefined);assert.equal(beat('s02-road-16').cg,undefined);
- assert.equal(beat('s02-road-32').background,'roadside-cafe');
+ assert.equal(beat('s02-road-08').cg.mediaId,'s02-eric-nick-radio-dialogue');assert.equal(beat('s02-road-16').cg.mediaId,'s02-eric-nick-radio-dialogue');
+ assert.equal(beat('s02-road-32').cg.mediaId,'s02-alice-calls-editor-at-cafe');
  assert.doesNotThrow(()=>defineNarrativePresentation(defineNarrativeGraph(graphData),presentationData));
 });
 test('selective full-body sprites remain legible on desktop and phone rather than tiny at the bottom',()=>{

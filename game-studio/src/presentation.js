@@ -4266,99 +4266,207 @@ export const presentationData = {
         "ru": "После поцелуя по инициативе Алисы Ник и Алиса нежно касаются лбами",
         "en": "After Alice initiates a kiss, she and Nick gently touch foreheads"
       }
+    },
+    "s01-alice-carousel-phone": {
+      "kind": "cg",
+      "src": "assets/vis-s01-alice-carousel-phone.png",
+      "alt": {
+        "ru": "Алиса у багажной ленты говорит в телефон, удерживая красный чемодан",
+        "en": "Alice speaks into her phone by the baggage carousel, holding her red suitcase"
+      }
+    },
+    "s01-alice-nick-first-meeting": {
+      "kind": "cg",
+      "src": "assets/vis-s01-alice-nick-first-meeting.png",
+      "alt": {
+        "ru": "Ник знакомится с Алисой у багажной ленты и предлагает помощь",
+        "en": "Nick meets Alice at the baggage carousel and offers help"
+      }
+    },
+    "s01-alice-nick-suitcase-off-belt": {
+      "kind": "cg",
+      "src": "assets/vis-s01-alice-nick-suitcase-off-belt.png",
+      "alt": {
+        "ru": "Ник и Алиса шутят после того, как чемодан снят с ленты",
+        "en": "Nick and Alice joke after retrieving the suitcase"
+      }
+    },
+    "s01-alice-eric-nick-arrival": {
+      "kind": "cg",
+      "src": "assets/vis-s01-alice-eric-nick-arrival.png",
+      "alt": {
+        "ru": "Эрик встречает Алису и Ника у выхода аэропорта",
+        "en": "Eric meets Alice and Nick at the airport exit"
+      }
+    },
+    "s01-four-friends-damir-coffee-reunion": {
+      "kind": "cg",
+      "src": "assets/vis-s01-four-friends-damir-coffee-reunion.png",
+      "alt": {
+        "ru": "Неожиданная встреча Алисы и Дамира у кофейного автомата, рядом Эрик и Ник",
+        "en": "Alice and Damir unexpectedly meet by the coffee machine, with Eric and Nick nearby"
+      }
+    },
+    "s01-alice-eric-front-seat": {
+      "kind": "cg",
+      "src": "assets/vis-s01-alice-eric-front-seat.png",
+      "alt": {
+        "ru": "Алиса на переднем пассажирском сиденье, Эрик за рулём",
+        "en": "Alice in the front passenger seat with Eric driving"
+      }
+    },
+    "s01-alice-nick-back-seat": {
+      "kind": "cg",
+      "src": "assets/vis-s01-alice-nick-back-seat.png",
+      "alt": {
+        "ru": "Алиса и Ник на заднем ряду машины",
+        "en": "Alice and Nick in the back row of the van"
+      }
+    },
+    "s01-alice-damir-back-seat": {
+      "kind": "cg",
+      "src": "assets/vis-s01-alice-damir-back-seat.png",
+      "alt": {
+        "ru": "Алиса и Дамир на заднем ряду спокойно смотрят в окна",
+        "en": "Alice and Damir quietly sit apart in the back row"
+      }
+    },
+    "s02-eric-nick-radio-dialogue": {
+      "kind": "cg",
+      "src": "assets/vis-s02-eric-nick-radio-dialogue.png",
+      "alt": {
+        "ru": "Эрик за рулём, Ник беседует с ним с заднего ряда",
+        "en": "Eric drives while Nick chats from the back seat"
+      }
+    },
+    "s02-damir-appointment-in-van": {
+      "kind": "cg",
+      "src": "assets/vis-s02-damir-appointment-in-van.png",
+      "alt": {
+        "ru": "Дамир читает сообщение о встрече в фургоне",
+        "en": "Damir reads the meeting appointment in the van"
+      }
+    },
+    "s02-alice-calls-editor-at-cafe": {
+      "kind": "cg",
+      "src": "assets/vis-s02-alice-calls-editor-at-cafe.png",
+      "alt": {
+        "ru": "Алиса звонит редактору в кафе, друзья выбирают выпечку",
+        "en": "Alice calls her editor at the cafe while her friends choose pastries"
+      }
+    },
+    "s02-group-interview-at-cafe": {
+      "kind": "cg",
+      "src": "assets/vis-s02-group-interview-at-cafe.png",
+      "alt": {
+        "ru": "Алиса берёт интервью у троих друзей за столом в кафе",
+        "en": "Alice interviews her three companions at the café table"
+      }
+    },
+    "s02-cafe-damir-tension": {
+      "kind": "cg",
+      "src": "assets/vis-s02-cafe-damir-tension.png",
+      "alt": {
+        "ru": "Разговор Алисы и Дамира становится серьёзным, остальные дают им пространство",
+        "en": "The café conversation between Alice and Damir becomes serious as the others give them space"
+      }
+    },
+    "s02-eric-damir-van-conversation": {
+      "kind": "cg",
+      "src": "assets/vis-s02-eric-damir-van-conversation.png",
+      "alt": {
+        "ru": "Эрик продолжает вести фургон, Дамир улыбается на разговор друзей",
+        "en": "Eric keeps driving as Damir begins to smile during the group conversation"
+      }
+    },
+    "s02-cafe-eric-map-and-alice-notes": {
+      "kind": "cg",
+      "src": "assets/vis-s02-cafe-eric-map-and-alice-notes.png",
+      "alt": {
+        "ru": "Эрик показывает Алисе поворот на карте, она записывает детали",
+        "en": "Eric shows Alice the road on a map while she notes details"
+      }
+    },
+    "s02-cafe-alice-damir-respects-boundaries": {
+      "kind": "cg",
+      "src": "assets/vis-s02-cafe-alice-damir-respects-boundaries.png",
+      "alt": {
+        "ru": "Алиса уважает границы Дамира, заметки остаются закрытыми",
+        "en": "Alice respects Damir’s boundaries and closes her notebook"
+      }
     }
   },
   "beats": {
     "s01-airport-01": [
       {
         "id": "opening",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-alice-carousel-phone",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-05": [
       {
         "id": "nick-arrives",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-nick-first-meeting",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-17": [
       {
         "id": "airport-outside",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "eric",
-            "mediaId": "eric-stage",
-            "slot": "center"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-eric-nick-arrival",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-25": [
       {
         "id": "damir-arrives",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "damir",
-            "mediaId": "damir-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-eric-01": [
       {
         "id": "car-eric",
+        "cg": {
+          "mediaId": "s01-alice-eric-front-seat",
+          "mode": "replace-stage"
+        },
         "when": {
           "flag": "s01-seat-eric"
-        },
-        "background": "s01-road-trip-van-interior"
+        }
       }
     ],
     "s01-nick-01": [
       {
         "id": "car-nick",
+        "cg": {
+          "mediaId": "s01-alice-nick-back-seat",
+          "mode": "replace-stage"
+        },
         "when": {
           "flag": "s01-seat-nick"
-        },
-        "background": "s01-road-trip-van-interior"
+        }
       }
     ],
     "s01-damir-01": [
       {
         "id": "car-damir",
+        "cg": {
+          "mediaId": "s01-alice-damir-back-seat",
+          "mode": "replace-stage"
+        },
         "when": {
           "flag": "s01-seat-damir"
-        },
-        "background": "s01-road-trip-van-interior"
+        }
       }
     ],
     "s01-common-01": [
@@ -4376,7 +4484,10 @@ export const presentationData = {
     "s02-road-32": [
       {
         "id": "roadside-cafe",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-alice-calls-editor-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-editorial-01": [
@@ -4397,265 +4508,397 @@ export const presentationData = {
     "s02-road-33": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-alice-calls-editor-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-34": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-alice-calls-editor-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-35": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-alice-calls-editor-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-36": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-37": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-38": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-39": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-40": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-41": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-42": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-43": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-44": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-45": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-46": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-47": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-48": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-49": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-50": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-51": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-52": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-53": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-54": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-damir-tension",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-55": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-damir-tension",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-56": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-damir-tension",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-57": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-damir-tension",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-58": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-damir-tension",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-59": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-damir-tension",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-60": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-damir-tension",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-61": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-damir-tension",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-62": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-damir-tension",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-career-choice": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-damir-tension",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-people-01": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-damir-tension",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-people-02": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-damir-tension",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-place-01": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-eric-map-and-alice-notes",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-place-02": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-eric-map-and-alice-notes",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-place-03": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-eric-map-and-alice-notes",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-place-04": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-eric-map-and-alice-notes",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-own-choice-01": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-alice-damir-respects-boundaries",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-own-choice-02": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-alice-damir-respects-boundaries",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-own-choice-03": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-alice-damir-respects-boundaries",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-own-choice-04": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-alice-damir-respects-boundaries",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-own-choice-05": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-alice-damir-respects-boundaries",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-own-choice-06": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-alice-damir-respects-boundaries",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-own-choice-07": [
       {
         "id": "roadside-cafe-continuation",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-cafe-alice-damir-respects-boundaries",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-editorial-02": [
@@ -5638,750 +5881,568 @@ export const presentationData = {
     "s01-airport-02": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-alice-carousel-phone",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-03": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-alice-carousel-phone",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-04": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-alice-nick-first-meeting",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-06": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-nick-first-meeting",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-07": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-nick-first-meeting",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-08": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-nick-first-meeting",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-09": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-nick-first-meeting",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-10": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-nick-first-meeting",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-11": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-nick-first-meeting",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-12": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-nick-suitcase-off-belt",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-13": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-nick-suitcase-off-belt",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-14": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-nick-suitcase-off-belt",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-15": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-nick-suitcase-off-belt",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-16": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-nick-suitcase-off-belt",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-18": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "eric",
-            "mediaId": "eric-stage",
-            "slot": "center"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-eric-nick-arrival",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-19": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "eric",
-            "mediaId": "eric-stage",
-            "slot": "center"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-eric-nick-arrival",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-20": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "eric",
-            "mediaId": "eric-stage",
-            "slot": "center"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-eric-nick-arrival",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-21": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "eric",
-            "mediaId": "eric-stage",
-            "slot": "center"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-eric-nick-arrival",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-22": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "eric",
-            "mediaId": "eric-stage",
-            "slot": "center"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-eric-nick-arrival",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-23": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "eric",
-            "mediaId": "eric-stage",
-            "slot": "center"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-eric-nick-arrival",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-24": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "eric",
-            "mediaId": "eric-stage",
-            "slot": "center"
-          },
-          {
-            "characterId": "nick",
-            "mediaId": "nick-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-alice-eric-nick-arrival",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-26": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "damir",
-            "mediaId": "damir-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-27": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "damir",
-            "mediaId": "damir-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-28": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "damir",
-            "mediaId": "damir-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-29": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "damir",
-            "mediaId": "damir-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-30": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "damir",
-            "mediaId": "damir-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-31": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "damir",
-            "mediaId": "damir-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-32": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "damir",
-            "mediaId": "damir-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-33": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "damir",
-            "mediaId": "damir-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-34": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "damir",
-            "mediaId": "damir-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-35": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals",
-        "portraits": [
-          {
-            "characterId": "alice",
-            "mediaId": "alice-stage",
-            "slot": "left"
-          },
-          {
-            "characterId": "damir",
-            "mediaId": "damir-stage",
-            "slot": "right"
-          }
-        ]
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-36": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-37": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-38": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-airport-39": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-seat-choice": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-eric-02": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-eric-front-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-eric-03": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-eric-front-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-eric-04": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-eric-front-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-eric-05": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-eric-front-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-eric-06": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-eric-front-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-eric-07": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-eric-front-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-eric-08": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-eric-front-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-nick-02": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-nick-back-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-nick-03": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-nick-back-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-nick-04": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-nick-back-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-nick-05": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-nick-back-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-nick-06": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-nick-back-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-nick-07": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-nick-back-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-nick-08": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-nick-back-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-damir-02": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-damir-back-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-damir-03": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-damir-back-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-damir-04": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-damir-back-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-damir-05": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-damir-back-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-damir-06": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-damir-back-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-damir-07": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s01-alice-damir-back-seat",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-02": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-nick-radio-dialogue",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-03": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-nick-radio-dialogue",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-04": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-nick-radio-dialogue",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-05": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-nick-radio-dialogue",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-06": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-nick-radio-dialogue",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-07": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-nick-radio-dialogue",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-08": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-nick-radio-dialogue",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-09": [
@@ -6457,109 +6518,163 @@ export const presentationData = {
     "s02-road-16": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-nick-radio-dialogue",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-17": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-nick-radio-dialogue",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-18": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-nick-radio-dialogue",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-19": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-nick-radio-dialogue",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-20": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-nick-radio-dialogue",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-21": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-damir-appointment-in-van",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-22": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-damir-appointment-in-van",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-23": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-damir-appointment-in-van",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-24": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-damir-appointment-in-van",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-25": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-damir-appointment-in-van",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-26": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-damir-van-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-27": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-damir-van-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-28": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-damir-van-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-29": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-damir-van-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-30": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-damir-van-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-road-31": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-eric-damir-van-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-c90-choice": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-alice-nick-suitcase-off-belt",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-c91-choice": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-c90-echo-route": [
@@ -6571,25 +6686,37 @@ export const presentationData = {
     "s01-c90-answer-a-01": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-alice-nick-suitcase-off-belt",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-c90-answer-b-01": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-alice-nick-suitcase-off-belt",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-c91-answer-a-01": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-c91-answer-b-01": [
       {
         "id": "source-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-c90-echo-a-01": [
@@ -6607,61 +6734,91 @@ export const presentationData = {
     "s02-c90-choice": [
       {
         "id": "original-s02-road-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-damir-appointment-in-van",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-c90-answer-a-01": [
       {
         "id": "original-s02-road-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-damir-appointment-in-van",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-c90-answer-b-01": [
       {
         "id": "original-s02-road-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-damir-appointment-in-van",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-c91-choice": [
       {
         "id": "original-s02-cafe-continuity",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-c91-answer-a-01": [
       {
         "id": "original-s02-cafe-continuity",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-c91-answer-b-01": [
       {
         "id": "original-s02-cafe-continuity",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-c90-prompt": [
       {
         "id": "original-prompt-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-alice-nick-suitcase-off-belt",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s01-c91-prompt": [
       {
         "id": "original-prompt-art-continuity",
-        "background": "s01-airport-arrivals"
+        "cg": {
+          "mediaId": "s01-four-friends-damir-coffee-reunion",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-c90-prompt": [
       {
         "id": "original-prompt-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s02-damir-appointment-in-van",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s02-c91-prompt": [
       {
         "id": "original-prompt-art-continuity",
-        "background": "roadside-cafe"
+        "cg": {
+          "mediaId": "s02-group-interview-at-cafe",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-s65-c90-echo-dispatch": [

@@ -13,9 +13,23 @@ export function originalReaderTitle(title) {
   return title.replace(/\s*·\s*Ludory\s*$/u, '');
 }
 
-export function originalMenuActionLabel(hasSave) {
+export function originalMenuActionLabel(hasSave, locale = 'ru') {
+  if (locale === 'en') return hasSave ? 'Continue Reading' : 'New Game';
   return hasSave ? 'Продолжить чтение' : 'Новая игра';
 }
+
+const originalUi = Object.freeze({
+  ru: { home: 'Главное меню', kicker: 'РОМАНТИЧЕСКАЯ ИСТОРИЯ · ИСЛАНДИЯ',
+    title: 'Поцелуй на краю света', summary: 'Три недели дороги. Три возможные истории любви. И возможность выбрать себя.',
+    restart: 'Начать заново', settings: 'Настройки', size: 'Размер текста', normal: 'Обычный', large: 'Крупный',
+    volume: 'Громкость музыки', musicOn: 'Музыка: вкл.', musicOff: 'Музыка: выкл.', menu: 'Меню',
+    restartConfirm: 'Начать историю заново? Текущее сохранение будет удалено.' },
+  en: { home: 'Main Menu', kicker: 'ROMANTIC STORY · ICELAND',
+    title: 'Kiss at the Edge of the World', summary: 'Three weeks on the road. Three possible love stories. And the chance to choose yourself.',
+    restart: 'Start Over', settings: 'Settings', size: 'Text size', normal: 'Normal', large: 'Large',
+    volume: 'Music volume', musicOn: 'Music: on', musicOff: 'Music: off', menu: 'Menu',
+    restartConfirm: 'Start a new playthrough? Your current save will be deleted.' },
+});
 
 // The pinned Studio shell exposes native save/restore outcomes in #status.
 // Observe those outcomes, not a localStorage key: the platform may use SDK storage.
@@ -26,6 +40,22 @@ export function originalSaveAvailableFromRuntimeStatus(status, previous = false)
 }
 
 const ORIGINAL_CG_RESPONSIVE_SOURCES = Object.freeze({
+  'vis-s02-cafe-alice-damir-respects-boundaries.png': Object.freeze({ portrait: 'vis-s02-cafe-alice-damir-respects-boundaries-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s02-cafe-eric-map-and-alice-notes.png': Object.freeze({ portrait: 'vis-s02-cafe-eric-map-and-alice-notes-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s02-eric-damir-van-conversation.png': Object.freeze({ portrait: 'vis-s02-eric-damir-van-conversation-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s02-cafe-damir-tension.png': Object.freeze({ portrait: 'vis-s02-cafe-damir-tension-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s02-group-interview-at-cafe.png': Object.freeze({ portrait: 'vis-s02-group-interview-at-cafe-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s02-alice-calls-editor-at-cafe.png': Object.freeze({ portrait: 'vis-s02-alice-calls-editor-at-cafe-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s02-damir-appointment-in-van.png': Object.freeze({ portrait: 'vis-s02-damir-appointment-in-van-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s02-eric-nick-radio-dialogue.png': Object.freeze({ portrait: 'vis-s02-eric-nick-radio-dialogue-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s01-alice-damir-back-seat.png': Object.freeze({ portrait: 'vis-s01-alice-damir-back-seat-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s01-alice-nick-back-seat.png': Object.freeze({ portrait: 'vis-s01-alice-nick-back-seat-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s01-alice-eric-front-seat.png': Object.freeze({ portrait: 'vis-s01-alice-eric-front-seat-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s01-four-friends-damir-coffee-reunion.png': Object.freeze({ portrait: 'vis-s01-four-friends-damir-coffee-reunion-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s01-alice-eric-nick-arrival.png': Object.freeze({ portrait: 'vis-s01-alice-eric-nick-arrival-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s01-alice-nick-suitcase-off-belt.png': Object.freeze({ portrait: 'vis-s01-alice-nick-suitcase-off-belt-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s01-alice-nick-first-meeting.png': Object.freeze({ portrait: 'vis-s01-alice-nick-first-meeting-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s01-alice-carousel-phone.png': Object.freeze({ portrait: 'vis-s01-alice-carousel-phone-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s45-alice-nick-consensual-forehead-touch-after-kiss.png': Object.freeze({ portrait: 'vis-s45-alice-nick-consensual-forehead-touch-after-kiss-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s31-alice-asks-host-and-saves-bakery-address.png': Object.freeze({ portrait: 'vis-s31-alice-asks-host-and-saves-bakery-address-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s17-alice-considers-four-coats-in-hofn-hall.png': Object.freeze({ portrait: 'vis-s17-alice-considers-four-coats-in-hofn-hall-portrait.png', composition: 'a1-portrait-original' }),
@@ -631,9 +661,12 @@ export async function installOriginalGameUi({ document: doc, start = null }) {
   musicVolume.type = 'range'; musicVolume.min = '0'; musicVolume.max = '1';
   musicVolume.step = '0.05'; musicVolume.dataset.ui = 'music-volume';
   volumeLabel.append(musicVolume);
+  const uiLocale = () => doc.documentElement.lang === 'en' ? 'en' : 'ru';
+  const uiStrings = () => originalUi[uiLocale()];
   function drawMusic() {
     const state = music.getState();
-    musicMute.textContent = state.muted ? 'Музыка: выкл.' : 'Музыка: вкл.';
+    musicMute.textContent = state.muted ? uiStrings().musicOff : uiStrings().musicOn;
+    volumeLabel.firstChild.textContent = uiStrings().volume + ' ';
     musicMute.setAttribute('aria-pressed', String(!state.muted));
     musicVolume.value = String(state.volume);
   }
@@ -660,10 +693,27 @@ export async function installOriginalGameUi({ document: doc, start = null }) {
   const primaryAction = home.querySelector('[data-ui="continue-story"]');
   const nativeStatus = doc.querySelector('#status');
   let hasValidatedSave = false;
+  let startedReading = false;
   function updateMenuAction() {
     hasValidatedSave = originalSaveAvailableFromRuntimeStatus(nativeStatus?.textContent, hasValidatedSave);
-    primaryAction.textContent = originalMenuActionLabel(hasValidatedSave);
+    primaryAction.textContent = originalMenuActionLabel(hasValidatedSave || startedReading, uiLocale());
   }
+  function localizeAuthorUi() {
+    const ui = uiStrings();
+    home.setAttribute('aria-label', ui.home);
+    for (const [selector, value] of [
+      ['.original-home__kicker', ui.kicker], ['h1', ui.title], ['.original-home__summary', ui.summary],
+      ['[data-ui="new-story"]', ui.restart], ['[data-ui="settings"]', ui.settings],
+      ['[data-ui="settings-panel"] > p', ui.size], ['[data-ui="normal-text"]', ui.normal],
+      ['[data-ui="large-text"]', ui.large],
+    ]) home.querySelector(selector).textContent = value;
+    menu.textContent = ui.menu;
+    drawMusic();
+    updateMenuAction();
+  }
+  localizeAuthorUi();
+  if (doc.defaultView.MutationObserver) new doc.defaultView.MutationObserver(localizeAuthorUi)
+    .observe(doc.documentElement, { attributes: true, attributeFilter: ['lang'] });
   if (nativeStatus && doc.defaultView.MutationObserver) {
     // The author UI installs before startNarrative finishes its asynchronous restore.
     new doc.defaultView.MutationObserver(updateMenuAction).observe(nativeStatus,
@@ -684,6 +734,7 @@ export async function installOriginalGameUi({ document: doc, start = null }) {
   }
   function hideMenu() {
     menuOpen = false;
+    startedReading = true;
     syncMusicCue();
     music.setBlocked('menu', false);
     music.unlock();
@@ -761,7 +812,7 @@ export async function installOriginalGameUi({ document: doc, start = null }) {
   menu.addEventListener('click', showMenu);
   home.querySelector('[data-ui="continue-story"]').addEventListener('click', hideMenu);
   home.querySelector('[data-ui="new-story"]').addEventListener('click', () => {
-    if (doc.defaultView.confirm('Начать историю заново? Текущее сохранение будет удалено.')) {
+    if (doc.defaultView.confirm(uiStrings().restartConfirm)) {
       doc.querySelector('#restart')?.click();
     }
   });

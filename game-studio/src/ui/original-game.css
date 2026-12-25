@@ -29,7 +29,7 @@ body.original-game #game { width: 100%; height: 100dvh; min-height: 0; overflow:
   display: flex; align-items: center; justify-content: flex-start; gap: 14px;
   min-height: 62px;
   padding: max(10px, env(safe-area-inset-top, 0px)) max(14px, env(safe-area-inset-left, 0px));
-  background: linear-gradient(180deg, rgba(12,22,37,.6), transparent);
+  background: transparent;
   pointer-events: none;
 }
 header.reader-chrome { max-width: none; margin: 0; flex-wrap: nowrap; }
@@ -41,13 +41,14 @@ html[data-mobile-preference="portrait"] header.reader-chrome .reader-chrome__act
   overflow: hidden; clip-path: inset(50%); white-space: nowrap;
 }
 .reader-chrome__actions { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 7px; pointer-events: auto; }
+/* Text-only controls float over the illustration with a large invisible touch target. */
 .reader-chrome__actions button {
-  min-height: 44px; border: 1px solid rgba(214,171,126,.63);
-  border-radius: 11px; padding: 7px 11px;
-  color: var(--novel-ink); background: rgba(12,24,32,.68);
-  font: 600 13px/1.2 'Cinematic Manrope',Arial,sans-serif; cursor: pointer;
+  min-height: 44px; min-width: 44px; border: 0; border-radius: 0; padding: 7px 12px;
+  color: #fff8ea; background: transparent; box-shadow: none; backdrop-filter: none;
+  text-shadow: 0 1px 3px #000, 0 2px 6px #000, 0 0 10px rgba(0,0,0,.92);
+  font: 500 14px/1.2 'Cinematic Manrope',Arial,sans-serif; cursor: pointer;
 }
-.reader-chrome__actions button:hover { background: rgba(118,87,68,.93); }
+.reader-chrome__actions button:hover { color: #f3d2a8; background: transparent; }
 .reader-chrome__actions button:focus-visible { outline: 2px solid #f3d2a8; outline-offset: 2px; }
 .reader-status {
   position: absolute; width: 1px; height: 1px;
@@ -157,14 +158,17 @@ body.original-game #game .ludory-narrative__panel h2 {
 }
 body.original-game #game .ludory-narrative__toolbar {
   position: fixed; z-index: 10;
-  top: max(13px,env(safe-area-inset-top,0px));
+  top: max(10px,env(safe-area-inset-top,0px));
   right: max(13px,env(safe-area-inset-right,0px));
   display: flex; width: auto; margin: 0; gap: 8px;
 }
 body.original-game #game .ludory-narrative__toolbar button {
-  min-height: 44px; padding: 7px 11px; border-radius: 11px;
-  background: rgba(12,24,32,.68); font: 600 13px/1.2 'Cinematic Manrope',Arial,sans-serif;
+  min-height: 44px; min-width: 44px; padding: 7px 12px; border: 0; border-radius: 0;
+  background: transparent; color: #fff8ea; box-shadow: none; backdrop-filter: none;
+  text-shadow: 0 1px 3px #000, 0 2px 6px #000, 0 0 10px rgba(0,0,0,.92);
+  font: 500 14px/1.2 'Cinematic Manrope',Arial,sans-serif; cursor: pointer;
 }
+body.original-game #game .ludory-narrative__toolbar button:hover { color: #f3d2a8; background: transparent; }
 body.original-game #game .ludory-narrative__actions {
   display: flex; flex-direction: column; align-items: stretch; gap: 11px; margin-top: 11px;
 }
@@ -221,9 +225,10 @@ body.original-game #game .ludory-narrative button:focus-visible { outline: 2px s
   .reader-chrome { gap: 5px; min-height: 55px; padding-inline: 12px; }
   .reader-chrome__title { font-size: 12px; max-width: 95px; }
   .reader-chrome__actions { gap: 4px; }
-  .reader-chrome__actions button { min-height: 44px; padding: 6px 7px; font-size: 11px; }
+  .reader-chrome__actions button { min-height: 44px; padding: 6px 10px; font-size: 14px; }
   body.original-game #game .ludory-narrative__stage {
-    --original-cg-safe-top: max(58px, calc(env(safe-area-inset-top, 0px) + 48px));
+    /* Art extends behind independently floating controls; only controls respect safe-area insets. */
+    --original-cg-safe-top: 0px;
   }
   body.original-game #game .ludory-narrative__cg {
     z-index: 1; object-fit: contain; object-position: center top; background: transparent;
@@ -296,6 +301,8 @@ body.original-game #game .ludory-narrative button:focus-visible { outline: 2px s
   body.original-game #game .ludory-narrative__panel { max-height: min(64dvh,560px); }
 }
 @media (max-width: 900px) and (max-height: 450px) and (orientation: landscape) {
+  /* A reserved top banner can make a landscape phone unusually short. Keep character faces in the visible upper frame. */
+  body.original-game #game .ludory-narrative__cg { object-position: center top; }
   body.original-game #game .ludory-narrative__panel { max-height: 80dvh; padding-top: 35px; }
   body.original-game #game .ludory-narrative__toolbar { top: 12px; }
 }

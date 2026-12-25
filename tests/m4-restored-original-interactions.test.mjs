@@ -1,3 +1,4 @@
+import { canonicalRuProjection } from './helpers/canonical-scene-preservation.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { graphData, catalogData, presentationData } from '../game-studio/src/story.js';
@@ -22,7 +23,8 @@ test('S01/S02 preserve the four original questions, options, responses, native c
     assert.equal(interactionBeats[name].length,2);
     for(const [index,source] of interactionBeats[name].entries()){
       const id=name.toLowerCase()+'-c'+(90+index), choice=scene(id).beats.at(-1);
-      const bg=name==='S01'?'s01-airport-arrivals':index===0?'s01-road-trip-van-interior':'roadside-cafe';
+      const art=name==='S01'?(index===0?'s01-alice-nick-suitcase-off-belt':'s01-four-friends-damir-coffee-reunion'):index===0?'s02-damir-appointment-in-van':'s02-group-interview-at-cafe';
+      const assertArt=beat=>assert.equal(presentationData.beats[beat.id][0].cg?.mediaId,art);
       assert.equal(scene(id).beats[0].text.ru,source.question);
       assert.equal(choice.type,'choice');
       assert.deepEqual(choice.choices.map(o=>o.label.ru),source.options.map(o=>o.label));
@@ -32,13 +34,13 @@ test('S01/S02 preserve the four original questions, options, responses, native c
         const actual=choice.choices.find(o=>o.id===code);
         assert.equal(actual.targetSceneId,answer);
         assert.deepEqual(actual.effects,index===0?[{op:'flag_set',id:name.toLowerCase()+'-extra-c90-'+code,value:true}]:undefined);
-        for(const beat of scene(answer).beats)assert.equal(presentationData.beats[beat.id][0].background,bg);
+        for(const beat of scene(answer).beats)assertArt(beat);
       }
-      for(const beat of scene(id).beats)assert.equal(presentationData.beats[beat.id][0].background,bg);
+      for(const beat of scene(id).beats)assertArt(beat);
     }
   }
-  assert.deepEqual(scene('s01-airport-tail').beats.at(-1),canonicalGraph.scenes.find(n=>n.id==='s01-airport').beats.at(-1));
-  assert.deepEqual(scene('s02-road-tail').beats.at(-1),canonicalGraph.scenes.find(n=>n.id==='s02-road').beats.at(-1));
+  assert.deepEqual(canonicalRuProjection(scene('s01-airport-tail').beats.at(-1)),canonicalGraph.scenes.find(n=>n.id==='s01-airport').beats.at(-1));
+  assert.deepEqual(canonicalRuProjection(scene('s02-road-tail').beats.at(-1)),canonicalGraph.scenes.find(n=>n.id==='s02-road').beats.at(-1));
   assert.doesNotThrow(()=>defineNarrativeGraph(graphData));
   assert.doesNotThrow(()=>defineNarrativeCatalog(catalogData));
 });

@@ -1,0 +1,68 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s02-alice-calls-editor-at-cafe",
+      "ru": "Алиса звонит редактору в кафе, друзья выбирают выпечку",
+      "en": "Alice calls her editor at the cafe while her friends choose pastries",
+      "refs": [
+        "alice-master",
+        "eric-master",
+        "nick-master",
+        "damir-master",
+        "s02-roadside-cafe"
+      ],
+      "beats": [
+        "s02-road-32",
+        "s02-road-33",
+        "s02-road-34",
+        "s02-road-35"
+      ],
+      "landscapeSha": "b0078c7bbc2b75110b29e174328e8551cb3df66accca33d1a961696cb33b70fb",
+      "portraitSha": "8919f4b56278ffc7b42d5d84cc29b45bb8f7347597c453904510f9512bf6f75b"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s02-road-32",
+      "before": [
+        {
+          "id": "roadside-cafe",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-alice-calls-editor-at-cafe"
+    },
+    {
+      "beat": "s02-road-33",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-alice-calls-editor-at-cafe"
+    },
+    {
+      "beat": "s02-road-34",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-alice-calls-editor-at-cafe"
+    },
+    {
+      "beat": "s02-road-35",
+      "before": [
+        {
+          "id": "roadside-cafe-continuation",
+          "background": "roadside-cafe"
+        }
+      ],
+      "after": "s02-alice-calls-editor-at-cafe"
+    }
+  ]
+}

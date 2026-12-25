@@ -28,7 +28,7 @@ const admitted = [
   },
 ];
 
-test('studio admits all 533 game images with byte-identical proof', () => {
+test('studio admits all 549 game images with byte-identical proof', () => {
   const entries = read(inventory).entries;
   const proof = read(join(studio, 'narrative-assets.json'));
   const presentation = read(join(studio, 'visuals/presentation.json'));
@@ -40,7 +40,7 @@ test('studio admits all 533 game images with byte-identical proof', () => {
     's13-skaftafell-travelers-original': 's13-skaftafell-travelers',
     's18-hofn-dance-lights-original': 's18-hofn-dance-lights',
   }[entry.id] ?? entry.id);
-  assert.equal(storyEntries.length, 533);
+  assert.equal(storyEntries.length, 549);
   for (const entry of storyEntries) {
     const id = mediaId(entry);
     assert.equal(entry.status, 'accepted', `${entry.id}: admission missing`);
@@ -68,13 +68,13 @@ test('S02 café and S03 guesthouse/CG continue across their authored contiguous 
     assert.deepEqual(manifest.beats[beatId]?.[0].cg, { mediaId: 'damir-coffee-cg', mode: 'replace-stage' }, beatId);
   }
   assert.equal(manifest.beats['s02-road-01'][0].background, 's01-road-trip-van-interior', 'original car art must load');
-  assert.equal(manifest.beats['s01-airport-01'][0].background, 's01-airport-arrivals', 'original airport art must load');
+  assert.equal(manifest.beats['s01-airport-01'][0].cg.mediaId, 's01-alice-carousel-phone', 'opening full character painting must load');
   for (const [cueId, mediaId] of [['roadside-cafe', 'roadside-cafe'], ['editor-call', 'guesthouse-morning'], ['damir-enters', 'damir-coffee-cg']]) {
     assert.equal(map.entries.find(entry => entry.sourceCueId === cueId).admittedMediaId, mediaId);
   }
 });
 
-test('original opening WebP assets are byte-identical pinned source blobs and persist through S01/S02', () => {
+test('original opening WebP assets are byte-identical pinned source blobs; character CGs replace empty backgrounds in S01', () => {
   const p = read(join(studio, 'visuals/presentation.json'));
   const inventory = read(join(studio, '../docs/migration/m4-assets-inventory.json'));
   for (const [id, src, expectedSha, expectedBlob] of [
@@ -93,14 +93,20 @@ test('original opening WebP assets are byte-identical pinned source blobs and pe
     assert.equal(inventory.entries.find(x => x.id === id).sha256, expectedSha);
   }
   for (let i = 1; i <= 39; i++) {
-    assert.equal(p.beats[`s01-airport-${String(i).padStart(2,'0')}`][0].background, 's01-airport-arrivals');
+    const expected=i<=3?'s01-alice-carousel-phone':i<=11?'s01-alice-nick-first-meeting':i<=16?'s01-alice-nick-suitcase-off-belt':i<=24?'s01-alice-eric-nick-arrival':'s01-four-friends-damir-coffee-reunion';
+    assert.deepEqual(p.beats[`s01-airport-${String(i).padStart(2,'0')}`][0].cg,{mediaId:expected,mode:'replace-stage'});
   }
-  assert.equal(p.beats['s01-seat-choice'][0].background, 's01-airport-arrivals');
-  for (const prefix of ['s01-eric', 's01-nick', 's01-damir', 's01-common']) {
-    assert.equal(p.beats[`${prefix}-01`][0].background, 's01-road-trip-van-interior');
+  assert.equal(p.beats['s01-seat-choice'][0].cg.mediaId, 's01-four-friends-damir-coffee-reunion');
+  for (const [prefix,media] of [['s01-eric','s01-alice-eric-front-seat'],['s01-nick','s01-alice-nick-back-seat'],['s01-damir','s01-alice-damir-back-seat']]) {
+    assert.equal(p.beats[`${prefix}-01`][0].cg.mediaId,media);
   }
+  assert.equal(p.beats['s01-common-01'][0].background,'s01-road-trip-van-interior');
   for (let i = 1; i <= 31; i++) {
-    assert.equal(p.beats[`s02-road-${String(i).padStart(2,'0')}`][0].background, 's01-road-trip-van-interior');
+    const v=p.beats[`s02-road-${String(i).padStart(2,'0')}`][0];
+    if ((i>=2&&i<=8)||(i>=16&&i<=20)) assert.equal(v.cg.mediaId,'s02-eric-nick-radio-dialogue');
+    else if(i>=21&&i<=25) assert.equal(v.cg.mediaId,'s02-damir-appointment-in-van');
+    else if(i>=26&&i<=31) assert.equal(v.cg.mediaId,'s02-eric-damir-van-conversation');
+    else assert.equal(v.background,'s01-road-trip-van-interior');
   }
-  assert.equal(p.beats['s02-road-32'][0].background, 'roadside-cafe', 'S02 café must replace the car image');
+  assert.equal(p.beats['s02-road-32'][0].cg.mediaId, 's02-alice-calls-editor-at-cafe', 'S02 café must replace the car image');
 });
