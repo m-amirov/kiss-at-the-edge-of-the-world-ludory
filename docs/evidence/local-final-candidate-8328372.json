@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "kind": "local-final-HD-candidate-technical-evidence",
+  "sourceCommit": "8328372ac51e3451f210ef5a211f44a8e720e33d",
+  "gameStudioTree": "8e4241c27d2792ed7306cd1801de70b0ebc9ece7",
+  "sourceDigest": "75a244e915dd13ee0aee1b6922ead5cbe42a84d5055f9c24e2a4d6df72737136",
+  "engineCommit": "96345ba8f6706dc3922b14e8ce9c9d924ee06607",
+  "archiveHashes": {
+    "yandex": "d952b977c89f0abebe66863cafcbeba9c17ca34516c08fd2c9b9fc4c56d568c5",
+    "vk": "e7e6027e76d9d3b1b4b49db0aa55d309d5e3f4de2cf467787e59474b7b67444f"
+  },
+  "independentArchiveReceipt": {
+    "path": "docs/evidence/independent-hq-verification-8328372.json",
+    "sha256": "d5e0d48a9ed38cd70a4e186fd3ebed6a01bcc7418d974e7761f1ab02d32010f5",
+    "normalization": "CRLF to LF only; JSON content unchanged"
+  },
+  "firstEpisodeBrowserReceipt": {
+    "path": "docs/evidence/first-episode-browser-8328372.json",
+    "sha256": "7c1656ae21983ba3988f56ec86590a42e63e0f30b3d92c021c9a1029b51f34a2"
+  },
+  "interstitialReceipt": {
+    "path": "docs/evidence/interstitial-smoke-8328372.json",
+    "sha256": "cc187ef9c2a6c23a12e52950594ec052c73cc12b4e7dae088379274a61088b51"
+  },
+  "ownerDistributionConfirmation": true,
+  "ownerConfirmationDate": "2026-12-25",
+  "ownerConfirmationScope": "Existing owner declaration of commercial distribution rights for original generated illustrations, character references and eight original generated soundtrack tracks; not independent legal review.",
+  "independentLegalReview": false,
+  "releaseReady": false,
+  "publicationAllowed": false,
+  "gateRecommendation": {
+    "RIGHTS_PASS": "OWNER_CONFIRMED_INDEPENDENT_LEGAL_UNVERIFIED",
+    "SECURITY_ADVISORIES_PASS": "BLOCKED_UNCONFIRMED_DEPENDENCY_ACCEPTANCE",
+    "PLATFORM_PASS": "DRAFT_SMOKE_ONLY_NOT_MODERATION",
+    "RELEASE_READY": "BLOCKED"
+  },
+  "scope": "Exact local draft archive receipts only. No moderation or release, no actual cross-context cloud restore or physical device certificate. Full CI is separate."
+}

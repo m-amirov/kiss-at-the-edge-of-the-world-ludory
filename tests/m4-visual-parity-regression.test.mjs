@@ -100,7 +100,11 @@ test('approved mobile CG compositions are explicit and keep the runtime controls
   assert.match(browserQa, /data-original-cg-media/);
   assert.match(browserQa, /scrollIntoViewIfNeeded\(\)/);
   assert.match(browserQa, /action\.y\s*>=\s*-2[\s\S]*?action\.y\s*\+\s*action\.height/);
-  assert.match(browserQa, /navigationBottom[\s\S]*?geometry\.y\s*>=\s*navigationBottom\s*-\s*1/);
+  // The approved floating text HUD overlays full-height artwork; the old
+  // solid navigation bar required a gap above the CG. Assert the new exact
+  // image top and the accessible, transparent, 44px medium-weight controls.
+  assert.match(browserQa, /Math\.abs\(geometry\.y\)\s*<=\s*1/);
+  assert.match(browserQa, /nav\.length\s*>=\s*2\s*&&\s*nav\.every\(e=>e\.width>=44&&e\.height>=44&&e\.border==='0px'&&e\.bg==='rgba\(0, 0, 0, 0\)'&&e\.weight==='500'\)/);
 });
 
 test('S39 active artwork follows canonical paragraph beats without UI page-count coupling', async () => {
