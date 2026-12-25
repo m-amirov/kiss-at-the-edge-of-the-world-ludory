@@ -42,7 +42,9 @@ test('all four S04/S05 C90/C91 decisions use exact source prose and native media
       }
       for (const beat of [id + '-prompt', id + '-choice',
         id + '-answer-a-01', id + '-answer-b-01']) {
-        if (sourceId === 'S05' && index === 1) {
+        if (sourceId === 'S04' && index === 1) {
+          assert.deepEqual(presentationData.beats[beat]?.[0]?.cg, { mediaId: 's04-return-van-quiet-conversation', mode: 'replace-stage' }, beat + ': exact return van scene');
+        } else if (sourceId === 'S05' && index === 1) {
           assert.deepEqual(presentationData.beats[beat]?.[0]?.cg, { mediaId: 's05-bakery-pastries', mode: 'replace-stage' }, beat + ': exact bakery art');
         } else {
           assert.equal(presentationData.beats[beat]?.[0]?.background, background, beat + ': scene artwork lost');

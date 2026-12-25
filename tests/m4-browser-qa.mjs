@@ -46,6 +46,13 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s04-nick-holds-lost-mitten', 'vis-s04-nick-holds-lost-mitten-portrait.png'],
+  ['s04-alice-eric-overheard-question', 'vis-s04-alice-eric-overheard-question-portrait.png'],
+
+  ['s04-four-friends-windy-trail', 'vis-s04-four-friends-windy-trail-portrait.png'],
+  ['s04-group-discovers-red-mitten', 'vis-s04-group-discovers-red-mitten-portrait.png'],
+  ['s04-return-van-quiet-conversation', 'vis-s04-return-van-quiet-conversation-portrait.png'],
+
   ['s65-group-cleans-unlocked-kitchen', 'vis-s65-group-cleans-unlocked-kitchen-portrait.png'],
 
   ['s65-alice-photographs-sign', 'vis-s65-alice-photographs-sign-portrait.png'],
@@ -733,6 +740,13 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
     const image = images.first();
     const files = {
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
+      's04-nick-holds-lost-mitten': 'vis-s04-nick-holds-lost-mitten.png',
+      's04-alice-eric-overheard-question': 'vis-s04-alice-eric-overheard-question.png',
+
+      's04-four-friends-windy-trail': 'vis-s04-four-friends-windy-trail.png',
+      's04-group-discovers-red-mitten': 'vis-s04-group-discovers-red-mitten.png',
+      's04-return-van-quiet-conversation': 'vis-s04-return-van-quiet-conversation.png',
+
       's65-group-cleans-unlocked-kitchen': 'vis-s65-group-cleans-unlocked-kitchen.png',
 
       's65-alice-photographs-sign': 'vis-s65-alice-photographs-sign.png',

@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {presentationData} from '../game-studio/src/story.js';
+
+import {readFileSync} from 'node:fs';
+test('S04 batch 04 replaces genuine dialogue gaps with complete CG',()=>{
+ const rows=[{"id": "s04-four-friends-windy-trail", "beats": ["s04-common-01", "s04-common-02", "s04-common-03", "s04-common-04"], "desktopSha": "2894dc5eb1a491f6d920f9da63da1b427557a20d89a1bf7cd50b47af4b19fc9a", "portraitSha": "f1cc2ad3b7c7480d0dcb03ad3238d86239132e4178e9353b87039628112b1f66"}, {"id": "s04-group-discovers-red-mitten", "beats": ["s04-common-05", "s04-common-06", "s04-common-07", "s04-common-08", "s04-common-09"], "desktopSha": "260c923a07f14a52d5b4f47aa2cbe5f0ad9084898c3fabe7d98be370f3a0fd4a", "portraitSha": "402f59ec68ce1e540a80bb81fe085bcd45a9abab893e8430e19dab3471f85887"}, {"id": "s04-return-van-quiet-conversation", "beats": ["s04-common-61", "s04-common-62", "s04-common-63", "s04-common-64", "s04-common-65", "s04-common-66", "s04-common-67", "s04-common-68", "s04-common-69", "s04-common-70", "s04-common-71", "s04-c91-prompt", "s04-c91-choice", "s04-c91-answer-a-01", "s04-c91-answer-b-01", "s04-pacing-enter-91-choice", "s04-pacing-after-67-choice", "s04-pacing-resume-91-choice"], "desktopSha": "8aa0fa92f0647b1feeed273e33d6269436477aade4bfabdb4fb5736bc6ddb3fa", "portraitSha": "9f84f4a3ebf3bf69135164d2b1bc830f04a96a6f43de8551092f5199487205e5"}];
+ for(const row of rows){const media=presentationData.media[row.id];assert.equal(media?.kind,'cg',row.id);for(const [file,sha] of [[media.src,row.desktopSha],['assets/vis-'+row.id+'-portrait.png',row.portraitSha]])assert.equal(createHash('sha256').update(readFileSync(new URL('../game-studio/'+file,import.meta.url))).digest('hex'),sha);for(const id of row.beats){const variant=presentationData.beats[id][0];assert.deepEqual(variant.cg,{mediaId:row.id,mode:'replace-stage'},id);assert.equal(variant.portraits,undefined,id);}}assert.equal(presentationData.beats['s01-common-01'][0].background,'s01-road-trip-van-interior');
+});

@@ -4528,6 +4528,46 @@
         "ru": "Четверо друзей убирают только что открытую кухню",
         "en": "Four friends clean the newly unlocked kitchen together"
       }
+    },
+    "s04-four-friends-windy-trail": {
+      "kind": "cg",
+      "src": "assets/vis-s04-four-friends-windy-trail.png",
+      "alt": {
+        "ru": "Четверо идут по ветреной тропе; Эрик ждёт впереди, Алиса убирает блокнот",
+        "en": "Four friends walk the windy trail; Eric waits ahead while Alice pockets her notebook"
+      }
+    },
+    "s04-group-discovers-red-mitten": {
+      "kind": "cg",
+      "src": "assets/vis-s04-group-discovers-red-mitten.png",
+      "alt": {
+        "ru": "Ник замечает красную потерянную детскую варежку на помосте у озера",
+        "en": "Nick notices a single lost red child’s mitten on the lake platform"
+      }
+    },
+    "s04-return-van-quiet-conversation": {
+      "kind": "cg",
+      "src": "assets/vis-s04-return-van-quiet-conversation.png",
+      "alt": {
+        "ru": "На обратном пути Эрик ведёт машину, Алиса задаёт вопрос, Ник спит, Дамир читает письмо",
+        "en": "On the return drive Eric drives, Alice asks a question, Nick sleeps, and Damir reads the clinic letter"
+      }
+    },
+    "s04-nick-holds-lost-mitten": {
+      "kind": "cg",
+      "src": "assets/vis-s04-nick-holds-lost-mitten.png",
+      "alt": {
+        "ru": "Ник держит найденную красную варежку, Эрик предлагает оставить её на месте",
+        "en": "Nick holds the lost red mitten as Eric suggests leaving it where it can be found"
+      }
+    },
+    "s04-alice-eric-overheard-question": {
+      "kind": "cg",
+      "src": "assets/vis-s04-alice-eric-overheard-question.png",
+      "alt": {
+        "ru": "Алиса и Эрик серьёзно разговаривают, Дамир стоит спиной у воды",
+        "en": "Alice and Eric have a serious conversation while Damir stands turned away by the water"
+      }
     }
   },
   "beats": {
@@ -7048,25 +7088,37 @@
     "s04-c91-prompt": [
       {
         "id": "original-s04-c91-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-c91-choice": [
       {
         "id": "original-s04-c91-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-c91-answer-a-01": [
       {
         "id": "original-s04-c91-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-c91-answer-b-01": [
       {
         "id": "original-s04-c91-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s05-c90-prompt": [
@@ -9190,115 +9242,172 @@
     "s04-common-01": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-windy-trail",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-02": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-windy-trail",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-03": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-windy-trail",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-04": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-windy-trail",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-05": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-group-discovers-red-mitten",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-06": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-group-discovers-red-mitten",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-07": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-group-discovers-red-mitten",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-08": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-group-discovers-red-mitten",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-09": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-group-discovers-red-mitten",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-10": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-holds-lost-mitten",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-11": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-holds-lost-mitten",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-12": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-holds-lost-mitten",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-13": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-holds-lost-mitten",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-14": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-holds-lost-mitten",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-15": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-eric-overheard-question",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-16": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-eric-overheard-question",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-17": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-eric-overheard-question",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-18": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-eric-overheard-question",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-19": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-eric-overheard-question",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-20": [
@@ -20642,67 +20751,100 @@
     "s04-common-61": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-62": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-63": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-64": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-65": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-66": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-67": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-68": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-69": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-70": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-71": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-72": [
@@ -31651,19 +31793,28 @@
     "s04-pacing-enter-91-choice": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-pacing-after-67-choice": [
       {
         "id": "source-art-continuity",
-        "background": "s01-road-trip-van-interior"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-pacing-resume-91-choice": [
       {
         "id": "original-s04-c91-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-return-van-quiet-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-pacing-enter-90-choice": [

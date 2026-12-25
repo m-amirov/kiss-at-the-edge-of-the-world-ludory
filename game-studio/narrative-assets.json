@@ -190,6 +190,10 @@
       "path": "assets/vis-s03-group-dinner-ordinary-greeting.png",
       "sha256": "1acfe17f7fbeff5ee3f97d0e9ebc306e0dcce07ab7da7e0db2e5ae1891cb47d0"
     },
+    "s04-alice-eric-overheard-question": {
+      "path": "assets/vis-s04-alice-eric-overheard-question.png",
+      "sha256": "f021483ee25486cc23948c2e9ad99fd7b093e4868592338cdb2c5ec2da2501b3"
+    },
     "s04-alice-guesthouse-empty-draft": {
       "path": "assets/vis-s04-alice-guesthouse-empty-draft.png",
       "sha256": "98ea1913b40abe35ed9b41b2ebdd7c2b60db7e7b0eb95cc82a29f67e79bd4873"
@@ -209,6 +213,14 @@
     "s04-four-friends-timer-photo": {
       "path": "assets/vis-s04-four-friends-timer-photo.png",
       "sha256": "194f87a9e985e19496be559a7e0b7424b81ab2b9fa15b8ea5770cf252fd69dea"
+    },
+    "s04-four-friends-windy-trail": {
+      "path": "assets/vis-s04-four-friends-windy-trail.png",
+      "sha256": "2894dc5eb1a491f6d920f9da63da1b427557a20d89a1bf7cd50b47af4b19fc9a"
+    },
+    "s04-group-discovers-red-mitten": {
+      "path": "assets/vis-s04-group-discovers-red-mitten.png",
+      "sha256": "260c923a07f14a52d5b4f47aa2cbe5f0ad9084898c3fabe7d98be370f3a0fd4a"
     },
     "s04-guesthouse-doorway-arrival": {
       "path": "assets/vis-s04-guesthouse-doorway-arrival.png",
@@ -233,6 +245,14 @@
     "s04-nick-camera-away": {
       "path": "assets/vis-s04-nick-camera-away.png",
       "sha256": "0113f7143006eac93ba47705d10b94bf1229862e01688aefdc8278b523acb82f"
+    },
+    "s04-nick-holds-lost-mitten": {
+      "path": "assets/vis-s04-nick-holds-lost-mitten.png",
+      "sha256": "d5537b416065e6ebb3573ec9bdeb9b54f166482c0b8c2c701248a866c9437520"
+    },
+    "s04-return-van-quiet-conversation": {
+      "path": "assets/vis-s04-return-van-quiet-conversation.png",
+      "sha256": "8aa0fa92f0647b1feeed273e33d6269436477aade4bfabdb4fb5736bc6ddb3fa"
     },
     "s04-thingvellir-trail": {
       "path": "assets/vis-s04-thingvellir-trail.webp",
@@ -6818,6 +6838,51 @@
       "desktopPath": "assets/vis-s65-group-cleans-unlocked-kitchen.png",
       "portraitPath": "assets/vis-s65-group-cleans-unlocked-kitchen-portrait.png",
       "sha256": "a2687eac4f3bf4993dc16518e4fd7835ca8867b5b33c3e8c922deaa043626b70",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s04-four-friends-windy-trail-portrait": {
+      "desktopMediaId": "s04-four-friends-windy-trail",
+      "desktopPath": "assets/vis-s04-four-friends-windy-trail.png",
+      "portraitPath": "assets/vis-s04-four-friends-windy-trail-portrait.png",
+      "sha256": "f1cc2ad3b7c7480d0dcb03ad3238d86239132e4178e9353b87039628112b1f66",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s04-group-discovers-red-mitten-portrait": {
+      "desktopMediaId": "s04-group-discovers-red-mitten",
+      "desktopPath": "assets/vis-s04-group-discovers-red-mitten.png",
+      "portraitPath": "assets/vis-s04-group-discovers-red-mitten-portrait.png",
+      "sha256": "402f59ec68ce1e540a80bb81fe085bcd45a9abab893e8430e19dab3471f85887",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s04-return-van-quiet-conversation-portrait": {
+      "desktopMediaId": "s04-return-van-quiet-conversation",
+      "desktopPath": "assets/vis-s04-return-van-quiet-conversation.png",
+      "portraitPath": "assets/vis-s04-return-van-quiet-conversation-portrait.png",
+      "sha256": "9f84f4a3ebf3bf69135164d2b1bc830f04a96a6f43de8551092f5199487205e5",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s04-nick-holds-lost-mitten-portrait": {
+      "desktopMediaId": "s04-nick-holds-lost-mitten",
+      "desktopPath": "assets/vis-s04-nick-holds-lost-mitten.png",
+      "portraitPath": "assets/vis-s04-nick-holds-lost-mitten-portrait.png",
+      "sha256": "e16c707d57d2cf861d5a6451c9052971ab78765d43f2e415f5cdbfe258102f33",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s04-alice-eric-overheard-question-portrait": {
+      "desktopMediaId": "s04-alice-eric-overheard-question",
+      "desktopPath": "assets/vis-s04-alice-eric-overheard-question.png",
+      "portraitPath": "assets/vis-s04-alice-eric-overheard-question-portrait.png",
+      "sha256": "33510185ca3f5009c5223b59b0ed738999e3612bc73834552292d69875e62ee8",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

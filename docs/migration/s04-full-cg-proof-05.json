@@ -1,0 +1,154 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s04-nick-holds-lost-mitten",
+      "ru": "Ник держит найденную красную варежку, Эрик предлагает оставить её на месте",
+      "en": "Nick holds the lost red mitten as Eric suggests leaving it where it can be found",
+      "refs": [
+        "alice-master",
+        "damir-master",
+        "nick-master",
+        "eric-master",
+        "s04-group-discovers-red-mitten"
+      ],
+      "beats": [
+        "s04-common-10",
+        "s04-common-11",
+        "s04-common-12",
+        "s04-common-13",
+        "s04-common-14"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "d5537b416065e6ebb3573ec9bdeb9b54f166482c0b8c2c701248a866c9437520",
+      "portraitDimensions": "941x1672",
+      "portraitSha": "e16c707d57d2cf861d5a6451c9052971ab78765d43f2e415f5cdbfe258102f33"
+    },
+    {
+      "id": "s04-alice-eric-overheard-question",
+      "ru": "Алиса и Эрик серьёзно разговаривают, Дамир стоит спиной у воды",
+      "en": "Alice and Eric have a serious conversation while Damir stands turned away by the water",
+      "refs": [
+        "alice-master",
+        "damir-master",
+        "nick-master",
+        "eric-master",
+        "s04-group-discovers-red-mitten"
+      ],
+      "beats": [
+        "s04-common-15",
+        "s04-common-16",
+        "s04-common-17",
+        "s04-common-18",
+        "s04-common-19"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "f021483ee25486cc23948c2e9ad99fd7b093e4868592338cdb2c5ec2da2501b3",
+      "portraitDimensions": "941x1672",
+      "portraitSha": "33510185ca3f5009c5223b59b0ed738999e3612bc73834552292d69875e62ee8"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s04-common-10",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-holds-lost-mitten"
+    },
+    {
+      "beat": "s04-common-11",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-holds-lost-mitten"
+    },
+    {
+      "beat": "s04-common-12",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-holds-lost-mitten"
+    },
+    {
+      "beat": "s04-common-13",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-holds-lost-mitten"
+    },
+    {
+      "beat": "s04-common-14",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-holds-lost-mitten"
+    },
+    {
+      "beat": "s04-common-15",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-eric-overheard-question"
+    },
+    {
+      "beat": "s04-common-16",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-eric-overheard-question"
+    },
+    {
+      "beat": "s04-common-17",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-eric-overheard-question"
+    },
+    {
+      "beat": "s04-common-18",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-eric-overheard-question"
+    },
+    {
+      "beat": "s04-common-19",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-eric-overheard-question"
+    }
+  ]
+}

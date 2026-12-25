@@ -40,6 +40,11 @@ export function originalSaveAvailableFromRuntimeStatus(status, previous = false)
 }
 
 const ORIGINAL_CG_RESPONSIVE_SOURCES = Object.freeze({
+  'vis-s04-alice-eric-overheard-question.png': Object.freeze({ portrait: 'vis-s04-alice-eric-overheard-question-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s04-nick-holds-lost-mitten.png': Object.freeze({ portrait: 'vis-s04-nick-holds-lost-mitten-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s04-return-van-quiet-conversation.png': Object.freeze({ portrait: 'vis-s04-return-van-quiet-conversation-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s04-group-discovers-red-mitten.png': Object.freeze({ portrait: 'vis-s04-group-discovers-red-mitten-portrait.png', composition: 'a1-portrait-original' }),
+  'vis-s04-four-friends-windy-trail.png': Object.freeze({ portrait: 'vis-s04-four-friends-windy-trail-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s65-group-cleans-unlocked-kitchen.png': Object.freeze({ portrait: 'vis-s65-group-cleans-unlocked-kitchen-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s65-alice-photographs-sign.png': Object.freeze({ portrait: 'vis-s65-alice-photographs-sign-portrait.png', composition: 'a1-portrait-original' }),
   'vis-s65-eric-bun-before-sharing.png': Object.freeze({ portrait: 'vis-s65-eric-bun-before-sharing-portrait.png', composition: 'a1-portrait-original' }),

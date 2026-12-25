@@ -1,0 +1,359 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s04-four-friends-windy-trail",
+      "ru": "Четверо идут по ветреной тропе; Эрик ждёт впереди, Алиса убирает блокнот",
+      "en": "Four friends walk the windy trail; Eric waits ahead while Alice pockets her notebook",
+      "refs": [
+        "alice-master",
+        "damir-master",
+        "nick-master",
+        "eric-master",
+        "s04-thingvellir-trail"
+      ],
+      "beats": [
+        "s04-common-01",
+        "s04-common-02",
+        "s04-common-03",
+        "s04-common-04"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "2894dc5eb1a491f6d920f9da63da1b427557a20d89a1bf7cd50b47af4b19fc9a",
+      "portraitDimensions": "941x1672",
+      "portraitSha": "f1cc2ad3b7c7480d0dcb03ad3238d86239132e4178e9353b87039628112b1f66"
+    },
+    {
+      "id": "s04-group-discovers-red-mitten",
+      "ru": "Ник замечает красную потерянную детскую варежку на помосте у озера",
+      "en": "Nick notices a single lost red child’s mitten on the lake platform",
+      "refs": [
+        "alice-master",
+        "damir-master",
+        "nick-master",
+        "eric-master",
+        "s04-thingvellir-trail"
+      ],
+      "beats": [
+        "s04-common-05",
+        "s04-common-06",
+        "s04-common-07",
+        "s04-common-08",
+        "s04-common-09"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "260c923a07f14a52d5b4f47aa2cbe5f0ad9084898c3fabe7d98be370f3a0fd4a",
+      "portraitDimensions": "941x1672",
+      "portraitSha": "402f59ec68ce1e540a80bb81fe085bcd45a9abab893e8430e19dab3471f85887"
+    },
+    {
+      "id": "s04-return-van-quiet-conversation",
+      "ru": "На обратном пути Эрик ведёт машину, Алиса задаёт вопрос, Ник спит, Дамир читает письмо",
+      "en": "On the return drive Eric drives, Alice asks a question, Nick sleeps, and Damir reads the clinic letter",
+      "refs": [
+        "alice-master",
+        "damir-master",
+        "nick-master",
+        "eric-master",
+        "s02-eric-damir-van-conversation"
+      ],
+      "beats": [
+        "s04-common-61",
+        "s04-common-62",
+        "s04-common-63",
+        "s04-common-64",
+        "s04-common-65",
+        "s04-common-66",
+        "s04-common-67",
+        "s04-common-68",
+        "s04-common-69",
+        "s04-common-70",
+        "s04-common-71",
+        "s04-c91-prompt",
+        "s04-c91-choice",
+        "s04-c91-answer-a-01",
+        "s04-c91-answer-b-01",
+        "s04-pacing-enter-91-choice",
+        "s04-pacing-after-67-choice",
+        "s04-pacing-resume-91-choice"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "8aa0fa92f0647b1feeed273e33d6269436477aade4bfabdb4fb5736bc6ddb3fa",
+      "portraitDimensions": "941x1672",
+      "portraitSha": "9f84f4a3ebf3bf69135164d2b1bc830f04a96a6f43de8551092f5199487205e5"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s04-common-01",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-windy-trail"
+    },
+    {
+      "beat": "s04-common-02",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-windy-trail"
+    },
+    {
+      "beat": "s04-common-03",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-windy-trail"
+    },
+    {
+      "beat": "s04-common-04",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-windy-trail"
+    },
+    {
+      "beat": "s04-common-05",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-group-discovers-red-mitten"
+    },
+    {
+      "beat": "s04-common-06",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-group-discovers-red-mitten"
+    },
+    {
+      "beat": "s04-common-07",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-group-discovers-red-mitten"
+    },
+    {
+      "beat": "s04-common-08",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-group-discovers-red-mitten"
+    },
+    {
+      "beat": "s04-common-09",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-group-discovers-red-mitten"
+    },
+    {
+      "beat": "s04-common-61",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-common-62",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-common-63",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-common-64",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-common-65",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-common-66",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-common-67",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-common-68",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-common-69",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-common-70",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-common-71",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-c91-prompt",
+      "before": [
+        {
+          "id": "original-s04-c91-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-c91-choice",
+      "before": [
+        {
+          "id": "original-s04-c91-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-c91-answer-a-01",
+      "before": [
+        {
+          "id": "original-s04-c91-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-c91-answer-b-01",
+      "before": [
+        {
+          "id": "original-s04-c91-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-pacing-enter-91-choice",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-pacing-after-67-choice",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "s01-road-trip-van-interior"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    },
+    {
+      "beat": "s04-pacing-resume-91-choice",
+      "before": [
+        {
+          "id": "original-s04-c91-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-return-van-quiet-conversation"
+    }
+  ]
+}

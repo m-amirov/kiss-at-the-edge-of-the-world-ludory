@@ -47,7 +47,7 @@ test('S07 entire cooking and card-game sequences retain their CG on every author
 });
 test('reviewed scene shots continue only within matching cast, location and action',()=>{
  const rules=[
- ['s04-intro',5,5,'background','s04-thingvellir-trail'],['s04-intro',6,12,'cg','s04-damir-hat-joke'],['s04-intro',13,13,'cg','s04-nick-asks-camera-consent'],['s04-common',1,60,'background','s04-thingvellir-trail'],
+ ['s04-intro',5,5,'background','s04-thingvellir-trail'],['s04-intro',6,12,'cg','s04-damir-hat-joke'],['s04-intro',13,13,'cg','s04-nick-asks-camera-consent'],['s04-common',1,4,'cg','s04-four-friends-windy-trail'],['s04-common',5,9,'cg','s04-group-discovers-red-mitten'],['s04-common',10,14,'cg','s04-nick-holds-lost-mitten'],['s04-common',15,19,'cg','s04-alice-eric-overheard-question'],['s04-common',20,60,'background','s04-thingvellir-trail'],
  ['s06-common-b',18,21,'cg','s06-hveragerdi-eric-alice'],
  ['s08-common',1,39,'cg','s08-guesthouse-strap'],
  ['s16-intro',2,5,'cg','s16-guesthouse-help'],['s16-common',2,7,'cg','s16-kitchen-soup'],
@@ -181,7 +181,7 @@ test('waterfront conversation uses the exact owner-authorized Alice-Damir CG onl
 });
 test('opening coffee and route transitions use only matching original locations',()=>{
  const cg=['s03-c90-prompt','s03-c90-choice','s03-c90-answer-a-01','s03-c90-answer-b-01','s03-waterfront-01'];for(const id of cg)assert.equal(presentationData.beats[id]?.[0]?.cg?.mediaId,'damir-coffee-cg',id);
- const ranges=[['s04-common',61,75,'s01-road-trip-van-interior'],['s13-intro',9,12,'s13-skaftafell-visitor-parking']];
+ const ranges=[['s04-common',72,75,'s01-road-trip-van-interior'],['s13-intro',9,12,'s13-skaftafell-visitor-parking']];
  for(const [prefix,start,end,media] of ranges)for(let n=start;n<=end;n++){const id=prefix+'-'+String(n).padStart(2,'0');assert.equal(presentationData.beats[id]?.[0]?.background,media,id);assert.equal(presentationData.beats[id]?.[0]?.cg,undefined,id);}
  for(const id of ['s04-after-message-01','s04-after-silence-01'])assert.equal(presentationData.beats[id]?.[0]?.background,'s04-thingvellir-trail',id);
  for(const id of ['s04-intro-14','s04-intro-15','s04-camera-consent-choice','s04-accepted-01','s04-declined-01','s04-negotiated-01'])assert.equal(presentationData.beats[id]?.[0]?.cg?.mediaId,'s04-nick-asks-camera-consent',id);
