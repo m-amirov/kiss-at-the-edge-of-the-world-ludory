@@ -2751,3 +2751,5 @@ export { presentationData } from './presentation.js';
 
 // Optional authored audio lifecycle; the derived SDK host may pause it with gameplay.
 export { narrativeAudioPort } from './ui/music-director.js';
+// Optional authored interruption policy; only the Yandex derived bootstrap supplies the capability.
+export { installNarrativeInterstitials } from './ui/interstitials.js';
