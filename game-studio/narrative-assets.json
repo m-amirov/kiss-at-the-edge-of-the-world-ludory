@@ -2142,6 +2142,10 @@
       "path": "assets/vis-s65-corridor-improvised-dinner.png",
       "sha256": "a7ef30c51d4376e926f5597d1ea62f85d295e13efceed3a22e18babbd5d9dc78"
     },
+    "s65-damir-arrives-with-nuts": {
+      "path": "assets/vis-s65-damir-arrives-with-nuts.png",
+      "sha256": "3d9907d0dbdf71774116ae010eb0b8ad3bf2d8512a7c550acebbf70f75866ad9"
+    },
     "s65-damir-kind-word-at-doorway": {
       "path": "assets/vis-s65-damir-kind-word-at-doorway.png",
       "sha256": "757943516ff4f4e8706813e8d1d582cd67f944d122650acccf70bc396da9a2e5"
@@ -2161,6 +2165,10 @@
     "s65-midnight-four-friends-laugh": {
       "path": "assets/vis-s65-midnight-four-friends-laugh.png",
       "sha256": "509a3f39f12f6c6e3df71d3201b5af6a06602dbea1380028e16f3d9c76715af8"
+    },
+    "s65-nick-accidental-frame-consent": {
+      "path": "assets/vis-s65-nick-accidental-frame-consent.png",
+      "sha256": "c45d8e68b8ecefbf4b30629e3bfe801e2b29ee22615b55559c6f9a5b763aa831"
     },
     "s65-nick-asks-photo-permission": {
       "path": "assets/vis-s65-nick-asks-photo-permission.png",
@@ -6753,6 +6761,24 @@
       "desktopPath": "assets/vis-s04-four-friends-timer-photo.png",
       "portraitPath": "assets/vis-s04-four-friends-timer-photo-portrait.png",
       "sha256": "2495169990dc0c1fd7cdfc737fc5d6fb13c37ebd4988fe6fc413d2158df122cf",
+      "dimensions": "941x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s65-nick-accidental-frame-consent-portrait": {
+      "desktopMediaId": "s65-nick-accidental-frame-consent",
+      "desktopPath": "assets/vis-s65-nick-accidental-frame-consent.png",
+      "portraitPath": "assets/vis-s65-nick-accidental-frame-consent-portrait.png",
+      "sha256": "42f6091d7c185ec880d676cf1efd2c7be6bfa018d00e4b1e1ca3dad57f3fbb0d",
+      "dimensions": "940x1672",
+      "sourceKind": "generated-source-bound",
+      "artStatus": "pending-independent-review"
+    },
+    "s65-damir-arrives-with-nuts-portrait": {
+      "desktopMediaId": "s65-damir-arrives-with-nuts",
+      "desktopPath": "assets/vis-s65-damir-arrives-with-nuts.png",
+      "portraitPath": "assets/vis-s65-damir-arrives-with-nuts-portrait.png",
+      "sha256": "472169a0ec517016dae7123a0095e65483c95a3efd8fd9c2d71e1c369326c40b",
       "dimensions": "941x1672",
       "sourceKind": "generated-source-bound",
       "artStatus": "pending-independent-review"

@@ -4488,6 +4488,22 @@
         "ru": "Четверо друзей встают перед камерой на перилах, Эрик наклоняется в кадр",
         "en": "All four friends gather for the agreed timer photo, with Eric bending into frame"
       }
+    },
+    "s65-nick-accidental-frame-consent": {
+      "kind": "cg",
+      "src": "assets/vis-s65-nick-accidental-frame-consent.png",
+      "alt": {
+        "ru": "Ник предлагает удалить случайный кадр, Алиса решает",
+        "en": "Nick offers to delete the accidental frame and Alice decides"
+      }
+    },
+    "s65-damir-arrives-with-nuts": {
+      "kind": "cg",
+      "src": "assets/vis-s65-damir-arrives-with-nuts.png",
+      "alt": {
+        "ru": "Дамир приходит на ночную кухню и достаёт пакет орехов",
+        "en": "Damir arrives at the midnight kitchen and takes out a packet of nuts"
+      }
     }
   },
   "beats": {
@@ -14322,67 +14338,100 @@
     "s65-guesthouse-81": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-nick-accidental-frame-consent",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-82": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-nick-accidental-frame-consent",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-83": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-nick-accidental-frame-consent",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-84": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-nick-accidental-frame-consent",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-85": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-nick-accidental-frame-consent",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-86": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-nick-accidental-frame-consent",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-87": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-damir-arrives-with-nuts",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-88": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-damir-arrives-with-nuts",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-89": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-damir-arrives-with-nuts",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-90": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-damir-arrives-with-nuts",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-91": [
       {
         "id": "source-art-continuity",
-        "background": "guesthouse-common-kitchen-evening"
+        "cg": {
+          "mediaId": "s65-damir-arrives-with-nuts",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s65-guesthouse-92": [

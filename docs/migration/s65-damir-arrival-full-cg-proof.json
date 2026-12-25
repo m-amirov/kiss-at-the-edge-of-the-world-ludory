@@ -1,0 +1,79 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s65-damir-arrives-with-nuts",
+      "ru": "Дамир приходит на ночную кухню и достаёт пакет орехов",
+      "en": "Damir arrives at the midnight kitchen and takes out a packet of nuts",
+      "refs": [
+        "alice-master",
+        "eric-master",
+        "nick-master",
+        "damir-master",
+        "s65-midnight-four-friends-laugh"
+      ],
+      "beats": [
+        "s65-guesthouse-87",
+        "s65-guesthouse-88",
+        "s65-guesthouse-89",
+        "s65-guesthouse-90",
+        "s65-guesthouse-91"
+      ],
+      "landscapeSha": "3d9907d0dbdf71774116ae010eb0b8ad3bf2d8512a7c550acebbf70f75866ad9",
+      "portraitSha": "472169a0ec517016dae7123a0095e65483c95a3efd8fd9c2d71e1c369326c40b"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s65-guesthouse-87",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-damir-arrives-with-nuts"
+    },
+    {
+      "beat": "s65-guesthouse-88",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-damir-arrives-with-nuts"
+    },
+    {
+      "beat": "s65-guesthouse-89",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-damir-arrives-with-nuts"
+    },
+    {
+      "beat": "s65-guesthouse-90",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-damir-arrives-with-nuts"
+    },
+    {
+      "beat": "s65-guesthouse-91",
+      "before": [
+        {
+          "id": "source-art-continuity",
+          "background": "guesthouse-common-kitchen-evening"
+        }
+      ],
+      "after": "s65-damir-arrives-with-nuts"
+    }
+  ]
+}
