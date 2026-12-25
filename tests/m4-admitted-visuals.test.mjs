@@ -59,7 +59,11 @@ test('S02 café and S03 guesthouse/CG continue across their authored contiguous 
   const map = read(join(studio, 'visuals/source-map.json'));
   const beats = scene => graphData.scenes.find(entry => entry.id === scene).beats.map(beat => beat.id);
   for (const beatId of [...['s02-road','s02-road-after-echo','s02-road-middle','s02-road-tail'].flatMap(beats).slice(31), ...['s02-people', 's02-place', 's02-own-choice'].flatMap(beats)]) {
-    assert.equal(manifest.beats[beatId]?.[0].background, 'roadside-cafe', beatId);
+    const road = /^s02-road-(\d+)$/.exec(beatId);
+    const n = road ? Number(road[1]) : null;
+    const expected = road ? (n <= 35 ? 's02-alice-calls-editor-at-cafe' : n <= 53 ? 's02-group-interview-at-cafe' : 's02-cafe-damir-tension') :
+      beatId.startsWith('s02-place-') ? 's02-cafe-eric-map-and-alice-notes' : beatId.startsWith('s02-own-choice-') ? 's02-cafe-alice-damir-respects-boundaries' : 's02-cafe-damir-tension';
+    assert.deepEqual(manifest.beats[beatId]?.[0].cg, { mediaId: expected, mode: 'replace-stage' }, beatId);
   }
   for (const beatId of [...beats('s03-editorial'), ...beats('s03-editorial-tail'), ...['s03-career-people', 's03-career-place', 's03-career-own'].flatMap(beats)]) {
     assert.equal(manifest.beats[beatId]?.[0].background, 'guesthouse-morning', beatId);
