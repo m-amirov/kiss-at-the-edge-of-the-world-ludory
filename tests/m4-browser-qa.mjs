@@ -46,6 +46,9 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s03-alice-editor-morning-call', 'vis-s03-alice-editor-morning-call-portrait.png'],
+  ['s03-alice-career-notebook', 'vis-s03-alice-career-notebook-portrait.png'],
+
   ['s02-cafe-alice-damir-respects-boundaries', 'vis-s02-cafe-alice-damir-respects-boundaries-portrait.png'],
 
   ['s02-cafe-eric-map-and-alice-notes', 'vis-s02-cafe-eric-map-and-alice-notes-portrait.png'],
@@ -702,6 +705,9 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
     const image = images.first();
     const files = {
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
+      's03-alice-editor-morning-call': 'vis-s03-alice-editor-morning-call.png',
+      's03-alice-career-notebook': 'vis-s03-alice-career-notebook.png',
+
       's02-cafe-alice-damir-respects-boundaries': 'vis-s02-cafe-alice-damir-respects-boundaries.png',
 
       's02-cafe-eric-map-and-alice-notes': 'vis-s02-cafe-eric-map-and-alice-notes.png',

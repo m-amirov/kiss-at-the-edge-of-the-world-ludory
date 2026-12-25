@@ -4392,6 +4392,22 @@
         "ru": "Алиса уважает границы Дамира, заметки остаются закрытыми",
         "en": "Alice respects Damir’s boundaries and closes her notebook"
       }
+    },
+    "s03-alice-editor-morning-call": {
+      "kind": "cg",
+      "src": "assets/vis-s03-alice-editor-morning-call.png",
+      "alt": {
+        "ru": "Алиса одна в гостиной говорит с редактором по телефону",
+        "en": "Alice speaks to her editor on the phone alone in the guesthouse"
+      }
+    },
+    "s03-alice-career-notebook": {
+      "kind": "cg",
+      "src": "assets/vis-s03-alice-career-notebook.png",
+      "alt": {
+        "ru": "После звонка Алиса работает над записями в блокноте",
+        "en": "After the call Alice works on her notes in the notebook"
+      }
     }
   },
   "beats": {
@@ -4908,109 +4924,163 @@
     "s03-editorial-03": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-editor-morning-call",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-editorial-04": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-editor-morning-call",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-editorial-05": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-editor-morning-call",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-editorial-06": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-editor-morning-call",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-editorial-07": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-editor-morning-call",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-editorial-08": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-editor-morning-call",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-editorial-09": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-editor-morning-call",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-editorial-10": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-editor-morning-call",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-editorial-11": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-editor-morning-call",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-editorial-12": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-editor-morning-call",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-editorial-13": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-editor-morning-call",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-editorial-14": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-editor-morning-call",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-editorial-15": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-editor-morning-call",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-editorial-16": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-career-notebook",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-career-dispatch": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-career-notebook",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-career-people-01": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-career-notebook",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-career-place-01": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-career-notebook",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-career-own-01": [
       {
         "id": "guesthouse-morning-continuation",
-        "background": "guesthouse-morning"
+        "cg": {
+          "mediaId": "s03-alice-career-notebook",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s03-coffee-02": [

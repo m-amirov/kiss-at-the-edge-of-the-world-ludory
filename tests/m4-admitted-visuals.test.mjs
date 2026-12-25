@@ -28,7 +28,7 @@ const admitted = [
   },
 ];
 
-test('studio admits all 549 game images with byte-identical proof', () => {
+test('studio admits all 551 game images with byte-identical proof', () => {
   const entries = read(inventory).entries;
   const proof = read(join(studio, 'narrative-assets.json'));
   const presentation = read(join(studio, 'visuals/presentation.json'));
@@ -40,7 +40,7 @@ test('studio admits all 549 game images with byte-identical proof', () => {
     's13-skaftafell-travelers-original': 's13-skaftafell-travelers',
     's18-hofn-dance-lights-original': 's18-hofn-dance-lights',
   }[entry.id] ?? entry.id);
-  assert.equal(storyEntries.length, 549);
+  assert.equal(storyEntries.length, 551);
   for (const entry of storyEntries) {
     const id = mediaId(entry);
     assert.equal(entry.status, 'accepted', `${entry.id}: admission missing`);
@@ -66,7 +66,12 @@ test('S02 café and S03 guesthouse/CG continue across their authored contiguous 
     assert.deepEqual(manifest.beats[beatId]?.[0].cg, { mediaId: expected, mode: 'replace-stage' }, beatId);
   }
   for (const beatId of [...beats('s03-editorial'), ...beats('s03-editorial-tail'), ...['s03-career-people', 's03-career-place', 's03-career-own'].flatMap(beats)]) {
-    assert.equal(manifest.beats[beatId]?.[0].background, 'guesthouse-morning', beatId);
+    if (['s03-editorial-01','s03-editorial-02'].includes(beatId)) {
+      assert.equal(manifest.beats[beatId]?.[0].background, 'guesthouse-morning', beatId);
+    } else {
+      const expected = /^s03-editorial-(0[3-9]|1[0-5])$/.test(beatId) ? 's03-alice-editor-morning-call' : 's03-alice-career-notebook';
+      assert.deepEqual(manifest.beats[beatId]?.[0].cg, { mediaId: expected, mode: 'replace-stage' }, beatId);
+    }
   }
   for (const beatId of [...beats('s03-coffee'), ...beats('s03-coffee-tail'), ...['s03-seat-damir', 's03-seat-other'].flatMap(beats)]) {
     assert.deepEqual(manifest.beats[beatId]?.[0].cg, { mediaId: 'damir-coffee-cg', mode: 'replace-stage' }, beatId);
