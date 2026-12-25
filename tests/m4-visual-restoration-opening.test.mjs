@@ -47,7 +47,7 @@ test('S07 entire cooking and card-game sequences retain their CG on every author
 });
 test('reviewed scene shots continue only within matching cast, location and action',()=>{
  const rules=[
- ['s04-intro',5,5,'background','s04-thingvellir-trail'],['s04-intro',6,12,'cg','s04-damir-hat-joke'],['s04-intro',13,13,'cg','s04-nick-asks-camera-consent'],['s04-common',1,4,'cg','s04-four-friends-windy-trail'],['s04-common',5,9,'cg','s04-group-discovers-red-mitten'],['s04-common',10,14,'cg','s04-nick-holds-lost-mitten'],['s04-common',15,19,'cg','s04-alice-eric-overheard-question'],['s04-common',20,60,'background','s04-thingvellir-trail'],
+ ['s04-intro',5,5,'background','s04-thingvellir-trail'],['s04-intro',6,12,'cg','s04-damir-hat-joke'],['s04-intro',13,13,'cg','s04-nick-asks-camera-consent'],['s04-common',1,4,'cg','s04-four-friends-windy-trail'],['s04-common',5,9,'cg','s04-group-discovers-red-mitten'],['s04-common',10,14,'cg','s04-nick-holds-lost-mitten'],['s04-common',15,19,'cg','s04-alice-eric-overheard-question'],['s04-common',20,23,'background','s04-thingvellir-trail'],['s04-common',24,30,'cg','s04-alice-nick-water-path'],['s04-common',31,36,'cg','s04-nick-shows-mitten-frame'],['s04-common',37,49,'cg','s04-damir-alice-walk-conversation'],['s04-common',50,60,'cg','s04-four-friends-chocolate-bench'],
  ['s06-common-b',18,21,'cg','s06-hveragerdi-eric-alice'],
  ['s08-common',1,39,'cg','s08-guesthouse-strap'],
  ['s16-intro',2,5,'cg','s16-guesthouse-help'],['s16-common',2,7,'cg','s16-kitchen-soup'],

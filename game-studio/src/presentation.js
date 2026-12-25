@@ -4570,6 +4570,38 @@ export const presentationData = {
         "ru": "Алиса и Эрик серьёзно разговаривают, Дамир стоит спиной у воды",
         "en": "Alice and Eric have a serious conversation while Damir stands turned away by the water"
       }
+    },
+    "s04-alice-nick-water-path": {
+      "kind": "cg",
+      "src": "assets/vis-s04-alice-nick-water-path.png",
+      "alt": {
+        "ru": "Ник идёт рядом с Алисой и показывает тропинку возле воды",
+        "en": "Nick walks alongside Alice and gestures toward a path by the water"
+      }
+    },
+    "s04-nick-shows-mitten-frame": {
+      "kind": "cg",
+      "src": "assets/vis-s04-nick-shows-mitten-frame.png",
+      "alt": {
+        "ru": "Ник показывает Алисе снятый кадр, камера не записывает",
+        "en": "Nick shows Alice a previously recorded frame; the camera is not recording"
+      }
+    },
+    "s04-damir-alice-walk-conversation": {
+      "kind": "cg",
+      "src": "assets/vis-s04-damir-alice-walk-conversation.png",
+      "alt": {
+        "ru": "Дамир и Алиса идут у воды и спокойно разговаривают",
+        "en": "Damir and Alice walk by the water and talk calmly"
+      }
+    },
+    "s04-four-friends-chocolate-bench": {
+      "kind": "cg",
+      "src": "assets/vis-s04-four-friends-chocolate-bench.png",
+      "alt": {
+        "ru": "Четверо друзей делят шоколад на скамейке и шутят",
+        "en": "The four friends share chocolate and joke at the bench"
+      }
     }
   },
   "beats": {
@@ -7066,25 +7098,37 @@ export const presentationData = {
     "s04-c90-prompt": [
       {
         "id": "original-s04-c90-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-camera-away",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-c90-choice": [
       {
         "id": "original-s04-c90-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-camera-away",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-c90-answer-a-01": [
       {
         "id": "original-s04-c90-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-nick-water-path",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-c90-answer-b-01": [
       {
         "id": "original-s04-c90-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-camera-away",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-c91-prompt": [
@@ -9439,223 +9483,334 @@ export const presentationData = {
     "s04-common-24": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-nick-water-path",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-25": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-nick-water-path",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-26": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-nick-water-path",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-27": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-nick-water-path",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-28": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-nick-water-path",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-29": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-nick-water-path",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-30": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-nick-water-path",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-31": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-shows-mitten-frame",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-32": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-shows-mitten-frame",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-33": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-shows-mitten-frame",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-34": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-shows-mitten-frame",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-35": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-shows-mitten-frame",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-36": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-shows-mitten-frame",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-37": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-alice-walk-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-38": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-alice-walk-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-39": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-alice-walk-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-40": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-alice-walk-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-41": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-alice-walk-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-42": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-alice-walk-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-43": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-alice-walk-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-44": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-alice-walk-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-45": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-alice-walk-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-46": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-alice-walk-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-47": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-alice-walk-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-48": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-alice-walk-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-49": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-damir-alice-walk-conversation",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-50": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-chocolate-bench",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-51": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-chocolate-bench",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-52": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-chocolate-bench",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-53": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-chocolate-bench",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-54": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-chocolate-bench",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-55": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-chocolate-bench",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-56": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-chocolate-bench",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-57": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-chocolate-bench",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-58": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-chocolate-bench",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-59": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-chocolate-bench",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-common-60": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-four-friends-chocolate-bench",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s06-common-b-18": [
@@ -31783,13 +31938,19 @@ export const presentationData = {
     "s04-pacing-after-24-choice": [
       {
         "id": "s04-authored-visual-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-alice-nick-water-path",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-pacing-resume-90-choice": [
       {
         "id": "original-s04-c90-continuity",
-        "background": "s04-thingvellir-trail"
+        "cg": {
+          "mediaId": "s04-nick-camera-away",
+          "mode": "replace-stage"
+        }
       }
     ],
     "s04-pacing-enter-91-choice": [

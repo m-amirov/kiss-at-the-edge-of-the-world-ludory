@@ -1,0 +1,549 @@
+{
+  "sourceCommit": "1e775f1fcd5269b2574b5a120a1f4f6f716ebb8c",
+  "sourceOriginalsPreserved": true,
+  "rows": [
+    {
+      "id": "s04-alice-nick-water-path",
+      "ru": "Ник идёт рядом с Алисой и показывает тропинку возле воды",
+      "en": "Nick walks alongside Alice and gestures toward a path by the water",
+      "refs": [
+        "alice-master",
+        "nick-master",
+        "s04-nick-camera-away",
+        "s04-thingvellir-trail"
+      ],
+      "beats": [
+        "s04-common-24",
+        "s04-common-25",
+        "s04-common-26",
+        "s04-common-27",
+        "s04-common-28",
+        "s04-common-29",
+        "s04-common-30",
+        "s04-c90-answer-a-01",
+        "s04-pacing-after-24-choice"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "76c06e882ea4aae4330834d6430a2553e8c5cb42a5ba886297f7265bc2055b06",
+      "portraitDimensions": "941x1672",
+      "portraitSha": "1d675c088758d01bc8ede874cec6035395b39698236c2ea462dec305b6316295"
+    },
+    {
+      "id": "s04-nick-shows-mitten-frame",
+      "ru": "Ник показывает Алисе снятый кадр, камера не записывает",
+      "en": "Nick shows Alice a previously recorded frame; the camera is not recording",
+      "refs": [
+        "alice-master",
+        "nick-master",
+        "s04-alice-nick-water-path",
+        "s04-alice-reviews-consented-clip",
+        "s65-nick-accidental-frame-consent"
+      ],
+      "beats": [
+        "s04-common-31",
+        "s04-common-32",
+        "s04-common-33",
+        "s04-common-34",
+        "s04-common-35",
+        "s04-common-36"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "0ccfcd898c9c9b6c6927afd6be725f2d0fa58c37348094c6378f68488958e5f8",
+      "portraitDimensions": "941x1672",
+      "portraitSha": "3f26829417d37db968555ca825204327d117fea422957993641c8cfdeff33337"
+    },
+    {
+      "id": "s04-damir-alice-walk-conversation",
+      "ru": "Дамир и Алиса идут у воды и спокойно разговаривают",
+      "en": "Damir and Alice walk by the water and talk calmly",
+      "refs": [
+        "alice-master",
+        "damir-master",
+        "s04-damir-hat-joke",
+        "s04-alice-nick-water-path"
+      ],
+      "beats": [
+        "s04-common-37",
+        "s04-common-38",
+        "s04-common-39",
+        "s04-common-40",
+        "s04-common-41",
+        "s04-common-42",
+        "s04-common-43",
+        "s04-common-44",
+        "s04-common-45",
+        "s04-common-46",
+        "s04-common-47",
+        "s04-common-48",
+        "s04-common-49"
+      ],
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "10da67041794680d751e82c5d7f7c6fe979c2a65edb03be30217debf6eb0c239",
+      "portraitDimensions": "941x1672",
+      "portraitSha": "9786d03b4579f5e16baafff961ed8da91551439d22ee2347b876db7e69e75e52"
+    },
+    {
+      "id": "s04-four-friends-chocolate-bench",
+      "ru": "Четверо друзей делят шоколад на скамейке и шутят",
+      "en": "The four friends share chocolate and joke at the bench",
+      "refs": [
+        "alice-master",
+        "eric-master",
+        "nick-master",
+        "damir-master",
+        "s04-four-friends-timer-photo"
+      ],
+      "beats": [
+        "s04-common-50",
+        "s04-common-51",
+        "s04-common-52",
+        "s04-common-53",
+        "s04-common-54",
+        "s04-common-55",
+        "s04-common-56",
+        "s04-common-57",
+        "s04-common-58",
+        "s04-common-59",
+        "s04-common-60"
+      ],
+      "portraitDimensions": "981x1602",
+      "landscapeDimensions": "1672x941",
+      "landscapeSha": "9e933c8e6b0883a487ab2b3cbe39b55f2b9daf141a3cb576e5c9e77b792b618e",
+      "portraitSha": "ffe6a2811c8314322656cd5308fd4aec0fc55ffb5a908fd714066162cfe7390a"
+    }
+  ],
+  "replacedCues": [
+    {
+      "beat": "s04-common-24",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-nick-water-path"
+    },
+    {
+      "beat": "s04-common-25",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-nick-water-path"
+    },
+    {
+      "beat": "s04-common-26",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-nick-water-path"
+    },
+    {
+      "beat": "s04-common-27",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-nick-water-path"
+    },
+    {
+      "beat": "s04-common-28",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-nick-water-path"
+    },
+    {
+      "beat": "s04-common-29",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-nick-water-path"
+    },
+    {
+      "beat": "s04-common-30",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-nick-water-path"
+    },
+    {
+      "beat": "s04-c90-answer-a-01",
+      "before": [
+        {
+          "id": "original-s04-c90-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-nick-water-path"
+    },
+    {
+      "beat": "s04-pacing-after-24-choice",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-alice-nick-water-path"
+    },
+    {
+      "beat": "s04-common-31",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-shows-mitten-frame"
+    },
+    {
+      "beat": "s04-common-32",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-shows-mitten-frame"
+    },
+    {
+      "beat": "s04-common-33",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-shows-mitten-frame"
+    },
+    {
+      "beat": "s04-common-34",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-shows-mitten-frame"
+    },
+    {
+      "beat": "s04-common-35",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-shows-mitten-frame"
+    },
+    {
+      "beat": "s04-common-36",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-shows-mitten-frame"
+    },
+    {
+      "beat": "s04-common-37",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-alice-walk-conversation"
+    },
+    {
+      "beat": "s04-common-38",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-alice-walk-conversation"
+    },
+    {
+      "beat": "s04-common-39",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-alice-walk-conversation"
+    },
+    {
+      "beat": "s04-common-40",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-alice-walk-conversation"
+    },
+    {
+      "beat": "s04-common-41",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-alice-walk-conversation"
+    },
+    {
+      "beat": "s04-common-42",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-alice-walk-conversation"
+    },
+    {
+      "beat": "s04-common-43",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-alice-walk-conversation"
+    },
+    {
+      "beat": "s04-common-44",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-alice-walk-conversation"
+    },
+    {
+      "beat": "s04-common-45",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-alice-walk-conversation"
+    },
+    {
+      "beat": "s04-common-46",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-alice-walk-conversation"
+    },
+    {
+      "beat": "s04-common-47",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-alice-walk-conversation"
+    },
+    {
+      "beat": "s04-common-48",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-alice-walk-conversation"
+    },
+    {
+      "beat": "s04-common-49",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-damir-alice-walk-conversation"
+    },
+    {
+      "beat": "s04-common-50",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-chocolate-bench"
+    },
+    {
+      "beat": "s04-common-51",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-chocolate-bench"
+    },
+    {
+      "beat": "s04-common-52",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-chocolate-bench"
+    },
+    {
+      "beat": "s04-common-53",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-chocolate-bench"
+    },
+    {
+      "beat": "s04-common-54",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-chocolate-bench"
+    },
+    {
+      "beat": "s04-common-55",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-chocolate-bench"
+    },
+    {
+      "beat": "s04-common-56",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-chocolate-bench"
+    },
+    {
+      "beat": "s04-common-57",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-chocolate-bench"
+    },
+    {
+      "beat": "s04-common-58",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-chocolate-bench"
+    },
+    {
+      "beat": "s04-common-59",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-chocolate-bench"
+    },
+    {
+      "beat": "s04-common-60",
+      "before": [
+        {
+          "id": "s04-authored-visual-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-four-friends-chocolate-bench"
+    }
+  ],
+  "reusedNeutralC90Cues": [
+    {
+      "beat": "s04-c90-prompt",
+      "before": [
+        {
+          "id": "original-s04-c90-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-camera-away"
+    },
+    {
+      "beat": "s04-c90-choice",
+      "before": [
+        {
+          "id": "original-s04-c90-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-camera-away"
+    },
+    {
+      "beat": "s04-c90-answer-b-01",
+      "before": [
+        {
+          "id": "original-s04-c90-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-camera-away"
+    },
+    {
+      "beat": "s04-pacing-resume-90-choice",
+      "before": [
+        {
+          "id": "original-s04-c90-continuity",
+          "background": "s04-thingvellir-trail"
+        }
+      ],
+      "after": "s04-nick-camera-away"
+    }
+  ]
+}

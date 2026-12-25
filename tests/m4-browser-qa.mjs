@@ -46,6 +46,11 @@ const mobileCgCompositions = new Map([
   ['s39-alice-damir-cafe-walk', 'a2-s39'],
 ]);
 const mobileCgSources = new Map([
+  ['s04-alice-nick-water-path', 'vis-s04-alice-nick-water-path-portrait.png'],
+  ['s04-nick-shows-mitten-frame', 'vis-s04-nick-shows-mitten-frame-portrait.png'],
+  ['s04-damir-alice-walk-conversation', 'vis-s04-damir-alice-walk-conversation-portrait.png'],
+  ['s04-four-friends-chocolate-bench', 'vis-s04-four-friends-chocolate-bench-portrait.png'],
+
   ['s04-nick-holds-lost-mitten', 'vis-s04-nick-holds-lost-mitten-portrait.png'],
   ['s04-alice-eric-overheard-question', 'vis-s04-alice-eric-overheard-question-portrait.png'],
 
@@ -740,6 +745,11 @@ async function assertPilotCue(page, beatId, variantId, label, expectedMediaId = 
     const image = images.first();
     const files = {
       's01-airport-arrivals': 'vis-s01-airport-arrivals.webp',
+      's04-alice-nick-water-path': 'vis-s04-alice-nick-water-path.png',
+      's04-nick-shows-mitten-frame': 'vis-s04-nick-shows-mitten-frame.png',
+      's04-damir-alice-walk-conversation': 'vis-s04-damir-alice-walk-conversation.png',
+      's04-four-friends-chocolate-bench': 'vis-s04-four-friends-chocolate-bench.png',
+
       's04-nick-holds-lost-mitten': 'vis-s04-nick-holds-lost-mitten.png',
       's04-alice-eric-overheard-question': 'vis-s04-alice-eric-overheard-question.png',
 
